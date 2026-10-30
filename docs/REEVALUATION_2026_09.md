@@ -1450,8 +1450,8 @@ every output byte for byte.
 Against PR #14's build, once step H's damage marks are set aside, the layer's text differs in 180 records, 28 of them
 records the build changes. Each difference is explained. Since R732 the layer differs from the build on purpose in step
 G4's records too: none of R732's corrections is in the build. The user has approved sending R732's plain errata to
-lineara.xyz as further commits to PR #14; they went to it in the push of 2026-10-26 (commits 11–13), and none of R734's
-corrections is among them (§30).
+lineara.xyz as further commits to PR #14; they went to it in the push of 2026-10-26 (commits 11–13). Of R734's
+corrections, only KN Zc 6's line breaks are among them (§30).
 
 Left open: KH 79's duplicate token lists and splitting PK Zb ? (the user's call); KN Zc 6's line breaks; the lost signs
 the screening flagged but did not read on GORILA's pages; a notation for a gap of unknown length; the lacuna-notation
@@ -1614,8 +1614,11 @@ computation, found R525's inputs under L on R734's layer equal to R732's except 
 quantity sort rejected; that check is to be repeated at every later adoption that keeps the mark. The mark is R714's
 bookkeeping, not a correction of R734's.
 
-Against PR #14's build, once step H's damage marks are set aside, the layer's text differs in 193 records (180), each
-explained. None of R734's corrections is in the pull request; whether any go upstream is the user's call.
+Against PR #14's build, the pull request's first eight commits as R728 pinned them, once step H's damage marks are set
+aside, the layer's text differs in 193 records (180), each explained. The pull request itself has moved on: commit 11
+(2026-10-26) already carries KN Zc 6's line breaks, and commit 14 (2026-10-29, with the user's OK) carries MA 6a's 45,
+HT 128a's ]GRA 1 and MY Zf 2's AI. KN Wa 51's unread sign, HT 9b's WA-JA-PI-[?] and KAM Zb 1 are left for the follow-up
+on lost signs, and the further duplicates are notes in the pull request's description.
 
 Left open: GORILA I–IV's apparatus and Younger's "or:" commentary (later censuses); Younger's lost ligatured elements
 where GORILA V files a damaged simple sign; a census of breaks after numerals; two GORILA-against-Younger readings
