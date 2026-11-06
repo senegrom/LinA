@@ -49,7 +49,7 @@ class R710CurrentCorpus(unittest.TestCase):
                    "r715_module": "r715_reader_collation_errata.py", "r728_module": "r728_pr14_errata.py",
                    "r729_module": "r729_open_items_errata.py", "r730_module": "r730_complex_signs_errata.py",
                    "r731_module": "r731_open_leads_errata.py", "r732_module": "r732_fields_round_errata.py",
-                   "r734_module": "r734_corrigenda_duplicates_errata.py"}
+                   "r734_module": "r734_corrigenda_duplicates_errata.py", "r735_module": "r735_pr14_final_errata.py"}
         for key, rel in modules.items():                    # pinned as LF text: the same on any checkout
             self.assertEqual(self.manifest["inputs"][key], self.mod.text_sha256(ROOT / "analysis" / rel), key)
 
@@ -231,8 +231,10 @@ class R710CurrentCorpus(unittest.TestCase):
 
     def test_step_g5(self):
         """R734: the layer without it is R732's (1300f4e6..., change log 3dd68355...); the text moves in exactly step
-        G5's records (R732's step H is unchanged, and its rows move only there); G5's and H's rows are the manifest's;
-        every record's three token lists are in step (the emptied records' three lists are empty); R734 needs R732."""
+        G5's records (on R734's layer, build(with_r735=False); R732's step H is unchanged, and its rows move only there);
+        G5's rows are the manifest's, and G5's and H's rows on R734's layer are those of R734's report (the manifest
+        moved with R735); every record's three token lists are in step (the emptied records' three lists are empty);
+        R734 needs R732."""
         _, before, before_log, *_ = self.mod.build(with_r734=False)
         text = json.dumps(before, ensure_ascii=False, indent=0) + "\n"
         self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(),
@@ -241,16 +243,19 @@ class R710CurrentCorpus(unittest.TestCase):
             "\t".join(str(x).replace("\t", " ").replace("\n", "\\n") for x in row) + "\n" for row in before_log.rows)
         self.assertEqual(hashlib.sha256(log.encode("utf-8")).hexdigest(),
                          "3dd683554a388cb24d57eb57488f97ce1541a90a1c90fc28454a0f509d8c096b")
+        _, r734_layer, r734_log, *_ = self.mod.build(with_r735=False)               # R734's layer (R735 came later)
         r734 = self.mod.r734
-        moved = {r for r in self.built if {k: v for k, v in self.built[r].items() if k != "r710"}
+        moved = {r for r in r734_layer if {k: v for k, v in r734_layer[r].items() if k != "r710"}
                  != {k: v for k, v in before[r].items() if k != "r710"}}
         hrows = lambda lg, rid: sorted((r[3], r[5]) for r in lg.rows if r[0] == rid and r[1] == "H")  # noqa: E731
-        h_moved = {r for r in self.built if hrows(self.log, r) != hrows(before_log, r)}
+        h_moved = {r for r in r734_layer if hrows(r734_log, r) != hrows(before_log, r)}
         self.assertEqual(moved, set(r734.TEXT))
         self.assertEqual(h_moved, {"HT128a", "HT9b", "KH79"})
-        for step in ("G5", "H"):
-            self.assertEqual(len([r for r in self.log.rows if r[1] == step]), self.manifest["corrections"][step], step)
-        self.assertEqual((self.manifest["corrections"]["G5"], self.manifest["corrections"]["H"]), (24, 613))
+        prev = json.loads((ROOT / "reports" / "r734" / "corrigenda_duplicates_errata.json").read_text(encoding="utf-8"))
+        self.assertEqual(len([r for r in r734_log.rows if r[1] == "G5"]), len(prev["g5_rows"]))
+        self.assertEqual(len([r for r in r734_log.rows if r[1] == "H"]), prev["step_h"]["r734_rows"])
+        self.assertEqual((len(prev["g5_rows"]), prev["step_h"]["r734_rows"]), (24, 613))
+        self.assertEqual(len([r for r in self.log.rows if r[1] == "G5"]), self.manifest["corrections"]["G5"])
         self.assertIn("r734_module", self.manifest["inputs"])
         self.assertEqual([rid for rid, rec in self.committed.items() if not r734.in_step(rec)], [])
         tw = lambda rid: self.committed[rid]["transliteratedWords"]  # noqa: E731
@@ -263,9 +268,50 @@ class R710CurrentCorpus(unittest.TestCase):
             self.assertEqual(tw(rid), [], rid)
             self.assertEqual(self.committed[rid]["transcription"], self.base[rid]["transcription"], rid)
         self.assertEqual(self.committed["MA6a"]["r710"]["resolved_variants"][-1]["resolution"]["round"], "R734")
-        self.assertEqual(len(self.log.held), 111)
+        self.assertEqual(len(r734_log.held), 111)
         with self.assertRaises(ValueError):                            # R734 is defined on top of R732
             self.mod.build(with_r732=False, with_r734=True)
+
+    def test_step_g6(self):
+        """R735: the layer without it is R734's (9dfbc914..., change log 9c58e14d...); the text moves in exactly step
+        G6's records (R732's step H is unchanged, and its rows move only there); G6's and H's rows are the manifest's;
+        every record's three token lists are in step; R735 needs R734."""
+        _, before, before_log, *_ = self.mod.build(with_r735=False)
+        text = json.dumps(before, ensure_ascii=False, indent=0) + "\n"
+        self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(),
+                         "9dfbc914ce0b50066af0bafc632fa6a460efdd43529872b961e8969ed7dd6f3c")
+        log = "record\tcorrection\tkind\tlocus\tbefore\tafter\tref\n" + "".join(
+            "\t".join(str(x).replace("\t", " ").replace("\n", "\\n") for x in row) + "\n" for row in before_log.rows)
+        self.assertEqual(hashlib.sha256(log.encode("utf-8")).hexdigest(),
+                         "9c58e14d1e4008fe4befcd9b768a149d5315b25449653b9d6f343261b883090f")
+        r735 = self.mod.r735
+        moved = {r for r in self.built if {k: v for k, v in self.built[r].items() if k != "r710"}
+                 != {k: v for k, v in before[r].items() if k != "r710"}}
+        hrows = lambda lg, rid: sorted((r[3], r[5]) for r in lg.rows if r[0] == rid and r[1] == "H")  # noqa: E731
+        h_moved = {r for r in self.built if hrows(self.log, r) != hrows(before_log, r)}
+        self.assertEqual(moved, set(r735.TEXT))
+        self.assertEqual(h_moved, {"ARKH4a", "GO2r", "HT97a", "IOZa11", "SYZa1", "SYZa12", "SYZa8", "ZA6a"})
+        for step in ("G6", "H"):
+            self.assertEqual(len([r for r in self.log.rows if r[1] == step]), self.manifest["corrections"][step], step)
+        self.assertEqual((self.manifest["corrections"]["G6"], self.manifest["corrections"]["H"]), (18, 607))
+        self.assertIn("r735_module", self.manifest["inputs"])
+        self.assertEqual([rid for rid, rec in self.committed.items() if not r735.in_step(rec)], [])
+        tw = lambda rid: self.committed[rid]["transliteratedWords"]  # noqa: E731
+        self.assertEqual(tw("HT97a")[38:43], ["3", "\n", "]A", "5", "\n"])          # G6: GORILA I 159's rows
+        self.assertEqual(tw("MA1a")[:2], ["*903", "I-DU-WI"])                       # G6: X apart (GORILA I 269, V 206)
+        self.assertEqual(tw("HT96a")[31:33], ["TE", "NI"])                          # G6: TE apart from the fig sign
+        self.assertEqual(tw("PYRWc4"), ["TI-[?]-I-SI", "*829"])                     # G6: side b's logogram
+        self.assertEqual(tw("ZA6a")[33], "I-SE-[?]")                                # G6: the editions' count
+        self.assertEqual(tw("HT72")[0], "SI-VIR+[?]-[?]")                           # G6: the lost sign in the word
+        self.assertEqual((tw("GO2r")[15], tw("SYZa8")[2]), ("[?]-SE[", "JA-JA-[?]-[?]-[?]"))   # G6: Younger's signs
+        self.assertEqual((tw("SYZa1")[4], tw("ARKH4a")[15], tw("IOZa2")[15]),        # G6: the user's answer Q1 B
+                         ("JA-[?]", "PI-TI-NE-A-[?]", "I-[?]-[?]"))
+        self.assertEqual(self.committed["APZa2"]["parsedInscription"], "".join(self.committed["APZa2"]["words"]))
+        self.assertIn("\U00010119\U00010112\U0001010D", self.committed["MA4b"]["transcription"])   # G6: 137
+        self.assertEqual(self.committed["KNZe44"]["r710"]["flags"], r735.FLAGS["KNZe44"])
+        self.assertEqual(len(self.log.held), 111)
+        with self.assertRaises(ValueError):                            # R735 is defined on top of R734
+            self.mod.build(with_r734=False, with_r735=True)
 
     def test_token_and_glyph_lists_stay_aligned(self):
         for rid, rec in self.committed.items():

@@ -12,11 +12,12 @@
   "r730_module": "0eddc5c6bf6b5f44d63ab7fc554a765da61c16f4528df2ed0f247c3431f6b740",
   "r731_module": "ad57e3894b197e797378a546fde9a9e8d36edca46e12ded3b7bcb081d68382c8",
   "r732_module": "79d0ef8c85195cb20803bc5e93df1b1e487c58dc05b985099880ceb650a6acd6",
-  "r734_module": "5b992052d8debeffd0ae1cefe2967fb53db2f5c5222450493e4c8e19cae089cb"
+  "r734_module": "5b992052d8debeffd0ae1cefe2967fb53db2f5c5222450493e4c8e19cae089cb",
+  "r735_module": "2f6f362f4f8b2f8fd5cf22f0bcf61a6cf4ee058e603e5ff53667722584c1a440"
  },
  "outputs": {
-  "linear_a_current.json": "9dfbc914ce0b50066af0bafc632fa6a460efdd43529872b961e8969ed7dd6f3c",
-  "changelog.tsv": "9c58e14d1e4008fe4befcd9b768a149d5315b25449653b9d6f343261b883090f"
+  "linear_a_current.json": "34cde29883b2af4f063eb5d15bcbbc86d068b679118332a19df74c5057e72d5c",
+  "changelog.tsv": "e393dc34bfa64ae488fa2d10c7e9f1d1a86b3425eccb208adb4c2a0bf971dc14"
  },
  "records": 1721,
  "changed_records": 458,
@@ -33,12 +34,13 @@
   "G3": 46,
   "G4": 200,
   "G5": 24,
-  "H": 613,
+  "G6": 18,
+  "H": 607,
   "M": 53,
   "T": 72
  },
  "open_variant_records": 146,
- "open_variants": 196,
+ "open_variants": 197,
  "resolved_variant_records": 10,
  "flags": {
   "MIZb3": [
@@ -61,14 +63,17 @@
    "bracket_token_undetermined: token 0 (a bare lacuna) may be side a's vestigia or the opening bracket of side b's lost sign (Younger 'a: vestigia | b: [•]'); not in GORILA (V 109's concordance), the first editions (Brice 1961, Hallager 1996a) not held locally"
   ],
   "MI2": [
-   "token_lines: the token lists hold three line breaks between the lost signs of .3 ([?]-[?] under Q1 A/C, R732-11) and *401+RA, which GORILA V 57 and Younger set on the same line .3, and none before the ruling and KA of .4; the glyph strings have the editions' lines (records hygiene)"
+   "token_lines: the token lists hold three line breaks between the lost signs of .3 ([?]-[?] under Q1 A/C, R732-11) and *401+RA, which GORILA V 57 and Younger set on the same line .3, and none before the ruling and KA of .4; the glyph strings have the editions' lines (records hygiene)",
+   "token_lines_resolved: since R735 (R735-01) the token lines follow GORILA V 57, Younger and the record's glyph strings (.3 [?]-[?] *401+RA, the ruling, .4 KA); R732's token_lines flag above describes the layer before R735"
   ],
   "PH28b": [
    "token_lines: the token lists put all five line breaks before the first numeral, so no token line matches a line of GORILA I 315 (b.1 ]·102, b.2 ]2 and *304 6, b.3 ]6 and the graffito) or of the record's own glyph strings (parsedInscription 6 lines in the baseline, 5 once R732-12 drops the graffito; transcription 4 lines) (records hygiene)",
-   "non_script_mark: R732 removed token 11 (*811, U+1076E), which renders the graffito GORILA I 315 and Younger print in double brackets on line .3 (GORILA's apparatus: 'graffito peut-être inscrit lorsque l'argile était sèche'); the transcription keeps the site's text, and parsedInscription drops it under Q2 A/B (R732-12)"
+   "non_script_mark: R732 removed token 11 (*811, U+1076E), which renders the graffito GORILA I 315 and Younger print in double brackets on line .3 (GORILA's apparatus: 'graffito peut-être inscrit lorsque l'argile était sèche'); the transcription keeps the site's text, and parsedInscription drops it under Q2 A/B (R732-12)",
+   "token_lines_resolved: since R735 (R735-01) the token lines follow GORILA I 315's tabular rows, Younger's rows and the record's parsedInscription (sup. mut. | ]102[ | ]2 | *304 6 | ]6; GORILA's normalised line .2 holds both ]2 and *304 6); R732's token_lines flag above describes the layer before R735"
   ],
   "PYRWc4": [
-   "glyph_strings_only_sign: both glyph strings end with the site's *829 (U+1076F, an unassigned code point in Unicode's Linear A block U+10600-U+1077F), side b's logogram, which Younger (the only edition held; Rehak and Younger 1995 and Hallager 1996, vol. 2: 196-97, not held) calls unknown ('looks like a double Linear B *141/AURUM'); the token lists omit it"
+   "glyph_strings_only_sign: both glyph strings end with the site's *829 (U+1076F, an unassigned code point in Unicode's Linear A block U+10600-U+1077F), side b's logogram, which Younger (the only edition held; Rehak and Younger 1995 and Hallager 1996, vol. 2: 196-97, not held) calls unknown ('looks like a double Linear B *141/AURUM'); the token lists omit it",
+   "glyph_strings_only_sign_resolved: since R735 (R735-03) the token lists end with side b's logogram, which Younger records ('b: logogram unknown'; decision Q3 a) and the site's glyph strings encode as *829 (U+1076F); R732's glyph_strings_only_sign flag above describes the layer before R735"
   ],
   "PYRZb5": [
    "attribution_disputed: classified as Linear A (AB 04-57) by Olivier 1999, 428-429; Ferrara, Weingarten and Cadogan 2016 (SMEA NS 2, 95) find possible, and perhaps more convincing, Cretan Hieroglyphic parallels and transcribe it 025-056 (cf. Petras Hh 016d)"
@@ -130,6 +135,9 @@
   ],
   "PE2": [
    "uncounted_gap: token 5's [?] (RU-PI-[?]-*305-MI) renders Younger's uncounted '[ ]' ('.2 RU-PI[ ]-*305-MI'). SigLA reads two words, RU-PI-[?] and SA-*305-MI, one unread sign and then SA (R729's open variant), and the first edition is not held (decision Q4 A)"
+  ],
+  "KNZe44": [
+   "attribution_disputed: Owens 1993c, following Boskamp 1990, reads the drawing on a stone block at the NW corner of the Knossos palace (PM I fig. 98) as KN Ze 44, I-•-WA-JA (quoted on Younger's KH Zb 98 page); Younger doubts that it is writing ('if it must be interpreted as anything, it looks like an architectural plan'); not in GORILA (V 109); Owens and Boskamp not held; PR #14's verification S8 P085 found that the site's photograph does not show the four forms of its facsimile"
   ]
  }
 }

@@ -72,6 +72,10 @@ LINA_R734_RUNS (default data/intake/local/r734_runs, gitignored). R727 needs its
 LINA_LINEARB_JS), and the rescoring the sign reader's stored readings (LINA_SIGNREADER_WORK; the current default reader's
 work folder in LINA_SIGNREADER_DEFAULT, where given). Where a local input is missing, the committed values are carried
 forward and the transcript says so. Run every job at the lowest CPU priority.
+Since R735 (step G6) the current corpus is no longer the layer this round produced. Both of its layers still rebuild byte
+for byte (R710 with with_r735=False, with and without R734), and its committed outputs stand; the round does not run
+again, because R711-R714 now describe the later layer. R734's errata module, like R729's to R732's, reads R710's default
+build() and must not be re-run after R735.
 """
 from __future__ import annotations
 
@@ -102,6 +106,7 @@ R732_R727 = ROOT / "reports" / "r732" / "r727_on_corrected_layer.json"
 RUNS = Path(os.environ.get("LINA_R734_RUNS", ROOT / "data" / "intake" / "local" / "r734_runs"))
 PRE_R734_SHA = "1300f4e619e7641e101a1ccbb578af4feb2131905d723e78b095a5b9b29b5232"      # R732's layer, committed at 394ce85
 PRE_R734_LOG_SHA = "3dd683554a388cb24d57eb57488f97ce1541a90a1c90fc28454a0f509d8c096b"  # its changelog
+POST_R734_SHA = "9dfbc914ce0b50066af0bafc632fa6a460efdd43529872b961e8969ed7dd6f3c"     # R734's layer (committed at fc75ce4)
 SNAPSHOT_REV = "394ce85"
 LA_PIN = "data/corpus_current/linear_a_current.json"
 LACUNA = "\U0001076B"
@@ -725,7 +730,10 @@ def main() -> dict:
     w("R734 -- GORILA V'S CORRIGENDA, DUPLICATE RECORDS AND R732'S LEADS, ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES")
     w("=" * 78)
     w()
-    _, after, log_after, *_ = r710.build()
+    if sha(CURRENT) != POST_R734_SHA:
+        raise SystemExit("the current corpus has moved on since R734 (R735 added step G6): R734's layers rebuild with "
+                         "R710's build(with_r735=False), and its committed outputs stand")
+    _, after, log_after, *_ = r710.build(with_r735=False)
     _, before, log_before, *_ = r710.build(with_r734=False)
     assert layer_text(after) == CURRENT.read_text(encoding="utf-8"), "the committed layer is not R710's build"
     pre = RUNS / "linear_a_current_pre_r734.json"

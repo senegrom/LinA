@@ -27,9 +27,11 @@ that day) are attributed to R714 and that decision, not to R734's corrections: t
 column splits the rounds that move by the marks alone from those that move with R712 / R713's values (a synthetic
 check, and the recorded split, the marks and their source entries against R714's committed outputs). R733 ran on R731's
 and R732's layers; on the new layer R714 checks only that R712's regenerated C22 row has the status and labels of the
-row R733 examined, which the committed R712 and R733 reports show."""
+row R733 examined, which the committed R712 and R733 reports show.
+Since R735 added step G6, R734's own layer is R710's build without R735 (it rebuilds byte for byte), its R711-R714
+values and manifest are those R735 found before regenerating them (reports/r735/before_r735.json), and the scripts R735
+added are classified by R735's adoption round."""
 import collections
-import csv
 import hashlib
 import importlib
 import importlib.util
@@ -43,14 +45,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r734"
 ADOPTION = REPORT / "current_corpus_adoption.json"
-R714_CURRENT = ROOT / "reports" / "r714" / "current_results.tsv"
 TOOL = ROOT / "tools" / "signreader"
-
-
-def _r714_column() -> dict:
-    """R714's committed corrections column: round -> text."""
-    with R714_CURRENT.open(encoding="utf-8", newline="") as fh:
-        return {r["round"]: r["corrected_by_r712_r713"] for r in csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE)}
 
 
 def _load(name, rel):
@@ -75,9 +70,10 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         cls.mod = _load("r734_adoption_test", "analysis/r734_current_corpus_adoption.py")
         cls.r710 = _load("r710_for_r734_adoption_test", "analysis/r710_current_corpus.py")
         cls.prev = json.loads((REPORT / "before_r734.json").read_text(encoding="utf-8"))
+        cls.prev735 = json.loads((ROOT / "reports" / "r735" / "before_r735.json").read_text(encoding="utf-8"))
         cls.data = json.loads(ADOPTION.read_text(encoding="utf-8"))     # the adoption has run: its report is committed
         _, cls.before, cls.before_log, *_ = cls.r710.build(with_r734=False)
-        _, cls.after, cls.after_log, *_ = cls.r710.build()
+        _, cls.after, cls.after_log, *_ = cls.r710.build(with_r735=False)          # R734's layer (R735 came later)
         cls.inv = cls.mod.invariants(cls.before, cls.after, cls.before_log, cls.after_log, cls.r710.r734)
 
     def need_report(self):
@@ -133,9 +129,8 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         lex = self.data["r711"]["r705_lexicon_current"]              # R711's own R705 runs on the two layers agree
         self.assertEqual([[x["LA_types"], x["LA_tokens"]] for x in lex],
                          [[wc["r705"]["types"][i], wc["r705"]["tokens"][i]] for i in (0, 1)])
-        r711 = json.loads((ROOT / "reports" / "r711" / "current_corpus_reruns.json").read_text(encoding="utf-8"))
-        self.assertEqual([self.prev["r711"]["lexicons_r705"]["current"],
-                          next(r.get("lexicons") for r in r711["rows"] if r["round"] == "r705")["current"]], lex)
+        self.assertEqual([self.prev["r711"]["lexicons_r705"]["current"],          # R711 as committed until R735
+                          self.prev735["r711"]["lexicons_r705"]["current"]], lex)
 
     def test_test_layers(self):
         """Post hoc: the first test layer is R732's with step G5's seven corrections, the second adds the eleven emptied
@@ -160,14 +155,19 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
             self.assertEqual(hashlib.sha256(texts[tag].encode("utf-8")).hexdigest(), s["layers_sha256"][tag], tag)
 
     def test_every_reader_of_the_current_corpus_is_accounted_for(self):
-        """21 tracked scripts name the current corpus, every one of them classified (R733's script among them, which
-        reads no current corpus), and the report records the same."""
+        """21 tracked scripts named the current corpus when R734 ran, every one of them classified (R733's script among
+        them, which reads no current corpus), and the report records the same; the scripts R735 added are classified by
+        R735's adoption round."""
         cons = self.mod.consumers()
-        self.assertEqual(cons["unclassified"], [])
+        r735 = _load("r735_adoption_for_r734_test", "analysis/r735_current_corpus_adoption.py")
+        new = set(r735.CONSUMERS) - set(self.mod.CONSUMERS)
+        self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
-        self.assertEqual(len(cons["found"]), 21)                 # 20, and R733's script (classified: not a reader)
-        self.assertEqual(cons["found"], sorted(self.mod.CONSUMERS))
-        self.assertEqual(self.data["consumers"], cons)
+        self.assertEqual(len(set(cons["found"]) - new), 21)      # 20, and R733's script (classified: not a reader)
+        self.assertEqual(sorted(set(cons["found"]) - new), sorted(self.mod.CONSUMERS))
+        self.assertEqual(sorted(set(cons["found"]) - new), self.data["consumers"]["found"])
+        self.assertEqual((self.data["consumers"]["unclassified"], self.data["consumers"]["classified_not_found"]),
+                         ([], []))
 
     def test_snapshot_before_reproduces_from_git(self):
         try:
@@ -214,10 +214,10 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         whose three token lists are empty on the new layer, as they were not before, while their parsedInscription and
         transcription stay; step H writes 615 -> 613 rows, with 110 -> 111 marks withheld; open variants in 146 records
         (88 before) and resolved variants in 10 (9 before). The new layer and its change log are R710's build, as the
-        manifest pins them."""
+        manifest pinned them until R735 (before_r735.json)."""
         self.need_report()
         r734 = self.r710.r734
-        manifest = json.loads(self.mod.MANIFEST.read_text(encoding="utf-8"))
+        manifest = self.prev735["layer"]                       # the manifest as R734 left it, before R735
         self.assertEqual(self.data["changed_records"], self.inv["changed_records"])
         self.assertEqual(self.data["annotated_records"], self.inv["annotated_records"])
         self.assertEqual((self.data["corrections_G5"], self.data["corrections_H"]),
@@ -238,12 +238,12 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual([sum(1 for r in log.rows if r[1] == "H") for log in (self.before_log, self.after_log)],
                          [self.data["corrections_H_before"], self.data["corrections_H"]])
         self.assertEqual([len(self.before_log.held), len(self.after_log.held)], self.data["withheld_h_marks"])
-        self.assertEqual(self.data["layer_sha256"]["current"], self.mod.sha(self.mod.CURRENT))
-        self.assertEqual(manifest["outputs"]["linear_a_current.json"], self.mod.sha(self.mod.CURRENT))
-        text = self.mod.layer_text(self.after).encode("utf-8")                       # the new layer is R710's build
+        self.assertEqual(self.data["layer_sha256"]["current"], self.mod.POST_R734_SHA)
+        self.assertEqual(manifest["sha256"], self.mod.POST_R734_SHA)
+        text = self.mod.layer_text(self.after).encode("utf-8")                       # R734's layer, rebuilt
         self.assertEqual(hashlib.sha256(text).hexdigest(), self.data["layer_sha256"]["current"])
         log = self.mod.log_text(self.after_log.rows).encode("utf-8")
-        self.assertEqual(hashlib.sha256(log).hexdigest(), manifest["outputs"]["changelog.tsv"])
+        self.assertEqual(hashlib.sha256(log).hexdigest(), manifest["changelog_sha256"])
         self.assertEqual((self.data["open_variant_records"], self.data["resolved_variant_records"]),
                          (manifest["open_variant_records"], manifest["resolved_variant_records"]))
         self.assertEqual((self.data["open_variant_records"], self.data["resolved_variant_records"]), (146, 10))
@@ -287,23 +287,21 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual(rec["n_scripts"], len(rec["scripts"]))
 
     def test_r711_to_r714_values_are_the_committed_ones(self):
+        """R734's values are those R711-R714 committed until R735 regenerated them on its own layer (before_r735.json)."""
         self.need_report()
-        r711 = json.loads((ROOT / "reports" / "r711" / "current_corpus_reruns.json").read_text(encoding="utf-8"))
-        r712 = json.loads((ROOT / "reports" / "r712" / "synopsis_recheck.json").read_text(encoding="utf-8"))
-        r714 = json.loads((ROOT / "reports" / "r714" / "inventory.json").read_text(encoding="utf-8"))
-        self.assertEqual(self.data["r711"]["verdict"], [self.prev["r711"]["verdict"], r711["verdict"]])
-        self.assertEqual(self.data["r712"]["verdict"], [self.prev["r712"]["verdict"], r712["verdict"]])
-        self.assertEqual(r711["input_hashes"]["current"], self.data["layer_sha256"]["current"])
-        self.assertEqual(r712["input_hashes"]["current"], self.data["layer_sha256"]["current"])
-        now = {r["id"]: r for r in r712["rows"]}
+        prev = self.prev735
+        self.assertEqual(self.data["r711"]["verdict"], [self.prev["r711"]["verdict"], prev["r711"]["verdict"]])
+        self.assertEqual(self.data["r712"]["verdict"], [self.prev["r712"]["verdict"], prev["r712"]["verdict"]])
+        self.assertEqual(prev["layer"]["sha256"], self.data["layer_sha256"]["current"])
         for cid, m in self.data["r712"]["claims_moved"].items():
-            self.assertEqual(m["status"][1], now[cid]["status"], cid)
-            self.assertEqual(m["current"][1], now[cid]["current"], cid)
-        self.assertEqual(self.data["r714"]["important_results_that_hold"][1], r714["important_results_that_hold"])
-        self.assertEqual(r714["corrections_refreshed_by"], "r734")
+            self.assertEqual(m["status"][1], prev["r712"]["claims"][cid]["status"], cid)
+            self.assertEqual(m["current"][1], prev["r712"]["claims"][cid]["current"], cid)
+        self.assertEqual(self.data["r714"]["important_results_that_hold"][1], prev["r714"]["important_results_that_hold"])
+        self.assertEqual(prev["r714"]["corrections_refreshed_by"], "r734")
         # R714's marks: R714's and the user's decision's (R733's verdict), not R734's corrections
-        marks = r714["downgrades_marked"]
-        col = self.mod.r714_column_moves(self.prev["r714"]["corrected_by_r712_r713"], _r714_column(), marks)
+        marks = prev["r714"]["downgrades_marked"]
+        col = self.mod.r714_column_moves(self.prev["r714"]["corrected_by_r712_r713"], prev["r714"]["corrected_by_r712_r713"],
+                                         marks)
         rec = self.data["r714"]
         self.assertEqual((rec["column_moved"], rec["column_moved_by_marks_alone"], rec["column_moved_with_values"]),
                          (col["moved"], col["by_marks_alone"], col["with_values"]))
@@ -326,38 +324,37 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         R712 moves the values of nine claims, none in status, and no source's run moves; R713 moves its X2 only
         (libation 197 -> 195, ledger 200 -> 199) and its X1 retraction stands; R699's label and values do not move
         (INDETERMINATE, p 0.151; run on the layer before R734 and on the new layer, so the test layers are not run). The
-        moved sets are recomputed from the committed R711-R713 reports and the snapshot before this round."""
+        moved sets are recomputed from R711-R713's values as committed until R735 (before_r735.json) and the snapshot
+        before this round."""
         d, prev = self.data, self.prev
-        r711 = json.loads((ROOT / "reports" / "r711" / "current_corpus_reruns.json").read_text(encoding="utf-8"))
-        r712 = json.loads((ROOT / "reports" / "r712" / "synopsis_recheck.json").read_text(encoding="utf-8"))
-        r713 = json.loads((ROOT / "reports" / "r713" / "inventory_corrections.json").read_text(encoding="utf-8"))
+        r711, r712, r713 = (self.prev735[x] for x in ("r711", "r712", "r713"))       # R734's R711-R713, before R735
         self.assertEqual(d["r711"]["verdict"], ["CURRENT_CORPUS_RUN_FAIL"] * 2)
         self.assertEqual(d["r711"]["labels_moved"], [])
-        self.assertEqual({r["round"]: r["labels_current"] for r in r711["rows"]}, prev["r711"]["labels_current"])
+        self.assertEqual(r711["labels_current"], prev["r711"]["labels_current"])
         self.assertEqual(sorted(d["r711"]["numbers_moved"]), ["r692", "r698", "r705"])
         self.assertEqual(d["r711"]["numbers_moved"]["r705"], {"n_moved": [7, 7], "values": {".power.power": [0.675, 0.7]}})
-        for r in r711["rows"]:                  # each moved value is R711's committed one against the snapshot's
-            old = {p: b for p, _, b in prev["r711"]["moved_p_or_power"].get(r["round"], [])}
-            new = {p: b for p, _, b in r["moved_p_or_power"]}
+        for rnd, now_moved in r711["moved_p_or_power"].items():   # each moved value is R711's against the snapshot's
+            old = {p: b for p, _, b in prev["r711"]["moved_p_or_power"].get(rnd, [])}
+            new = {p: b for p, _, b in now_moved}
             vals = {p: [old.get(p), new.get(p)] for p in sorted(set(old) | set(new)) if old.get(p) != new.get(p)}
-            n = [prev["r711"]["n_moved"].get(r["round"]), r["n_moved"]]
-            self.assertEqual(d["r711"]["numbers_moved"].get(r["round"]),
-                             {"n_moved": n, "values": vals} if vals or n[0] != n[1] else None, r["round"])
+            n = [prev["r711"]["n_moved"].get(rnd), r711["n_moved"][rnd]]
+            self.assertEqual(d["r711"]["numbers_moved"].get(rnd),
+                             {"n_moved": n, "values": vals} if vals or n[0] != n[1] else None, rnd)
         self.assertEqual(d["r711"]["r703_diagnostic_labels_equal"], [True, True])
         self.assertEqual(d["r712"]["verdict"], ["SYNOPSIS_REVISED"] * 2)
         moved = d["r712"]["claims_moved"]
         self.assertEqual(sorted(moved), ["C02", "C07", "C08", "C10", "C11", "C14", "C16", "C23", "C25"])
-        now = {r["id"]: {"status": r["status"], "current": r["current"]} for r in r712["rows"]}
+        now = r712["claims"]
         self.assertEqual(sorted(c for c in now if now[c] != prev["r712"]["claims"].get(c)), sorted(moved))
         self.assertEqual({c: m["status"] for c, m in moved.items() if m["status"][0] != m["status"][1]}, {})
         self.assertEqual({c: v["status"] for c, v in now.items()},
                          {c: v["status"] for c, v in prev["r712"]["claims"].items()})
         s = d["sources_of_moves"]
         self.assertEqual((s["r712_status"], s["r712_runs"]), ({}, {}))
-        self.assertEqual(d["r713"]["moved"], {"X2_current": [prev["r713"]["X2_current"], r713["X2"]["current"]]})
+        self.assertEqual(d["r713"]["moved"], {"X2_current": [prev["r713"]["X2_current"], r713["X2_current"]]})
         self.assertEqual([[x["libation_total"], x["ledger_total"]] for x in d["r713"]["moved"]["X2_current"]],
                          [[197.0, 200.0], [195.0, 199.0]])
-        self.assertEqual((r713["X1"]["w_findspot_0"], r713["X3"]["current"]),
+        self.assertEqual((r713["X1_w_findspot_0"], r713["X3_current"]),
                          (prev["r713"]["X1_w_findspot_0"], prev["r713"]["X3_current"]))
         self.assertTrue(r713["X1_retract_1_87x"])
         r699 = s["r699"]
@@ -374,10 +371,11 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         the user's decision of 2026-10-26), written in R525's row alone and named in one MARKED line of its results file;
         the column moves by the mark alone in R525's row and with R712 / R713's values in R458's, R476's, R547's and
         R572's. R712's C22 row on the new layer has the status and labels of the row R733 examined (R712 on R732's
-        layer): R733 ran on R731's and R732's layers, and that is all R714 checks of it on the new layer."""
+        layer): R733 ran on R731's and R732's layers, and that is all R714 checks of it on the new layer. R714's
+        outputs are read as R734's refresh left them, before R735's (before_r735.json)."""
         rec = self.data["r714"]
-        r714 = json.loads((ROOT / "reports" / "r714" / "inventory.json").read_text(encoding="utf-8"))
-        col = _r714_column()
+        r714 = self.prev735["r714"]
+        col = r714["corrected_by_r712_r713"]
         self.assertEqual(rec["important_results_that_hold"], [136, 136])
         self.assertEqual((r714["important_results_that_hold"], len(col)), (136, 136))
         self.assertEqual(rec["downgraded"], [self.prev["r714"]["downgraded"], r714["downgraded"]])
@@ -388,18 +386,16 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual([(m["round"], m["claim"], m["r712_status"], m["mark"], m["marked_by"], m["verdict"])
                           for m in marks], [("R525", "C22", "FAILS", "a notation artefact", "R733", "NOTATION_ARTEFACT")])
         self.assertEqual(sorted(r for r, t in col.items() if marks[0]["note"] in t), ["R525"])
-        results = (ROOT / "analysis" / "r714_round_inventory_results.txt").read_text(encoding="utf-8")
-        self.assertEqual([x.split(" (")[0] for x in results.splitlines() if x.startswith("MARKED ")], ["MARKED   R525"])
+        self.assertEqual([x.split(" (")[0] for x in r714["marked_lines"]], ["MARKED   R525"])
         self.assertEqual((rec["column_moved"], rec["column_moved_by_marks_alone"], rec["column_moved_with_values"]),
                          (["R458", "R476", "R525", "R547", "R572"], ["R525"], ["R458", "R476", "R547", "R572"]))
         self.assertEqual([m["steps"] for m in self.data["sources_of_moves"]["r714_marks"]], ["none"])
-        r712 = json.loads((ROOT / "reports" / "r712" / "synopsis_recheck.json").read_text(encoding="utf-8"))
         r733 = json.loads((ROOT / "reports" / "r733" / "notation_retest.json").read_text(encoding="utf-8"))
         self.assertEqual((r733["round"], r733["mode"], r733["verdict"]), ("R733", "registered", "NOTATION_ARTEFACT"))
-        c22 = next(r for r in r712["rows"] if r["id"] == "C22")
+        c22 = self.prev735["r712"]["claims"]["C22"]                  # R712's C22 row on R734's layer
         seen = r733["controls"]["expected_G6_G7"]["r732"]
         self.assertEqual((c22["status"], c22["current"]), (seen["r712_status"], seen["labels"]))
-        self.assertEqual({"status": c22["status"], "current": c22["current"]}, self.prev["r712"]["claims"]["C22"])
+        self.assertEqual(c22, self.prev["r712"]["claims"]["C22"])
 
     def test_r714_column_moves_attribute_the_marks(self):
         """A round whose correction text moves only by a mark's note moves by R714's marks alone (R525's, citing R733, on
@@ -462,7 +458,7 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual(self.data["sources_of_moves"]["r727_pairs"], {})
         self.assertEqual(cmp["repo_pairs_vs_r732_layer"]["lost"] + cmp["repo_pairs_vs_r732_layer"]["gained"],
                          sorted(self.data["sources_of_moves"]["r727_pairs"]))
-        self.assertEqual(rep["local_inputs"]["repository_lf"][self.mod.LA_PIN], self.mod.text_sha(self.mod.CURRENT))
+        self.assertEqual(rep["local_inputs"]["repository_lf"][self.mod.LA_PIN], self.mod.POST_R734_SHA)  # R734's layer
         self.assertEqual(rep["local_inputs"]["registered_linear_a_pin"],
                          old["local_inputs"]["repository_lf"][self.mod.LA_PIN])
         text = (REPORT / "r727_on_corrected_layer.json").read_text(encoding="utf-8")   # R727's licensing boundary
@@ -503,7 +499,10 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
     def test_recorded_inputs(self):
         self.need_report()
         for name, digest in self.data["input_hashes"].items():
-            path = {"before_r734.json": REPORT / "before_r734.json", "manifest": self.mod.MANIFEST,
+            if name == "manifest":                     # the manifest as R734 left it, before R735 regenerated it
+                self.assertEqual(self.prev735["layer"]["manifest_text_sha256"], digest)
+                continue
+            path = {"before_r734.json": REPORT / "before_r734.json",
                     "r734_module": ROOT / "analysis" / "r734_corrigenda_duplicates_errata.py"}[name]
             self.assertEqual(self.mod.text_sha(path), digest, name)
 

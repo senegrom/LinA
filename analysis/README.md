@@ -12,10 +12,10 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r734`
+- 2026 reevaluation programme: `r687`–`r735`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with
-  `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732` and `r734`
-  (the errata data and the adoption re-runs).
+  `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734` and
+  `r735` (the errata data and the adoption re-runs).
 
 The filename gap is intentional. A substantive correction belongs in a new
 round that cites the old one; cosmetic rewrites of historical scripts destroy
@@ -405,7 +405,8 @@ structure (sign group | `*309` | numeral), and SAM Wa 1's Hieroglyphic seal impr
 token lists. R732's step H adds edge marks to tokens whose only mark is a lost sign's `[?]` (10 rows, e.g.
 `]NE-[?]-KI`, `]PI-[?]-SE[`); it writes 615 rows instead of 607. Recorded, not applied: 33 open variants in 22 records,
 two R654 variants resolved (HT 10a, HT 17), flags on nine records and a note on KH 7a's R730 variant (R734, below,
-settles MA 6a's variant and empties KH 79's token lists).
+settles MA 6a's variant and empties KH 79's token lists; R735 settles the token-line flags on MI 2 and PH 28b and
+the flag on PYR Wc 4's sign).
 build(with_r732=False) rebuilds R731's layer byte for byte. `r732_current_corpus_adoption.py` re-runs everything that
 reads the current corpus. R699's label goes back to INDETERMINATE (p 0.151; 0.218 on R731's layer), and R711's verdict
 stays CURRENT_CORPUS_RUN_FAIL (R703). R712 stays SYNOPSIS_REVISED, but C22 (R525's entry ordering) now fails as
@@ -479,7 +480,91 @@ of 2026-10-26; R733's report is one of R714's inputs); R525 stays QUALIFIED and 
 rounds keep every tracked value. R727, run again on the new layer outside its registered outputs, keeps both verdicts
 and its 139 benchmark pairs. The sign reader's scores do not move. R729's to R732's errata modules read R710's default
 build() and must not be re-run after R734; R732's adoption script stops with a message if run again, as R716's and
-R728's to R731's do.
+R728's to R731's do. *R735: the current corpus has moved on (step G6, below). build(with_r735=False) rebuilds R734's
+layer byte for byte, R734's adoption script now stops with a message if run again, and R734's errata module must not be
+re-run after R735 either.*
+
+R735 compares the current corpus with PR #14's final build (23 commits, head a527928; R728 had adopted the first eight)
+and adopts what LinA's rules admit, with the user's answers of 2026-11-04 to its two questions (Q1 B, Q2 A). The whole
+round is post hoc. A census of R734's layer against the final build, step H's marks set aside, finds 155 records that
+differ, in 612 differences, each with one class (ADOPT 50, QUESTION 3, OPEN_VARIANT 1, LINA_AHEAD 8, SAME_IN_NOTATION
+231, LINA_DELIBERATE 319); three classifiers, two sceptics (the printed sources, 22 items, and the layer, 38 items: 47
+confirmed, 13 corrected, none refuted) and a synthesis made the plan. `r735_pr14_final_errata.py` holds the outcome as
+data, in R732's and R734's format. R710 gains step G6 behind build(with_r735): 18 corrections in 17 records. The token
+lines of HT 97a, MI 2 and PH 28b follow the editions' tabular rows; MA 1a's check mark `*903` and `I-DU-WI`, and
+HT 96a's TE and NI, are written apart; PYR Wc 4 gains side b's logogram, the site's `*829`, which the token lists
+omitted; ZA 6a .9-10 reads `I-SE-[?]` and HT 72 .1 `SI-VIR+[?]-[?]`; the transliteration writes the lost or unread signs
+Younger prints in a word at GO 2r, IO Za 11, SY Za 12 and SY Za 8; AP Za 2's parsedInscription drops two divider glyphs
+the token lists no longer hold; and MA 4b's transcription reads the erased number as 137, as both editions do. By the
+answer Q1 B, where Younger reads an unread sign and GORILA writes the word into the break, a hyphen that GORILA V's
+index counts as a sign (V 137, item 2), the transliteration takes the `[?]`: SY Za 1 `JA-[?]`, ARKH 4a .4-5
+`PI-TI-NE-A-[?]`, IO Za 2 .2 `I-[?]-[?]`. By the answer Q2 A, LinA keeps its decisions where commits 9-23 write a place
+otherwise (parsedInscription's lost-sign notation; `[?]` with an `uncounted_gap` flag at PR Za 1, PK Za 12 and PE 2;
+KH 94 .2-.3 as one token; TL Za 1's parsedInscription; the transcriptions of PH(?)31a and SAM Wa 1). R732's step H runs
+unchanged and writes 607 rows (613), 11 of them edge marks (10), and withholds 111 marks. Recorded, not applied: one
+open variant (MI 2 .1, where GORILA prints the break alone and Younger reads an unread sign); notes on the inherited
+variants whose loci step G6 moves (R731's IO Za 2 variant gives up its `layer` entry to `I-[?]-[?]`); four flags
+(KN Ze 44's `attribution_disputed`, and resolution flags on MI 2, PH 28b and PYR Wc 4). The layer has 1,256 corrections
+in 458 records, 197 open variants in 146 records, 10 resolved and 36 flags on 30 records. Against the final build its
+text differs in 154 records (155 on R734's layer), each explained, and HT 96a now equals the build. The leads where LinA
+has a correction the build lacks (KH 94, KH 85, KH 99, THE Zb 3) are recorded, not acted on; whether any goes into a
+later pull request is the user's call. build(with_r735=False) rebuilds R734's layer byte for byte.
+`r735_current_corpus_adoption.py` re-runs everything that reads the current corpus. R711 stays CURRENT_CORPUS_RUN_FAIL
+(R703) with no current-corpus label moved, and R699 INDETERMINATE (p 0.151); seed-0 values move in nine of the 16 rounds
+that run, and R705's power is 0.65 (0.70), UNDERPOWERED as before. R712 stays SYNOPSIS_REVISED, with C10 and C22
+failing. C15, the formula share, now holds with a moved value: 94.4%, 1.1 points from the committed 95.5% and so
+beyond R712's tolerance of 1 point (94.5% on R734's layer). Values also move in C01 (932 entries), C07 (lower bound
+0.988), C10 and C11 (opaque 19.6% of types, 11.1% of tokens), C14 (ceiling 82.2% of types, 93.1% of tokens) and C16
+(time χ² 25.75; permutation p 0.072, flat); on the current corpus's own denominators the coverage is 8.8 / 65.8 / 25.4%
+of 953 types (8.9 / 66.3 / 24.8% of 946). R713's X1-X3 do not move. R714, regenerated with `--refresh-corrections r735`,
+keeps 136 results that hold, the same downgrades and its mark on R525's downgrade; the rounds that carry an R712 or R713
+correction go from 22 to 23 (R559, through C15). The standard filter and R705's lexicon count 593 types and 852 tokens
+(594, 853): `*903-I-DU-WI` and `TE-NI` leave and `I-DU-WI` comes. Two post-hoc test layers, the lost-sign tokens alone
+and then with the records whose token structure step G6 changes, show which step moves each value: R572's printed opaque
+token share and token ceiling (C11, C14), C15's formula share and status and the damage-marked tokens that leave the
+lexical universe move with the lost signs; C01's entries, C07's lower bound, C16's time χ² and the word census with the
+token structure; C10's printed opaque type share, C14's type ceiling and coverage v3's opaque types and tokens at both
+steps; nothing with the rest. The test layers do not re-run R711's rounds (R699, the same on both layers, is not run on
+them), R713 does not move, and R714's column follows the R712 values it quotes. The KU-RO rounds keep every value R716
+tracks on R734's layer and on the new layer (R397 60.9%, 14/23; R459 15/25; HT 127b's MISMATCH; R533's KI-RO and KU-RO
+medians 1.00 and 90.25, p 0.0002, mass ratio 0.191; R558's HT 34 KI-RO 30); R397's and R459's results files are
+identical, and R533's (36 lines) and R558's (30) differ only in values R716 does not track. R727, run again on the new
+layer outside its registered outputs, keeps both verdicts and its qualifier (UNRELIABLE, DEGREE_NULL_UNPOWERED,
+CH_LA_INTERMEDIATE) against its registered report and against R734's re-run. Against R734's re-run no rate moves, its
+Linear A reading has 1,337 words (1,335) and its repository benchmark keeps its 139 pairs; against the registered report
+(1,381 words, 144 pairs) the same three rates move as on R734's re-run (`C1_deg_fire` 0.025 → 0.0375, `C2_deg_fire`
+0.015 → 0.05, `C2_fire_present` 0.045 → 0.0625). No step G6 record is a held-out document of the sign reader, so no
+held-out gold moves (the adoption's test recomputes this with the scorer), and PYR Wc 4's `*829` is the one gold sign
+new in a step G6 record, a class of neither reader; the rescoring moves no reader's score (the default reader: signs
+63.5% of 510 on photographs, 83.7% of 528 on drawings). The adoption also checks R714's mark on the new layer, post hoc.
+R525's inputs move in exactly HT 97a and PH 28b (H1) and HT 96a (H2 and its hoisted control), under R525's committed
+parser and under R733's parser L. R525's four tests then run under L on R734's layer and on the new layer, with R733's
+engine and fresh seeds, at R525's own shuffle counts and at R733's 1,000,000 where a call is undecided: H1 REJECTED
+(20,000 shuffles), H2 SUPPORTED (1,000,000), H4 UNDETERMINED (20,000) and H3 UNDETERMINED (50,000) on both layers,
+R525's committed labels, so C22 holds under L on both; H2 on R734's layer, whose pool under L is R732's, reproduces
+R733's registered result exactly (47 tablets, observed mean 0.6656949433545178), a control of the engine and the seeds,
+not of R525's tests, which still have no positive control (on the new layer H2's pool has 48 tablets). This is a
+post-hoc check at R525's own counts, escalated where a call is undecided, not a registered re-test, and R733's
+verdict stays R733's. The adoption accounts for all 23 tracked scripts that name the current corpus,
+and none of the scripts run on it names translatedWords. R729's to R734's errata modules read R710's default build() and
+must not be re-run after R735; R734's adoption script stops with a message if run again, as R716's and R728's to R732's
+do.
+
+R735's tests. `tests/test_r735_pr14_final_errata.py` pins step G6 as data: build(with_r735=False) rebuilds R734's layer
+and change log byte for byte; the guards and a wrong after_steps stop the build; step G6 moves exactly its 17 records,
+each with its three token lists in step; R732's step H writes 607 rows, 11 edge marks and 111 withheld marks; the
+annotations are where R735's tables put them, and every other inherited annotation is R734's; the censuses are the
+report's; every difference from the final build is explained, and the check is repeated where `LINA_PR14_FINAL_BUILD`
+holds the pinned copy; and the report records the module's text sha256. `tests/test_r735_current_corpus_adoption.py`
+pins the adoption: the layer before R735 rebuilds byte for byte; the text, the change log and the annotations move only
+where R735 changes them; the word census and R717's TY 2 check hold; the two test layers differ from their neighbours
+in exactly the records of their kind; R525's inputs move as above; no held-out gold moves; every reader of the current
+corpus is accounted for, and R734's adoption stops; the snapshot of the values before R735 reproduces from git; and the
+adoption's report and transcript exist, and their recorded values (the KU-RO outcomes, R711-R714, R714's mark and its
+check under L, R727's re-run, the rescoring, the sources of the moves) agree with the committed reports. R710's test
+gains step G6; R734's tests rebuild R734's layer with build(with_r735=False) and read R734's numbers from R734's own
+reports, and R734's adoption test reads the R711-R714 values and the manifest as R734 left them from
+`reports/r735/before_r735.json`; R728's to R732's consumer tests include R735's two scripts.
 
 ## Cretan Hieroglyphic legacy guard
 

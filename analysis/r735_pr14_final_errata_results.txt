@@ -1,0 +1,117 @@
+==============================================================================
+R735 -- PR #14'S FINAL BUILD AND THE CURRENT CORPUS: STEP G6, AS DATA (post hoc)
+==============================================================================
+
+ANSWERS  the user's answers of 2026-11-04: Q1 B, Q2 A
+GUARDS   4 baseline-anchored G6 records (GO2r, SYZa1, SYZa12, SYZa8): all hold; the 13 others are guarded inside R710's build
+STEP G6  17 records, 18 rows; records by change group: R735-01 3, R735-02 2, R735-03 1, R735-04 1, R735-05 1, R735-06 4, R735-07 1, R735-08 1, R735-13 3
+  APZa2        divider_the_lists_no_longer_hold       parsedInscription                    '#𐄁#𐘚' -> '##𐘚'
+  APZa2        divider_the_lists_no_longer_hold       parsedInscription                    '#𐄁#𐘌' -> '##𐘌'
+               R735-07; tokens 10 -> 10
+  ARKH4a       unread_sign_where_gorila_hyphenates    transliteratedWords token 15         'PI-TI-NE-A' -> 'PI-TI-NE-A-[?]'
+               R735-13; tokens 18 -> 18
+  GO2r         unread_sign_written_younger            transliteratedWords token 15         'SE' -> '[?]-SE'
+               R735-06; tokens 18 -> 18
+  HT72         lost_sign_attached                     tokens 0-1                           'SI-VIR+[?] [?]' -> 'SI-VIR+[?]-[?]'
+               R735-05; tokens 6 -> 5
+  HT96a        signs_apart                            token 31                             'TE-NI' -> 'TE NI'
+               R735-02; tokens 40 -> 41
+  HT97a        line_breaks_as_editions                tokens 38-42                         '/ / 3 A 5' -> '3 / A 5 /'
+               R735-01; tokens 44 -> 44
+  IOZa11       unread_sign_written_younger            transliteratedWords token 4          'I-NA-I-DA' -> 'I-NA-I-DA-[?]'
+               R735-06; tokens 5 -> 5
+  IOZa2        unread_sign_where_gorila_hyphenates    transliteratedWords token 15         'I-[?]' -> 'I-[?]-[?]'
+               R735-13; tokens 16 -> 16
+  MA1a         sign_and_group_apart                   token 0                              '*903-I-DU-WI' -> '*903 I-DU-WI'
+               R735-02; tokens 6 -> 7
+  MA4b         numeral_as_editions                    transcription                        '𐄙𐄑𐄉' -> '𐄙𐄒𐄍'
+               R735-08; tokens 0 -> 0
+  MI2          line_breaks_as_editions                tokens 7-12                          '/ / / *401+RA — KA' -> '*401+RA / — / KA /'
+               R735-01; tokens 14 -> 14
+  PH28b        line_breaks_as_editions                tokens 1-10                          '/ / / / / 102 2 *304 6 6' -> '/ 102 / 2 / *304 6 / 6'
+               R735-01; tokens 11 -> 10
+  PYRWc4       sign_the_token_lists_omit              token 0                              'TI-[?]-I-SI' -> 'TI-[?]-I-SI *829'
+               R735-03; tokens 1 -> 2
+  SYZa1        unread_sign_where_gorila_hyphenates    transliteratedWords token 4          'JA' -> 'JA-[?]'
+               R735-13; tokens 5 -> 5
+  SYZa12       unread_sign_written_younger            transliteratedWords token 1          'A' -> 'A-[?]'
+               R735-06; tokens 2 -> 2
+  SYZa8        lost_and_unread_signs_written_younger  transliteratedWords token 2          'JA-JA' -> 'JA-JA-[?]-[?]-[?]'
+               R735-06; tokens 3 -> 3
+  ZA6a         illegible_sign_as_editions             transliteratedWords token 33         'I-SE' -> 'I-SE-[?]'
+               R735-04; tokens 34 -> 34
+
+STEP H   R732's rule, unchanged: rows 613 -> 607; edge marks 10 -> 11 (EDGE_ROWS_R735: True)
+         7 rows go with step G6: ARKH4a 15 PI-TI-NE-A -> PI-TI-NE-A[; GO2r 15 SE -> ]SE[; IOZa11 4 I-NA-I-DA -> I-NA-I-DA[; SYZa1 4 JA -> JA[; SYZa12 1 A -> A[; SYZa8 2 JA-JA -> JA-JA[; ZA6a 33 I-SE -> I-SE[
+         1 rows come with it: GO2r 15 [?]-SE -> [?]-SE[
+         rows that move: HT97a A -> ]A: token 41 -> 40
+         withheld marks (R731's wide line) 111 -> 111; labels that move: none
+         rows by R731's rule with a [?] inside a word: KH94 6, KNZc6 7, KNZe44 0, PE2 5, PKZa12 7, PKZa12 9, PRZa1 0 (R732's INNER_LOSSES: True)
+
+LOST SIGNS tokens with a [?] outside a complex sign: 88 in 70 records -> 94 in 74 ({'alone': 13, 'inner': 28, 'leading': 24, 'trailing': 29}); uncounted gaps keep their [?] and carry the flag: True (PRZa1 0 TA-NA-SU-TE-[?]-KE, PKZa12 7 ]A-[?]-NE, PKZa12 9 U-NA-RU-KA-[?]-JA-SI, KH94 6 I-[?]-ZA[, PE2 5 RU-PI-[?]-*305-MI)
+GLYPH STRINGS parsedInscription equal to the concatenated glyph tokens / differs / empty: 1595 / 111 / 15 -> 1596 / 110 / 15; now equal: APZa2; now empty: none; now differing: none
+WORDS    standard damage filter (R687/R692/R698): 594 types / 853 tokens -> 593 / 852; types lost: *903-I-DU-WI, TE-NI; gained: I-DU-WI; tokens moved: *903-I-DU-WI 1 -> 0, I-DU-WI 0 -> 1, TE-NI 1 -> 0
+WORDS    R705's lexicon: 594 types / 853 tokens -> 593 / 852; types lost: *903-I-DU-WI, TE-NI; gained: I-DU-WI; tokens moved: *903-I-DU-WI 1 -> 0, I-DU-WI 0 -> 1, TE-NI 1 -> 0
+TRANSLATEDWORDS records out of step: 0; stale glosses: 0; kept by design (against the baseline, in the records whose token lists keep the baseline's lengths, F, G and G2 aside): C HT12, HT132, HTZd155, PH3a; G3 KH103, PEWs; G4 HT115b, SYZb7; G5 HT9b; G6 GO2r, SYZa1, SYZa12, SYZa8
+         step G6's transliteration-only edits against R734's layer: 8 records, each token with R734's glyph and gloss and nothing else moving: True (ARKH4a 15 PI-TI-NE-A -> PI-TI-NE-A-[?] 'PI-TI-NE-A'; GO2r 15 SE -> [?]-SE 'SE'; IOZa11 4 I-NA-I-DA -> I-NA-I-DA-[?] 'I-NA-I-DA'; IOZa2 15 I-[?] -> I-[?]-[?] 'I'; SYZa1 4 JA -> JA-[?] 'JA'; SYZa12 1 A -> A-[?] 'A'; SYZa8 2 JA-JA -> JA-JA-[?]-[?]-[?] 'JA-JA'; ZA6a 33 I-SE -> I-SE-[?] 'I-SE')
+
+OPEN VARIANTS (R735: 1 in 1 records; not applied):
+  MI2         line .1 (token 0): PU (step H writes PU[) (kept) / PU-[?]: one unread sign after PU (Younger '.1 PU-•['; GORILA V 57's apparatus '.1 Trace de signe à droite.') (OPEN_EDITION_VS_YOUNGER; layer, step H: PU[)
+RESOLVED (variants step G6 settles): none
+LAYER UPDATES: MA1a line .1 (after token 2); MI2 line .4 (token 12); PH28b line .1 (before token 6, the numeral 102); HT96a line .5 (tokens 29-30); HT72 line .1 (token 1, the [?] after SI-VIR+[?]); IOZa2 line .2 (token 15) (pops its 'layer' entry)
+FLAGS    KNZe44, MI2, PH28b, PYRWc4
+LAYER    open variants 196 in 146 records -> 197 in 146; resolved 10 -> 10 (in 10 records); flags 32 on 29 records -> 36 on 30
+         R710's build sha256 34cde29883b2af4f... (R734's layer 9dfbc914ce0b5006...); the committed layer is this build: True
+
+FINAL BUILD a527928 (sha256 cf741f036a1108e3..., git blob cde281941293): step G6's records equal to it: HT96a; the other 16 differ, each explained; other fields it moves in G6's records are the recorded ones: True
+CENSUS   the layer's text differs from the final build in 154 records (step H's marks set aside); 131 of them are records the build changes; equal: 1567
+  classes A+G2: 2
+  classes A+G2+G3+G4: 1
+  classes A+G2+G4: 3
+  classes A+G2+G4+G6: 1
+  classes A+G2+G6: 3
+  classes A+T: 25
+  classes A+T+G3: 1
+  classes A+T+G3+G4: 3
+  classes A+T+G3+G4+G6: 1
+  classes A+T+G4: 11
+  classes A+T+G4+G6: 1
+  classes A+T+G6: 2
+  classes B+G2+G4: 1
+  classes B+T: 1
+  classes B+T+G4: 4
+  classes B2+C+G+G3: 1
+  classes C: 3
+  classes C+G: 1
+  classes C+G3+G4: 1
+  classes C+G4: 1
+  classes E+G2+G4: 1
+  classes E+T+G4: 6
+  classes E+T+G4+G6: 1
+  classes F+G6: 1
+  classes G+G2: 1
+  classes G2: 30
+  classes G2+G3+G4: 1
+  classes G2+G4: 1
+  classes G3: 7
+  classes G3+G4: 4
+  classes G3+G5: 1
+  classes G3+G6: 1
+  classes G4: 10
+  classes G4+G5: 3
+  classes G4+G6: 1
+  classes G5: 10
+  classes G6: 4
+  classes none: 4
+  unexplained: none
+R734'S LAYER against the final build: 155 records differ, 1566 equal; unexplained by R728-R734's notes and variants: GO2r, KNZe44, SYZa1, SYZa12, ZA6a; with R735's notes: none
+
+NOTE R735 vs PR #14 (final build): since R735 the layer is compared with PR #14's final build (a527928, 23 commits; sha256 cf741f03..., git blob cde28194... = commit 23's), read through LINA_PR14_FINAL_BUILD; R728-R734's checks keep the 8-commit build (LINA_PR14_BUILD). Step H's marks set aside, the layer's text differs from it in these records, each difference classed in R735's census: the same reading in LinA's notation, a deliberate difference under the user's decisions and R728-R734's rules, an open variant, a question the user decided (Q1, Q2), or a lead where LinA has a correction the build lacks. Step G6 adopts the PR's corrections that LinA's rules admit; HT 96a then equals the build. The user's answers of 2026-11-04 to R735's two questions: Q1 B (the [?] at SY Za 1, ARKH 4a .4-5 and IO Za 2 .2; NOTES['lost signs (R735)']) and Q2 A (LinA keeps its decisions where commits 9-23 write a place otherwise: parsedInscription's lost-sign notation, the '[?]' and uncounted_gap flag at PR Za 1, PK Za 12 and PE 2, where commits 17 and 21 write '[ ]', KH 94 .2-.3 as one token, TL Za 1's parsedInscription and the transcriptions of PH(?)31a and SAM Wa 1; when upstream merges PR #14, a round of its own decides whether 'the site's text' moves with it)
+NOTE carried differences (R735): records whose every difference from the final build is one the 8-commit build already had (R734's test explains each by a NOTES key or an open variant): erased text removed, duplicates emptied, '+' for complex signs, the MA+RU type label, relabel glosses, the unsplit *304+PA, MA 4a's open variant, and three upstream leads (KH 85, KH 99, THE Zb 3)
+NOTE deliberate differences from the final build (R735): LinA differs on purpose: a word with a lost sign, a relabelled token and a joined word keep the site's gloss (R731 step T; decision 4 of 2026-10-18), where the build writes the new label or the transliteration with [?]; erased text is removed (R709 step B, R715 step E), where the build marks it [[ ]]; duplicates are emptied (the decision of 2026-10-23 and decision Q1 A of 2026-10-24); the transcription keeps the site's text (decision Q2 A of 2026-10-21), MA 4b's erased face included (its lacunae stay, P7); parsedInscription takes no restorations (TL Za 1, decision Q2 A of 2026-10-21) and follows the token lines (HT 95b); TY 2 is in GORILA V's structure (decision Q5 A of 2026-10-21); text that is not Linear A leaves the lists (decision Q4 A of 2026-10-21); upstream 9c81beb's *304+PA split is not applied (decision of 2026-10-12); the MA+RU type label is *559 (decision of 2026-10-12); PYR 1's *806+VIN (decision of 2026-10-14); THE Zb 13's damage reading (R732); ZA Wc 2's flagged token (R729); KH 94 .2-.3 stays one token (R730's variant; decision Q4 A of 2026-10-24); open variants keep the layer's reading where the editions differ (HT 33's A 509, MA 1a's and MA 1b's divider after *47), or (MA 4a's 53) where only a collation differs (R728)
+NOTE leads for upstream (R735): LinA has a correction that the final build lacks (not acted on; any upstream change is the user's call): KH 94 .1 QA+[?]+PU, one complex sign with its lost element (the first edition's A 510; PR #14 names it 'a candidate for a later reading fix'); KH 85 .3 *304 and CYP as one token on one line (GORILA V's A 633; PR #14's evidence notes that its A 633 row 'matches no word'); KH 99 and THE Zb 3, whose final lacuna renders an erased sign, not a break (R732-07; named in R732's upstream list, not carried by commits 9-23)
+NOTE lost signs (R735): since R735: ZA 6a .9-10 takes the illegible sign GORILA III 157's normalised copy and Younger count (decision Q1 A of 2026-10-21; R734-07's form; V 188's '28-09-[' counts the hyphen into the break as a sign, GORILA V 137 item 2); HT 72 .1's lost sign is hyphenated into SI-VIR+[?] as GORILA I 125 and Younger attach it; in four post-GORILA records the transliteration writes the lost or unread signs Younger prints in a word (GO 2r .4 [?]-SE, IO Za 11 .b I-NA-I-DA-[?], SY Za 12 A-[?], SY Za 8 JA-JA-[?]-[?]-[?]; decision Q3 a with Q1 A of 2026-10-21). Where Younger reads an unread sign and GORILA writes the word into the break, a hyphen its index counts as a sign (V 137, item 2), both editions place a sign position in the word, and the transliteration takes the [?] (question Q1, the user's answer B of 2026-11-04: SY Za 1 JA-[?], ARKH 4a .4-5 PI-TI-NE-A-[?], IO Za 2 .2 I-[?]-[?]), as decision Q6 B of 2026-10-24 did with GORILA's count and Younger's hyphen (HT 9b). Where GORILA prints the break alone (MI 2 .1, the sign kept to GORILA's apparatus) the layer keeps GORILA's break and records Younger's sign as an open variant (TY 2 .2b's precedent). KN Ze 44's I-[?]-WA-JA is step H's inner loss, equal to the build with step H
+NOTE notation against the final build (R735): the same reading, written in LinA's notation: the site's LACUNA DIVIDER LACUNA in both glyph strings (decision Q2 A of 2026-10-21; its option D declined), the site's lacunae in the glyph field (P7), a bare lacuna token for a break the editions print beside the lost sign's [?] (R732 NOTES['lost signs (R732)']: HT 72 and KH 91), '+' for complex signs (decisions of 2026-10-12 and 2026-10-14), a complex sign's lost element as GORILA and Younger print it (TY 3a's NE+KI+[ ], R730), the site's own label of AB022M, *22M (HT 115a, R730-06), fragments with their own breaks (R731-11: KN Zb 35, KN Zf 31, PK Za 8), step H's marks, and '[?]' with an uncounted_gap flag for a gap no edition counts (decision Q4 A of 2026-10-24); commits 16-23 write one LACUNA per lost sign and no divider, one mark for a lost sign at a break, '[ ]' for an uncounted gap, and the site's hyphens
+NOTE records hygiene (R735): KN Wc 43: the site's own facsimile (a cut from an edition it does not name) captions side a 'sup. mut.' and 'vest. [' and side b '[.]', which bears on R732's bracket_token_undetermined flag (token 0 may be side a's vestigia); the flag stays, as the drawing's source is not named. KN Ze 44: an attribution_disputed flag (Younger doubts that the drawing is writing; not in GORILA's concordance, V 109). SY Za 12 token 0: the divider renders Younger's spaced, underlined first bullet ('] • A-•['); the site's drawing has a slanted stroke there; not a difference from the final build
+NOTE step H (R735): R735 keeps R732's step H unchanged (R731's wide line with R732-04's edge marks). G6 removes the rows on IO Za 11 token 4 (I-NA-I-DA[), SY Za 12 token 1 (A[), SY Za 8 token 2 (JA-JA[), ZA 6a token 33 (I-SE[), SY Za 1 token 4 (JA[) and ARKH 4a token 15 (PI-TI-NE-A[): a final [?] takes no '['; GO 2r token 15's ]SE[ (R731's rule) becomes [?]-SE[ (R732's edge mark), so the edge-mark rows go from 10 to 11; HT 97a's ]A row moves from token 41 to 40. Step H writes 607 rows (R734: 613); 111 marks stay withheld; R732's INNER_LOSSES do not move
+NOTE superseded (R735): R735's notes supersede earlier ones where step G6 changes what they describe; the earlier modules stay pinned and unedited. R732-18's flags token_lines (MI 2, PH 28b) and glyph_strings_only_sign (PYR Wc 4) describe the layer before R735 (R735's flags say so). R732 NOTES['lost signs (R732)']'s 'HT 72 token 2' is token 1 since R735-05, and R734's HT 72 variant names token 0 (LAYER_UPDATES). R731's MA 1a variant (after token 2) is after token 3; R731's MI 2 variant (token 12) is token 11; R732's PH 28b variant (before token 6) is before token 2; R732's HT 96a variant reads 'between ]KU-MA-RO and TE'. Step H's ]A row on HT 97a moves from token 41 to 40. R729's to R734's errata modules read R710's build() and must not be re-run after R735: their censuses describe their own layers, which their tests rebuild. Under the user's answer Q1 B, R731's IO Za 2 variant keeps its alternative (GORILA's DA) and its 'layer' entry (step A's I-[?]) gives way to R735's LAYER_UPDATES entry (I-[?]-[?])

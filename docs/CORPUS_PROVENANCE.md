@@ -20,9 +20,9 @@ The current corpus,
 [`data/corpus_current/linear_a_current.json`](../data/corpus_current/linear_a_current.json),
 is the baseline with every adopted correction applied. It is derived:
 `analysis/r710_current_corpus.py` (R710) regenerates it byte for byte from the
-frozen baseline and the committed overlays. R716, R728, R729, R730, R731, R732
-and R734 added the correction classes E, F, G, G2, T, G3, G4 and G5, and R731
-and R732 revised class H.
+frozen baseline and the committed overlays. R716, R728, R729, R730, R731, R732,
+R734 and R735 added the correction classes E, F, G, G2, T, G3, G4, G5 and G6, and
+R731 and R732 revised class H.
 Each of them regenerated R711 (the verdict rounds), R712 (the synopsis claims)
 and R713 on the new layer. New work should
 read the current corpus, but some rounds since R710 read the frozen baseline.
@@ -30,6 +30,30 @@ R715 lists errata of the baseline itself. R718 and R723–R726 read it through
 the earlier instruments they re-run, and R720 and R721 take scribe and site
 from it. [`data/corpus_current/README.md`](../data/corpus_current/README.md)
 lists the correction classes and the scripts run on the current corpus.
+
+Two builds of lineara.xyz pull request #14 are references for the current
+corpus. Neither is committed: each is a local copy, read through an environment
+variable whose default lies under the gitignored `data/intake/local/`, and
+cited here by commit, hash and variable name. R728 adopted the readings of the
+pull request's first eight commits, and the errata rounds R728–R732 and R734
+check their layers against that 8-commit build (head 7bd94cc, which a rebase
+of the pull request has since replaced by commit 8, c33e8ef, with the same file:
+git blob `f0b67addb2bab3cb145202360810bec8d26b2936`; sha256
+`2e191de5846ce51a087f9f44ce06536b2c05f381477691522c56fcd6a48a1a3f`; read
+through `LINA_PR14_BUILD`, default
+`data/intake/local/lineara_pr14/LinearAInscriptions.js`). R735 compares the
+layer with the final build of 23 commits (head a527928; sha256
+`cf741f036a1108e306aff8ac10c4aded5acc50e89042c4057bc4364bc9a053de`; git blob
+`cde281941293e4957fa4d32aa147f2af19f30d14`, commit 23's
+`LinearAInscriptions.js`; read through `LINA_PR14_FINAL_BUILD`, default
+`data/intake/local/lineara_pr14_final/LinearAInscriptions.js`) and adopts, as
+step G6, the corrections that LinA's rules and the user's answer Q1 B of
+2026-11-04 admit. A script reads a build only after checking its sha256 against
+the pin; without the local copy the recorded checks stand, and the tests that
+need it skip. By the user's answer Q2 A of the same day, LinA keeps its own
+decisions where the later commits write a place otherwise; if upstream merges
+the pull request, a round of its own decides whether "the site's text" moves
+with it.
 
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
@@ -392,8 +416,8 @@ evidence presently held by the repository.
 6. score r563 predictions before changing any model;
 7. adjudicate changed readings against edition pages; and
 8. only then adopt the accepted corrections into the current corpus
-   (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732 and R734 did); the frozen
-   baseline is not edited.
+   (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732, R734 and R735
+   did); the frozen baseline is not edited.
 
 The source field `translatedWords` is excluded from evidentiary analysis because
 it contains legacy glosses. It may remain for provenance, but it cannot validate

@@ -7,26 +7,26 @@ affiliation. A verdict that holds is one the corrections do not overturn; that d
 
 DATA
   baseline data/lineara.xyz/inscriptions.json  sha256 630abcd0b8aff0c1...
-  current  data/corpus_current/linear_a_current.json  sha256 9dfbc914ce0b5006... (R710)
-  R710 changes: 1244 in 458 of 1721 records (A 69, B 6, B2 4, C 10, D 1, E 13, F 17, G 21, G2 95, G3 46, G4 200, G5 24, H 613, M 53, T 72)
+  current  data/corpus_current/linear_a_current.json  sha256 34cde29883b2af4f... (R710)
+  R710 changes: 1256 in 458 of 1721 records (A 69, B 6, B2 4, C 10, D 1, E 13, F 17, G 21, G2 95, G3 46, G4 200, G5 24, G6 18, H 607, M 53, T 72)
 
 RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0, and 0-2 for r692 r693 r697 r701 r704 r705 r706)
   r687: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "UNDERPOWERED_OR_NULL"}
       .la_full_null.la_all_L2.p_sc: 9.999e-05 -> 0.0004
-      .la_full_null.la_all_L2.p_sv: 0.05609 -> 0.0387
-      .la_full_null.la_final_L2.p_sc: 0.0003 -> 0.005099
-      .la_full_null.la_final_L2.p_sv: 0.1419 -> 0.1427
-      .la_full_null.la_all_L3.p_sc: 0.007799 -> 0.0342
-      .la_full_null.la_all_L3.p_sv: 0.5529 -> 0.4817
+      .la_full_null.la_all_L2.p_sv: 0.05609 -> 0.0408
+      .la_full_null.la_final_L2.p_sc: 0.0003 -> 0.0046
+      .la_full_null.la_final_L2.p_sv: 0.1419 -> 0.1516
+      .la_full_null.la_all_L3.p_sc: 0.007799 -> 0.036
+      .la_full_null.la_all_L3.p_sv: 0.5529 -> 0.3939
   r689: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "POSITIVE_CONTROL_FAIL"}
       .calibration_full.la.p_sc: 0.05515 -> 0.05961
       .calibration_full.la.pool_size: 53 -> 51
       .la_leave_one_out.series.predicted: 9 -> 0
-      .la_leave_one_out.vowel.predicted: 13 -> 10
+      .la_leave_one_out.vowel.predicted: 13 -> 11
       .post_hoc_diagnostic.enrichment_decomposition.la.final.p_sc_r687_null: 0.05515 -> 0.05961
-      .post_hoc_diagnostic.enrichment_decomposition.la.final.p_freq_null: 0.08454 -> 0.08068
+      .post_hoc_diagnostic.enrichment_decomposition.la.final.p_freq_null: 0.08454 -> 0.08059
   r690: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "ORTHOGRAPHIC_VARIATION_FAVOURED"}
       .linear_a.la_final.p_g: 0.65 -> 0.6562
@@ -53,13 +53,13 @@ RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0
   r694: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "NO_MARKER_CLASS"}
       .final_restricted.p_greater: 0.4313 -> 1
-      .final_restricted.p_less: 0.9135 -> 0.5437
-      .initial_restricted.p_greater: 0.4298 -> 0.4423
-      .initial_restricted.p_less: 0.917 -> 0.919
+      .final_restricted.p_less: 0.9135 -> 0.5742
+      .initial_restricted.p_greater: 0.4298 -> 0.4433
+      .initial_restricted.p_less: 0.917 -> 0.91
   r695: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "REGISTER_SUBINVENTORY_NOT_ROBUST"}
-      .t1_counts.p: 0.0204 -> 0.0107
-      .t2_presence.p: 0.0259 -> 0.0399
+      .t1_counts.p: 0.0204 -> 0.0118
+      .t2_presence.p: 0.0259 -> 0.0374
       .t3_presence_len3to5.p: 0.164 -> 0.2972
   r696: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "EQUATIONS_NOT_ENRICHED"}
@@ -68,11 +68,11 @@ RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0
       baseline {"verdict": "CONTROL_FAIL"}
   r698: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "INDETERMINATE"}
-      .results.vowel_alternant_final.p_same_document_less: 0.4924 -> 0.5478
-      .results.other_final.p_same_document_greater: 0.3632 -> 0.6725
-      .results.other_final.p_same_document_less: 0.7745 -> 0.5065
-      .results.non_final.p_same_document_greater: 0.6226 -> 0.5713
-      .results.non_final.p_same_document_less: 0.5581 -> 0.615
+      .results.vowel_alternant_final.p_same_document_less: 0.4924 -> 0.5492
+      .results.other_final.p_same_document_greater: 0.3632 -> 0.6702
+      .results.other_final.p_same_document_less: 0.7745 -> 0.5079
+      .results.non_final.p_same_document_greater: 0.6226 -> 0.5749
+      .results.non_final.p_same_document_less: 0.5581 -> 0.6105
   r699: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "INDETERMINATE"}
       .results.entry_initial.p: 0.1723 -> 0.1513
@@ -93,22 +93,23 @@ RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0
       baseline {"verdict": "FORMANT_LINK_CALIBRATED"}
       .c3.p95: 0.01136 -> 0.005714
       .c3.p99: 0.03409 -> 0.02286
-      .c3.instrument.proposed.positional_initial: 3.864e+05 -> 3.734e+05
-      .c3.instrument.accepted.positional_initial: 1.118e+05 -> 1.145e+05
+      .c3.instrument.proposed.positional_initial: 3.864e+05 -> 3.741e+05
+      .c3.instrument.accepted.positional_initial: 1.118e+05 -> 1.143e+05
   r705: seeds [0, 1, 2]; reproduced=yes; holds
       baseline {"verdict": "UNDERPOWERED"}
-      .results.LA.primary.p_right: 0.07973 -> 0.8206
-      .results.LA.primary.p_left: 0.9236 -> 0.1827
-      .results.LA.S1.p_right: 0.2658 -> 0.7475
-      .results.LA.S1.p_left: 0.7375 -> 0.2591
-      .results.LA.S2.p_right: 0.4784 -> 0.8206
-      .results.LA.S2.p_left: 0.5249 -> 0.1827
+      .results.LA.primary.p_right: 0.07973 -> 0.794
+      .results.LA.primary.p_left: 0.9236 -> 0.2093
+      .results.LA.S1.p_right: 0.2658 -> 0.7841
+      .results.LA.S1.p_left: 0.7375 -> 0.2193
+      .results.LA.S2.p_right: 0.4784 -> 0.8505
+      .results.LA.S2.p_left: 0.5249 -> 0.1528
   r706: seeds [0, 1, 2]; reproduced=yes; holds
       baseline {"labels": {"q6": "Q6_GENRE_ROBUST", "r705": "R705_GENRE_LIMITED"}, "status": "POST_HOC_DIAGNOSTIC"}
-      .d2_entropy.LA name-slot types.p_less: 0.2419 -> 0.3378
-      .d2_entropy.LA name-slot types.p_greater: 0.7586 -> 0.6627
-      .d2_entropy.LA non-entry types.p_less: 0.8811 -> 0.9545
-      .d2_entropy.LA non-entry types.p_greater: 0.1194 -> 0.04598
+      .d2_entropy.LA name-slot types.p_less: 0.2419 -> 0.3403
+      .d2_entropy.LA name-slot types.p_greater: 0.7586 -> 0.6602
+      .d2_entropy.LA non-entry types.p_less: 0.8811 -> 0.959
+      .d2_entropy.LA non-entry types.p_greater: 0.1194 -> 0.04148
+      .d3_power.power: 1 -> 0.9667
   r707: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "R690_GENRE_ROBUST"}
       .strata.la_final.p_g: 0.65 -> 0.6562
@@ -117,7 +118,7 @@ RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0
       .strata.la_name_slot_final.p_concentration: 0.9862 -> 0.9751
       .g2.power_lb_names: 0.9849 -> 0.9871
       .g2.power_lb_all_r690: 0.8586 -> 0.8773
-  R705 Linear A lexicon: baseline 936 types / 1290 tokens; current 594 types / 853 tokens
+  R705 Linear A lexicon: baseline 936 types / 1290 tokens; current 593 types / 852 tokens
 
 VERDICT
   CURRENT_CORPUS_RUN_FAIL: r703
@@ -128,9 +129,9 @@ POST-HOC DIAGNOSTIC (written after R703 failed to run on the current corpus; it 
   R703 with only L4's word check replaced runs on the current corpus; its seven status labels equal the baseline's
       .L1_roster.pairs: 1.436e+04 -> 9045
       .L1_roster.p_corrected: 0.01323 -> 0.01216
-      .L2_architecture.p_raw: 1.98e-07 -> 9.701e-08
-      .L2_architecture.p_corrected: 0.004762 -> 0.001633
-      .L3_nasi_headings.p_raw: 0.001442 -> 0.008358
+      .L2_architecture.p_raw: 1.98e-07 -> 9.75e-08
+      .L2_architecture.p_corrected: 0.004762 -> 0.00164
+      .L3_nasi_headings.p_raw: 0.001442 -> 0.008396
       .L3_nasi_headings.p_corrected: 0.7582 -> 1
   L4 (PK Za 11 / PK Za 12 aligned), as the current corpus writes the words:
     A-TA-I-*301-WA-E   ~ A-TA-I-*301-WA-JA  variant right edge  | now A-TA-I-*301-WA-E ~ A-TA-I-*301-WA-JA (damage - / -) [secure]
@@ -142,7 +143,7 @@ POST-HOC DIAGNOSTIC (written after R703 failed to run on the current corpus; it 
 
 INPUT HASHES
   baseline: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
-  current: 9dfbc914ce0b50066af0bafc632fa6a460efdd43529872b961e8969ed7dd6f3c
+  current: 34cde29883b2af4f063eb5d15bcbbc86d068b679118332a19df74c5057e72d5c
 
 Outputs:
   reports/r711/current_corpus_reruns.json

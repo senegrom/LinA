@@ -1,0 +1,244 @@
+==============================================================================
+R735 -- PR #14'S FINAL BUILD, STEP G6, ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES
+==============================================================================
+
+LAYER    step G6 adopted (the user's answers Q1 B, Q2 A): G6 18 rows in 17 records (9 lost signs, 6 token structure, 2 glyph strings); H 613 -> 607 (111 marks withheld, 111 before; edge marks 10 -> 11)
+         text moves in 17 records (step G6's); annotations move in 18; records that lose their 'r710' key: 0
+         open variants in 146 records (manifest 146); variants resolved in 10 records (manifest 10)
+         change log: 20 rows gained ({'G6': 18, 'H': 2}), 8 lost ({'H': 8}); only G6 and H rows move, the H rows as R735's census found them: True
+         current corpus sha256 9dfbc914ce0b5006... -> 34cde29883b2af4f... (the pre-R735 layer and its change log rebuild byte for byte without R735)
+R717     TY 2 reads 84, not 82, on the new layer: True
+
+WORDS    standard damage filter (R687/R692/R698): 594 types / 853 tokens -> 593 / 852; types lost: *903-I-DU-WI, TE-NI; gained: I-DU-WI
+         *903-I-DU-WI: 1 | 1 | 0 | 0 -> token structure; records: MA1a (0)
+         I-DU-WI: 0 | 0 | 1 | 1 -> token structure; records: MA1a (1)
+         TE-NI: 1 | 1 | 0 | 0 -> token structure; records: HT96a (0)
+WORDS    R705's lexicon: 594 types / 853 tokens -> 593 / 852; types lost: *903-I-DU-WI, TE-NI; gained: I-DU-WI
+         *903-I-DU-WI: 1 | 1 | 0 | 0 -> token structure; records: MA1a (0)
+         I-DU-WI: 0 | 0 | 1 | 1 -> token structure; records: MA1a (1)
+         TE-NI: 1 | 1 | 0 | 0 -> token structure; records: HT96a (0)
+
+KU-RO / KI-RO ROUNDS on baseline | current before | current after:
+  R397 closure rate: 60.0% (15/25) | 60.9% (14/23) | 60.9% (14/23)
+  R459 closing sections: 16/26 = 61.5% | 15/25 = 60.0% | 15/25 = 60.0%
+  R459 HT127b (sum, KU-RO, residual, status): 292 291 +1 NEAR-FRAC | 278 292 -14 MISMATCH | 278 292 -14 MISMATCH
+  R533 KI-RO vs KU-RO medians and p: 1.00 vs 87.00, p 0.0002 | 1.00 vs 90.25, p 0.0002 | 1.00 vs 90.25, p 0.0002; mass ratio 0.163 | 0.191 | 0.191
+  R558 HT34 KI-RO: 37 | 30 | 30; verdict (e) unchanged: True
+  results file identical on the layer before R735 and the new layer: R397 yes, R459 yes, R533 NO, R558 NO
+    R533: 36 lines removed and 36 added, in 26 places (aligned by difflib; before -> after):
+      'HT quantity-bearing lines (full policy): 940   numeric-damaged: 193' -> 'HT quantity-bearing lines (full policy): 941   numeric-damaged: 193'
+      'PLAIN    lines=875  docs=188' -> 'PLAIN    lines=876  docs=188'
+      '(untagged)     4317+193/240(n374,d94)         20(n1) 251+7/20(n18,d2)     2387(n18,d1)     97(n1)' -> '(untagged)     4297+193/240(n374,d94)         20(n1) 251+7/20(n18,d2)     2387(n18,d1)     97(n1)'
+      'FIG figs(NI)   864+19/240(n41,d12)              .              .                .          .' -> 'FIG figs(NI)   884+19/240(n42,d12)              .              .                .          .'
+      'GRA grain       4741+1/5(n98,d20)       1082(n7)         30(n1)      1160(n2,d1)          .' -> 'GRA grain       4716+1/5(n95,d20)       1082(n7)         30(n1)      1160(n2,d1)          .'
+      'FIG figs(NI)   1380+19/240(n58,d18)              .              .                .          .' -> 'FIG figs(NI)   1405+19/240(n61,d18)              .              .                .          .'
+      '*307 obj              573(n31,d7)              .              .          783(n3)          .' -> '*307 obj              573(n32,d7)              .              .          783(n3)          .'
+      'GRA grain        4179+13/240(n78)       1082(n7)         30(n1)         1060(n1)          .' -> 'GRA grain        4154+13/240(n75)       1082(n7)         30(n1)         1060(n1)          .'
+      '*307 obj                 391(n24)              .              .          783(n3)          .' -> '*307 obj                 396(n25)              .              .          783(n3)          .'
+      'FIG figs(NI)     401+211/240(n40)              .              .                .          .' -> 'FIG figs(NI)     426+211/240(n43)              .              .                .          .'
+      'no-operator docs      139  10840+1/4 |     1854      503       76      512     1244       34       23     1369' -> 'no-operator docs      139  10840+1/4 |     1829      503       76      512     1269       34       23     1369'
+      'observed weighted variance of deficit share = 0.02347' -> 'observed weighted variance of deficit share = 0.02360'
+      'permutation p (share heterogeneity >= observed) = 0.1029' -> 'permutation p (share heterogeneity >= observed) = 0.1044'
+      '(untagged)     deficit share=0.074  null pct=0.925  (n=231)' -> '(untagged)     deficit share=0.074  null pct=0.942  (n=231)'
+      'CYP spice      deficit share=0.029  null pct=0.729  (n=22)' -> 'CYP spice      deficit share=0.029  null pct=0.703  (n=22)'
+      'GRA grain      deficit share=0.004  null pct=0.714  (n=108)' -> 'GRA grain      deficit share=0.004  null pct=0.718  (n=105)'
+      'OLIV olives    deficit share=0.030  null pct=0.087  (n=20)' -> 'OLIV olives    deficit share=0.030  null pct=0.075  (n=20)'
+      '*188 obj       deficit share=0.834  null pct=0.958  (n=17)' -> '*188 obj       deficit share=0.834  null pct=0.956  (n=17)'
+      'chi-square-like heterogeneity stat = 1.08 ; permutation p = 0.9930' -> 'chi-square-like heterogeneity stat = 1.08 ; permutation p = 0.9915'
+      'two-sided permutation p = 0.9770' -> 'two-sided permutation p = 0.9815'
+      'PLAIN  n=875  median=4.00     mean=20.2      max=3000' -> 'PLAIN  n=876  median=4.00     mean=20.2      max=3000'
+      'SA-RA2 vs KU-RO              n=15 vs 28  med 10.0 vs 90.2  z=-3.02  p_perm=0.0025' -> 'SA-RA2 vs KU-RO              n=15 vs 28  med 10.0 vs 90.2  z=-3.02  p_perm=0.0030'
+      'clean-only: n=13 vs 25  z=-2.53  p_perm=0.0147' -> 'clean-only: n=13 vs 25  z=-2.53  p_perm=0.0125'
+      'SA-RA2 vs PLAIN entries      n=15 vs 875  med 10.0 vs 4.0  z=+2.38  p_perm=0.0167' -> 'SA-RA2 vs PLAIN entries      n=15 vs 876  med 10.0 vs 4.0  z=+2.39  p_perm=0.0165'
+      'clean-only: n=13 vs 690  z=+2.33  p_perm=0.0185' -> 'clean-only: n=13 vs 691  z=+2.33  p_perm=0.0192'
+      'KI-RO vs PLAIN entries       n=20 vs 875  med 1.0 vs 4.0  z=-1.84  p_perm=0.0590' -> 'KI-RO vs PLAIN entries       n=20 vs 876  med 1.0 vs 4.0  z=-1.84  p_perm=0.0672'
+      'clean-only: n=18 vs 690  z=-1.91  p_perm=0.0595' -> 'clean-only: n=18 vs 691  z=-1.92  p_perm=0.0520'
+      'KU-RO vs PLAIN entries       n=28 vs 875  med 90.2 vs 4.0  z=+7.24  p_perm=0.0002' -> 'KU-RO vs PLAIN entries       n=28 vs 876  med 90.2 vs 4.0  z=+7.25  p_perm=0.0002'
+      'clean-only: n=25 vs 690  z=+6.80  p_perm=0.0002' -> 'clean-only: n=25 vs 691  z=+6.80  p_perm=0.0002'
+      'GRA SA-RA2 vs GRA plain entries: n=7 vs 98  z=+1.18  p_perm=0.2512' -> 'GRA SA-RA2 vs GRA plain entries: n=7 vs 95  z=+1.13  p_perm=0.2724'
+      'vs KU-RO totals: n=28 median=90.2   z=+0.68  p_perm=0.5064' -> 'vs KU-RO totals: n=28 median=90.2   z=+0.68  p_perm=0.5054'
+      'bootstrap 95% CI of mass ratio sum(SA-RA2 docs)/sum(KU-RO): [0.43, 2.37]' -> 'bootstrap 95% CI of mass ratio sum(SA-RA2 docs)/sum(KU-RO): [0.43, 2.41]'
+      '(bootstrap 95% CI [0.01, 0.60], driven by HT15's 400).  Per' -> '(bootstrap 95% CI [0.01, 0.59], driven by HT15's 400).  Per'
+      'share heterogeneity (p=0.103, UNDERPOWERED, B2); the powered doc-' -> 'share heterogeneity (p=0.104, UNDERPOWERED, B2); the powered doc-'
+      '(p=0.993; wine-vs-grain contrast p=0.977, B3).  No commodity-specific' -> '(p=0.992; wine-vs-grain contrast p=0.982, B3).  No commodity-specific'
+      'entry range) << KU-RO (med 87; SA-RA2 vs KU-RO p=0.0025).  But the' -> 'entry range) << KU-RO (med 87; SA-RA2 vs KU-RO p=0.0030).  But the'
+    R558: 30 lines removed and 30 added, in 20 places (aligned by difflib; before -> after):
+      'clean PN-shape (doc,type) edges         : 301' -> 'clean PN-shape (doc,type) edges         : 300'
+      'distinct name-form types                : 221' -> 'distinct name-form types                : 220'
+      'multi-document types (df>=2)            : 46  (20.8% -- the r520-style' -> 'multi-document types (df>=2)            : 46  (20.9% -- the r520-style'
+      'token exclusions: damaged/nonclean token (guard i)=437, not PN-shape=388, ligature=233, function/operator/toponym/formula=86, glyph lacuna (guard ii)=56' -> 'token exclusions: damaged/nonclean token (guard i)=436, not PN-shape=390, ligature=233, function/operator/toponym/formula=86, glyph lacuna (guard ii)=56'
+      'refilled by uniform draws from the 221-type HT name pool):' -> 'refilled by uniform draws from the 220-type HT name pool):'
+      'exact-match cross-dossier incidences: obs=1  null mean=1.08  p=0.6757' -> 'exact-match cross-dossier incidences: obs=1  null mean=1.05  p=0.6727'
+      'one-edit   cross-dossier incidences: obs=6  null mean=1.88  p=0.0415' -> 'one-edit   cross-dossier incidences: obs=6  null mean=1.85  p=0.0370'
+      'exact-match incidences: obs=1  null mean=1.18  p=0.7161' -> 'exact-match incidences: obs=1  null mean=1.16  p=0.7181'
+      'one-edit   incidences: obs=6  null mean=2.51  p=0.0580' -> 'one-edit   incidences: obs=6  null mean=2.51  p=0.0630'
+      'Null: the HT name<->document incidence is rewired by double edge swaps (1505' -> 'Null: the HT name<->document incidence is rewired by double edge swaps (1500'
+      'S1 #name-forms on >=2 arrears dossiers        obs= 2  null=1.98+-1.25  p(>=obs)=0.6267  p(<=obs)=0.6872' -> 'S1 #name-forms on >=2 arrears dossiers        obs= 2  null=2.01+-1.27  p(>=obs)=0.6362  p(<=obs)=0.6777'
+      'S2 excess arrears-dossier incidences          obs= 3  null=2.08+-1.33  p(>=obs)=0.3488  p(<=obs)=0.8611' -> 'S2 excess arrears-dossier incidences          obs= 3  null=2.13+-1.38  p(>=obs)=0.3663  p(<=obs)=0.8496'
+      'S3 #multi-doc (df>=2) forms touching arrears  obs= 6  null=16.02+-2.53  p(>=obs)=1.0000  p(<=obs)=0.0005' -> 'S3 #multi-doc (df>=2) forms touching arrears  obs= 6  null=16.01+-2.60  p(>=obs)=1.0000  p(<=obs)=0.0005'
+      'multi-doc share among arrears names: 14.6%  vs  20.8% across all HT' -> 'multi-doc share among arrears names: 14.6%  vs  20.9% across all HT'
+      'the null (obs 6 vs 16.0+-2.5, z=-4.0, p(<=obs)=0.0005): the arrears rosters' -> 'the null (obs 6 vs 16.0+-2.6, z=-3.8, p(<=obs)=0.0005): the arrears rosters'
+      'uniform type-draw null: 2.00+-1.27   p(>=obs)=0.3138' -> 'uniform type-draw null: 1.99+-1.25   p(>=obs)=0.3188'
+      'debtor set: 24 eligible forms in universe; pool: 197 non-debtor HT forms' -> 'debtor set: 24 eligible forms in universe; pool: 196 non-debtor HT forms'
+      'KS distance=0.1665  label-perm p=0.1000  (2000 perms)' -> 'KS distance=0.1675  label-perm p=0.1479  (2000 perms)'
+      'obs=0.1337  null=0.1196+-0.0136  p=0.1524' -> 'obs=0.1324  null=0.1191+-0.0138  p=0.1674'
+      'word-initial onset-class TVD=0.1356 p=0.5777 ; final-vowel TVD=0.3367 p=0.0070' -> 'word-initial onset-class TVD=0.1335 p=0.6067 ; final-vowel TVD=0.3350 p=0.0055'
+      'pool      41%   16%   22%    5%   17%' -> 'pool      41%   16%   21%    5%   17%'
+      'position~magnitude Spearman=-0.200 p=0.792 ; head-is-max: YES' -> 'position~magnitude Spearman=-0.200 p=0.775 ; head-is-max: YES'
+      'name-length~magnitude Spearman=-0.264 p=0.673' -> 'name-length~magnitude Spearman=-0.264 p=0.671'
+      'name-length~magnitude Spearman=0.866 p=0.678' -> 'name-length~magnitude Spearman=0.866 p=0.672'
+      'hub-recurrence baseline: S1 obs=2 vs 1.98+-1.25 (p=0.627), S2 p=0.349. The' -> 'hub-recurrence baseline: S1 obs=2 vs 2.01+-1.27 (p=0.636), S2 p=0.366. The'
+      '16.02+-2.53, p(<=obs)=0.0005) -- debtor lists draw disproportionately from' -> '16.01+-2.60, p(<=obs)=0.0005) -- debtor lists draw disproportionately from'
+      'exceed a uniform type-draw (obs=6 vs 1.88, p=0.0415) but the excess is read' -> 'exceed a uniform type-draw (obs=6 vs 1.85, p=0.0370) but the excess is read'
+      'p=0.0580); the one r538 family pair (PA-JA-RE~TE-JA-RE) is uncertifiable,' -> 'p=0.0630); the one r538 family pair (PA-JA-RE~TE-JA-RE) is uncertifiable,'
+      'names on 3 of 4 grains: length KS p=0.100, unigram JSD p=0.152, initial' -> 'names on 3 of 4 grains: length KS p=0.148, unigram JSD p=0.167, initial'
+      'onset-class TVD p=0.578 -- all null. The final-vowel TVD (p=0.0070) crosses' -> 'onset-class TVD p=0.607 -- all null. The final-vowel TVD (p=0.0055) crosses'
+
+R711     verdict CURRENT_CORPUS_RUN_FAIL -> CURRENT_CORPUS_RUN_FAIL; rounds whose current-corpus labels move: none
+         current-corpus p-values and powers that move (seed 0): ['r687', 'r689', 'r692', 'r694', 'r695', 'r698', 'r704', 'r705', 'r706']
+           ('= baseline': R711 lists no value there, because the current-corpus value equals the baseline's; at most four per round, the report has all)
+           r687 .la_full_null.la_all_L2.p_sv: 0.0387 -> 0.0408
+           r687 .la_full_null.la_all_L3.p_sc: 0.0342 -> 0.036
+           r687 .la_full_null.la_all_L3.p_sv: 0.4817 -> 0.3939
+           r687 .la_full_null.la_final_L2.p_sc: 0.005099 -> 0.0046
+           r687: 8 more of 12
+           r689 .la_leave_one_out.vowel.predicted: 10 -> 11
+           r689 .post_hoc_diagnostic.enrichment_decomposition.la.final.base_rates.P: 0.07655 -> 0.0773
+           r689 .post_hoc_diagnostic.enrichment_decomposition.la.final.p_freq_null: 0.08068 -> 0.08059
+           r689 .post_hoc_diagnostic.enrichment_decomposition.la.pooled.base_rates.P: 0.0709 -> 0.0713
+           r689: 1 more of 5
+           r692 .q2.same_final_sign.p: 0.1438 -> 0.1398
+           r692 .q2.same_initial_series.p: 0.06579 -> 0.06159
+           r692 .q2.same_initial_sign.p: 0.0151 -> 0.0163
+           r692 .q2.same_initial_vowel.p: 0.06889 -> 0.05539
+           r692: 8 more of 12
+           r694 .final_restricted.p_less: 0.5437 -> 0.5742
+           r694 .initial_restricted.p_greater: 0.4423 -> 0.4433
+           r694 .initial_restricted.p_less: 0.919 -> 0.91
+           r695 .t1_counts.p: 0.0107 -> 0.0118
+           r695 .t2_presence.p: 0.0399 -> 0.0374
+           r698 .results.non_final.p_same_document_greater: 0.5713 -> 0.5749
+           r698 .results.non_final.p_same_document_less: 0.615 -> 0.6105
+           r698 .results.other_final.p_same_document_greater: 0.6725 -> 0.6702
+           r698 .results.other_final.p_same_document_less: 0.5065 -> 0.5079
+           r698: 1 more of 5
+           r704 .c3.instrument.accepted.positional_initial: 1.145e+05 -> 1.143e+05
+           r704 .c3.instrument.proposed.positional_initial: 3.734e+05 -> 3.741e+05
+           r705 .power.power: 0.7 -> 0.65
+           r705 .results.LA.S1.p_left: 0.2591 -> 0.2193
+           r705 .results.LA.S1.p_right: 0.7475 -> 0.7841
+           r705 .results.LA.S2.p_left: 0.1827 -> 0.1528
+           r705: 3 more of 7
+           r706 .d2_entropy.LA name-slot types.p_greater: 0.6627 -> 0.6602
+           r706 .d2_entropy.LA name-slot types.p_less: 0.3378 -> 0.3403
+           r706 .d2_entropy.LA non-entry types.p_greater: 0.04598 -> 0.04148
+           r706 .d2_entropy.LA non-entry types.p_less: 0.9545 -> 0.959
+           r706: 1 more of 5
+         R705 Linear A lexicon on the current corpus: 594 types / 853 tokens -> 593 / 852
+         R703 post-hoc diagnostic: labels equal the baseline's True -> True; L4 pairs unchanged: True
+R712     verdict SYNOPSIS_REVISED -> SYNOPSIS_REVISED; claims that move: 7
+  C01: HOLDS -> HOLDS; {'C_hoisted': 0.9941, 'C_raw': 0.9936, 'entries': 931.0, 'p': 5e-05} -> {'C_hoisted': 0.9941, 'C_raw': 0.9936, 'entries': 932.0, 'p': 5e-05}
+  C07: HOLDS -> HOLDS; {'C': 0.994, 'lo': 0.989, 'label': 'ROBUST'} -> {'C': 0.994, 'lo': 0.988, 'label': 'ROBUST'}
+  C10: FAILS -> FAILS; {'types': 1237.0, 'read': 6.8, 'func': 50.7, 'opaque': 19.0} -> {'types': 1237.0, 'read': 6.8, 'func': 50.7, 'opaque': 19.6}
+  C11: HOLDS_MOVED -> HOLDS_MOVED; {'tokens': 3591.0, 'read': 15.8, 'func': 56.4, 'opaque': 10.9} -> {'tokens': 3591.0, 'read': 15.8, 'func': 56.4, 'opaque': 11.1}
+  C14: HOLDS_MOVED -> HOLDS_MOVED; {'ceiling_types_pct': 82.8, 'ceiling_tokens_pct': 93.3} -> {'ceiling_types_pct': 82.2, 'ceiling_tokens_pct': 93.1}
+  C15: HOLDS -> HOLDS_MOVED; {'formula_pct': 94.5} -> {'formula_pct': 94.4}
+  C16: HOLDS_MOVED -> HOLDS_MOVED; {'place_chi2': 144.4, 'time_chi2': 25.68, 'time_perm_p': 0.0718, 'label': 'FLAT/null'} -> {'place_chi2': 144.4, 'time_chi2': 25.75, 'time_perm_p': 0.0718, 'label': 'FLAT/null'}
+         post-hoc diagnostics that move: ['D1_coverage_actual_denominators', 'D2_ceiling', 'D5_lexical_universe']
+R713     re-runs that move: none
+R714     important results that hold 136 -> 136; downgraded ['R433', 'R450', 'R476', 'R479', 'R480', 'R525', 'R564', 'R572'] -> ['R433', 'R450', 'R476', 'R479', 'R480', 'R525', 'R564', 'R572']; corrections column moves in: ['R458', 'R559', 'R572'] (refreshed by r735)
+         R714 marks R525's downgrade (R712 C22 FAILS) as a notation artefact, citing R733's registered verdict NOTATION_ARTEFACT (the user's decision of 2026-10-26): R714's mark, not a correction of R735's; the same mark before this round: True
+         the column moves by R714's marks alone in: none; with R712 / R713's values on the new layer in: ['R458', 'R559', 'R572']
+R525     R714's mark, checked on the new layer (post hoc; R734's review asked it of every later adoption that keeps the mark):
+         R525's inputs on the layer before R735 | the new layer (tablets per test; H3: tablet pairs), and the tablets whose entry moves:
+  original H1 196 | 197 (moves: HT97a, PH28b); H2 47 | 48 (moves: HT96a); H2_hoisted 66 | 66 (moves: HT96a); H4 15 | 15; H3 7 | 7
+  L        H1 192 | 193 (moves: HT97a, PH28b); H2 47 | 48 (moves: HT96a); H2_hoisted 65 | 65 (moves: HT96a); H4 13 | 13; H3 7 | 7
+         R525's tests under L (R733's engine and fresh seeds; the calls over p +/- 2 SE, before | after): H1 REJECTED | REJECTED (20,000 shuffles); H2 SUPPORTED | SUPPORTED (1,000,000 shuffles); H4 UNDETERMINED | UNDETERMINED (20,000 shuffles); H3 UNDETERMINED | UNDETERMINED (50,000 shuffles)
+         C22 under L: HOLDS | HOLDS (R733's registered run: HOLDS on R731's and R732's layers); results equal to R733's registered ones on R732's layer: H2 True | False
+         the premise of R714's mark holds on the new layer (C22 holds under L): True
+
+SOURCES  (post hoc): where the moves come from. Each moved value on four layers: the layer before R735 | with
+         step G6's 9 lost-sign records (ca7fcded48902f3f...) | with its 6 token-structure records as well (e28a876f3161e109...) | the new layer.
+         After '->', the steps at which the value (or an R712 claim's status) moves: lost signs, token structure, the rest
+  R699 label; entry-initial elements, Knossos and mainland shares, difference, p: INDETERMINATE; 198, 0.288, 0.197, 0.091, 0.151 | INDETERMINATE; 198, 0.288, 0.197, 0.091, 0.151 | INDETERMINATE; 198, 0.288, 0.197, 0.091, 0.151 | INDETERMINATE; 198, 0.288, 0.197, 0.091, 0.151 -> unchanged
+  R712 C01 entries: 931 | 931 | 932 | 932 -> token structure
+  R712 C07 lo: 0.989 | 0.989 | 0.988 | 0.988 -> token structure
+  R712 C10 opaque: 19 | 19.5 | 19.6 | 19.6 -> lost signs + token structure
+  R712 C11 opaque: 10.9 | 11.1 | 11.1 | 11.1 -> lost signs
+  R712 C14 ceiling_tokens_pct: 93.3 | 93.1 | 93.1 | 93.1 -> lost signs
+  R712 C14 ceiling_types_pct: 82.8 | 82.3 | 82.2 | 82.2 -> lost signs + token structure
+  R712 C15 formula_pct: 94.5 | 94.4 | 94.4 | 94.4 -> lost signs
+  R712 C15 status: HOLDS | HOLDS_MOVED | HOLDS_MOVED | HOLDS_MOVED -> lost signs
+  R712 C16 time_chi2: 25.68 | 25.68 | 25.75 | 25.75 -> token structure
+  R712 D1 types, read / function / opaque of all: 84 / 627 / 235 of 946 | 84 / 627 / 241 of 952 | 84 / 627 / 242 of 953 | 84 / 627 / 242 of 953 -> opaque lost signs + token structure, total lost signs + token structure
+  R712 D1 tokens, read / function / opaque of all: 567 / 2024 / 393 of 2984 | 567 / 2024 / 398 of 2989 | 567 / 2026 / 399 of 2992 | 567 / 2026 / 399 of 2992 -> function token structure, opaque lost signs + token structure, total lost signs + token structure
+  R712 D5 lexical tokens / types / damaged tokens dropped: 2984 / 946 / 627 | 2989 / 952 / 621 | 2992 / 953 / 621 | 2992 / 953 / 621 -> lexical_tokens lost signs + token structure, types lost signs + token structure, damaged_lexical_dropped lost signs
+  KU-RO lines found in only one of the two layers' results files, and how many of them each test layer's file
+        has beyond the other layer's count:
+        R533 on lost_signs: 36 only before R735, 36 of them on the test layer; 36 only on the new layer, 0
+        R533 on lost_signs_and_structure: 36 only before R735, 0 of them on the test layer; 36 only on the new layer, 36
+        R558 on lost_signs: 30 only before R735, 29 of them on the test layer; 30 only on the new layer, 0
+        R558 on lost_signs_and_structure: 30 only before R735, 0 of them on the test layer; 30 only on the new layer, 30
+  R558 token exclusions (damaged or not clean, not PN-shape, ligature, function words, glyph lacuna): 437, 388, 233, 86, 56 | 436, 388, 233, 86, 56 | 436, 390, 233, 86, 56 | 436, 390, 233, 86, 56 -> damaged or not clean lost signs, not PN-shape token structure
+  R727 repository benchmark pairs lost / gained against R734's layer: none
+  R714 R525's mark (R733, NOTATION_ARTEFACT) -> no step: R714 puts it on R712's C22 row as regenerated on the new layer, from R733's registered verdict and the user's decision of 2026-10-26 (reports/r733/notation_retest.json), at none of R735's layer steps
+
+R727     against R727's registered report (layer before F): verdict A UNRELIABLE -> UNRELIABLE; verdict B DEGREE_NULL_UNPOWERED -> DEGREE_NULL_UNPOWERED; qualifiers ['CH_LA_INTERMEDIATE'] -> ['CH_LA_INTERMEDIATE']
+         Linear A reading: {'words': 1381, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records with token and glyph lists out of step (skipped)': 1, 'records': 1721} -> {'words': 1337, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records': 1721}; repository benchmark pairs (the corpus's attested sign pairs on the 21-sign grid) 144 -> 139
+         arms that do not read the Linear A corpus reproduce exactly: True (A_LB_to_LA_repo reads it through that benchmark)
+         rates that move: {'C1_deg_fire': [0.025, 0.0375], 'C2_deg_fire': [0.015, 0.05], 'C2_fire_present': [0.045, 0.0625]}
+         A_LB_to_LA_repo: fire 0.307 / 0.919 -> 0.382 / 0.936; z_deg >= 2 0.022 -> 0.043
+         REV_LA_to_LB: fire 0.877 / 0.993 -> 0.900 / 0.994; z_deg >= 2 0.100 -> 0.093
+         REV_LA_to_LB_xyz: fire 0.879 / 0.994 -> 0.896 / 0.994; z_deg >= 2 0.077 -> 0.064
+         PC_LA_halves: fire 1.000 / 1.000 -> 1.000 / 1.000; z_deg >= 2 0.980 -> 0.995
+         C1_LA_LA: fire 0.825 / 0.980 -> 0.863 / 0.983; z_deg >= 2 0.025 -> 0.037
+         C2_LB_LA: fire 0.045 / 0.448 -> 0.062 / 0.420; z_deg >= 2 0.015 -> 0.050
+R727     against R734's re-run (layer before R735): verdict A UNRELIABLE -> UNRELIABLE; verdict B DEGREE_NULL_UNPOWERED -> DEGREE_NULL_UNPOWERED; qualifiers ['CH_LA_INTERMEDIATE'] -> ['CH_LA_INTERMEDIATE']
+         Linear A reading: {'words': 1335, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records': 1721} -> {'words': 1337, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records': 1721}; repository benchmark pairs (the corpus's attested sign pairs on the 21-sign grid) 139 -> 139
+         arms that do not read the Linear A corpus reproduce exactly: True (A_LB_to_LA_repo reads it through that benchmark)
+         rates that move: none
+
+RESCORE  held-out documents whose gold moves with R735: none
+         step G6's records whose gold moves (any document): HT96a: signs ['I', 'TI', 'TI', 'KU', 'NI', 'A', 'PA', 'RA', 'NE', 'SI', 'MI', 'TA', 'GRA', 'RU', 'SA', '*323', '*317', 'PI', 'TA', 'RA', '*323', '*344', 'KU', 'MA', 'RO', 'TE', 'NI', 'NI'] -> ['I', 'TI', 'TI', 'KU', 'NI', 'A', 'PA', 'RA', 'NE', 'SI', 'MI', 'TA', 'GRA', 'RU', 'SA', '*323', '*317', 'PI', 'TA', 'RA', '*323', '*344', 'KU', 'MA', 'RO', 'TE', 'NI', 'NI'], numerals [5, 4, 1, 1, 1, 20, 2] -> [5, 4, 1, 1, 1, 20, 2], words ['I-TI-TI-KU-NI', 'A-PA-RA-NE', 'SI-MI-TA', 'RU-SA', 'PI-TA-RA', 'TE-NI'] -> ['I-TI-TI-KU-NI', 'A-PA-RA-NE', 'SI-MI-TA', 'RU-SA', 'PI-TA-RA']; MA1a: signs ['*903', 'I', 'DU', 'WI', '*47', 'QE', 'DE', 'MI', 'NU'] -> ['*903', 'I', 'DU', 'WI', '*47', 'QE', 'DE', 'MI', 'NU'], numerals [] -> [], words ['*903-I-DU-WI', 'QE-DE-MI-NU'] -> ['I-DU-WI', 'QE-DE-MI-NU']; PYRWc4: signs ['TI', 'I', 'SI'] -> ['TI', 'I', 'SI', '*829'], numerals [] -> [], words [] -> []
+         gold signs new in a step G6 record: PYRWc4 *829; a class of the readers: {'previous': {'*829': False}, 'default': {'*829': False}}
+  v1+v3  photo   words 0.281 (47/167) | 0.285 (45/158) | 0.285 (45/158)
+                 numerals 0.450 (77/171) | 0.450 (77/171) | 0.450 (77/171); signs 0.647 (332/513) | 0.653 (333/510) | 0.653 (333/510)
+  v1+v3  drawing words 0.418 (71/170) | 0.420 (68/162) | 0.420 (68/162)
+                 numerals 0.564 (97/172) | 0.567 (97/171) | 0.567 (97/171); signs 0.805 (424/527) | 0.809 (427/528) | 0.809 (427/528)
+  v1+v2  photo   words 0.210 (35/167) | 0.215 (34/158) | 0.215 (34/158)
+                 numerals 0.404 (69/171) | 0.404 (69/171) | 0.404 (69/171); signs 0.614 (315/513) | 0.616 (314/510) | 0.616 (314/510)
+  v1+v2  drawing words 0.400 (68/170) | 0.407 (66/162) | 0.407 (66/162)
+                 numerals 0.547 (94/172) | 0.550 (94/171) | 0.550 (94/171); signs 0.803 (423/527) | 0.809 (427/528) | 0.809 (427/528)
+  default photo   words 0.275 (46/167) | 0.272 (43/158) | 0.272 (43/158)
+                 numerals 0.415 (71/171) | 0.415 (71/171) | 0.415 (71/171); signs 0.635 (326/513) | 0.635 (324/510) | 0.635 (324/510)
+  default drawing words 0.524 (89/170) | 0.525 (85/162) | 0.525 (85/162)
+                 numerals 0.558 (96/172) | 0.561 (96/171) | 0.561 (96/171); signs 0.831 (438/527) | 0.837 (442/528) | 0.837 (442/528)
+  (detected+lm+wb, baseline | current before | current after; tools/signreader/README.md quotes these cells)
+
+CONSUMERS of the current corpus (tracked scripts in analysis/ and tools/): 23; unclassified: none
+  analysis/r710_current_corpus.py: the generator (step G6 and R735's annotation pass added behind build(with_r735))
+  analysis/r711_current_corpus_reruns.py: regenerated
+  analysis/r712_synopsis_recheck.py: regenerated
+  analysis/r713_inventory_corrections.py: regenerated (reads the corpus through R712's paths)
+  analysis/r716_current_corpus_r715_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r728=False)
+  analysis/r717_collation_followup.py: not re-run: reads TY 2's transliteratedWords only; its check is repeated on the new layer here
+  analysis/r727_davis_syllabotactic_controls.py: registered on the layer before F; run again on the new layer (its report: reports/r735/r727_on_corrected_layer.json)
+  analysis/r728_current_corpus_pr14_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r729=False)
+  analysis/r728_pr14_errata.py: step F's data; its census describes R728's layer, which its test rebuilds with build(with_r729=False)
+  analysis/r729_current_corpus_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r730=False)
+  analysis/r729_open_items_errata.py: step G's data; its census describes R729's layer, which its tests rebuild with build(with_r730=False); its main() reads build(), so it is not re-run after R730
+  analysis/r730_complex_signs_errata.py: step G2's data; its census describes R730's layer, which its tests rebuild with build(with_r731=False); its main() reads build(), so it is not re-run after R731
+  analysis/r730_current_corpus_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r731=False)
+  analysis/r731_current_corpus_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r732=False)
+  analysis/r731_open_leads_errata.py: steps T and G3's data and R731's step H rule; its census describes R731's layer, which its tests rebuild with build(with_r732=False); its main() reads build(), so it is not re-run after R732
+  analysis/r732_current_corpus_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r734=False)
+  analysis/r732_fields_round_errata.py: step G4's data and R732's step H edge marks; its census describes R732's layer, which its tests rebuild with build(with_r734=False); its main() reads build(), so it is not re-run after R734
+  analysis/r733_r525_notation_retest.py: registered round R733: reads R731's and R732's layers from git blobs at REV_R731/REV_R732, not the current corpus; not re-run (its parsers and engine are applied here, post hoc, to R734's layer and the new layer)
+  analysis/r734_corrigenda_duplicates_errata.py: step G5's data and R734's annotation pass; its census describes R734's layer, which its tests rebuild with build(with_r735=False); its main() reads build(), so it is not re-run after R735
+  analysis/r734_current_corpus_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r735=False)
+  analysis/r735_current_corpus_adoption.py: this round
+  analysis/r735_pr14_final_errata.py: this round's data; its censuses read the regenerated layer
+  tools/signreader/rescore.py: rescored here on the three corpora
+
+TRANSLATEDWORDS scripts run on the current corpus: 46 distinct (r711 17, r712 21, r713 2, kuro_kiro 4, other 3); missing: none
+         those that name translatedWords, themselves or in a local module they name: none; R733's script (the parser-L check calls its functions) names it itself: False

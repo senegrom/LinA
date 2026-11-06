@@ -376,14 +376,16 @@ class R714RoundInventory(unittest.TestCase):
 
     def test_committed_outputs_carry_the_mark(self):
         """Once R714 has been regenerated with the marks (R734's adoption, --refresh-corrections r734, is the first such
-        refresh), its committed outputs carry them in all three: the correction text in current_results.tsv, the
-        'CURRENT -> QUALIFIED' line with its MARKED line and the round's line in the HIGH list (where the round is
-        HIGH), and inventory.json's downgrades_marked (its downgraded list names the round plainly). Outputs refreshed
-        before the marks have none (skipped)."""
+        refresh, and every later adoption refreshes with its own name: R735's with r735), its committed outputs carry
+        them in all three: the correction text in current_results.tsv, the 'CURRENT -> QUALIFIED' line with its MARKED
+        line and the round's line in the HIGH list (where the round is HIGH), and inventory.json's downgrades_marked
+        (its downgraded list names the round plainly). Outputs refreshed before the marks have none (skipped)."""
         if "downgrades_marked" not in self.data:
             self.assertIn(self.data.get("corrections_refreshed_by"), BEFORE_MARKS)
             self.skipTest(f"R714's outputs predate the marks (refreshed by {self.data.get('corrections_refreshed_by')}); "
                           "R734's adoption regenerates them")
+        self.assertRegex(self.data.get("corrections_refreshed_by") or "", r"^r7\d\d$")    # an adoption round's name
+        self.assertNotIn(self.data["corrections_refreshed_by"], BEFORE_MARKS)
         marks = self.mod.later_marks()
         self.assertEqual(self.data["downgrades_marked"], [marks[c] for c in sorted(marks)])
         self.assertIn("reports/r733/notation_retest.json", self.data["input_hashes"])

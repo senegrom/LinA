@@ -1,0 +1,7017 @@
+{
+ "round": "r735",
+ "post_hoc": true,
+ "final_build": {
+  "head": "a527928",
+  "sha256": "cf741f036a1108e306aff8ac10c4aded5acc50e89042c4057bc4364bc9a053de",
+  "git_blob": "cde281941293e4957fa4d32aa147f2af19f30d14"
+ },
+ "decisions": "the user's answers of 2026-11-04 to R735's two questions: Q1 B (where Younger reads an unread sign and GORILA writes the word into the break, a hyphen GORILA V's index counts as a sign, V 137 item 2, the transliteration takes the [?]: SY Za 1 JA-[?], ARKH 4a .4-5 PI-TI-NE-A-[?], IO Za 2 .2 I-[?]-[?]; glyph and gloss kept; change group R735-13; no open variant of Q1's is added; IO Za 2's R731 'layer' entry gives way to R735's LAYER_UPDATES entry, its GORILA DA variant stays); Q2 A (LinA keeps its decisions at all five places where commits 9-23 write otherwise: parsedInscription's lost-sign notation, '[?]' for the three uncounted gaps, KH 94's split, TL Za 1's parsedInscription, the two transcription removals; a later round may revisit if upstream merges PR #14); the plan's ADOPT items (R735-01..08), adopted under every answer by LinA's rules",
+ "answers": {
+  "Q1": "B",
+  "Q2": "A"
+ },
+ "text": {
+  "HT97a": {
+   "changes": [
+    "R735-01"
+   ],
+   "after_steps": [
+    "A",
+    "G2"
+   ],
+   "edits": [
+    [
+     "line_breaks_as_editions",
+     [
+      "words",
+      "transliteratedWords",
+      "translatedWords"
+     ],
+     38,
+     [
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "𐄉𐝫",
+       "3",
+       "3"
+      ],
+      [
+       "𐝫𐘇",
+       "A",
+       "A"
+      ],
+      [
+       "𐄋",
+       "5",
+       "5"
+      ]
+     ],
+     [
+      [
+       "𐄉𐝫",
+       "3",
+       "3"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "𐝫𐘇",
+       "A",
+       "A"
+      ],
+      [
+       "𐄋",
+       "5",
+       "5"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "string_kind": "line_breaks_as_editions",
+   "ref": "GORILA I 159 (tabular copy, seen on the PR's crop; normalised '.6 DE-[·]3[ ]A 5'); Younger HT 97 (local commentary page: 'a.6 DE-[•] 3[', 'a.6 ]A 5'); the record's parsedInscription; PR #14 commit 18 (25af828); PR #14's lost-sign evidence, EVIDENCE.md 'HT 97a .6'",
+   "evidence": "The token lists put two line breaks between DE-[?] and 3 and none after 3 or 5; GORILA I 159's tabular rows ('.6 DE-[·] 3[', '.6 ]A 5'), Younger's rows ('a.6 DE-[•] 3[', 'a.6 ]A 5') and the record's parsedInscription break after 3 and after 5. The two breaks move there (commit 18 moves them the same way). Both .6 rows are tabular entries on one physical line (the record's transcription and GORILA's normalised copy set DE-[·] 3[ ]A 5 on one line .6): the breaks are the site's per-entry token lines, not line ends."
+  },
+  "MI2": {
+   "changes": [
+    "R735-01"
+   ],
+   "after_steps": [
+    "A",
+    "G2",
+    "G4"
+   ],
+   "edits": [
+    [
+     "line_breaks_as_editions",
+     [
+      "words",
+      "transliteratedWords",
+      "translatedWords"
+     ],
+     7,
+     [
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "𐜪𐝫",
+       "*401+RA",
+       "*401+RO"
+      ],
+      [
+       "—",
+       "—",
+       "—"
+      ],
+      [
+       "𐘾",
+       "KA",
+       "KA"
+      ]
+     ],
+     [
+      [
+       "𐜪𐝫",
+       "*401+RA",
+       "*401+RO"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "—",
+       "—",
+       "—"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "𐘾",
+       "KA",
+       "KA"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "string_kind": "line_breaks_as_editions",
+   "ref": "GORILA V 57 (both copies; seen on the PR's crop MI2_gorila_V57_both_copies.jpg and read on the page by R735's source sceptic); Younger MI 2 (local commentary page: '.3 ][••] *401VAS+RA {*652}[', ruling, '.4 ] • ['); R732 FLAGS['MI2'] (token_lines); the record's parsedInscription; PR #14 commit 11 (61c45d1); PR #14's evidence, EVIDENCE_new.md 'MI2, PH28b — line breaks of the word arrays'",
+   "evidence": "The token lists hold three line breaks between line .3's lost signs and *401+RA and none before the ruling and KA of .4 (R732's token_lines flag). GORILA V 57 (both copies: .1 PU[, ruling, .2 ]DU KA[, .3 ][· ·] *401VAS+RA[, ruling, .4 ]KA[), Younger's rows and the record's parsedInscription set *401+RA on line .3, then the ruling, then .4 KA. The three breaks move there (commit 11 moves them the same way)."
+  },
+  "PH28b": {
+   "changes": [
+    "R735-01"
+   ],
+   "after_steps": [
+    "G4"
+   ],
+   "edits": [
+    [
+     "line_breaks_as_editions",
+     [
+      "words",
+      "transliteratedWords",
+      "translatedWords"
+     ],
+     1,
+     [
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "𐄙𐄈𐝫",
+       "102",
+       "102"
+      ],
+      [
+       "𐝫𐄈",
+       "2",
+       "2"
+      ],
+      [
+       "𐙘",
+       "*304",
+       "olive oil"
+      ],
+      [
+       "𐄌",
+       "6",
+       "6"
+      ],
+      [
+       "𐝫𐄌",
+       "6",
+       "6"
+      ]
+     ],
+     [
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "𐄙𐄈𐝫",
+       "102",
+       "102"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "𐝫𐄈",
+       "2",
+       "2"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "𐙘",
+       "*304",
+       "olive oil"
+      ],
+      [
+       "𐄌",
+       "6",
+       "6"
+      ],
+      [
+       "\n",
+       "\n",
+       "\n"
+      ],
+      [
+       "𐝫𐄌",
+       "6",
+       "6"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "string_kind": "line_breaks_as_editions",
+   "ref": "GORILA I 315 (both copies; seen on the PR's crop PH28b_gorila_I315_both_copies.jpg and read on the page by R735's source sceptic); Younger PH 28 (local commentary page); R732 FLAGS['PH28b'] (token_lines); the record's parsedInscription; PR #14 commit 11 (61c45d1); PR #14's evidence, EVIDENCE_new.md 'MI2, PH28b — line breaks of the word arrays'",
+   "evidence": "All five line breaks stand before the first numeral (R732's token_lines flag). GORILA I 315's tabular rows (sup. mut.; ]! 102[; ]2; *304 6[; ]6; the graffito), Younger's rows (b.1 ]vest.[ 102[, b.2 ]2, b.2 *304 6, b.3 ]6, b.3 [[graffito]]) and the record's parsedInscription set a break after the lacuna line for 'sup. mut.' (token 0), after 102, after 2 and after *304 6 (GORILA's normalised line .2 holds both ]2 and *304 6). The breaks move there; the fifth, which stood before the graffito R732 removed, goes with it (commit 11 keeps it with *811)."
+  },
+  "MA1a": {
+   "changes": [
+    "R735-02"
+   ],
+   "after_steps": [
+    "G3"
+   ],
+   "edits": [
+    [
+     "sign_and_group_apart",
+     [
+      "words",
+      "transliteratedWords",
+      "translatedWords"
+     ],
+     0,
+     [
+      [
+       "𐄂𐘚𐘬𐘣",
+       "*903-I-DU-WI",
+       "*903-I-DU-WI"
+      ]
+     ],
+     [
+      [
+       "𐄂",
+       "*903",
+       "*903"
+      ],
+      [
+       "𐘚𐘬𐘣",
+       "I-DU-WI",
+       "I-DU-WI"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "string_kind": "sign_and_group_apart",
+   "ref": "GORILA I 268-269 and V 206 (seen on the PR's crop MA1a_gorila_I268-269_V206.jpg); Younger MA 1 (local commentary page: 'a.1 X I-DU-WI • *47'); R731 TEXT['MA1a'] (quotes the same copies); PR #14 commit 13 (b91dffd); PR #14's evidence, EVIDENCE_new.md 'MA1a — X joined to I-DU-WI'",
+   "evidence": "The record joins the opening X (*903) to I-DU-WI. GORILA I 269's normalised copy sets X off ('X  I DU WI · *47 ·'), GORILA V 206 indexes the sign group 28-51-40 (I-DU-WI) at MA 1a without X, and Younger writes 'a.1 X I-DU-WI •' ('side a begins with X'): both editions write X apart, against the record. Commit 13 (its second, non-optional part) splits it."
+  },
+  "HT96a": {
+   "changes": [
+    "R735-02"
+   ],
+   "after_steps": [
+    "G4"
+   ],
+   "edits": [
+    [
+     "signs_apart",
+     [
+      "words",
+      "transliteratedWords",
+      "translatedWords"
+     ],
+     31,
+     [
+      [
+       "𐘃𐘝",
+       "TE-NI",
+       "TE-NI"
+      ]
+     ],
+     [
+      [
+       "𐘃",
+       "TE",
+       "TE"
+      ],
+      [
+       "𐘝",
+       "NI",
+       "figs"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "string_kind": "signs_apart",
+   "ref": "GORILA V pp. 138-139, 149, 194 (seen on the PR's crop HT96a_gorila_V_index_TE_NI_317_323_344.jpg); GORILA I 157 (tabular: '.5 ]KU MA RO' in the statement column, 'TE NI 20' in the logogram column, TE written apart from NI; normalised '.5 ]KU MA RO · TE NI'; read on the page by R735's source sceptic); Younger HT 96 (local commentary page: 'a.5 ]KU-MA-RO • • TE FIC 20'); R732 TEXT['HT96a']; PR #14 commit 11 (61c45d1); PR #14's evidence, EVIDENCE_new.md 'HT96a — logograms and TE joined into words'",
+   "evidence": "TE-NI at a.5: GORILA V indexes TE alone as a transaction sign (A[3], p. 149, at HT 96a.5) and NI alone as a logogram (A[4], p. 194, at HT 96a.5.6), and Younger writes '• TE FIC 20' (and 'a.6 ]FIC 2'): both editions write TE apart from the fig sign, against the record. R732-05 split the same record's *323 | *317 and *323 | *344 and left TE-NI unexamined; commit 11 splits all three."
+  },
+  "PYRWc4": {
+   "changes": [
+    "R735-03"
+   ],
+   "after_steps": [
+    "A",
+    "T"
+   ],
+   "edits": [
+    [
+     "sign_the_token_lists_omit",
+     [
+      "words",
+      "transliteratedWords",
+      "translatedWords"
+     ],
+     0,
+     [
+      [
+       "𐘠𐝫𐝫𐘚𐘤",
+       "TI-[?]-I-SI",
+       "TI-[?]-I-SI"
+      ]
+     ],
+     [
+      [
+       "𐘠𐝫𐝫𐘚𐘤",
+       "TI-[?]-I-SI",
+       "TI-[?]-I-SI"
+      ],
+      [
+       "𐝯",
+       "*829",
+       "*829"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "string_kind": "sign_the_token_lists_omit",
+   "ref": "Younger PYR Wc 4 (local commentary page); R732 FLAGS['PYRWc4']; the record's parsedInscription and transcription; not in GORILA; Rehak and Younger 1995 and Hallager 1996 not held; PR #14 commit 11 (61c45d1); PR #14's evidence, EVIDENCE_new.md 'PYRWc4 — side b's sign missing from the word arrays'",
+   "evidence": "Side b's logogram, the site's *829 (U+1076F), ends both glyph strings and Younger records it unidentified ('b: logogram unknown', 'looks like a double Linear B *141/AURUM'), but the token lists omit it (R732's flag glyph_strings_only_sign, filed without a user question). The record misrenders Younger's text, its only edition held: Q3 a admits the token; commit 11 adds it on the same line, as parsedInscription has it. The layer already stores one site-private code point in a token (GO Wc 3's U+1076C *809). The label *829 (U+1076F) is the site's code for the glyph, not Younger's."
+  },
+  "ZA6a": {
+   "changes": [
+    "R735-04"
+   ],
+   "after_steps": [
+    "F"
+   ],
+   "edits": [
+    [
+     "illegible_sign_as_editions",
+     [
+      "transliteratedWords"
+     ],
+     33,
+     [
+      [
+       "I-SE"
+      ]
+     ],
+     [
+      [
+       "I-SE-[?]"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "ref": "GORILA III 157 (normalised copy '.9 ]= I SE' and '.10 [·][': one illegible sign, then a break; read on the page by K_B, image read 1; tabular copy '.9-10 I SE-[', a hyphen and a break, no dot); GORILA V 188 ('28-09-[' at ZA 6a.9-10, no dot, unstarred); GORILA V 79 (no ZA 6a row); Younger ZA 6 ('a.9-10 I-SE-[•'); R728 TEXT['ZA6a'] ('GORILA reads .9-10 I-SE-[ with a trace on .10'); PR #14 commit 17 (f4a25da)",
+   "evidence": "GORILA's normalised copy (a bracketed dot) and Younger count one lost sign after SE; V 188's index entry '28-09-[' counts the hyphen into the break as a sign by the index's own convention (GORILA V 137, item 2), and the tabular copy prints that hyphen without a dot, which does not contradict the count. The token takes the [?] in its transliteration only, as R734 wrote HT 9b's WA-JA-PI-[?]: the glyph keeps the site's mark and the gloss stays. GORILA's break after the [·] cannot be shown after a final [?] (R732 NOTES['lost signs (R732)']). Here GORILA's explicit count is the normalised copy's dot alone (at HT 122a V 146's index and I 207's tabular copy printed the dots; at HT 9b V 71 and V 222 printed '[·]')."
+  },
+  "HT72": {
+   "changes": [
+    "R735-05"
+   ],
+   "after_steps": [
+    "A",
+    "T"
+   ],
+   "edits": [
+    [
+     "lost_sign_attached",
+     [
+      "words",
+      "transliteratedWords",
+      "translatedWords"
+     ],
+     0,
+     [
+      [
+       "𐘤𐙇𐝫",
+       "SI-VIR+[?]",
+       "SI-VIR+[?]"
+      ],
+      [
+       "𐝫",
+       "[?]",
+       "[?]"
+      ]
+     ],
+     [
+      [
+       "𐘤𐙇𐝫𐝫",
+       "SI-VIR+[?]-[?]",
+       "SI-VIR+[?]"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "ref": "GORILA I 125 (both copies '.1 SI VIR-[·][', the dot in closed brackets after a hyphen); GORILA I 124 (the drawing: a looped trace at the broken right edge); GORILA V 73 (row HT 72.1: 'SI VIR-[', no dot) and V 208 ('41-100/102-[', unstarred) withdraw the dot (R734's open variant, kept); Younger HT 72 ('.1 SI-VIR-[•]['); PR #14 commits 18 (25af828: the divider goes) and 20 (5f353a0, optional: the join)",
+   "evidence": "Step A wrote the site's divider as a [?] token of its own (mode 'divider->[?]'); R732 kept HT 72's token 2 as the break and said nothing of token 1's attachment. Both editions that print the lost sign hyphenate it to the group (GORILA I 125 'VIR-[·]', Younger 'VIR-[•]'), so by R732's rule it is hyphenated into the word. Only the attachment is taken from PR #14: its other change at this place, writing the break with the lost sign's one mark, is not (BREAK_TOKEN_KEPT). Step H marks no token with a logogram part (R731's wide line), so no H row moves. PR #14 files the join under 'editions differ' because GORILA V withdraws the sign; the layer already reads the sign (GORILA I and Younger) and keeps V as its open variant, so the join changes no reading."
+  },
+  "GO2r": {
+   "changes": [
+    "R735-06"
+   ],
+   "after_steps": [],
+   "edits": [
+    [
+     "unread_sign_written_younger",
+     [
+      "transliteratedWords"
+     ],
+     15,
+     [
+      [
+       "SE"
+      ]
+     ],
+     [
+      [
+       "[?]-SE"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "ref": "Younger GO 2 ('r04. •-SE[', the statement column; Watrous et al. 2015, 443-446, not held), the only edition held; not in GORILA (V 128: Gournia has one Wc only); the user's decision of 2026-10-21 (Q3 a); PR #14 commit 21 (b9af0d5)",
+   "evidence": "Younger joins an unread sign to SE with a hyphen (r04 '•-SE['); the record writes it as the glyph field's leading lacuna and drops it from the transliteration (step H writes ]SE[). The token takes [?]-SE: an unread sign Younger prints in a group is written as [?] (NOTES['lost signs (R732)']), on Younger alone for a post-GORILA record (decision Q3 a). The glyph keeps the site's LACUNA SE LACUNA (P7), translatedWords keeps 'SE' (a word keeps its gloss beside a lost sign) and the glyph strings keep the site's text. Step H's row on token 15 becomes R732's edge mark, [?]-SE[ (the glyph's closing lacuna). The site's facsimile has a curved stroke before SE and no dot (read in R735 and in PR #14's S8 P077). R654's GO 2 variant (SigLA's KU-SE among its words) keeps R729's note: a 'layer' entry on it would need a new LAYER_UPDATES form, and no reader reads the variant"
+  },
+  "IOZa11": {
+   "changes": [
+    "R735-06"
+   ],
+   "after_steps": [
+    "A",
+    "T",
+    "G3",
+    "G4"
+   ],
+   "edits": [
+    [
+     "unread_sign_written_younger",
+     [
+      "transliteratedWords"
+     ],
+     4,
+     [
+      [
+       "I-NA-I-DA"
+      ]
+     ],
+     [
+      [
+       "I-NA-I-DA-[?]"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "ref": "Younger IO Za 11 ('.b (lower line, retrograde): ]U-TI-NU • I-NA-I-DA-•['; Davis 2011, 449 via Younger: lower line, sign 8 could be MI), the only edition held (not in GORILA: V 104's concordance; Karetsou, Godart and Olivier 1985 not held); the user's decision of 2026-10-21 (Q3 a and Q1 A); PR #14 commit 21 (b9af0d5)",
+   "evidence": "Younger hyphenates an unread sign to I-NA-I-DA; the record writes it as the glyph's closing lacuna (step H's I-NA-I-DA[). The token takes I-NA-I-DA-[?] (decision Q3 a, Younger alone, as R732 took line .a's count); the glyph keeps the site's I NA I DA LACUNA (P7), translatedWords keeps 'I-NA-I-DA'. Step H's row on token 4 goes: the notation writes no '[' after a final [?]. R731 NOTES['divider census'] already cited this bullet as an unread sign"
+  },
+  "SYZa12": {
+   "changes": [
+    "R735-06"
+   ],
+   "after_steps": [],
+   "edits": [
+    [
+     "unread_sign_written_younger",
+     [
+      "transliteratedWords"
+     ],
+     1,
+     [
+      [
+       "A"
+      ]
+     ],
+     [
+      [
+       "A-[?]"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "ref": "Younger SY Za 12 ('] • A-•[', the first bullet and A underlined; ArchEph 2008, 199, 215-16, not held), the only edition held; not in GORILA (V 129: three Syme Za documents, SY Za 1-3); the user's decision of 2026-10-21 (Q3 a); PR #14 commit 21 (b9af0d5)",
+   "evidence": "Younger hyphenates an unread sign to A; the record writes it as the glyph's closing lacuna (step H's A[). The token takes A-[?] (decision Q3 a); the glyph keeps A LACUNA (P7) and translatedWords keeps 'A'. Step H's row on token 1 goes. Token 0's divider, for Younger's underlined spaced bullet, stays (not a difference; the site's drawing has a slanted stroke there). The site's inset drawing has a short stroke after A at the break"
+  },
+  "SYZa8": {
+   "changes": [
+    "R735-06"
+   ],
+   "after_steps": [],
+   "edits": [
+    [
+     "lost_and_unread_signs_written_younger",
+     [
+      "transliteratedWords"
+     ],
+     2,
+     [
+      [
+       "JA-JA"
+      ]
+     ],
+     [
+      [
+       "JA-JA-[?]-[?]-[?]"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "ref": "Younger SY Za 8 ('A-TA-]I-*301-WA-JA • JA-JA[-•-]•-•['; ArchEph 2008, 198-9, 211-12, not held), the only edition held; not in GORILA (V 129); the user's decision of 2026-10-21 (Q3 a and Q1 A); PR #14 commit 21 (b9af0d5)",
+   "evidence": "Younger prints three sign positions after JA-JA inside the word: one counted in a gap ('[-•-]') and two unread signs ('•-•'), then a break; the record writes one closing lacuna (step H's JA-JA[). The token takes JA-JA-[?]-[?]-[?] (decisions Q3 a and Q1 A: Younger's count, as at IO Za 11 and IO Za 12); the glyph keeps JA JA LACUNA (P7), translatedWords keeps 'JA-JA', and the glyph strings keep the site's text. Step H's row on token 2 goes. The site's drawing has a stretch about one sign wide and two traces after JA-JA"
+  },
+  "APZa2": {
+   "changes": [
+    "R735-07"
+   ],
+   "after_steps": [
+    "A",
+    "G2"
+   ],
+   "edits": [],
+   "strings": {
+    "parsedInscription": [
+     [
+      "𐝫𐄁𐝫𐘚",
+      "𐝫𐝫𐘚"
+     ],
+     [
+      "𐝫𐄁𐝫𐘌",
+      "𐝫𐝫𐘌"
+     ]
+    ]
+   },
+   "string_kind": "divider_the_lists_no_longer_hold",
+   "ref": "GORILA IV 5 (both copies: '.1 ]NA SI · I PI NA MA[ ]-KU PA3 NA TU NA TE[', '.2 ]PI MI NA TE · I NA JA RE TA[ ]QA ·': nothing between the brackets of either gap); GORILA IV 4 (caption 'HM 2479[+]2480'); GORILA V 151 and 230 (no count for either gap); Younger AP Za 2 ('.1 ... I-PI-NA-MA [ • • • • • • ] I-KU-PA3-NA-TU-NA-TE [', '.2 ... I-NA-JA-RE-TA [ • • • ]-QA •': no divider in either gap); R730's G2 rows 'open_gap_between_fragments' (tokens 2 and 7); PR #14 commit 16 (d17fda7)",
+   "evidence": "R730's G2 wrote the fragments apart and took the two divider tokens out of the token lists; the glyph strings kept LACUNA DIVIDER LACUNA at both gaps (R730 NOTES['R709 part A']). No edition prints a divider there, and the layer reads no lost sign there (G2 undid step A's [?]). By decision Q2 A parsedInscription drops the divider glyph the token lists no longer hold, as R732 did at PH(?)31a; the transcription keeps it (Q2 A; PH(?)31a's sceptic correction). The two fragments occur once each in the layer's parsedInscription (checked)."
+  },
+  "MA4b": {
+   "changes": [
+    "R735-08"
+   ],
+   "after_steps": [
+    "E",
+    "T",
+    "G4"
+   ],
+   "edits": [],
+   "strings": {
+    "transcription": [
+     [
+      "𐄙𐄑𐄉",
+      "𐄙𐄒𐄍"
+     ]
+    ]
+   },
+   "string_kind": "numeral_as_editions",
+   "ref": "GORILA I 273 (both copies: the whole face in erasure brackets, '⟦A-[· · ·]-JA *180 137⟧' over '⟦160⟧', the normalised copy with a dot between JA and *180; read on the page by R735's source sceptic); GORILA I 272 (the drawing: three tens dots, at least five unit strokes); Younger MA 4 ('b.1 [[A-[...]-JA *180 137]]', the 7 underlined; 'b.1 [[160]]'); R729 NOTES['erasures']; against the record's 123 (the transcription's ONE_HUNDRED TWENTY THREE); PR #14 commit 1 (af6cfd3; in the 8-commit build, which R728 did not take here)",
+   "evidence": "Both editions read the erased number as 137 against the record's 123. The layer removed the face from the token lists and parsedInscription; its transcription keeps the erased text by decision Q2 A, and with it the site's misread number. 'Physical text' in Q2 A and R732 NOTES['glyph strings (R732)'] is lineation, order and erasures, and R732-10 and R732-01 corrected readings in transcriptions; so the number takes both editions' reading in the transcription only. The fragment occurs once (checked). The transcription's two lacunae in A-JA stay (P7), so PR #14's third mark is not taken."
+  },
+  "SYZa1": {
+   "changes": [
+    "R735-13"
+   ],
+   "after_steps": [],
+   "edits": [
+    [
+     "unread_sign_where_gorila_hyphenates",
+     [
+      "transliteratedWords"
+     ],
+     4,
+     [
+      [
+       "JA"
+      ]
+     ],
+     [
+      [
+       "JA-[?]"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "ref": "GORILA V 63 (both copies '... I DA MI · JA-[': a hyphen and a break, no bracketed dot; a small dot below the bracket's foot in the upper copy only); V 62 (the drawing: JA at the broken edge, only stipple after it); V 228 (class D, sign groups: 'JA-[  57 -[' at SY Za 1, the hyphen into the break counted as a sign by the index's convention, V 137 item 2); Younger SY Za 1 ('... JA • I-DA-MI • JA-•-[', headed 'GORILA V: 62-63; ArchEph 2008, 197-8, 201-3'; ArchEph 2008 not held); GORILA V 137 (the sign index's conventions, item 2: 'le tiret précédé ou suivi d'un crochet droit (]- ou -[) doit être compté comme un signe'; read on the page in R735); the user's answer B to question Q1 (2026-11-04); PR #14 commit 20 (5f353a0, optional)",
+   "evidence": "Both editions place a sign position after JA: GORILA writes the word into the break ('JA-['), which its index counts as a sign (V 228 '57 -[' in class D; V 137 item 2), and Younger reads an unread sign there ('JA-•-['). By the user's answer B to question Q1 (2026-11-04) the transliteration takes the [?] (R734-07's form: glyph and gloss kept); step H's JA[ row goes (a final [?] takes no '['). Younger's further hyphen into the break cannot be shown after a final [?] (R732 NOTES['lost signs (R732)'])."
+  },
+  "ARKH4a": {
+   "changes": [
+    "R735-13"
+   ],
+   "after_steps": [
+    "A",
+    "T",
+    "G4"
+   ],
+   "edits": [
+    [
+     "unread_sign_where_gorila_hyphenates",
+     [
+      "transliteratedWords"
+     ],
+     15,
+     [
+      [
+       "PI-TI-NE-A"
+      ]
+     ],
+     [
+      [
+       "PI-TI-NE-A-[?]"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "ref": "GORILA III 13 (normalised '.5 A-[', tabular '.4-5 PI TI NE A-[': a hyphen and a break, no bracketed dot); III 12 (the drawing: a short wavy stroke after A on the broken edge, not identifiable as a sign); V 204 and V 180 ('39-37-24-08-[' at ARKH 4a.4-5, unstarred: five sign positions by V 137 item 2); Younger ARKH 4 ('a.4-5 PI-TI-NE-A-•[': five sign positions); GORILA V 137 (the sign index's conventions, item 2: 'le tiret précédé ou suivi d'un crochet droit (]- ou -[) doit être compté comme un signe'; read on the page in R735); the user's answer B to question Q1 (2026-11-04); PR #14 commit 20 (5f353a0, optional)",
+   "evidence": "GORILA V's index and Younger agree on five sign positions (V 204 '39-37-24-08-[', the hyphen into the break counted as a sign by V 137 item 2; Younger 'PI-TI-NE-A-•['), and GORILA III 12's drawing has a trace after A on the broken edge. By the user's answer B to question Q1 (2026-11-04) the transliteration takes the [?] (R734-07's form: glyph and gloss kept); step H's PI-TI-NE-A[ row goes."
+  },
+  "IOZa2": {
+   "changes": [
+    "R735-13"
+   ],
+   "after_steps": [
+    "A",
+    "G2"
+   ],
+   "edits": [
+    [
+     "unread_sign_where_gorila_hyphenates",
+     [
+      "transliteratedWords"
+     ],
+     15,
+     [
+      [
+       "I-[?]"
+      ]
+     ],
+     [
+      [
+       "I-[?]-[?]"
+      ]
+     ]
+    ]
+   ],
+   "strings": {},
+   "ref": "GORILA V 19 (normalised: b.2 '... TE U TI NU · I', c.2 'DA-['; tabular '... NU ' I DA-['); V 188 ('28-01-[' at IO Za 2b-c.2, unstarred: three sign positions by V 137 item 2); Younger IO Za 2 ('.2: SI-RU-TE • TA-NA-RA-TE-U-TI-NU • I-•-•[': three sign positions; 'for the second sign, GORILA reads DA, but it could be something else'); GORILA V 137 (the sign index's conventions, item 2: 'le tiret précédé ou suivi d'un crochet droit (]- ou -[) doit être compté comme un signe'; read on the page in R735); the user's answer B to question Q1 (2026-11-04); PR #14 commit 20 (5f353a0, optional)",
+   "evidence": "GORILA V's index and Younger agree on three sign positions (V 188 '28-01-['; Younger 'I-•-•['); the layer writes the second as [?] (Younger's illegible sign; GORILA's DA is R731's open variant on token 15, which stays) and, by the user's answer B to question Q1 (2026-11-04), the third as [?]: the sign GORILA's hyphen into the break places and Younger reads as unread. R731's own layer note on the variant already says both editions continue the word into a break ('GORILA's -[, which V 137 counts as a sign'). No step H row on token 15 moves (its glyph's one final lacuna is accounted for before and after); R731's 'layer' entry (step A's I-[?]) is replaced by R735's LAYER_UPDATES entry."
+  }
+ },
+ "open_variants": {
+  "MI2": [
+   {
+    "locus": "line .1 (token 0)",
+    "baseline": "PU (step H writes PU[)",
+    "alternative": "PU-[?]: one unread sign after PU (Younger '.1 PU-•['; GORILA V 57's apparatus '.1 Trace de signe à droite.')",
+    "status": "OPEN_EDITION_VS_YOUNGER",
+    "source": "R735: Younger MI 2 ('.1 PU-•[', the bullet an unread sign, as R731's divider census reads it; Younger's note on Brice's PU-RO or PU-TU) against GORILA V 57 (both copies '.1 PU[', the sign kept to the apparatus) and the record; PR #14 commit 20 (5f353a0, optional) writes PU-[?] on Younger's side",
+    "layer": {
+     "step": "H",
+     "reading": [
+      "PU["
+     ],
+     "note": "step H marks the break after PU; the layer counts no sign there, as GORILA V 57's text; R735-01 moves MI 2's line breaks (tokens 7-12); token 0 does not move"
+    }
+   }
+  ]
+ },
+ "resolved_variants": {},
+ "layer_updates": [
+  {
+   "record": "MA1a",
+   "match": {
+    "locus": "line .1 (after token 2)",
+    "source_prefix": "R731:"
+   },
+   "check": {
+    "3": "*47"
+   },
+   "note": "R735: since step G6 writes the check mark *903 apart from I-DU-WI (R735-02), the divider after *47 that only GORILA prints would stand after token 3"
+  },
+  {
+   "record": "MI2",
+   "match": {
+    "locus": "line .4 (token 12)",
+    "source_prefix": "R731:"
+   },
+   "check": {
+    "11": "KA"
+   },
+   "note": "R735: since step G6 moves the token lines to GORILA V 57's rows (R735-01), KA of line .4 is token 11"
+  },
+  {
+   "record": "PH28b",
+   "match": {
+    "locus": "line .1 (before token 6, the numeral 102)",
+    "source_prefix": "R732:"
+   },
+   "check": {
+    "2": "102"
+   },
+   "note": "R735: since step G6 moves the token lines to GORILA I 315's rows (R735-01), the numeral 102 is token 2"
+  },
+  {
+   "record": "HT96a",
+   "match": {
+    "locus": "line .5 (tokens 29-30)",
+    "source_prefix": "R732:"
+   },
+   "check": {
+    "29": "𐄁",
+    "30": "𐄁",
+    "31": "TE"
+   },
+   "note": "R735: since step G6 writes TE and NI apart (R735-02), the two dividers stand between ]KU-MA-RO and TE"
+  },
+  {
+   "record": "HT72",
+   "match": {
+    "locus": "line .1 (token 1, the [?] after SI-VIR+[?])",
+    "source_prefix": "R734:"
+   },
+   "check": {
+    "0": "SI-VIR+[?]-[?]",
+    "1": "𐝫"
+   },
+   "note": "R735: since step G6 attaches the lost sign to the group as both editions do (R735-05), the [?] is the last part of token 0, SI-VIR+[?]-[?], and the bare lacuna for the break is token 1"
+  },
+  {
+   "record": "IOZa2",
+   "match": {
+    "locus": "line .2 (token 15)",
+    "source_prefix": "R731:",
+    "layer_reading": "I-[?]"
+   },
+   "pop": "layer",
+   "check": {
+    "15": "I-[?]-[?]"
+   },
+   "note": "R735: since step G6 (R735-13, the user's answer B to question Q1) the token writes the third sign position both editions place: Younger's second unread sign ('I-•-•[') and GORILA V 188's '28-01-[', whose hyphen into the break the index counts as a sign (V 137, item 2); the alternative I-DA[ (GORILA's DA for the second sign) stays open"
+  }
+ ],
+ "resolution_updates": {},
+ "flags": {
+  "KNZe44": [
+   "attribution_disputed: Owens 1993c, following Boskamp 1990, reads the drawing on a stone block at the NW corner of the Knossos palace (PM I fig. 98) as KN Ze 44, I-•-WA-JA (quoted on Younger's KH Zb 98 page); Younger doubts that it is writing ('if it must be interpreted as anything, it looks like an architectural plan'); not in GORILA (V 109); Owens and Boskamp not held; PR #14's verification S8 P085 found that the site's photograph does not show the four forms of its facsimile"
+  ],
+  "MI2": [
+   "token_lines_resolved: since R735 (R735-01) the token lines follow GORILA V 57, Younger and the record's glyph strings (.3 [?]-[?] *401+RA, the ruling, .4 KA); R732's token_lines flag above describes the layer before R735"
+  ],
+  "PH28b": [
+   "token_lines_resolved: since R735 (R735-01) the token lines follow GORILA I 315's tabular rows, Younger's rows and the record's parsedInscription (sup. mut. | ]102[ | ]2 | *304 6 | ]6; GORILA's normalised line .2 holds both ]2 and *304 6); R732's token_lines flag above describes the layer before R735"
+  ],
+  "PYRWc4": [
+   "glyph_strings_only_sign_resolved: since R735 (R735-03) the token lists end with side b's logogram, which Younger records ('b: logogram unknown'; decision Q3 a) and the site's glyph strings encode as *829 (U+1076F); R732's glyph_strings_only_sign flag above describes the layer before R735"
+  ]
+ },
+ "notes": {
+  "R735 vs PR #14 (final build)": {
+   "records": [
+    "APZa2",
+    "ARKH1b",
+    "ARKH3a",
+    "ARKH4a",
+    "FOZc1",
+    "GO2r",
+    "HT106",
+    "HT108",
+    "HT10a",
+    "HT114b",
+    "HT115a",
+    "HT115b",
+    "HT11a",
+    "HT12",
+    "HT120",
+    "HT122a",
+    "HT126a",
+    "HT127a",
+    "HT127b",
+    "HT128b",
+    "HT132",
+    "HT135b",
+    "HT15",
+    "HT24a",
+    "HT24b",
+    "HT29",
+    "HT31",
+    "HT33",
+    "HT34",
+    "HT36",
+    "HT37",
+    "HT39",
+    "HT45b",
+    "HT46b",
+    "HT49a",
+    "HT62+73",
+    "HT68",
+    "HT72",
+    "HT79+83",
+    "HT85a",
+    "HT86b",
+    "HT87",
+    "HT93a",
+    "HT94b",
+    "HT95b",
+    "HT97a",
+    "HT9b",
+    "HTWa1020",
+    "HTWa1021bis",
+    "HTWa1733",
+    "HTWc3016",
+    "HTWc3017",
+    "HTWeWc3020",
+    "HTZb158a",
+    "HTZd155",
+    "HTZd157+156",
+    "IOZa11",
+    "IOZa12",
+    "IOZa13",
+    "IOZa16",
+    "IOZa2",
+    "KAMZb1",
+    "KANZa1",
+    "KH103",
+    "KH11",
+    "KH13",
+    "KH19",
+    "KH2",
+    "KH31",
+    "KH43",
+    "KH50",
+    "KH60",
+    "KH74",
+    "KH79",
+    "KH7a",
+    "KH8",
+    "KH85",
+    "KH90",
+    "KH91",
+    "KH94",
+    "KH99",
+    "KHWa1001",
+    "KHWa1002",
+    "KHWc2054",
+    "KHWc2055",
+    "KHWc2065",
+    "KHWc2089",
+    "KHWc2091",
+    "KHWc2092",
+    "KHWc2096",
+    "KHWc2123",
+    "KN22c",
+    "KNWb50",
+    "KNWb51",
+    "KNWc43",
+    "KNZa10",
+    "KNZa18",
+    "KNZa19",
+    "KNZb35",
+    "KNZc6",
+    "KNZc7",
+    "KNZe44",
+    "KNZf31",
+    "MA10b",
+    "MA1a",
+    "MA1b",
+    "MA4a",
+    "MA4b",
+    "MI2",
+    "MYZf1",
+    "PE2",
+    "PEWs",
+    "PEWy5",
+    "PEZg6",
+    "PH(?)31a",
+    "PH1a",
+    "PH1b",
+    "PH28b",
+    "PH3a",
+    "PH8a",
+    "PHZb48",
+    "PK1",
+    "PKZa11",
+    "PKZa12",
+    "PKZa14",
+    "PKZa16",
+    "PKZa17",
+    "PKZa8",
+    "PKZa9",
+    "PKZg22",
+    "PLZf1",
+    "PRZa1",
+    "PYR1",
+    "PYRWc4",
+    "SAMWa1",
+    "SIZg1",
+    "SYZa1",
+    "SYZa12",
+    "SYZa8",
+    "SYZb7",
+    "THEZb13",
+    "THEZb3",
+    "TLZa1",
+    "TY2",
+    "TY3a",
+    "ZA11b",
+    "ZA15a",
+    "ZA21b",
+    "ZA22",
+    "ZA4a",
+    "ZA5a",
+    "ZA6a",
+    "ZA9",
+    "ZAWc2"
+   ],
+   "note": "since R735 the layer is compared with PR #14's final build (a527928, 23 commits; sha256 cf741f03..., git blob cde28194... = commit 23's), read through LINA_PR14_FINAL_BUILD; R728-R734's checks keep the 8-commit build (LINA_PR14_BUILD). Step H's marks set aside, the layer's text differs from it in these records, each difference classed in R735's census: the same reading in LinA's notation, a deliberate difference under the user's decisions and R728-R734's rules, an open variant, a question the user decided (Q1, Q2), or a lead where LinA has a correction the build lacks. Step G6 adopts the PR's corrections that LinA's rules admit; HT 96a then equals the build. The user's answers of 2026-11-04 to R735's two questions: Q1 B (the [?] at SY Za 1, ARKH 4a .4-5 and IO Za 2 .2; NOTES['lost signs (R735)']) and Q2 A (LinA keeps its decisions where commits 9-23 write a place otherwise: parsedInscription's lost-sign notation, the '[?]' and uncounted_gap flag at PR Za 1, PK Za 12 and PE 2, where commits 17 and 21 write '[ ]', KH 94 .2-.3 as one token, TL Za 1's parsedInscription and the transcriptions of PH(?)31a and SAM Wa 1; when upstream merges PR #14, a round of its own decides whether 'the site's text' moves with it)"
+  },
+  "carried differences (R735)": {
+   "records": [
+    "ARKH1b",
+    "ARKH3a",
+    "FOZc1",
+    "HT114b",
+    "HT12",
+    "HT120",
+    "HT127b",
+    "HT132",
+    "HT24a",
+    "HT34",
+    "HT46b",
+    "HTWa1020",
+    "HTWa1021bis",
+    "HTWa1733",
+    "HTWc3016",
+    "HTWc3017",
+    "HTWeWc3020",
+    "HTZd155",
+    "KH103",
+    "KH13",
+    "KH19",
+    "KH2",
+    "KH43",
+    "KH60",
+    "KH8",
+    "KH85",
+    "KH99",
+    "KHWc2054",
+    "KHWc2055",
+    "KHWc2065",
+    "KHWc2089",
+    "KHWc2091",
+    "KHWc2092",
+    "KHWc2096",
+    "KNWb50",
+    "MA4a",
+    "MYZf1",
+    "PEWs",
+    "PEWy5",
+    "PH3a",
+    "PKZg22",
+    "THEZb3",
+    "ZA11b",
+    "ZA15a",
+    "ZA21b",
+    "ZA5a",
+    "ZAWc2"
+   ],
+   "note": "records whose every difference from the final build is one the 8-commit build already had (R734's test explains each by a NOTES key or an open variant): erased text removed, duplicates emptied, '+' for complex signs, the MA+RU type label, relabel glosses, the unsplit *304+PA, MA 4a's open variant, and three upstream leads (KH 85, KH 99, THE Zb 3)"
+  },
+  "deliberate differences from the final build (R735)": {
+   "records": [
+    "APZa2",
+    "ARKH1b",
+    "ARKH3a",
+    "ARKH4a",
+    "FOZc1",
+    "GO2r",
+    "HT106",
+    "HT108",
+    "HT10a",
+    "HT115a",
+    "HT115b",
+    "HT11a",
+    "HT12",
+    "HT122a",
+    "HT126a",
+    "HT127a",
+    "HT127b",
+    "HT128b",
+    "HT132",
+    "HT135b",
+    "HT15",
+    "HT24a",
+    "HT29",
+    "HT31",
+    "HT33",
+    "HT34",
+    "HT36",
+    "HT37",
+    "HT39",
+    "HT46b",
+    "HT49a",
+    "HT62+73",
+    "HT72",
+    "HT79+83",
+    "HT85a",
+    "HT86b",
+    "HT93a",
+    "HT94b",
+    "HT95b",
+    "HT97a",
+    "HT9b",
+    "HTWa1020",
+    "HTWa1021bis",
+    "HTWa1733",
+    "HTWc3016",
+    "HTWc3017",
+    "HTWeWc3020",
+    "HTZb158a",
+    "HTZd155",
+    "HTZd157+156",
+    "IOZa11",
+    "IOZa12",
+    "IOZa13",
+    "IOZa16",
+    "IOZa2",
+    "KAMZb1",
+    "KH31",
+    "KH43",
+    "KH50",
+    "KH79",
+    "KH8",
+    "KH85",
+    "KH90",
+    "KH91",
+    "KH94",
+    "KHWa1001",
+    "KHWa1002",
+    "KHWc2089",
+    "KHWc2091",
+    "KHWc2092",
+    "KHWc2096",
+    "KHWc2123",
+    "KN22c",
+    "KNWb50",
+    "KNWb51",
+    "KNZa18",
+    "KNZc6",
+    "KNZc7",
+    "KNZe44",
+    "MA10b",
+    "MA1a",
+    "MA1b",
+    "MA4a",
+    "MA4b",
+    "MI2",
+    "MYZf1",
+    "PE2",
+    "PEWy5",
+    "PH(?)31a",
+    "PH1b",
+    "PH28b",
+    "PH3a",
+    "PH8a",
+    "PHZb48",
+    "PKZa11",
+    "PKZa12",
+    "PKZa14",
+    "PKZa16",
+    "PKZg22",
+    "PLZf1",
+    "PRZa1",
+    "PYR1",
+    "SAMWa1",
+    "SYZa1",
+    "SYZa12",
+    "SYZa8",
+    "SYZb7",
+    "THEZb13",
+    "TLZa1",
+    "TY2",
+    "TY3a",
+    "ZA21b",
+    "ZA22",
+    "ZA4a",
+    "ZA6a",
+    "ZA9",
+    "ZAWc2"
+   ],
+   "note": "LinA differs on purpose: a word with a lost sign, a relabelled token and a joined word keep the site's gloss (R731 step T; decision 4 of 2026-10-18), where the build writes the new label or the transliteration with [?]; erased text is removed (R709 step B, R715 step E), where the build marks it [[ ]]; duplicates are emptied (the decision of 2026-10-23 and decision Q1 A of 2026-10-24); the transcription keeps the site's text (decision Q2 A of 2026-10-21), MA 4b's erased face included (its lacunae stay, P7); parsedInscription takes no restorations (TL Za 1, decision Q2 A of 2026-10-21) and follows the token lines (HT 95b); TY 2 is in GORILA V's structure (decision Q5 A of 2026-10-21); text that is not Linear A leaves the lists (decision Q4 A of 2026-10-21); upstream 9c81beb's *304+PA split is not applied (decision of 2026-10-12); the MA+RU type label is *559 (decision of 2026-10-12); PYR 1's *806+VIN (decision of 2026-10-14); THE Zb 13's damage reading (R732); ZA Wc 2's flagged token (R729); KH 94 .2-.3 stays one token (R730's variant; decision Q4 A of 2026-10-24); open variants keep the layer's reading where the editions differ (HT 33's A 509, MA 1a's and MA 1b's divider after *47), or (MA 4a's 53) where only a collation differs (R728)"
+  },
+  "leads for upstream (R735)": {
+   "records": [
+    "KH85",
+    "KH94",
+    "KH99",
+    "THEZb3"
+   ],
+   "note": "LinA has a correction that the final build lacks (not acted on; any upstream change is the user's call): KH 94 .1 QA+[?]+PU, one complex sign with its lost element (the first edition's A 510; PR #14 names it 'a candidate for a later reading fix'); KH 85 .3 *304 and CYP as one token on one line (GORILA V's A 633; PR #14's evidence notes that its A 633 row 'matches no word'); KH 99 and THE Zb 3, whose final lacuna renders an erased sign, not a break (R732-07; named in R732's upstream list, not carried by commits 9-23)"
+  },
+  "lost signs (R735)": {
+   "records": [
+    "ARKH4a",
+    "GO2r",
+    "HT72",
+    "IOZa11",
+    "IOZa2",
+    "KNZe44",
+    "MI2",
+    "SYZa1",
+    "SYZa12",
+    "SYZa8",
+    "ZA6a"
+   ],
+   "note": "since R735: ZA 6a .9-10 takes the illegible sign GORILA III 157's normalised copy and Younger count (decision Q1 A of 2026-10-21; R734-07's form; V 188's '28-09-[' counts the hyphen into the break as a sign, GORILA V 137 item 2); HT 72 .1's lost sign is hyphenated into SI-VIR+[?] as GORILA I 125 and Younger attach it; in four post-GORILA records the transliteration writes the lost or unread signs Younger prints in a word (GO 2r .4 [?]-SE, IO Za 11 .b I-NA-I-DA-[?], SY Za 12 A-[?], SY Za 8 JA-JA-[?]-[?]-[?]; decision Q3 a with Q1 A of 2026-10-21). Where Younger reads an unread sign and GORILA writes the word into the break, a hyphen its index counts as a sign (V 137, item 2), both editions place a sign position in the word, and the transliteration takes the [?] (question Q1, the user's answer B of 2026-11-04: SY Za 1 JA-[?], ARKH 4a .4-5 PI-TI-NE-A-[?], IO Za 2 .2 I-[?]-[?]), as decision Q6 B of 2026-10-24 did with GORILA's count and Younger's hyphen (HT 9b). Where GORILA prints the break alone (MI 2 .1, the sign kept to GORILA's apparatus) the layer keeps GORILA's break and records Younger's sign as an open variant (TY 2 .2b's precedent). KN Ze 44's I-[?]-WA-JA is step H's inner loss, equal to the build with step H"
+  },
+  "notation against the final build (R735)": {
+   "records": [
+    "ARKH4a",
+    "HT106",
+    "HT108",
+    "HT114b",
+    "HT115a",
+    "HT115b",
+    "HT11a",
+    "HT120",
+    "HT122a",
+    "HT126a",
+    "HT128b",
+    "HT135b",
+    "HT24b",
+    "HT29",
+    "HT31",
+    "HT37",
+    "HT45b",
+    "HT49a",
+    "HT62+73",
+    "HT68",
+    "HT72",
+    "HT79+83",
+    "HT87",
+    "HT93a",
+    "HT94b",
+    "HT95b",
+    "HT97a",
+    "HTZb158a",
+    "IOZa11",
+    "IOZa12",
+    "IOZa13",
+    "IOZa2",
+    "KANZa1",
+    "KH103",
+    "KH11",
+    "KH13",
+    "KH19",
+    "KH2",
+    "KH50",
+    "KH60",
+    "KH74",
+    "KH7a",
+    "KH90",
+    "KH91",
+    "KHWc2054",
+    "KHWc2055",
+    "KHWc2065",
+    "KN22c",
+    "KNWc43",
+    "KNZa10",
+    "KNZa18",
+    "KNZa19",
+    "KNZb35",
+    "KNZc6",
+    "KNZc7",
+    "KNZe44",
+    "KNZf31",
+    "MI2",
+    "PE2",
+    "PEWs",
+    "PEZg6",
+    "PH1a",
+    "PH1b",
+    "PHZb48",
+    "PK1",
+    "PKZa11",
+    "PKZa12",
+    "PKZa17",
+    "PKZa8",
+    "PKZa9",
+    "PLZf1",
+    "PRZa1",
+    "PYRWc4",
+    "SIZg1",
+    "SYZa8",
+    "THEZb13",
+    "TY3a",
+    "ZA11b",
+    "ZA15a",
+    "ZA22",
+    "ZA4a",
+    "ZA5a",
+    "ZA9"
+   ],
+   "note": "the same reading, written in LinA's notation: the site's LACUNA DIVIDER LACUNA in both glyph strings (decision Q2 A of 2026-10-21; its option D declined), the site's lacunae in the glyph field (P7), a bare lacuna token for a break the editions print beside the lost sign's [?] (R732 NOTES['lost signs (R732)']: HT 72 and KH 91), '+' for complex signs (decisions of 2026-10-12 and 2026-10-14), a complex sign's lost element as GORILA and Younger print it (TY 3a's NE+KI+[ ], R730), the site's own label of AB022M, *22M (HT 115a, R730-06), fragments with their own breaks (R731-11: KN Zb 35, KN Zf 31, PK Za 8), step H's marks, and '[?]' with an uncounted_gap flag for a gap no edition counts (decision Q4 A of 2026-10-24); commits 16-23 write one LACUNA per lost sign and no divider, one mark for a lost sign at a break, '[ ]' for an uncounted gap, and the site's hyphens"
+  },
+  "records hygiene (R735)": {
+   "records": [
+    "KNWc43",
+    "KNZe44",
+    "SYZa12"
+   ],
+   "note": "KN Wc 43: the site's own facsimile (a cut from an edition it does not name) captions side a 'sup. mut.' and 'vest. [' and side b '[.]', which bears on R732's bracket_token_undetermined flag (token 0 may be side a's vestigia); the flag stays, as the drawing's source is not named. KN Ze 44: an attribution_disputed flag (Younger doubts that the drawing is writing; not in GORILA's concordance, V 109). SY Za 12 token 0: the divider renders Younger's spaced, underlined first bullet ('] • A-•['); the site's drawing has a slanted stroke there; not a difference from the final build"
+  },
+  "step H (R735)": {
+   "records": [
+    "GO2r",
+    "IOZa11",
+    "SYZa12",
+    "SYZa8",
+    "ZA6a",
+    "HT97a",
+    "SYZa1",
+    "ARKH4a"
+   ],
+   "note": "R735 keeps R732's step H unchanged (R731's wide line with R732-04's edge marks). G6 removes the rows on IO Za 11 token 4 (I-NA-I-DA[), SY Za 12 token 1 (A[), SY Za 8 token 2 (JA-JA[), ZA 6a token 33 (I-SE[), SY Za 1 token 4 (JA[) and ARKH 4a token 15 (PI-TI-NE-A[): a final [?] takes no '['; GO 2r token 15's ]SE[ (R731's rule) becomes [?]-SE[ (R732's edge mark), so the edge-mark rows go from 10 to 11; HT 97a's ]A row moves from token 41 to 40. Step H writes 607 rows (R734: 613); 111 marks stay withheld; R732's INNER_LOSSES do not move"
+  },
+  "superseded (R735)": {
+   "records": [
+    "HT72",
+    "HT96a",
+    "HT97a",
+    "IOZa2",
+    "MA1a",
+    "MI2",
+    "PH28b",
+    "PYRWc4"
+   ],
+   "note": "R735's notes supersede earlier ones where step G6 changes what they describe; the earlier modules stay pinned and unedited. R732-18's flags token_lines (MI 2, PH 28b) and glyph_strings_only_sign (PYR Wc 4) describe the layer before R735 (R735's flags say so). R732 NOTES['lost signs (R732)']'s 'HT 72 token 2' is token 1 since R735-05, and R734's HT 72 variant names token 0 (LAYER_UPDATES). R731's MA 1a variant (after token 2) is after token 3; R731's MI 2 variant (token 12) is token 11; R732's PH 28b variant (before token 6) is before token 2; R732's HT 96a variant reads 'between ]KU-MA-RO and TE'. Step H's ]A row on HT 97a moves from token 41 to 40. R729's to R734's errata modules read R710's build() and must not be re-run after R735: their censuses describe their own layers, which their tests rebuild. Under the user's answer Q1 B, R731's IO Za 2 variant keeps its alternative (GORILA's DA) and its 'layer' entry (step A's I-[?]) gives way to R735's LAYER_UPDATES entry (I-[?]-[?])"
+  }
+ },
+ "uncounted_gaps": [
+  [
+   "PRZa1",
+   0
+  ],
+  [
+   "PKZa12",
+   7
+  ],
+  [
+   "PKZa12",
+   9
+  ],
+  [
+   "KH94",
+   6
+  ],
+  [
+   "PE2",
+   5
+  ]
+ ],
+ "edge_rows": [
+  [
+   "GO2r",
+   15
+  ],
+  [
+   "HT135b",
+   2
+  ],
+  [
+   "HT49a",
+   2
+  ],
+  [
+   "HT79+83",
+   12
+  ],
+  [
+   "IOZa11",
+   0
+  ],
+  [
+   "IOZa13",
+   0
+  ],
+  [
+   "KH7a",
+   0
+  ],
+  [
+   "KH90",
+   2
+  ],
+  [
+   "KN22c",
+   2
+  ],
+  [
+   "PKZa9",
+   2
+  ],
+  [
+   "ZA4a",
+   6
+  ]
+ ],
+ "inner_losses": [
+  [
+   "KH94",
+   6
+  ],
+  [
+   "KNZc6",
+   7
+  ],
+  [
+   "KNZe44",
+   0
+  ],
+  [
+   "PE2",
+   5
+  ],
+  [
+   "PKZa12",
+   7
+  ],
+  [
+   "PKZa12",
+   9
+  ],
+  [
+   "PRZa1",
+   0
+  ]
+ ],
+ "outside": {
+  "APZa2": {
+   "imageRightsURL": [
+    "papers/GORILA-Vol4.pdf#page=46",
+    "papers/GORILA-Vol4.pdf#page=47"
+   ]
+  },
+  "ARKH4a": {
+   "imageRightsURL": [
+    "papers/GORILA-Vol3.pdf#page=35",
+    "papers/GORILA-Vol3.pdf#page=37"
+   ]
+  },
+  "ZA6a": {
+   "imageRightsURL": [
+    "papers/GORILA-Vol3.pdf#page=180",
+    "papers/GORILA-Vol3.pdf#page=181"
+   ]
+  }
+ },
+ "census_summary": {
+  "final_build": {
+   "head": "a527928",
+   "commits": 23,
+   "sha256": "cf741f036a1108e306aff8ac10c4aded5acc50e89042c4057bc4364bc9a053de",
+   "git_blob": "cde281941293e4957fa4d32aa147f2af19f30d14"
+  },
+  "r734_layer_against_the_final_build": {
+   "records": 1721,
+   "differing_records": 155,
+   "groups": {
+    "A": 49,
+    "B": 44,
+    "C": 15,
+    "D": 0,
+    "carried": 47
+   },
+   "census_hunks": 607,
+   "differences": 612,
+   "classes": {
+    "ADOPT": 50,
+    "QUESTION": 3,
+    "OPEN_VARIANT": 1,
+    "FLAG": 0,
+    "LINA_AHEAD": 8,
+    "SAME_IN_NOTATION": 231,
+    "LINA_DELIBERATE": 319,
+    "OUT_OF_SCOPE": 0
+   },
+   "classes_under_Q1_B": {
+    "ADOPT": 53,
+    "OPEN_VARIANT": 1,
+    "FLAG": 0,
+    "LINA_AHEAD": 8,
+    "SAME_IN_NOTATION": 231,
+    "LINA_DELIBERATE": 319,
+    "OUT_OF_SCOPE": 0
+   }
+  },
+  "sceptics": {
+   "V_sources": {
+    "items": 22,
+    "CONFIRMED": 17,
+    "CORRECTED": 5,
+    "REFUTED": 0
+   },
+   "V_layer": {
+    "items": 38,
+    "CONFIRMED": 30,
+    "CORRECTED": 8,
+    "REFUTED": 0
+   }
+  },
+  "answers": {
+   "Q1": "B: [?] at all three places (SY Za 1, ARKH 4a .4-5, IO Za 2 .2); R735-13",
+   "Q2": "A: LinA keeps its decisions at all five items (parsedInscription's lost-sign notation, '[?]' for the three uncounted gaps, KH 94's one token, TL Za 1's parsedInscription, the two transcriptions); a later round decides when upstream merges PR #14"
+  },
+  "source": "R735's census, the three classifiers (K_A, K_B, K_C), the two sceptics (V_sources, V_layer), the final synthesis (r735_plan_final.json) and the user's answers of 2026-11-04 (local inputs, not committed)"
+ },
+ "g6_rows": [
+  [
+   "APZa2",
+   "G6",
+   "divider_the_lists_no_longer_hold",
+   "parsedInscription",
+   "𐝫𐄁𐝫𐘚",
+   "𐝫𐝫𐘚",
+   "GORILA IV 5 (both copies: '.1 ]NA SI · I PI NA MA[ ]-KU PA3 NA TU NA TE[', '.2 ]PI MI NA TE · I NA JA RE TA[ ]QA ·': nothing between the brackets of either gap); GORILA IV 4 (caption 'HM 2479[+]2480'); GORILA V 151 and 230 (no count for either gap); Younger AP Za 2 ('.1 ... I-PI-NA-MA [ • • • • • • ] I-KU-PA3-NA-TU-NA-TE [', '.2 ... I-NA-JA-RE-TA [ • • • ]-QA •': no divider in either gap); R730's G2 rows 'open_gap_between_fragments' (tokens 2 and 7); PR #14 commit 16 (d17fda7)"
+  ],
+  [
+   "APZa2",
+   "G6",
+   "divider_the_lists_no_longer_hold",
+   "parsedInscription",
+   "𐝫𐄁𐝫𐘌",
+   "𐝫𐝫𐘌",
+   "GORILA IV 5 (both copies: '.1 ]NA SI · I PI NA MA[ ]-KU PA3 NA TU NA TE[', '.2 ]PI MI NA TE · I NA JA RE TA[ ]QA ·': nothing between the brackets of either gap); GORILA IV 4 (caption 'HM 2479[+]2480'); GORILA V 151 and 230 (no count for either gap); Younger AP Za 2 ('.1 ... I-PI-NA-MA [ • • • • • • ] I-KU-PA3-NA-TU-NA-TE [', '.2 ... I-NA-JA-RE-TA [ • • • ]-QA •': no divider in either gap); R730's G2 rows 'open_gap_between_fragments' (tokens 2 and 7); PR #14 commit 16 (d17fda7)"
+  ],
+  [
+   "ARKH4a",
+   "G6",
+   "unread_sign_where_gorila_hyphenates",
+   "transliteratedWords token 15",
+   "PI-TI-NE-A",
+   "PI-TI-NE-A-[?]",
+   "GORILA III 13 (normalised '.5 A-[', tabular '.4-5 PI TI NE A-[': a hyphen and a break, no bracketed dot); III 12 (the drawing: a short wavy stroke after A on the broken edge, not identifiable as a sign); V 204 and V 180 ('39-37-24-08-[' at ARKH 4a.4-5, unstarred: five sign positions by V 137 item 2); Younger ARKH 4 ('a.4-5 PI-TI-NE-A-•[': five sign positions); GORILA V 137 (the sign index's conventions, item 2: 'le tiret précédé ou suivi d'un crochet droit (]- ou -[) doit être compté comme un signe'; read on the page in R735); the user's answer B to question Q1 (2026-11-04); PR #14 commit 20 (5f353a0, optional)"
+  ],
+  [
+   "GO2r",
+   "G6",
+   "unread_sign_written_younger",
+   "transliteratedWords token 15",
+   "SE",
+   "[?]-SE",
+   "Younger GO 2 ('r04. •-SE[', the statement column; Watrous et al. 2015, 443-446, not held), the only edition held; not in GORILA (V 128: Gournia has one Wc only); the user's decision of 2026-10-21 (Q3 a); PR #14 commit 21 (b9af0d5)"
+  ],
+  [
+   "HT72",
+   "G6",
+   "lost_sign_attached",
+   "tokens 0-1",
+   "SI-VIR+[?] [?]",
+   "SI-VIR+[?]-[?]",
+   "GORILA I 125 (both copies '.1 SI VIR-[·][', the dot in closed brackets after a hyphen); GORILA I 124 (the drawing: a looped trace at the broken right edge); GORILA V 73 (row HT 72.1: 'SI VIR-[', no dot) and V 208 ('41-100/102-[', unstarred) withdraw the dot (R734's open variant, kept); Younger HT 72 ('.1 SI-VIR-[•]['); PR #14 commits 18 (25af828: the divider goes) and 20 (5f353a0, optional: the join)"
+  ],
+  [
+   "HT96a",
+   "G6",
+   "signs_apart",
+   "token 31",
+   "TE-NI",
+   "TE NI",
+   "GORILA V pp. 138-139, 149, 194 (seen on the PR's crop HT96a_gorila_V_index_TE_NI_317_323_344.jpg); GORILA I 157 (tabular: '.5 ]KU MA RO' in the statement column, 'TE NI 20' in the logogram column, TE written apart from NI; normalised '.5 ]KU MA RO · TE NI'; read on the page by R735's source sceptic); Younger HT 96 (local commentary page: 'a.5 ]KU-MA-RO • • TE FIC 20'); R732 TEXT['HT96a']; PR #14 commit 11 (61c45d1); PR #14's evidence, EVIDENCE_new.md 'HT96a — logograms and TE joined into words'"
+  ],
+  [
+   "HT97a",
+   "G6",
+   "line_breaks_as_editions",
+   "tokens 38-42",
+   "\n \n 3 A 5",
+   "3 \n A 5 \n",
+   "GORILA I 159 (tabular copy, seen on the PR's crop; normalised '.6 DE-[·]3[ ]A 5'); Younger HT 97 (local commentary page: 'a.6 DE-[•] 3[', 'a.6 ]A 5'); the record's parsedInscription; PR #14 commit 18 (25af828); PR #14's lost-sign evidence, EVIDENCE.md 'HT 97a .6'"
+  ],
+  [
+   "IOZa11",
+   "G6",
+   "unread_sign_written_younger",
+   "transliteratedWords token 4",
+   "I-NA-I-DA",
+   "I-NA-I-DA-[?]",
+   "Younger IO Za 11 ('.b (lower line, retrograde): ]U-TI-NU • I-NA-I-DA-•['; Davis 2011, 449 via Younger: lower line, sign 8 could be MI), the only edition held (not in GORILA: V 104's concordance; Karetsou, Godart and Olivier 1985 not held); the user's decision of 2026-10-21 (Q3 a and Q1 A); PR #14 commit 21 (b9af0d5)"
+  ],
+  [
+   "IOZa2",
+   "G6",
+   "unread_sign_where_gorila_hyphenates",
+   "transliteratedWords token 15",
+   "I-[?]",
+   "I-[?]-[?]",
+   "GORILA V 19 (normalised: b.2 '... TE U TI NU · I', c.2 'DA-['; tabular '... NU ' I DA-['); V 188 ('28-01-[' at IO Za 2b-c.2, unstarred: three sign positions by V 137 item 2); Younger IO Za 2 ('.2: SI-RU-TE • TA-NA-RA-TE-U-TI-NU • I-•-•[': three sign positions; 'for the second sign, GORILA reads DA, but it could be something else'); GORILA V 137 (the sign index's conventions, item 2: 'le tiret précédé ou suivi d'un crochet droit (]- ou -[) doit être compté comme un signe'; read on the page in R735); the user's answer B to question Q1 (2026-11-04); PR #14 commit 20 (5f353a0, optional)"
+  ],
+  [
+   "MA1a",
+   "G6",
+   "sign_and_group_apart",
+   "token 0",
+   "*903-I-DU-WI",
+   "*903 I-DU-WI",
+   "GORILA I 268-269 and V 206 (seen on the PR's crop MA1a_gorila_I268-269_V206.jpg); Younger MA 1 (local commentary page: 'a.1 X I-DU-WI • *47'); R731 TEXT['MA1a'] (quotes the same copies); PR #14 commit 13 (b91dffd); PR #14's evidence, EVIDENCE_new.md 'MA1a — X joined to I-DU-WI'"
+  ],
+  [
+   "MA4b",
+   "G6",
+   "numeral_as_editions",
+   "transcription",
+   "𐄙𐄑𐄉",
+   "𐄙𐄒𐄍",
+   "GORILA I 273 (both copies: the whole face in erasure brackets, '⟦A-[· · ·]-JA *180 137⟧' over '⟦160⟧', the normalised copy with a dot between JA and *180; read on the page by R735's source sceptic); GORILA I 272 (the drawing: three tens dots, at least five unit strokes); Younger MA 4 ('b.1 [[A-[...]-JA *180 137]]', the 7 underlined; 'b.1 [[160]]'); R729 NOTES['erasures']; against the record's 123 (the transcription's ONE_HUNDRED TWENTY THREE); PR #14 commit 1 (af6cfd3; in the 8-commit build, which R728 did not take here)"
+  ],
+  [
+   "MI2",
+   "G6",
+   "line_breaks_as_editions",
+   "tokens 7-12",
+   "\n \n \n *401+RA — KA",
+   "*401+RA \n — \n KA \n",
+   "GORILA V 57 (both copies; seen on the PR's crop MI2_gorila_V57_both_copies.jpg and read on the page by R735's source sceptic); Younger MI 2 (local commentary page: '.3 ][••] *401VAS+RA {*652}[', ruling, '.4 ] • ['); R732 FLAGS['MI2'] (token_lines); the record's parsedInscription; PR #14 commit 11 (61c45d1); PR #14's evidence, EVIDENCE_new.md 'MI2, PH28b — line breaks of the word arrays'"
+  ],
+  [
+   "PH28b",
+   "G6",
+   "line_breaks_as_editions",
+   "tokens 1-10",
+   "\n \n \n \n \n 102 2 *304 6 6",
+   "\n 102 \n 2 \n *304 6 \n 6",
+   "GORILA I 315 (both copies; seen on the PR's crop PH28b_gorila_I315_both_copies.jpg and read on the page by R735's source sceptic); Younger PH 28 (local commentary page); R732 FLAGS['PH28b'] (token_lines); the record's parsedInscription; PR #14 commit 11 (61c45d1); PR #14's evidence, EVIDENCE_new.md 'MI2, PH28b — line breaks of the word arrays'"
+  ],
+  [
+   "PYRWc4",
+   "G6",
+   "sign_the_token_lists_omit",
+   "token 0",
+   "TI-[?]-I-SI",
+   "TI-[?]-I-SI *829",
+   "Younger PYR Wc 4 (local commentary page); R732 FLAGS['PYRWc4']; the record's parsedInscription and transcription; not in GORILA; Rehak and Younger 1995 and Hallager 1996 not held; PR #14 commit 11 (61c45d1); PR #14's evidence, EVIDENCE_new.md 'PYRWc4 — side b's sign missing from the word arrays'"
+  ],
+  [
+   "SYZa1",
+   "G6",
+   "unread_sign_where_gorila_hyphenates",
+   "transliteratedWords token 4",
+   "JA",
+   "JA-[?]",
+   "GORILA V 63 (both copies '... I DA MI · JA-[': a hyphen and a break, no bracketed dot; a small dot below the bracket's foot in the upper copy only); V 62 (the drawing: JA at the broken edge, only stipple after it); V 228 (class D, sign groups: 'JA-[  57 -[' at SY Za 1, the hyphen into the break counted as a sign by the index's convention, V 137 item 2); Younger SY Za 1 ('... JA • I-DA-MI • JA-•-[', headed 'GORILA V: 62-63; ArchEph 2008, 197-8, 201-3'; ArchEph 2008 not held); GORILA V 137 (the sign index's conventions, item 2: 'le tiret précédé ou suivi d'un crochet droit (]- ou -[) doit être compté comme un signe'; read on the page in R735); the user's answer B to question Q1 (2026-11-04); PR #14 commit 20 (5f353a0, optional)"
+  ],
+  [
+   "SYZa12",
+   "G6",
+   "unread_sign_written_younger",
+   "transliteratedWords token 1",
+   "A",
+   "A-[?]",
+   "Younger SY Za 12 ('] • A-•[', the first bullet and A underlined; ArchEph 2008, 199, 215-16, not held), the only edition held; not in GORILA (V 129: three Syme Za documents, SY Za 1-3); the user's decision of 2026-10-21 (Q3 a); PR #14 commit 21 (b9af0d5)"
+  ],
+  [
+   "SYZa8",
+   "G6",
+   "lost_and_unread_signs_written_younger",
+   "transliteratedWords token 2",
+   "JA-JA",
+   "JA-JA-[?]-[?]-[?]",
+   "Younger SY Za 8 ('A-TA-]I-*301-WA-JA • JA-JA[-•-]•-•['; ArchEph 2008, 198-9, 211-12, not held), the only edition held; not in GORILA (V 129); the user's decision of 2026-10-21 (Q3 a and Q1 A); PR #14 commit 21 (b9af0d5)"
+  ],
+  [
+   "ZA6a",
+   "G6",
+   "illegible_sign_as_editions",
+   "transliteratedWords token 33",
+   "I-SE",
+   "I-SE-[?]",
+   "GORILA III 157 (normalised copy '.9 ]= I SE' and '.10 [·][': one illegible sign, then a break; read on the page by K_B, image read 1; tabular copy '.9-10 I SE-[', a hyphen and a break, no dot); GORILA V 188 ('28-09-[' at ZA 6a.9-10, no dot, unstarred); GORILA V 79 (no ZA 6a row); Younger ZA 6 ('a.9-10 I-SE-[•'); R728 TEXT['ZA6a'] ('GORILA reads .9-10 I-SE-[ with a trace on .10'); PR #14 commit 17 (f4a25da)"
+  ]
+ ],
+ "g6_records": {
+  "APZa2": {
+   "words": [
+    "𐝫𐘅𐘤",
+    "𐄁",
+    "𐘚𐘢𐘅𐙁𐝫",
+    "𐝫𐘚𐙂𐘰𐘅𐘹𐘅𐘃𐝫",
+    "\n",
+    "𐝫𐘢𐘻𐘅𐘃",
+    "𐄁",
+    "𐘚𐘅𐘱𐘙𐘳𐝫",
+    "𐝫𐘌",
+    "𐄁"
+   ],
+   "transliteratedWords": [
+    "]NA-SI",
+    "𐄁",
+    "I-PI-NA-MA[",
+    "]I-KU-PA₃-NA-TU-NA-TE[",
+    "\n",
+    "]PI-MI-NA-TE",
+    "𐄁",
+    "I-NA-JA-RE-TA[",
+    "]QA",
+    "𐄁"
+   ],
+   "translatedWords": [
+    "NA-SI",
+    "𐄁",
+    "a favour",
+    "I-KU-PA₃-NA-TU-NA-TE",
+    "\n",
+    "PI-MI-NA-TE",
+    "𐄁",
+    "I-NA-JA-RE-TA",
+    "QA",
+    "𐄁"
+   ],
+   "parsedInscription": "𐝫𐘅𐘤𐄁𐘚𐘢𐘅𐙁𐝫𐝫𐘚𐙂𐘰𐘅𐘹𐘅𐘃𐝫\n𐝫𐘢𐘻𐘅𐘃𐄁𐘚𐘅𐘱𐘙𐘳𐝫𐝫𐘌𐄁",
+   "transcription": "𐝫𐘅𐘤𐄁𐘚𐘢𐘅𐙁𐝫𐄁𐝫𐘚𐙂𐘰𐘅𐘹𐘅𐘃𐝫\n𐝫𐘢𐘻𐘅𐘃𐄁𐘚𐘅𐘱𐘙𐘳𐝫𐄁𐝫𐘌𐄁"
+  },
+  "ARKH4a": {
+   "words": [
+    "𐝫",
+    "\n",
+    "𐝫𐘝𐘳𐝫",
+    "\n",
+    "𐝫𐘳",
+    "𐄁",
+    "𐘙",
+    "𐄋",
+    "\n",
+    "𐘇𐝫𐝫𐘶",
+    "𐄊",
+    "\n",
+    "𐘦𐘲𐝫𐝫𐘨𐘃",
+    "𐄋",
+    "\n",
+    "𐘢𐘠𐘗𐘇𐝫",
+    "\n",
+    "𐝫"
+   ],
+   "transliteratedWords": [
+    "𐝫",
+    "\n",
+    "]NI-TA[",
+    "\n",
+    "]TA",
+    "𐄁",
+    "RE",
+    "5",
+    "\n",
+    "A-[?]-[?]-JU",
+    "4",
+    "\n",
+    "DE-SU-[?]-*47-TE",
+    "5",
+    "\n",
+    "PI-TI-NE-A-[?]",
+    "\n",
+    "𐝫"
+   ],
+   "translatedWords": [
+    "𐝫",
+    "\n",
+    "NI-TA",
+    "\n",
+    "TA",
+    "𐄁",
+    "RE",
+    "5",
+    "\n",
+    "A-[?]-[?]-JU",
+    "4",
+    "\n",
+    "DE-SU-[?]-*47-TE",
+    "5",
+    "\n",
+    "PI-TI-NE-A",
+    "\n",
+    "𐝫"
+   ],
+   "parsedInscription": "𐝫\n𐝫𐘝𐘳𐝫\n𐝫𐘳𐄁𐘙𐄋\n𐘇𐝫𐄁𐝫𐘶𐄊\n𐘦𐘲𐝫𐄁𐝫𐘨𐘃𐄋\n𐘢𐘠𐘗𐘇𐝫\n𐝫",
+   "transcription": "𐝫\n𐝫𐘝𐘳𐝫\n𐝫𐘳𐄁𐘙𐄋𐘇𐝫\n𐄁𐝫𐘶𐄊𐘦𐘲𐝫𐄁𐝫\n𐘨𐘃𐄋𐘢𐘠𐘗\n𐘇𐝫\n𐝫"
+  },
+  "GO2r": {
+   "words": [
+    "𐝫",
+    "\n",
+    "𐘤𐝫",
+    "\n",
+    "𐘾",
+    "𐝄",
+    "\n",
+    "𐘤",
+    "𐄈",
+    "\n",
+    "𐘀𐝫",
+    "\n",
+    "𐘤𐘀𐘁",
+    "𐝃𐝫",
+    "\n",
+    "𐝫𐘈𐝫",
+    "\n",
+    "𐝫"
+   ],
+   "transliteratedWords": [
+    "𐝫",
+    "\n",
+    "SI[",
+    "\n",
+    "KA",
+    "¹⁄₈",
+    "\n",
+    "SI",
+    "2",
+    "\n",
+    "DA[",
+    "\n",
+    "SI-DA-RO",
+    "¹⁄₄",
+    "\n",
+    "[?]-SE[",
+    "\n",
+    "𐝫"
+   ],
+   "translatedWords": [
+    "𐝫",
+    "\n",
+    "SI",
+    "\n",
+    "KA",
+    "¹⁄₈",
+    "\n",
+    "SI",
+    "2",
+    "\n",
+    "DA",
+    "\n",
+    "SI-DA-RO",
+    "¹⁄₄",
+    "\n",
+    "SE",
+    "\n",
+    "𐝫"
+   ],
+   "parsedInscription": "𐝫\n𐘤𐝫\n𐘾𐝄\n𐘤𐄈\n𐘀𐝫\n𐘤𐘀𐘁𐝃𐝫\n𐝫𐘈𐝫\n𐝫",
+   "transcription": "𐝫\n𐘤𐝫\n𐘾𐝄𐘤𐄈𐘀𐝫\n𐘤𐘀𐘁𐝃𐝫\n𐝫𐘈𐝫\n𐝫"
+  },
+  "HT72": {
+   "words": [
+    "𐘤𐙇𐝫𐝫",
+    "𐝫",
+    "\n",
+    "𐝫",
+    "\n"
+   ],
+   "transliteratedWords": [
+    "SI-VIR+[?]-[?]",
+    "𐝫",
+    "\n",
+    "𐝫",
+    "\n"
+   ],
+   "translatedWords": [
+    "SI-VIR+[?]",
+    "𐝫",
+    "\n",
+    "𐝫",
+    "\n"
+   ],
+   "parsedInscription": "𐘤𐙇𐝫𐄁𐝫\n𐝫\n𐝫",
+   "transcription": "𐘤𐙇𐝫𐄁𐝫\n𐝫\n𐝫"
+  },
+  "HT96a": {
+   "words": [
+    "𐘚𐘠𐘠𐙂𐘝",
+    "𐄁",
+    "𐘇𐘂𐘴𐘗",
+    "𐄁",
+    "𐘇𐙌𐘃",
+    "𐄁",
+    "\n",
+    "𐘤𐘻𐘳",
+    "𐙉",
+    "𐄋",
+    "\n",
+    "𐘘𐘞",
+    "𐄊",
+    "\n",
+    "𐙯",
+    "𐙩",
+    "𐄇",
+    "\n",
+    "𐘢𐘳𐘴",
+    "𐄁",
+    "𐄇",
+    "\n",
+    "𐙯",
+    "𐚄",
+    "𐄇",
+    "\n",
+    "—",
+    "\n",
+    "𐝫𐙂𐙁𐘁",
+    "𐄁",
+    "𐄁",
+    "𐘃",
+    "𐘝",
+    "𐄑",
+    "\n",
+    "𐝫𐘝",
+    "𐄈",
+    "\n",
+    "—",
+    "\n",
+    "𐝫"
+   ],
+   "transliteratedWords": [
+    "I-TI-TI-KU-NI",
+    "𐄁",
+    "A-PA-RA-NE",
+    "𐄁",
+    "A-AROM-TE",
+    "𐄁",
+    "\n",
+    "SI-MI-TA",
+    "GRA",
+    "5",
+    "\n",
+    "RU-SA",
+    "4",
+    "\n",
+    "*323",
+    "*317",
+    "1",
+    "\n",
+    "PI-TA-RA",
+    "𐄁",
+    "1",
+    "\n",
+    "*323",
+    "*344",
+    "1",
+    "\n",
+    "—",
+    "\n",
+    "]KU-MA-RO",
+    "𐄁",
+    "𐄁",
+    "TE",
+    "NI",
+    "20",
+    "\n",
+    "NI",
+    "2",
+    "\n",
+    "—",
+    "\n",
+    "𐝫"
+   ],
+   "translatedWords": [
+    "I-TI-TI-KU-NI",
+    "𐄁",
+    "A-PA-RA-NE",
+    "𐄁",
+    "A-AROM-TE",
+    "𐄁",
+    "\n",
+    "SI-MI-TA",
+    "grain",
+    "5",
+    "\n",
+    "RU-SA",
+    "4",
+    "\n",
+    "*323",
+    "*317",
+    "1",
+    "\n",
+    "PI-TA-RA",
+    "𐄁",
+    "1",
+    "\n",
+    "*323",
+    "*344",
+    "1",
+    "\n",
+    "—",
+    "\n",
+    "KU-MA-RO",
+    "𐄁",
+    "𐄁",
+    "TE",
+    "figs",
+    "20",
+    "\n",
+    "figs",
+    "2",
+    "\n",
+    "—",
+    "\n",
+    "𐝫"
+   ],
+   "parsedInscription": "𐘚𐘠𐘠𐙂𐘝𐄁𐘇𐘂𐘴𐘗𐄁𐘇𐙌𐘃𐄁\n𐘤𐘻𐘳𐙉𐄋\n𐘘𐘞𐄊\n𐙯𐙩𐄇\n𐘢𐘳𐘴𐄁𐄇\n𐙯𐚄𐄇\n—\n𐝫𐙂𐙁𐘁𐄁𐄁𐘃𐘝𐄑\n𐝫𐘝𐄈\n—\n𐝫",
+   "transcription": "𐘚𐘠𐘠𐙂𐘝𐄁𐘇𐘂\n𐘴𐘗𐄁𐘇𐙌𐘃𐄁𐘤𐘻\n𐘳𐙉𐄋𐘘𐘞𐄊𐙯𐙩𐄇\n𐘢𐘳𐘴𐄁𐄇𐙯𐚄𐄇\n—\n𐝫𐙂𐙁𐘁𐄁𐄁𐘃𐘝𐄑\n𐝫𐘝𐄈\n—\n𐝫"
+  },
+  "HT97a": {
+   "words": [
+    "𐘾𐘘",
+    "𐄁",
+    "𐜠",
+    "𐄁",
+    "𐛧",
+    "𐄗𐄈",
+    "\n",
+    "𐙳",
+    "𐄒𐄉",
+    "\n",
+    "𐘾𐘯𐘠",
+    "𐄑𐄋",
+    "\n",
+    "𐘂𐘚𐘄",
+    "𐄌",
+    "\n",
+    "𐘆",
+    "𐄊",
+    "\n",
+    "𐘅𐘠",
+    "𐄊",
+    "\n",
+    "𐙁𐘆",
+    "𐄋",
+    "\n",
+    "𐘶",
+    "𐄐𐄋",
+    "\n",
+    "𐘸",
+    "𐄉",
+    "\n",
+    "𐙀",
+    "𐝫𐄋",
+    "\n",
+    "𐘳𐘠",
+    "𐄈",
+    "\n",
+    "𐘦𐝫",
+    "𐄉𐝫",
+    "\n",
+    "𐝫𐘇",
+    "𐄋",
+    "\n",
+    "𐝫"
+   ],
+   "transliteratedWords": [
+    "KA-RU",
+    "𐄁",
+    "*307+*307",
+    "𐄁",
+    "VIR+KA",
+    "82",
+    "\n",
+    "*327",
+    "33",
+    "\n",
+    "KA-NU-TI",
+    "25",
+    "\n",
+    "PA-I-TO",
+    "6",
+    "\n",
+    "DI",
+    "4",
+    "\n",
+    "NA-TI",
+    "4",
+    "\n",
+    "MA-DI",
+    "5",
+    "\n",
+    "JU",
+    "15",
+    "\n",
+    "KI",
+    "3",
+    "\n",
+    "ZU",
+    "5",
+    "\n",
+    "TA-TI",
+    "2",
+    "\n",
+    "DE-[?]",
+    "3",
+    "\n",
+    "]A",
+    "5",
+    "\n",
+    "𐝫"
+   ],
+   "translatedWords": [
+    "KA-RU",
+    "𐄁",
+    "*307+*387",
+    "𐄁",
+    "VIR+KA",
+    "82",
+    "\n",
+    "*327",
+    "33",
+    "\n",
+    "KA-NU-TI",
+    "25",
+    "\n",
+    "Phaistos",
+    "6",
+    "\n",
+    "DI",
+    "4",
+    "\n",
+    "NA-TI",
+    "4",
+    "\n",
+    "MA-DI",
+    "5",
+    "\n",
+    "flour",
+    "15",
+    "\n",
+    "KI",
+    "3",
+    "\n",
+    "ZU",
+    "5",
+    "\n",
+    "TA-TI",
+    "2",
+    "\n",
+    "DE",
+    "3",
+    "\n",
+    "A",
+    "5",
+    "\n",
+    "𐝫"
+   ],
+   "parsedInscription": "𐘾𐘘𐄁𐜠𐄁𐛧𐄗𐄈\n𐙳𐄒𐄉\n𐘾𐘯𐘠𐄑𐄋\n𐘂𐘚𐘄𐄌\n𐘆𐄊\n𐘅𐘠𐄊\n𐙁𐘆𐄋\n𐘶𐄐𐄋\n𐘸𐄉\n𐙀𐝫𐄋\n𐘳𐘠𐄈\n𐘦𐝫𐄁𐝫𐄉𐝫\n𐝫𐘇𐄋\n𐝫",
+   "transcription": "𐘾𐘘𐄁𐜠𐄁𐛧𐄗𐄈𐙳\n𐄒𐄉\n𐘾𐘯𐘠𐄑𐄋𐘂𐘚𐘄𐄌\n𐘆𐄊𐘅𐘠𐄊𐙁𐘆𐄋𐘶\n𐄐𐄋𐘸𐄉𐙀𐝫𐄋𐘳𐘠𐄈\n𐘦𐝫𐄁𐝫𐄉𐝫𐘇𐄋\n𐝫"
+  },
+  "IOZa11": {
+   "words": [
+    "𐝫𐘅𐝫𐝫𐘀𐘀𐝫",
+    "\n",
+    "𐝫𐘉𐘠𐘯",
+    "𐄁",
+    "𐘚𐘅𐘚𐘀𐝫"
+   ],
+   "transliteratedWords": [
+    "]NA-[?]-DA-DA-[?]-[?]-[?]",
+    "\n",
+    "]U-TI-NU",
+    "𐄁",
+    "I-NA-I-DA-[?]"
+   ],
+   "translatedWords": [
+    "NA-[?]-DA-DA-[?]-[?]-[?]",
+    "\n",
+    "U-TI-NU",
+    "𐄁",
+    "I-NA-I-DA"
+   ],
+   "parsedInscription": "𐝫𐘅𐝫𐄁𐝫𐘀𐘀𐝫𐄁𐝫\n𐝫𐘉𐘠𐘯𐄁𐘚𐘅𐘚𐘀𐝫",
+   "transcription": "𐝫𐘅𐝫𐄁𐝫𐘀𐘀𐝫𐄁𐝫\n𐝫𐘉𐘠𐘯𐄁𐘚𐘅𐘚𐘀𐝫"
+  },
+  "IOZa2": {
+   "words": [
+    "𐘇𐘳𐘚𐙕𐘮𐘱",
+    "𐄁",
+    "𐘱𐘆𐘸𐘹",
+    "𐄁",
+    "𐘱𐘞𐘞𐘴𐝫𐘋",
+    "𐄁",
+    "𐘉𐘅𐘾𐘅𐝫𐘤𐝫",
+    "𐄁",
+    "𐝫𐘚𐘢𐘅𐙁",
+    "𐄁",
+    "\n",
+    "𐘤𐘘𐘃",
+    "𐄁",
+    "𐘳𐘅𐘴𐘃𐘉𐘠𐘯",
+    "𐄁",
+    "𐘚𐝫"
+   ],
+   "transliteratedWords": [
+    "A-TA-I-*301-WA-JA",
+    "𐄁",
+    "JA-DI-KI-TU",
+    "𐄁",
+    "JA-SA-SA-RA[-ME",
+    "𐄁",
+    "U-NA-KA-NA-]SI[",
+    "𐄁",
+    "]I-PI-NA-MA",
+    "𐄁",
+    "\n",
+    "SI-RU-TE",
+    "𐄁",
+    "TA-NA-RA-TE-U-TI-NU",
+    "𐄁",
+    "I-[?]-[?]"
+   ],
+   "translatedWords": [
+    "gives",
+    "𐄁",
+    "name?",
+    "𐄁",
+    "this dedication",
+    "𐄁",
+    "requesting",
+    "𐄁",
+    "a favour",
+    "𐄁",
+    "\n",
+    "divine",
+    "𐄁",
+    "TA-NA-RA-TE-U-TI-NU",
+    "𐄁",
+    "I"
+   ],
+   "parsedInscription": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘱𐘆𐘸𐘹𐄁𐘱𐘞𐘞𐘴𐝫𐘋𐄁𐘉𐘅𐘾𐘅𐝫𐘤𐝫𐄁𐝫𐘚𐘢𐘅𐙁𐄁\n𐘤𐘘𐘃𐄁𐘳𐘅𐘴𐘃𐘉𐘠𐘯𐄁𐘚𐝫𐄁𐝫",
+   "transcription": "𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘱𐘆𐘸𐘹𐄁𐘱𐘞𐘞𐘴𐝫𐘋𐄁𐘉𐘅𐘾𐘅𐝫𐘤𐝫𐄁𐝫𐘚𐘢𐘅𐙁𐄁\n𐘤𐘘𐘃𐄁𐘳𐘅𐘴𐘃𐘉𐘠𐘯𐄁𐘚𐝫𐄁𐝫"
+  },
+  "MA1a": {
+   "words": [
+    "𐄂",
+    "𐘚𐘬𐘣",
+    "𐄁",
+    "𐘨",
+    "\n",
+    "𐘿𐘦𐘻𐘯",
+    "𐄁"
+   ],
+   "transliteratedWords": [
+    "*903",
+    "I-DU-WI",
+    "𐄁",
+    "*47",
+    "\n",
+    "QE-DE-MI-NU",
+    "𐄁"
+   ],
+   "translatedWords": [
+    "*903",
+    "I-DU-WI",
+    "𐄁",
+    "*47",
+    "\n",
+    "QE-DE-MI-NU",
+    "𐄁"
+   ],
+   "parsedInscription": "𐄂𐘚𐘬𐘣𐄁𐘨\n𐘿𐘦𐘻𐘯𐄁",
+   "transcription": "𐄂𐘚𐘬𐘣𐄁𐘨𐄁𐘿𐘦𐘻𐘯𐄁"
+  },
+  "MA4b": {
+   "words": [],
+   "transliteratedWords": [],
+   "translatedWords": [],
+   "parsedInscription": "",
+   "transcription": "𐘇𐝫𐝫𐘱𐙒𐄙𐄒𐄍𐄙𐄕"
+  },
+  "MI2": {
+   "words": [
+    "𐘫𐝫",
+    "\n",
+    "—",
+    "\n",
+    "𐝫𐘬𐘾𐝫",
+    "\n",
+    "𐝫",
+    "𐜪𐝫",
+    "\n",
+    "—",
+    "\n",
+    "𐘾",
+    "\n",
+    "𐝫"
+   ],
+   "transliteratedWords": [
+    "PU[",
+    "\n",
+    "—",
+    "\n",
+    "]DU-KA[",
+    "\n",
+    "[?]-[?]",
+    "*401+RA",
+    "\n",
+    "—",
+    "\n",
+    "KA",
+    "\n",
+    "𐝫"
+   ],
+   "translatedWords": [
+    "PU",
+    "\n",
+    "—",
+    "\n",
+    "DU-KA",
+    "\n",
+    "[?]-[?]",
+    "*401+RO",
+    "\n",
+    "—",
+    "\n",
+    "KA",
+    "\n",
+    "𐝫"
+   ],
+   "parsedInscription": "𐘫𐝫\n—\n𐝫𐘬𐘾𐝫\n𐝫𐄁𐝫𐜪𐝫\n—\n𐝫𐘾𐝫\n𐝫",
+   "transcription": "𐘫𐝫\n—\n𐝫𐘬𐘾𐝫\n𐝫𐄁𐝫𐜪𐝫\n—\n𐝫𐘾𐝫\n𐝫"
+  },
+  "PH28b": {
+   "words": [
+    "𐝫",
+    "\n",
+    "𐄙𐄈𐝫",
+    "\n",
+    "𐝫𐄈",
+    "\n",
+    "𐙘",
+    "𐄌",
+    "\n",
+    "𐝫𐄌"
+   ],
+   "transliteratedWords": [
+    "𐝫",
+    "\n",
+    "102",
+    "\n",
+    "2",
+    "\n",
+    "*304",
+    "6",
+    "\n",
+    "6"
+   ],
+   "translatedWords": [
+    "𐝫",
+    "\n",
+    "102",
+    "\n",
+    "2",
+    "\n",
+    "olive oil",
+    "6",
+    "\n",
+    "6"
+   ],
+   "parsedInscription": "𐝫\n𐝫𐄙𐄈𐝫\n𐝫𐄈\n𐙘𐄌\n𐝫𐄌",
+   "transcription": "𐝫\n𐝫𐄙𐄈𐝫\n𐝫𐄈𐙘𐄌\n𐝫𐄌𐝮"
+  },
+  "PYRWc4": {
+   "words": [
+    "𐘠𐝫𐝫𐘚𐘤",
+    "𐝯"
+   ],
+   "transliteratedWords": [
+    "TI-[?]-I-SI",
+    "*829"
+   ],
+   "translatedWords": [
+    "TI-[?]-I-SI",
+    "*829"
+   ],
+   "parsedInscription": "𐘠𐝫𐄁𐝫𐘚𐘤𐝯",
+   "transcription": "𐘠𐝫𐄁𐝫𐘚𐘤𐝯"
+  },
+  "SYZa1": {
+   "words": [
+    "𐝫𐘇𐘳𐘚𐙕𐘮𐘱",
+    "𐄁",
+    "𐘚𐘀𐘻",
+    "𐄁",
+    "𐘱𐝫"
+   ],
+   "transliteratedWords": [
+    "]A-TA-I-*301-WA-JA",
+    "𐄁",
+    "I-DA-MI",
+    "𐄁",
+    "JA-[?]"
+   ],
+   "translatedWords": [
+    "gives",
+    "𐄁",
+    "I-DA-MI",
+    "𐄁",
+    "JA"
+   ],
+   "parsedInscription": "𐝫𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘚𐘀𐘻𐄁𐘱𐝫",
+   "transcription": "𐝫𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘚𐘀𐘻𐄁𐘱𐝫"
+  },
+  "SYZa12": {
+   "words": [
+    "𐄁",
+    "𐘇𐝫"
+   ],
+   "transliteratedWords": [
+    "𐄁",
+    "A-[?]"
+   ],
+   "translatedWords": [
+    "𐄁",
+    "A"
+   ],
+   "parsedInscription": "𐝫𐄁𐘇𐝫",
+   "transcription": "𐝫𐄁𐘇𐝫"
+  },
+  "SYZa8": {
+   "words": [
+    "𐘇𐘳𐝫𐘚𐙕𐘮𐘱",
+    "𐄁",
+    "𐘱𐘱𐝫"
+   ],
+   "transliteratedWords": [
+    "A-TA-]I-*301-WA-JA",
+    "𐄁",
+    "JA-JA-[?]-[?]-[?]"
+   ],
+   "translatedWords": [
+    "gives",
+    "𐄁",
+    "JA-JA"
+   ],
+   "parsedInscription": "𐘇𐘳𐝫𐘚𐙕𐘮𐘱𐄁𐘱𐘱𐝫",
+   "transcription": "𐘇𐘳𐝫𐘚𐙕𐘮𐘱𐄁𐘱𐘱𐝫"
+  },
+  "ZA6a": {
+   "words": [
+    "𐙙𐘮𐘅",
+    "𐙑",
+    "𐄐𐄏",
+    "\n",
+    "𐘟𐘶𐘃𐘻𐝫",
+    "\n",
+    "𐝫𐄙𐄗",
+    "\n",
+    "𐘚𐘈𐝫",
+    "\n",
+    "𐝫𐙋",
+    "𐄐𐄋",
+    "\n",
+    "𐝫𐙋",
+    "𐄐",
+    "\n",
+    "𐘚𐝫",
+    "\n",
+    "𐝫𐄈",
+    "\n",
+    "𐝫𐘜𐘽",
+    "𐛭𐝫",
+    "\n",
+    "𐝫𐄑𐝫",
+    "\n",
+    "𐝫𐙋𐝫",
+    "\n",
+    "𐝫𐄑𐄋",
+    "\n",
+    "𐙘𐝫",
+    "\n",
+    "𐝫𐄑",
+    "\n",
+    "𐘚𐘈𐝫"
+   ],
+   "transliteratedWords": [
+    "*305-WA-NA",
+    "*171",
+    "19",
+    "\n",
+    "*34-JU-TE-MI[",
+    "\n",
+    "180",
+    "\n",
+    "I-SE[",
+    "\n",
+    "OLIV",
+    "15",
+    "\n",
+    "OLIV",
+    "10",
+    "\n",
+    "I[",
+    "\n",
+    "2",
+    "\n",
+    "]PU₂-RA₂",
+    "GRA+PA",
+    "\n",
+    "20",
+    "\n",
+    "OLIV",
+    "\n",
+    "25",
+    "\n",
+    "*304",
+    "\n",
+    "20",
+    "\n",
+    "I-SE-[?]"
+   ],
+   "translatedWords": [
+    "*305-WA-NA",
+    "fodder?",
+    "19",
+    "\n",
+    "*34-JU-TE-MI",
+    "\n",
+    "180",
+    "\n",
+    "I-SE",
+    "\n",
+    "olives",
+    "15",
+    "\n",
+    "olives",
+    "10",
+    "\n",
+    "I",
+    "\n",
+    "2",
+    "\n",
+    "PU₂-RA₂",
+    "grain",
+    "\n",
+    "20",
+    "\n",
+    "olives",
+    "\n",
+    "25",
+    "\n",
+    "olive oil",
+    "\n",
+    "20",
+    "\n",
+    "I-SE"
+   ],
+   "parsedInscription": "𐙙𐘮𐘅𐙑𐄐𐄏\n𐘟𐘶𐘃𐘻𐝫\n𐝫𐄙𐄗\n𐘚𐘈𐝫\n𐝫𐙋𐄐𐄋\n𐝫𐙋𐄐\n𐘚𐝫\n𐝫𐄈\n𐝫𐘜𐘽𐛭𐝫\n𐝫𐄑𐝫\n𐝫𐙋𐝫\n𐝫𐄑𐄋\n𐙘𐝫\n𐝫𐄑\n𐘚𐘈𐝫",
+   "transcription": "𐙙𐘮𐘅𐙑𐄐𐄏𐘟𐘶\n𐘃𐘻𐝫𐄙𐄗\n𐘚𐘈𐝫𐙋\n𐄐𐄋𐝫𐙋𐄐\n𐘚𐝫𐄈\n𐝫𐘜𐘽𐛭𐝫\n𐝫𐄑𐝫𐙋𐝫\n𐝫𐄑𐄋𐙘𐝫\n𐝫𐄑𐘚𐘈\n𐝫"
+  }
+ },
+ "step_h": {
+  "r734_rows": 613,
+  "r735_rows": 607,
+  "gone": [
+   [
+    "ARKH4a",
+    15,
+    "PI-TI-NE-A",
+    "PI-TI-NE-A["
+   ],
+   [
+    "GO2r",
+    15,
+    "SE",
+    "]SE["
+   ],
+   [
+    "IOZa11",
+    4,
+    "I-NA-I-DA",
+    "I-NA-I-DA["
+   ],
+   [
+    "SYZa1",
+    4,
+    "JA",
+    "JA["
+   ],
+   [
+    "SYZa12",
+    1,
+    "A",
+    "A["
+   ],
+   [
+    "SYZa8",
+    2,
+    "JA-JA",
+    "JA-JA["
+   ],
+   [
+    "ZA6a",
+    33,
+    "I-SE",
+    "I-SE["
+   ]
+  ],
+  "added": [
+   [
+    "GO2r",
+    15,
+    "[?]-SE",
+    "[?]-SE["
+   ]
+  ],
+  "moved": [
+   [
+    "HT97a",
+    "A",
+    "]A",
+    41,
+    40
+   ]
+  ],
+  "edge": [
+   [
+    "GO2r",
+    15
+   ],
+   [
+    "HT135b",
+    2
+   ],
+   [
+    "HT49a",
+    2
+   ],
+   [
+    "HT79+83",
+    12
+   ],
+   [
+    "IOZa11",
+    0
+   ],
+   [
+    "IOZa13",
+    0
+   ],
+   [
+    "KH7a",
+    0
+   ],
+   [
+    "KH90",
+    2
+   ],
+   [
+    "KN22c",
+    2
+   ],
+   [
+    "PKZa9",
+    2
+   ],
+   [
+    "ZA4a",
+    6
+   ]
+  ],
+  "edge_r734": [
+   [
+    "HT135b",
+    2
+   ],
+   [
+    "HT49a",
+    2
+   ],
+   [
+    "HT79+83",
+    12
+   ],
+   [
+    "IOZa11",
+    0
+   ],
+   [
+    "IOZa13",
+    0
+   ],
+   [
+    "KH7a",
+    0
+   ],
+   [
+    "KH90",
+    2
+   ],
+   [
+    "KN22c",
+    2
+   ],
+   [
+    "PKZa9",
+    2
+   ],
+   [
+    "ZA4a",
+    6
+   ]
+  ],
+  "edge_as_recorded": true,
+  "withheld": [
+   111,
+   111
+  ],
+  "withheld_labels_moved": {},
+  "inner_losses": [
+   [
+    "KH94",
+    6
+   ],
+   [
+    "KNZc6",
+    7
+   ],
+   [
+    "KNZe44",
+    0
+   ],
+   [
+    "PE2",
+    5
+   ],
+   [
+    "PKZa12",
+    7
+   ],
+   [
+    "PKZa12",
+    9
+   ],
+   [
+    "PRZa1",
+    0
+   ]
+  ]
+ },
+ "lost_signs": {
+  "r734": {
+   "tokens": 88,
+   "records": 70,
+   "by_position": {
+    "alone": 14,
+    "inner": 28,
+    "leading": 23,
+    "trailing": 23
+   },
+   "uncounted_gaps": [
+    [
+     "PRZa1",
+     0,
+     "TA-NA-SU-TE-[?]-KE",
+     true,
+     true
+    ],
+    [
+     "PKZa12",
+     7,
+     "]A-[?]-NE",
+     true,
+     true
+    ],
+    [
+     "PKZa12",
+     9,
+     "U-NA-RU-KA-[?]-JA-SI",
+     true,
+     true
+    ],
+    [
+     "KH94",
+     6,
+     "I-[?]-ZA[",
+     true,
+     true
+    ],
+    [
+     "PE2",
+     5,
+     "RU-PI-[?]-*305-MI",
+     true,
+     true
+    ]
+   ],
+   "uncounted_gaps_hold": true
+  },
+  "r735": {
+   "tokens": 94,
+   "records": 74,
+   "by_position": {
+    "alone": 13,
+    "inner": 28,
+    "leading": 24,
+    "trailing": 29
+   },
+   "uncounted_gaps": [
+    [
+     "PRZa1",
+     0,
+     "TA-NA-SU-TE-[?]-KE",
+     true,
+     true
+    ],
+    [
+     "PKZa12",
+     7,
+     "]A-[?]-NE",
+     true,
+     true
+    ],
+    [
+     "PKZa12",
+     9,
+     "U-NA-RU-KA-[?]-JA-SI",
+     true,
+     true
+    ],
+    [
+     "KH94",
+     6,
+     "I-[?]-ZA[",
+     true,
+     true
+    ],
+    [
+     "PE2",
+     5,
+     "RU-PI-[?]-*305-MI",
+     true,
+     true
+    ]
+   ],
+   "uncounted_gaps_hold": true
+  }
+ },
+ "glyph_strings": {
+  "r734": {
+   "equal": 1595,
+   "differs": 111,
+   "empty": 15,
+   "differing_records": [
+    "APZa1",
+    "APZa2",
+    "ARGZg1",
+    "ARKH1b",
+    "ARKH3a",
+    "ARKH4a",
+    "CRZg3",
+    "FOZc1",
+    "GO2v",
+    "HT106",
+    "HT108",
+    "HT113",
+    "HT115a",
+    "HT115b",
+    "HT11a",
+    "HT122a",
+    "HT126a",
+    "HT128b",
+    "HT135b",
+    "HT140",
+    "HT144",
+    "HT154b",
+    "HT28b",
+    "HT29",
+    "HT31",
+    "HT37",
+    "HT45b",
+    "HT47a",
+    "HT49a",
+    "HT52a",
+    "HT62+73",
+    "HT66",
+    "HT68",
+    "HT72",
+    "HT79+83",
+    "HT87",
+    "HT93a",
+    "HT94b",
+    "HT95b",
+    "HT97a",
+    "HTWa1733",
+    "HTZb158a",
+    "IOZa11",
+    "IOZa12",
+    "IOZa13",
+    "IOZa2",
+    "KANZa1",
+    "KH101",
+    "KH102",
+    "KH103",
+    "KH11",
+    "KH17",
+    "KH50",
+    "KH79",
+    "KH7a",
+    "KH90",
+    "KH91",
+    "KHWc2089",
+    "KHWc2091",
+    "KHWc2092",
+    "KHWc2096",
+    "KN22c",
+    "KN49",
+    "KNWb50",
+    "KNWb51",
+    "KNWc43",
+    "KNWc48",
+    "KNZa10",
+    "KNZa18",
+    "KNZa19",
+    "KNZc7",
+    "KNZf31",
+    "MI2",
+    "MILZb2",
+    "MILZb3",
+    "MILZb4",
+    "MYZf1",
+    "PEWy5",
+    "PEZc4",
+    "PEZg6",
+    "PH16b",
+    "PH1a",
+    "PH1b",
+    "PH28b",
+    "PH54",
+    "PHWc46",
+    "PHZb48",
+    "PK1",
+    "PK3",
+    "PKZa11",
+    "PKZa17",
+    "PKZa9",
+    "PLZf1",
+    "PYRWc4",
+    "SIZg1",
+    "SKOZc1",
+    "SYZa12",
+    "SYZa3",
+    "TELZb1",
+    "THEtab.5",
+    "TLZa1",
+    "TRYZb1",
+    "TY3a",
+    "VRYZa1",
+    "ZA18a",
+    "ZA20",
+    "ZA21b",
+    "ZA22",
+    "ZA4a",
+    "ZA9",
+    "ZAWc2"
+   ],
+   "empty_records": [
+    "HT86b",
+    "HTW231d",
+    "HTW231e",
+    "HTW231f",
+    "HTWc3023",
+    "KE6",
+    "KHWc2123",
+    "KNZg58",
+    "KNsceau",
+    "MA4b",
+    "MOZb2?",
+    "MOZb3?",
+    "PETSWc",
+    "ZAZb39",
+    "ZOZa1"
+   ]
+  },
+  "r735": {
+   "equal": 1596,
+   "differs": 110,
+   "empty": 15,
+   "differing_records": [
+    "APZa1",
+    "ARGZg1",
+    "ARKH1b",
+    "ARKH3a",
+    "ARKH4a",
+    "CRZg3",
+    "FOZc1",
+    "GO2v",
+    "HT106",
+    "HT108",
+    "HT113",
+    "HT115a",
+    "HT115b",
+    "HT11a",
+    "HT122a",
+    "HT126a",
+    "HT128b",
+    "HT135b",
+    "HT140",
+    "HT144",
+    "HT154b",
+    "HT28b",
+    "HT29",
+    "HT31",
+    "HT37",
+    "HT45b",
+    "HT47a",
+    "HT49a",
+    "HT52a",
+    "HT62+73",
+    "HT66",
+    "HT68",
+    "HT72",
+    "HT79+83",
+    "HT87",
+    "HT93a",
+    "HT94b",
+    "HT95b",
+    "HT97a",
+    "HTWa1733",
+    "HTZb158a",
+    "IOZa11",
+    "IOZa12",
+    "IOZa13",
+    "IOZa2",
+    "KANZa1",
+    "KH101",
+    "KH102",
+    "KH103",
+    "KH11",
+    "KH17",
+    "KH50",
+    "KH79",
+    "KH7a",
+    "KH90",
+    "KH91",
+    "KHWc2089",
+    "KHWc2091",
+    "KHWc2092",
+    "KHWc2096",
+    "KN22c",
+    "KN49",
+    "KNWb50",
+    "KNWb51",
+    "KNWc43",
+    "KNWc48",
+    "KNZa10",
+    "KNZa18",
+    "KNZa19",
+    "KNZc7",
+    "KNZf31",
+    "MI2",
+    "MILZb2",
+    "MILZb3",
+    "MILZb4",
+    "MYZf1",
+    "PEWy5",
+    "PEZc4",
+    "PEZg6",
+    "PH16b",
+    "PH1a",
+    "PH1b",
+    "PH28b",
+    "PH54",
+    "PHWc46",
+    "PHZb48",
+    "PK1",
+    "PK3",
+    "PKZa11",
+    "PKZa17",
+    "PKZa9",
+    "PLZf1",
+    "PYRWc4",
+    "SIZg1",
+    "SKOZc1",
+    "SYZa12",
+    "SYZa3",
+    "TELZb1",
+    "THEtab.5",
+    "TLZa1",
+    "TRYZb1",
+    "TY3a",
+    "VRYZa1",
+    "ZA18a",
+    "ZA20",
+    "ZA21b",
+    "ZA22",
+    "ZA4a",
+    "ZA9",
+    "ZAWc2"
+   ],
+   "empty_records": [
+    "HT86b",
+    "HTW231d",
+    "HTW231e",
+    "HTW231f",
+    "HTWc3023",
+    "KE6",
+    "KHWc2123",
+    "KNZg58",
+    "KNsceau",
+    "MA4b",
+    "MOZb2?",
+    "MOZb3?",
+    "PETSWc",
+    "ZAZb39",
+    "ZOZa1"
+   ]
+  },
+  "moves": {
+   "now_equal": [
+    "APZa2"
+   ],
+   "now_empty": [],
+   "now_differing": []
+  }
+ },
+ "word_census": {
+  "standard": {
+   "types": [
+    594,
+    593
+   ],
+   "tokens": [
+    853,
+    852
+   ],
+   "types_lost": [
+    "*903-I-DU-WI",
+    "TE-NI"
+   ],
+   "types_gained": [
+    "I-DU-WI"
+   ],
+   "tokens_moved": {
+    "*903-I-DU-WI": [
+     1,
+     0
+    ],
+    "I-DU-WI": [
+     0,
+     1
+    ],
+    "TE-NI": [
+     1,
+     0
+    ]
+   }
+  },
+  "r705": {
+   "types": [
+    594,
+    593
+   ],
+   "tokens": [
+    853,
+    852
+   ],
+   "types_lost": [
+    "*903-I-DU-WI",
+    "TE-NI"
+   ],
+   "types_gained": [
+    "I-DU-WI"
+   ],
+   "tokens_moved": {
+    "*903-I-DU-WI": [
+     1,
+     0
+    ],
+    "I-DU-WI": [
+     0,
+     1
+    ],
+    "TE-NI": [
+     1,
+     0
+    ]
+   }
+  }
+ },
+ "translated_words": {
+  "records_out_of_step": [],
+  "n_out_of_step": 0,
+  "stale_in_place": {},
+  "n_stale_in_place": 0,
+  "kept_by_design": {
+   "C": [
+    "HT12",
+    "HT132",
+    "HTZd155",
+    "PH3a"
+   ],
+   "G3": [
+    "KH103",
+    "PEWs"
+   ],
+   "G4": [
+    "HT115b",
+    "SYZb7"
+   ],
+   "G5": [
+    "HT9b"
+   ],
+   "G6": [
+    "GO2r",
+    "SYZa1",
+    "SYZa12",
+    "SYZa8"
+   ]
+  }
+ },
+ "translated_words_g6": {
+  "records": [
+   "ARKH4a",
+   "GO2r",
+   "IOZa11",
+   "IOZa2",
+   "SYZa1",
+   "SYZa12",
+   "SYZa8",
+   "ZA6a"
+  ],
+  "edits": {
+   "ARKH4a": {
+    "tokens": [
+     {
+      "token": 15,
+      "r734": "PI-TI-NE-A",
+      "r735": "PI-TI-NE-A-[?]",
+      "gloss": "PI-TI-NE-A",
+      "kept": true
+     }
+    ],
+    "only_these_move": true
+   },
+   "GO2r": {
+    "tokens": [
+     {
+      "token": 15,
+      "r734": "SE",
+      "r735": "[?]-SE",
+      "gloss": "SE",
+      "kept": true
+     }
+    ],
+    "only_these_move": true
+   },
+   "IOZa11": {
+    "tokens": [
+     {
+      "token": 4,
+      "r734": "I-NA-I-DA",
+      "r735": "I-NA-I-DA-[?]",
+      "gloss": "I-NA-I-DA",
+      "kept": true
+     }
+    ],
+    "only_these_move": true
+   },
+   "IOZa2": {
+    "tokens": [
+     {
+      "token": 15,
+      "r734": "I-[?]",
+      "r735": "I-[?]-[?]",
+      "gloss": "I",
+      "kept": true
+     }
+    ],
+    "only_these_move": true
+   },
+   "SYZa1": {
+    "tokens": [
+     {
+      "token": 4,
+      "r734": "JA",
+      "r735": "JA-[?]",
+      "gloss": "JA",
+      "kept": true
+     }
+    ],
+    "only_these_move": true
+   },
+   "SYZa12": {
+    "tokens": [
+     {
+      "token": 1,
+      "r734": "A",
+      "r735": "A-[?]",
+      "gloss": "A",
+      "kept": true
+     }
+    ],
+    "only_these_move": true
+   },
+   "SYZa8": {
+    "tokens": [
+     {
+      "token": 2,
+      "r734": "JA-JA",
+      "r735": "JA-JA-[?]-[?]-[?]",
+      "gloss": "JA-JA",
+      "kept": true
+     }
+    ],
+    "only_these_move": true
+   },
+   "ZA6a": {
+    "tokens": [
+     {
+      "token": 33,
+      "r734": "I-SE",
+      "r735": "I-SE-[?]",
+      "gloss": "I-SE",
+      "kept": true
+     }
+    ],
+    "only_these_move": true
+   }
+  },
+  "all_kept": true
+ },
+ "annotations": {
+  "r734": {
+   "open_variants": 196,
+   "open_variant_records": 146,
+   "resolved_variants": 10,
+   "resolved_variant_records": 10,
+   "flags": 32,
+   "flag_records": 29
+  },
+  "r735": {
+   "open_variants": 197,
+   "open_variant_records": 146,
+   "resolved_variants": 10,
+   "resolved_variant_records": 10,
+   "flags": 36,
+   "flag_records": 30
+  }
+ },
+ "build_check": {
+  "text": {
+   "APZa2": {
+    "equal": false,
+    "fields_differ": [
+     "transcription"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 R709 part A",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "ARKH4a": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 line-range census",
+     "R734 editions' alternatives (R734)",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "step H (R735)"
+    ]
+   },
+   "GO2r": {
+    "equal": false,
+    "fields_differ": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "step H (R735)"
+    ]
+   },
+   "HT72": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "superseded (R735)",
+     "open_variant"
+    ]
+   },
+   "HT96a": {
+    "equal": true,
+    "fields_differ": [],
+    "explained_by": []
+   },
+   "HT97a": {
+    "equal": false,
+    "fields_differ": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "step H (R735)",
+     "superseded (R735)"
+    ]
+   },
+   "IOZa11": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R731 R709 part A (R731)",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 step H (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "step H (R735)"
+    ]
+   },
+   "IOZa2": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 R709 part A",
+     "R731 cross-face census",
+     "R731 step H",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "superseded (R735)",
+     "open_variant"
+    ]
+   },
+   "MA1a": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 divider census",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "superseded (R735)",
+     "open_variant"
+    ]
+   },
+   "MA4b": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "MI2": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R731 divider census",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "superseded (R735)",
+     "open_variant"
+    ]
+   },
+   "PH28b": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 normalised-copy divider census",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "superseded (R735)",
+     "open_variant"
+    ]
+   },
+   "PYRWc4": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)",
+     "superseded (R735)"
+    ]
+   },
+   "SYZa1": {
+    "equal": false,
+    "fields_differ": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "step H (R735)"
+    ]
+   },
+   "SYZa12": {
+    "equal": false,
+    "fields_differ": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "records hygiene (R735)",
+     "step H (R735)"
+    ]
+   },
+   "SYZa8": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "R731 step H",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "step H (R735)"
+    ]
+   },
+   "ZA6a": {
+    "equal": false,
+    "fields_differ": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "step H (R735)"
+    ]
+   }
+  },
+  "equal_to_build": [
+   "HT96a"
+  ],
+  "other_fields_moved_by_the_build": {
+   "APZa2": {
+    "imageRightsURL": [
+     "papers/GORILA-Vol4.pdf#page=46",
+     "papers/GORILA-Vol4.pdf#page=47"
+    ]
+   },
+   "ARKH4a": {
+    "imageRightsURL": [
+     "papers/GORILA-Vol3.pdf#page=35",
+     "papers/GORILA-Vol3.pdf#page=37"
+    ]
+   },
+   "ZA6a": {
+    "imageRightsURL": [
+     "papers/GORILA-Vol3.pdf#page=180",
+     "papers/GORILA-Vol3.pdf#page=181"
+    ]
+   }
+  },
+  "other_fields_as_recorded": true,
+  "unexplained": []
+ },
+ "census": {
+  "differs": {
+   "APZa2": {
+    "fields": [
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "G2",
+     "G6"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 R709 part A",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "ARKH1b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "B",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "ARKH3a": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "B",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 normalised-copy divider census",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "ARKH4a": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4",
+     "G6"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 line-range census",
+     "R734 editions' alternatives (R734)",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "step H (R735)"
+    ]
+   },
+   "FOZc1": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G5"
+    ],
+    "explained_by": [
+     "R734 duplicate records (R734)",
+     "R734 glyph strings of emptied records (R734)",
+     "R734 R734 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "GO2r": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G6"
+    ],
+    "explained_by": [
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "step H (R735)"
+    ]
+   },
+   "HT106": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT108": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT10a": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "G4"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 editions' alternatives (R732)",
+     "R732 glyph strings (R732)",
+     "R732 erasure census (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT114b": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HT115a": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "B",
+     "G2",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R730 R730 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 line-range census",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT115b": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G4"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 editions' alternatives (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT11a": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT12": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "C"
+    ],
+    "explained_by": [
+     "R729 translatedWords",
+     "R731 translatedWords",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "HT120": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HT122a": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 line-range census",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HT126a": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT127a": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 HT 127a",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT127b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "E",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R734 Younger's letters and numbers (R734)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT128b": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT132": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "C",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 translatedWords",
+     "R731 translatedWords",
+     "R732 R732 vs PR #14",
+     "R732 punctuation (R732)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "HT135b": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 editions' alternatives (R732)",
+     "R732 step H (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT15": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "HT24a": {
+    "fields": [
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "B2",
+     "C",
+     "G",
+     "G3"
+    ],
+    "explained_by": [
+     "R729 HT24a",
+     "R729 MA+RU labels",
+     "R729 R709 part D",
+     "R731 R731 vs PR #14",
+     "R731 complex signs",
+     "R731 translatedWords",
+     "R731 HT 24a",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT24b": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 A 531",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HT29": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G3",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R731 divider census",
+     "R731 R709 part A (R731)",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HT31": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT33": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G3"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 divider census",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT34": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "E",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT36": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "E",
+     "G2",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R730 R730 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "HT37": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G3"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R731 divider census",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT39": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "HT45b": {
+    "fields": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT46b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "E",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "HT49a": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 editions' alternatives (R732)",
+     "R732 normalised-copy divider census",
+     "R732 step H (R732)",
+     "R734 editions' alternatives (R734)",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT62+73": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G3",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R731 divider census",
+     "R731 R709 part A (R731)",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HT68": {
+    "fields": [
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R731 translatedWords",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HT72": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G6"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "superseded (R735)",
+     "open_variant"
+    ]
+   },
+   "HT79+83": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R731 R709 part A (R731)",
+     "R732 lost signs (R732)",
+     "R732 step H (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HT85a": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "HT86b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "B",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 line-range census",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "HT87": {
+    "fields": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 normalised-copy divider census",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HT93a": {
+    "fields": [
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G2",
+     "G3",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R731 R731 vs PR #14",
+     "R731 divider census",
+     "R731 R709 part A (R731)",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HT94b": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HT95b": {
+    "fields": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HT97a": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "G2",
+     "G6"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "step H (R735)",
+     "superseded (R735)"
+    ]
+   },
+   "HT9b": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G5"
+    ],
+    "explained_by": [
+     "R734 census (R734 I1)",
+     "R734 lost signs (R734)",
+     "R734 step H (R734)",
+     "R734 R734 vs PR #14",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HTWa1020": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [],
+    "explained_by": [
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HTWa1021bis": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R732 glyph strings (R732)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HTWa1733": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G5"
+    ],
+    "explained_by": [
+     "R734 records hygiene (R734)",
+     "R734 duplicate records (R734)",
+     "R734 glyph strings of emptied records (R734)",
+     "R734 R734 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "HTWc3016": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HTWc3017": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G",
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HTWeWc3020": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HTZb158a": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "HTZd155": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "C"
+    ],
+    "explained_by": [
+     "R729 translatedWords",
+     "R731 translatedWords",
+     "R732 punctuation (R732)",
+     "R732 editions' alternatives (R732)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "HTZd157+156": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "C",
+     "G3",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R731 divider census",
+     "R731 translatedWords",
+     "R732 R732 vs PR #14",
+     "R732 punctuation (R732)",
+     "R732 editions' alternatives (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "IOZa11": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G3",
+     "G4",
+     "G6"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R731 R709 part A (R731)",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 step H (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "step H (R735)"
+    ]
+   },
+   "IOZa12": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "G2",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 corner joins",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "IOZa13": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 step H (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "IOZa16": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 corner joins",
+     "R731 step H",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "IOZa2": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "G2",
+     "G6"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 R709 part A",
+     "R731 cross-face census",
+     "R731 step H",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "superseded (R735)",
+     "open_variant"
+    ]
+   },
+   "KAMZb1": {
+    "fields": [
+     "transcription"
+    ],
+    "classes": [
+     "G4",
+     "G5"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R734 superseded (R734)",
+     "R734 R734 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KANZa1": {
+    "fields": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KH103": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G3"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 complex signs",
+     "R731 translatedWords",
+     "R731 KH 103, PE Ws, PE Wy 5",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "KH11": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KH13": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KH19": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KH2": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R734 leads (R734)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KH31": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KH43": {
+    "fields": [
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "C",
+     "G"
+    ],
+    "explained_by": [
+     "R729 MA+RU labels",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KH50": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KH60": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KH74": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 A805/A806 labels",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KH79": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G4",
+     "G5"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 records hygiene (R732)",
+     "R734 records hygiene (R734)",
+     "R734 duplicate records (R734)",
+     "R734 glyph strings of emptied records (R734)",
+     "R734 step H (R734)",
+     "R734 R734 vs PR #14",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KH7a": {
+    "fields": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 complex signs",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 step H (R732)",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "KH8": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "E",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KH85": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "G3",
+     "G4"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 complex signs",
+     "R731 translatedWords",
+     "R732 R732 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "leads for upstream (R735)"
+    ]
+   },
+   "KH90": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 step H (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KH91": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "G2",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KH94": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 KH 94",
+     "R734 lost signs (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "leads for upstream (R735)",
+     "open_variant"
+    ]
+   },
+   "KH99": {
+    "fields": [
+     "words",
+     "parsedInscription"
+    ],
+    "classes": [
+     "G4"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 records hygiene (R732)",
+     "R732 erasure census (R732)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "leads for upstream (R735)"
+    ]
+   },
+   "KHWa1001": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 KH Wa 1001/1002",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "KHWa1002": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 KH Wa 1001/1002",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "KHWc2054": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 A805/A806 labels",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KHWc2055": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 A805/A806 labels",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KHWc2065": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 A805/A806 labels",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KHWc2089": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G5"
+    ],
+    "explained_by": [
+     "R734 duplicate records (R734)",
+     "R734 glyph strings of emptied records (R734)",
+     "R734 R734 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KHWc2091": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G5"
+    ],
+    "explained_by": [
+     "R734 duplicate records (R734)",
+     "R734 glyph strings of emptied records (R734)",
+     "R734 R734 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KHWc2092": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G5"
+    ],
+    "explained_by": [
+     "R734 duplicate records (R734)",
+     "R734 glyph strings of emptied records (R734)",
+     "R734 R734 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KHWc2096": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G5"
+    ],
+    "explained_by": [
+     "R734 records hygiene (R734)",
+     "R734 duplicate records (R734)",
+     "R734 glyph strings of emptied records (R734)",
+     "R734 R734 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KHWc2123": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "G4"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 records hygiene (R732)",
+     "R732 erasure census (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KN22c": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 step H (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KNWb50": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G5"
+    ],
+    "explained_by": [
+     "R734 duplicate records (R734)",
+     "R734 glyph strings of emptied records (R734)",
+     "R734 R734 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KNWb51": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G5"
+    ],
+    "explained_by": [
+     "R734 duplicate records (R734)",
+     "R734 glyph strings of emptied records (R734)",
+     "R734 R734 vs PR #14",
+     "R734 KN Wa 51 and KN Wb 51 (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "KNWc43": {
+    "fields": [
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)",
+     "records hygiene (R735)"
+    ]
+   },
+   "KNZa10": {
+    "fields": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 corner joins",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KNZa18": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KNZa19": {
+    "fields": [
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 step H (R732)",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KNZb35": {
+    "fields": [
+     "words",
+     "parsedInscription"
+    ],
+    "classes": [
+     "G3"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R734 leads (R734)",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KNZc6": {
+    "fields": [
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G4",
+     "G5"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 line-range census",
+     "R732 step H (R732)",
+     "R734 superseded (R734)",
+     "R734 R734 vs PR #14",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KNZc7": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "KNZe44": {
+    "fields": [
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [],
+    "explained_by": [
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "records hygiene (R735)"
+    ]
+   },
+   "KNZf31": {
+    "fields": [
+     "words",
+     "parsedInscription"
+    ],
+    "classes": [
+     "G3"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "MA10b": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "MA1a": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "G3",
+     "G6"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 divider census",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "superseded (R735)",
+     "open_variant"
+    ]
+   },
+   "MA1b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [],
+    "explained_by": [
+     "R731 divider census",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "MA4a": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "MA4b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "E",
+     "T",
+     "G4",
+     "G6"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "MI2": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "G2",
+     "G4",
+     "G6"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R731 divider census",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "superseded (R735)",
+     "open_variant"
+    ]
+   },
+   "MYZf1": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G5"
+    ],
+    "explained_by": [
+     "R734 duplicate records (R734)",
+     "R734 glyph strings of emptied records (R734)",
+     "R734 MY Zf 1 and MY Zf 2 (R734)",
+     "R734 R734 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "PE2": {
+    "fields": [
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [],
+    "explained_by": [
+     "R734 lost signs (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "PEWs": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G3"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 complex signs",
+     "R731 translatedWords",
+     "R731 KH 103, PE Ws, PE Wy 5",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "PEWy5": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G3",
+     "G5"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 complex signs",
+     "R731 translatedWords",
+     "R731 KH 103, PE Ws, PE Wy 5",
+     "R734 duplicate records (R734)",
+     "R734 glyph strings of emptied records (R734)",
+     "R734 PE Wy 5 and PE Zg 5 (R734)",
+     "R734 R734 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "PEZg6": {
+    "fields": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "PH(?)31a": {
+    "fields": [
+     "transcription"
+    ],
+    "classes": [
+     "G3",
+     "G4"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 divider census",
+     "R731 R709 part A (R731)",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "PH1a": {
+    "fields": [
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G3",
+     "G4"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 divider census",
+     "R731 R709 part A (R731)",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "PH1b": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "PH28b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "G4",
+     "G6"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 normalised-copy divider census",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "superseded (R735)",
+     "open_variant"
+    ]
+   },
+   "PH3a": {
+    "fields": [
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "C"
+    ],
+    "explained_by": [
+     "R729 MA+RU labels",
+     "R729 translatedWords",
+     "R731 translatedWords",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "PH8a": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "PHZb48": {
+    "fields": [
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "PK1": {
+    "fields": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 glyph strings (R732)",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "PKZa11": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "G2",
+     "G3",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 corner joins",
+     "R731 R731 vs PR #14",
+     "R731 cross-face census",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "PKZa12": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G3",
+     "G4"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 divider census",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R734 lost signs (R734)",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "PKZa14": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 corner joins",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "PKZa16": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G3"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R731 cross-face census",
+     "R734 leads (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "PKZa17": {
+    "fields": [
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "PKZa8": {
+    "fields": [
+     "words",
+     "parsedInscription"
+    ],
+    "classes": [
+     "G3"
+    ],
+    "explained_by": [
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "PKZa9": {
+    "fields": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 step H (R732)",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "PKZg22": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "E",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "PLZf1": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G3",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R731 R709 part A (R731)",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "PRZa1": {
+    "fields": [
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G4"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 mirrored signs (R732)",
+     "R734 lost signs (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "PYR1": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R730 A805/A806 labels",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "PYRWc4": {
+    "fields": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G6"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)",
+     "superseded (R735)"
+    ]
+   },
+   "SAMWa1": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G4"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 records hygiene (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "SIZg1": {
+    "fields": [
+     "words",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "SYZa1": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G6"
+    ],
+    "explained_by": [
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "step H (R735)"
+    ]
+   },
+   "SYZa12": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G6"
+    ],
+    "explained_by": [
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "records hygiene (R735)",
+     "step H (R735)"
+    ]
+   },
+   "SYZa8": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G6"
+    ],
+    "explained_by": [
+     "R731 step H",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "notation against the final build (R735)",
+     "step H (R735)"
+    ]
+   },
+   "SYZb7": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "G4"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 erasure census (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "THEZb13": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "G4"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 editions' alternatives (R732)",
+     "R732 records hygiene (R732)",
+     "R732 erasure census (R732)",
+     "R732 step H (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "THEZb3": {
+    "fields": [
+     "words",
+     "parsedInscription"
+    ],
+    "classes": [
+     "G4"
+    ],
+    "explained_by": [
+     "R732 R732 vs PR #14",
+     "R732 erasure census (R732)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "leads for upstream (R735)"
+    ]
+   },
+   "TLZa1": {
+    "fields": [
+     "parsedInscription"
+    ],
+    "classes": [
+     "G4"
+    ],
+    "explained_by": [
+     "R731 step H",
+     "R732 R732 vs PR #14",
+     "R732 mirrored signs (R732)",
+     "R732 normalised-copy divider census",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "TY2": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "E",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 translatedWords",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 line-range census",
+     "R732 step H (R732)",
+     "R732 TY2 (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "TY3a": {
+    "fields": [
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "G2",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "ZA11b": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "ZA15a": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R734 editions' alternatives (R734)",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)",
+     "open_variant"
+    ]
+   },
+   "ZA21b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "B",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R729 erasures",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   },
+   "ZA22": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "ZA4a": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 step H (R732)",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "ZA5a": {
+    "fields": [
+     "transliteratedWords"
+    ],
+    "classes": [
+     "G2"
+    ],
+    "explained_by": [
+     "R730 R730 vs PR #14",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "ZA6a": {
+    "fields": [
+     "translatedWords"
+    ],
+    "classes": [
+     "F",
+     "G6"
+    ],
+    "explained_by": [
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "lost signs (R735)",
+     "step H (R735)"
+    ]
+   },
+   "ZA9": {
+    "fields": [
+     "words",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "classes": [
+     "A",
+     "T",
+     "G4"
+    ],
+    "explained_by": [
+     "R730 step A",
+     "R731 R731 vs PR #14",
+     "R732 R732 vs PR #14",
+     "R732 lost signs (R732)",
+     "R732 mirrored signs (R732)",
+     "R734 GORILA I-IV's apparatus, a later census (R734)",
+     "R735 vs PR #14 (final build)",
+     "deliberate differences from the final build (R735)",
+     "notation against the final build (R735)"
+    ]
+   },
+   "ZAWc2": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "classes": [
+     "B",
+     "T"
+    ],
+    "explained_by": [
+     "R729 ZAWc2",
+     "R729 translatedWords",
+     "R731 R731 vs PR #14",
+     "R731 translatedWords",
+     "R735 vs PR #14 (final build)",
+     "carried differences (R735)",
+     "deliberate differences from the final build (R735)"
+    ]
+   }
+  },
+  "by_class": {
+   "A+G2+G6": [
+    "APZa2",
+    "HT97a",
+    "IOZa2"
+   ],
+   "B+T+G4": [
+    "ARKH1b",
+    "ARKH3a",
+    "HT86b",
+    "ZA21b"
+   ],
+   "A+T+G4+G6": [
+    "ARKH4a"
+   ],
+   "G5": [
+    "FOZc1",
+    "HT9b",
+    "HTWa1733",
+    "KHWc2089",
+    "KHWc2091",
+    "KHWc2092",
+    "KHWc2096",
+    "KNWb50",
+    "KNWb51",
+    "MYZf1"
+   ],
+   "G6": [
+    "GO2r",
+    "SYZa1",
+    "SYZa12",
+    "SYZa8"
+   ],
+   "A+T": [
+    "HT106",
+    "HT108",
+    "HT11a",
+    "HT126a",
+    "HT31",
+    "HT45b",
+    "HT68",
+    "HT79+83",
+    "HT87",
+    "HT94b",
+    "HTZb158a",
+    "IOZa13",
+    "KANZa1",
+    "KH50",
+    "KH90",
+    "KNWc43",
+    "KNZc7",
+    "PEZg6",
+    "PH1b",
+    "PHZb48",
+    "PK1",
+    "PKZa17",
+    "PKZa9",
+    "SIZg1",
+    "ZA4a"
+   ],
+   "G4": [
+    "HT10a",
+    "HT115b",
+    "KH99",
+    "KHWc2123",
+    "PRZa1",
+    "SAMWa1",
+    "SYZb7",
+    "THEZb13",
+    "THEZb3",
+    "TLZa1"
+   ],
+   "G2": [
+    "HT114b",
+    "HT120",
+    "HT127a",
+    "HT15",
+    "HT24b",
+    "HT39",
+    "HT85a",
+    "HTWa1021bis",
+    "HTWc3016",
+    "HTWeWc3020",
+    "IOZa16",
+    "KH19",
+    "KH2",
+    "KH31",
+    "KH60",
+    "KH74",
+    "KH94",
+    "KHWa1001",
+    "KHWa1002",
+    "KHWc2054",
+    "KHWc2055",
+    "KHWc2065",
+    "MA10b",
+    "MA4a",
+    "PH8a",
+    "PKZa14",
+    "PYR1",
+    "ZA11b",
+    "ZA15a",
+    "ZA5a"
+   ],
+   "B+G2+G4": [
+    "HT115a"
+   ],
+   "C": [
+    "HT12",
+    "HTZd155",
+    "PH3a"
+   ],
+   "A+T+G4": [
+    "HT122a",
+    "HT128b",
+    "HT135b",
+    "HT49a",
+    "HT95b",
+    "KH7a",
+    "KN22c",
+    "KNZa18",
+    "KNZa19",
+    "ZA22",
+    "ZA9"
+   ],
+   "E+T+G4": [
+    "HT127b",
+    "HT34",
+    "HT46b",
+    "KH8",
+    "PKZg22",
+    "TY2"
+   ],
+   "C+G4": [
+    "HT132"
+   ],
+   "B2+C+G+G3": [
+    "HT24a"
+   ],
+   "A+T+G3+G4": [
+    "HT29",
+    "HT62+73",
+    "PLZf1"
+   ],
+   "G3": [
+    "HT33",
+    "KH103",
+    "KNZb35",
+    "KNZf31",
+    "PEWs",
+    "PKZa16",
+    "PKZa8"
+   ],
+   "E+G2+G4": [
+    "HT36"
+   ],
+   "A+T+G3": [
+    "HT37"
+   ],
+   "A+T+G6": [
+    "HT72",
+    "PYRWc4"
+   ],
+   "G2+G3+G4": [
+    "HT93a"
+   ],
+   "none": [
+    "HTWa1020",
+    "KNZe44",
+    "MA1b",
+    "PE2"
+   ],
+   "G+G2": [
+    "HTWc3017"
+   ],
+   "C+G3+G4": [
+    "HTZd157+156"
+   ],
+   "A+T+G3+G4+G6": [
+    "IOZa11"
+   ],
+   "A+G2+G4": [
+    "IOZa12",
+    "KH91",
+    "TY3a"
+   ],
+   "G4+G5": [
+    "KAMZb1",
+    "KH79",
+    "KNZc6"
+   ],
+   "A+G2": [
+    "KH11",
+    "KNZa10"
+   ],
+   "G2+G4": [
+    "KH13"
+   ],
+   "C+G": [
+    "KH43"
+   ],
+   "G3+G4": [
+    "KH85",
+    "PH(?)31a",
+    "PH1a",
+    "PKZa12"
+   ],
+   "G3+G6": [
+    "MA1a"
+   ],
+   "E+T+G4+G6": [
+    "MA4b"
+   ],
+   "A+G2+G4+G6": [
+    "MI2"
+   ],
+   "G3+G5": [
+    "PEWy5"
+   ],
+   "G4+G6": [
+    "PH28b"
+   ],
+   "A+G2+G3+G4": [
+    "PKZa11"
+   ],
+   "F+G6": [
+    "ZA6a"
+   ],
+   "B+T": [
+    "ZAWc2"
+   ]
+  },
+  "build_changes_baseline": [
+   "APZa2",
+   "ARKH1b",
+   "ARKH3a",
+   "ARKH4a",
+   "GO2r",
+   "HT106",
+   "HT108",
+   "HT10a",
+   "HT115a",
+   "HT115b",
+   "HT11a",
+   "HT12",
+   "HT120",
+   "HT122a",
+   "HT126a",
+   "HT127a",
+   "HT127b",
+   "HT128b",
+   "HT132",
+   "HT135b",
+   "HT15",
+   "HT24a",
+   "HT24b",
+   "HT29",
+   "HT31",
+   "HT33",
+   "HT34",
+   "HT36",
+   "HT37",
+   "HT39",
+   "HT45b",
+   "HT46b",
+   "HT49a",
+   "HT62+73",
+   "HT68",
+   "HT72",
+   "HT79+83",
+   "HT85a",
+   "HT86b",
+   "HT87",
+   "HT93a",
+   "HT94b",
+   "HT95b",
+   "HT97a",
+   "HT9b",
+   "HTWa1020",
+   "HTWa1021bis",
+   "HTWc3016",
+   "HTWc3017",
+   "HTWeWc3020",
+   "HTZb158a",
+   "HTZd155",
+   "HTZd157+156",
+   "IOZa11",
+   "IOZa12",
+   "IOZa13",
+   "IOZa16",
+   "IOZa2",
+   "KAMZb1",
+   "KANZa1",
+   "KH11",
+   "KH13",
+   "KH31",
+   "KH43",
+   "KH50",
+   "KH74",
+   "KH79",
+   "KH7a",
+   "KH8",
+   "KH85",
+   "KH90",
+   "KH91",
+   "KH94",
+   "KHWa1001",
+   "KHWa1002",
+   "KHWc2123",
+   "KN22c",
+   "KNWb51",
+   "KNWc43",
+   "KNZa10",
+   "KNZa18",
+   "KNZa19",
+   "KNZb35",
+   "KNZc6",
+   "KNZc7",
+   "KNZe44",
+   "KNZf31",
+   "MA10b",
+   "MA1a",
+   "MA1b",
+   "MA4a",
+   "MA4b",
+   "MI2",
+   "PE2",
+   "PEZg6",
+   "PH(?)31a",
+   "PH1a",
+   "PH1b",
+   "PH28b",
+   "PH3a",
+   "PH8a",
+   "PHZb48",
+   "PK1",
+   "PKZa11",
+   "PKZa12",
+   "PKZa14",
+   "PKZa16",
+   "PKZa17",
+   "PKZa8",
+   "PKZa9",
+   "PKZg22",
+   "PLZf1",
+   "PRZa1",
+   "PYR1",
+   "PYRWc4",
+   "SAMWa1",
+   "SIZg1",
+   "SYZa1",
+   "SYZa12",
+   "SYZa8",
+   "SYZb7",
+   "THEZb13",
+   "TLZa1",
+   "TY2",
+   "TY3a",
+   "ZA21b",
+   "ZA22",
+   "ZA4a",
+   "ZA6a",
+   "ZA9",
+   "ZAWc2"
+  ],
+  "unexplained": [],
+  "equal_to_build": 1567
+ },
+ "census_r734_layer": {
+  "differs": 155,
+  "equal_to_build": 1566,
+  "unexplained_by_r728_r734": [
+   "GO2r",
+   "KNZe44",
+   "SYZa1",
+   "SYZa12",
+   "ZA6a"
+  ],
+  "explained_by_r735": {
+   "GO2r": [
+    "R735 vs PR #14 (final build)",
+    "deliberate differences from the final build (R735)",
+    "lost signs (R735)",
+    "step H (R735)"
+   ],
+   "KNZe44": [
+    "R735 vs PR #14 (final build)",
+    "deliberate differences from the final build (R735)",
+    "lost signs (R735)",
+    "notation against the final build (R735)",
+    "records hygiene (R735)"
+   ],
+   "SYZa1": [
+    "R735 vs PR #14 (final build)",
+    "deliberate differences from the final build (R735)",
+    "lost signs (R735)",
+    "step H (R735)"
+   ],
+   "SYZa12": [
+    "R735 vs PR #14 (final build)",
+    "deliberate differences from the final build (R735)",
+    "lost signs (R735)",
+    "records hygiene (R735)",
+    "step H (R735)"
+   ],
+   "ZA6a": [
+    "R735 vs PR #14 (final build)",
+    "deliberate differences from the final build (R735)",
+    "lost signs (R735)",
+    "step H (R735)"
+   ]
+  },
+  "unexplained_with_r735": []
+ },
+ "layer": {
+  "sha256": "34cde29883b2af4f063eb5d15bcbbc86d068b679118332a19df74c5057e72d5c",
+  "committed": true,
+  "r734_sha256": "9dfbc914ce0b50066af0bafc632fa6a460efdd43529872b961e8969ed7dd6f3c",
+  "open_variants": 197,
+  "open_variant_records": 146,
+  "resolved_variants": 10,
+  "resolved_variant_records": 10,
+  "flags": 36,
+  "flag_records": 30
+ },
+ "input_hashes": {
+  "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+  "r735_module": "2f6f362f4f8b2f8fd5cf22f0bcf61a6cf4ee058e603e5ff53667722584c1a440"
+ }
+}

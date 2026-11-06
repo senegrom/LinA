@@ -15,7 +15,7 @@ HAZARDS  scripts that write a hand-maintained document: update_findings.py -> FI
 MENTIONS 2 of 837 DISCARD paths are named in a current document or an analysis note (to be edited if the discard runs)
          (nothing is removed by this round)
 
-CORRECTED 22 classified rounds carry R712 / R713 corrections; CURRENT -> QUALIFIED: R433, R450, R476, R479, R480, R525 (marked as a notation artefact, citing R733), R564, R572
+CORRECTED 23 classified rounds carry R712 / R713 corrections; CURRENT -> QUALIFIED: R433, R450, R476, R479, R480, R525 (marked as a notation artefact, citing R733), R564, R572
 MARKED   R525 (R712 C22 FAILS): the downgrade is marked as a notation artefact (the user's decision of 2026-10-26): R525's committed parser does not read R732's notation, and R712's FAILS row stays a true record of what that code reads; citing R733's registered verdict NOTATION_ARTEFACT: parser L ([?] read as damage, QI read as OVIS; label NOTATION_ARTEFACT) C22 HOLDS on R731's and R732's layers; sensitivity LB (no weight in the verdict; label FAILS_UNDER_NOTATION) C22 FAILS on R731's and R732's layers; for H2 and H4 the two layers are one computation under L and LB (G9), so their agreement is not a replication; C22 fragile (A2 under L: 23 of H2's 47 and 9 of H4's 13 single-tablet removals give another decided label) (reports/r733/notation_retest.json)
 
 THE IMPORTANT PRE-R687 RESULTS THAT HOLD: 136 rounds (CURRENT / QUALIFIED, HIGH / MEDIUM) in reports/r714/current_results.tsv; HIGH ones ('*' = corrected by R712 / R713):
@@ -73,7 +73,7 @@ THE IMPORTANT PRE-R687 RESULTS THAT HOLD: 136 rounds (CURRENT / QUALIFIED, HIGH 
   R555  CURRENT   Khania tablets and roundels are parallel systems, not a receipt→ledger pipeline (vocabulary J=0.0165, instrument-permutation p=0.0005, below both split-half baselines); K
   R557  CURRENT   Libation dedicant-slot name candidates rarely recur in the ledgers (2 exact matches among 79 types vs 15.6 expected under a same-stock split-half, but at the HT-vs-others
   R558  CURRENT   The KI-RO arrears population (16 occurrences on 12 documents) shows no cross-document tracking of individuals. Repeat debtors sit at the hub-recurrence rewiring baseline 
-  R559  CURRENT   95.5% of everything written is formula, names and numbers; the open-and-opaque residue it defines (frequency < 3, no repeated n-gram, no known structure, opaque) was 228 
+  R559* CURRENT   95.5% of everything written is formula, names and numbers; the open-and-opaque residue it defines (frequency < 3, no repeated n-gram, no known structure, opaque) was 228 
   R562  CURRENT   The off-island corpus (46 records, 12 sites; 2.7% of the corpus) is a pan-Aegean extension of the platform at trace scale (syllabary, entry template, fractions, divider a
   R564* QUALIFIED The *309 family on TY2 is a muster-paradigm category head — a roster-category column with a closed subcategory-tail grammar over integer-only large tallies — with all fiv
   R565  CURRENT   The *815 family on HT31 is a quantified vessel-ideogram-class head group (U+106A2 vessel-block anchor; line-initial heads with integer tallies 10/400/300/3000, not a summ

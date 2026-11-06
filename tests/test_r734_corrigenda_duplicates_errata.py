@@ -8,7 +8,9 @@ runs unchanged (613 rows, 111 withheld marks, R732's edge marks and inner losses
 R732's MA 6a variant and the flags are where the tables put them, every other inherited annotation is R732's unchanged,
 and the annotation guards raise; the censuses (duplicates, lost signs and uncounted gaps, glyph strings, words,
 translatedWords) are the report's; the recorded checks explain every difference from PR #14's build and are repeated
-where the local inputs are present; the report records the module it was made from."""
+where the local inputs are present; the report records the module it was made from. Since R735 added step G6, R734's
+own layer is R710's build without R735 (it rebuilds byte for byte), and R734's numbers that the manifest held before
+R735 come from R734's own report."""
 import collections
 import copy
 import csv
@@ -21,11 +23,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r734"
-CURRENT = ROOT / "data" / "corpus_current" / "linear_a_current.json"
 MANIFEST = ROOT / "data" / "corpus_current" / "manifest.json"
 NL, DIV, LAC = "\n", "\U00010101", "\U0001076B"
 R732_LAYER = "1300f4e619e7641e101a1ccbb578af4feb2131905d723e78b095a5b9b29b5232"
 R732_LOG = "3dd683554a388cb24d57eb57488f97ce1541a90a1c90fc28454a0f509d8c096b"
+R734_LAYER = "9dfbc914ce0b50066af0bafc632fa6a460efdd43529872b961e8969ed7dd6f3c"     # committed at fc75ce4
+R734_LOG = "9c58e14d1e4008fe4befcd9b768a149d5315b25449653b9d6f343261b883090f"
 
 
 def _load(name, rel):
@@ -50,7 +53,7 @@ class R734CorrigendaDuplicatesErrata(unittest.TestCase):
     def setUpClass(cls):
         cls.r710 = _load("r710_for_r734_test", "analysis/r710_current_corpus.py")
         cls.mod = cls.r710.r734
-        cls.base, cls.layer, cls.log, *_ = cls.r710.build()
+        cls.base, cls.layer, cls.log, *_ = cls.r710.build(with_r735=False)         # R734's layer (R735 came later)
         cls.pre, cls.pre_log = cls.r710.build(with_r734=False)[1:3]                # R732's layer
         cls.data = json.loads((REPORT / "corrigenda_duplicates_errata.json").read_text(encoding="utf-8"))
         cls.manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
@@ -69,6 +72,9 @@ class R734CorrigendaDuplicatesErrata(unittest.TestCase):
         self.assertEqual(len(self.pre_log.held), 110)
         with self.assertRaises(ValueError):                     # R734 is defined on top of R732
             self.r710.build(with_r732=False, with_r734=True)
+        text = json.dumps(self.layer, ensure_ascii=False, indent=0) + "\n"      # R734's own layer, rebuilt
+        self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(), R734_LAYER)
+        self.assertEqual(hashlib.sha256(log_text(self.log.rows).encode("utf-8")).hexdigest(), R734_LOG)
 
     def test_every_baseline_anchored_edit_names_the_tokens_it_expects(self):
         self.assertEqual(self.mod.guards(self.base), [])
@@ -112,14 +118,13 @@ class R734CorrigendaDuplicatesErrata(unittest.TestCase):
             self.assertIn("earlier steps", str(cm.exception), (rid, wrong))
 
     def test_step_g5_moves_exactly_its_records(self):
-        """The text moves in exactly step G5's records (R732's step H is unchanged); G5's rows are the manifest's and the
-        report's; every record's three token lists are in step."""
+        """The text moves in exactly step G5's records (R732's step H is unchanged); G5's rows are R734's report's;
+        every record's three token lists are in step."""
         changed = {r for r in self.layer if content(self.layer[r]) != content(self.pre[r])}
         self.assertEqual(changed, set(self.mod.TEXT))
         self.assertEqual(len(changed), 18)
         rows = [r for r in self.log.rows if r[1] == "G5"]
         self.assertEqual(len(rows), 24)
-        self.assertEqual(len(rows), self.manifest["corrections"]["G5"])
         self.assertEqual([list(r) for r in rows], self.data["g5_rows"])
         self.assertEqual([r for r, rec in self.layer.items() if not self.mod.in_step(rec)], [])
         for rid, rec in self.data["g5_records"].items():
@@ -151,7 +156,7 @@ class R734CorrigendaDuplicatesErrata(unittest.TestCase):
         r732 = self.r710.r732
         rows = [r for r in self.log.rows if r[1] == "H"]
         self.assertEqual(len(rows), 613)
-        self.assertEqual(len(rows), self.manifest["corrections"]["H"])
+        self.assertEqual(len(rows), self.data["step_h"]["r734_rows"])      # R734's report (the manifest moved on)
         self.assertEqual(len(self.log.held), 111)
         hr = self.mod.step_h_rows(self.pre_log.rows, self.log.rows, self.pre_log.held, self.log.held, r732.EDGE_REF)
         self.assertEqual((hr["r732_rows"], hr["r734_rows"]), (615, 613))
@@ -230,9 +235,10 @@ class R734CorrigendaDuplicatesErrata(unittest.TestCase):
         self.assertEqual((res[0]["resolution"]["decision"], res[0]["resolution"]["step"], res[0]["resolution"]["reads"],
                           res[0]["resolution"]["translatedWords"], res[0]["alternative"]),
                          ("R732-MA6a", "G5", "alternative", "in step since R734's step G5: '45' for 45", "45 (Younger)"))
-        self.assertEqual((self.manifest["open_variant_records"], self.manifest["open_variants"],
-                          self.manifest["resolved_variant_records"]), (146, 196, 10))
-        self.assertEqual(self.manifest["open_variants"], sum(len(a.get("open_variants", [])) for a in ann.values()))
+        counts = self.data["layer"]                       # R734's report: the manifest's values before R735
+        self.assertEqual((counts["open_variant_records"], counts["open_variants"], counts["resolved_variant_records"]),
+                         (146, 196, 10))
+        self.assertEqual(counts["open_variants"], sum(len(a.get("open_variants", [])) for a in ann.values()))
         old_flags = {rid for rid, rec in self.pre.items() if (rec.get("r710") or {}).get("flags")}
         self.assertEqual(sorted(rid for rid, a in ann.items() if a.get("flags")), sorted(old_flags | set(self.mod.FLAGS)))
         self.assertEqual(sum(len(f) for f in self.mod.FLAGS.values()), 17)
@@ -393,7 +399,9 @@ class R734CorrigendaDuplicatesErrata(unittest.TestCase):
         self.assertEqual(self.data["input_hashes"]["baseline"], self.mod.text_sha(self.mod.BASELINE))
         self.assertEqual(self.data["input_hashes"]["r734_module"],          # the report is the module's current output
                          self.mod.text_sha(ROOT / "analysis" / "r734_corrigenda_duplicates_errata.py"))
-        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(CURRENT.read_bytes()).hexdigest())
+        text = json.dumps(self.layer, ensure_ascii=False, indent=0) + "\n"            # R734's layer, rebuilt
+        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(text.encode("utf-8")).hexdigest())
+        self.assertEqual(self.data["layer"]["sha256"], R734_LAYER)                     # committed until R735
         self.assertTrue(self.data["layer"]["committed"])
         self.assertEqual(json.loads(json.dumps(self.mod.TEXT, ensure_ascii=False)), self.data["text"])
         self.assertEqual(self.manifest["inputs"]["r734_module"],
