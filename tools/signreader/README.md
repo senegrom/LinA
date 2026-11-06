@@ -98,8 +98,8 @@ HT 86a, ZA 15a) touch only logogram tokens, which the scorer does not count. For
 The previous default's scores against the corrected corpus: on drawings signs 80.5 % → 80.9 % and numerals 56.4 % →
 56.7 %; on photographs signs 64.7 % → 65.3 % (332 of 513 → 333 of 510); whole words 28.1 % → 28.5 % (photographs) and
 41.8 % → 42.0 % (drawings). Rescoring against the baseline reproduces the stored scores exactly. R728, R729,
-R730 and R731 rerun the scoring on the baseline, on the layer before their step and on the corrected layer (R730's
-and R731's adoption reports give all three readers' numbers).
+R730, R731, R732, R734 and R735 rerun the scoring on the baseline, on the layer before their step and on the corrected
+layer (the adoption reports from R730 on give all three readers' numbers). Only R728's and R730's steps move a score.
 
 Since R731 the current corpus writes restored signs at a restoration edge with edge brackets inside the token (IO Za
 2's `JA-SA-SA-RA[-ME`, TL Za 1's `I-PI-]NA-MA`) and ZA 11a's damaged space between two read signs as `ME[-]TA₂`.
@@ -778,7 +778,7 @@ stated licence. RILA-S1 is not used anywhere.
 
 ## Running it
 
-Use the torch environment (`D:/PyEnv/torch`, Python 3.14, CUDA) for training and reading. The dataset builders need
+Use a torch environment (Python 3.14, CUDA) for training and reading. The dataset builders need
 only PIL and numpy. Paths come from `config.py`:
 - `LINA_SIGNREADER_WORK` holds indexes, crops, models and results. It defaults to the gitignored
   `data/intake/local/signreader`. The default reader's models are those of arm b of the registered PR #14 test (the
@@ -831,8 +831,8 @@ python compare_kfold_pr14.py a b a2      # the registered test
 python describe_pr14.py a b a2           # where the secondary differences come from (descriptive, after the test)
 
 # The default reader retrained on PR #14's maps (registered in compare_default_pr14.py before any arm was trained).
-# MAIN is the work directory that holds the pr14 build above; ARMS is the arms' parent directory (here
-# E:/agents/LinA/signreader_pr14d). On 2026-10-12 the whole sequence took about 50 minutes per arm, 24-33 of them the
+# MAIN is the work directory that holds the pr14 build above; ARMS is the arms' parent directory (a folder
+# outside the repository). On 2026-10-12 the whole sequence took about 50 minutes per arm, 24-33 of them the
 # detector. A driver outside the repository (ARMS/run_driver.py) runs it at Idle priority, after committing the
 # registration: it checks the committed code, the library versions and the free GPU memory before every step. Arm b's
 # work directory now holds the default reader.

@@ -26,7 +26,7 @@ python tools/build_corpus_exports.py
 
 - `signreader/` is a Linear A sign reader for photographs and drawings.
   - Pipeline: detect, classify, order into lines, rescore with a sign-bigram model, split words with a word-break model.
-  - Needs PyTorch and torchvision (the `D:/PyEnv/torch` environment). The dataset builders need only PIL and numpy.
+  - Needs PyTorch and torchvision (a separate torch environment). The dataset builders need only PIL and numpy.
   - Held-out scores, the benchmark against BOTHROS and data licences are in `signreader/README.md`. Torch-free unit
     tests: `tests/test_signreader_layout.py`, `tests/test_signreader_pr14.py` and
     `tests/test_signreader_pr14_default.py`.

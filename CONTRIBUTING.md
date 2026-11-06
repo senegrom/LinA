@@ -94,5 +94,5 @@ python -m unittest discover -s tests -v
 python tools/repo_audit.py
 ```
 
-Warnings about legacy paths or old round exceptions may remain. New errors and
-new machine-specific paths should not.
+Notes about legacy paths or old round exceptions may remain. New errors,
+warnings and machine-specific paths should not.

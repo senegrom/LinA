@@ -1,7 +1,10 @@
 from __future__ import annotations
 
+import contextlib
 import importlib.util
+import io
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -22,6 +25,24 @@ def load_module(name: str, path: Path):
 
 repo_audit = load_module("repo_audit", ROOT / "tools" / "repo_audit.py")
 corpus_delta = load_module("corpus_delta", ROOT / "tools" / "corpus_delta.py")
+
+# A machine path for the path-audit fixtures, built from pieces so that this file does
+# not itself contain one.
+MACHINE_PATH_LINE = 'DATA = r"' + "E" + ':/data/lineara.xyz/inscriptions.json"\n'
+
+
+def pinned_unnumbered_script() -> Path:
+    """The first unnumbered analysis script whose text LEGACY_UNNUMBERED_SHA256 pins,
+    found by its hash, so that this file names no archive script."""
+    for path in sorted((ROOT / "analysis").glob("*.py")):
+        if repo_audit.ROUND_SCRIPT_RE.match(path.name):
+            continue
+        text = repo_audit._read_text(path)
+        if text is None:
+            continue
+        if repo_audit._text_sha256(text) in repo_audit.LEGACY_UNNUMBERED_SHA256:
+            return path
+    raise AssertionError("no pinned unnumbered script in analysis/")
 
 
 class RepoAuditTests(unittest.TestCase):
@@ -121,6 +142,141 @@ class RepoAuditTests(unittest.TestCase):
             self.assertFalse(
                 (analysis / partner).exists(), f"{name} is paired now; drop its exception"
             )
+
+    def test_current_tree_has_no_machine_path_warning(self) -> None:
+        # Every machine path in the tree is in analysis/'s frozen legacy set or in a
+        # run transcript under experiments/*/runs/, so the path audit gives notes only.
+        findings = repo_audit.audit_absolute_paths(ROOT)
+        self.assertEqual(
+            [(item.path, item.line) for item in findings if item.severity != "NOTE"], []
+        )
+        legacy = [item for item in findings if item.code == "LEGACY_ABSOLUTE_PATHS"]
+        self.assertEqual(len(legacy), 1)
+        self.assertIn("Rule: " + repo_audit.LEGACY_PATH_RULE, legacy[0].detail)
+        # The frozen set only shrinks (367 occurrences in 144 scripts on 2026-11-06): a
+        # machine path added to a legacy script, or a new script given an old round
+        # number, makes a count grow.
+        counts = re.match(r"(\d+) machine-specific .*? in (\d+) frozen ", legacy[0].detail)
+        self.assertIsNotNone(counts, legacy[0].detail)
+        self.assertLessEqual(int(counts.group(1)), 367, legacy[0].detail)
+        self.assertLessEqual(int(counts.group(2)), 144, legacy[0].detail)
+
+    def test_machine_path_outside_the_legacy_set_warns(self) -> None:
+        # In a temporary tree, never the repository: the legacy set's edges, and a
+        # positive control for each way out of it.  The pinned unnumbered script is a
+        # copy of the repository's; its edited copy is no longer pinned.
+        pinned = pinned_unnumbered_script()
+        pinned_text = pinned.read_text(encoding="utf-8")
+        new_text = "import json\n" + MACHINE_PATH_LINE
+        legacy = {
+            "r001_first_round.py": new_text,
+            "r573_last_legacy_round.py": new_text,
+            pinned.name: pinned_text,
+        }
+        outside = {
+            "r574_first_later_round.py": new_text,
+            "r736_new_round.py": new_text,
+            "new_unnumbered_helper.py": new_text,
+            "sub/r100_in_a_subfolder.py": new_text,
+            "edited_" + pinned.name: pinned_text + "# edited\n",
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name, text in {**legacy, **outside}.items():
+                path = root / "analysis" / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(text, encoding="utf-8")
+            findings = repo_audit.audit_absolute_paths(root)
+        warnings = [item for item in findings if item.severity == "WARNING"]
+        expected = sorted(
+            (f"analysis/{name}", line)
+            for name, text in outside.items()
+            for line, _ in repo_audit._path_hits(text)
+        )
+        self.assertEqual(sorted((item.path, item.line) for item in warnings), expected)
+        for item in warnings:
+            self.assertEqual(item.code, "MACHINE_SPECIFIC_PATH")
+            self.assertIn(
+                " -- outside the frozen legacy set, so use a repo-relative path. ",
+                item.detail,
+            )
+            self.assertIn("Rule: " + repo_audit.LEGACY_PATH_RULE, item.detail)
+        notes = [item for item in findings if item.severity == "NOTE"]
+        self.assertEqual(
+            [(item.code, item.path) for item in notes], [("LEGACY_ABSOLUTE_PATHS", "analysis")]
+        )
+        hits = sum(len(repo_audit._path_hits(text)) for text in legacy.values())
+        self.assertTrue(
+            notes[0].detail.startswith(
+                f"{hits} machine-specific path occurrence(s) in 3 frozen archive script(s); "
+            )
+        )
+
+    def test_legacy_script_gives_only_the_note(self) -> None:
+        pinned = pinned_unnumbered_script()
+        pinned_text = pinned.read_text(encoding="utf-8")
+        with tempfile.TemporaryDirectory() as tmp:
+            analysis = Path(tmp) / "analysis"
+            analysis.mkdir()
+            (analysis / "r573_last_legacy_round.py").write_text(
+                MACHINE_PATH_LINE * 2, encoding="utf-8"
+            )
+            (analysis / pinned.name).write_text(pinned_text, encoding="utf-8")
+            findings = repo_audit.audit_absolute_paths(Path(tmp))
+        self.assertEqual(
+            [(item.severity, item.code, item.path) for item in findings],
+            [("NOTE", "LEGACY_ABSOLUTE_PATHS", "analysis")],
+        )
+        hits = 2 + len(repo_audit._path_hits(pinned_text))
+        self.assertTrue(
+            findings[0].detail.startswith(
+                f"{hits} machine-specific path occurrence(s) in 2 frozen archive script(s); "
+            )
+        )
+        self.assertIn("Rule: " + repo_audit.LEGACY_PATH_RULE, findings[0].detail)
+
+    def test_strict_audit_fails_on_a_machine_path_in_a_new_round(self) -> None:
+        # A minimal valid tree and one paired round script with a machine path:
+        # --strict exits 2 for a new round and 0 for a legacy one.
+        for name, expected in (("r736_new_round", 2), ("r573_last_legacy_round", 0)):
+            with self.subTest(name=name), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                for rel in repo_audit.CANONICAL_PATHS:
+                    path = root / rel
+                    if path.suffix:
+                        path.parent.mkdir(parents=True, exist_ok=True)
+                        path.write_text("# fixture\n", encoding="utf-8")
+                    else:
+                        path.mkdir(parents=True, exist_ok=True)
+                analysis = root / "analysis"
+                (analysis / f"{name}.py").write_text(MACHINE_PATH_LINE, encoding="utf-8")
+                (analysis / f"{name}_results.txt").write_text("PASS\n", encoding="utf-8")
+                out = io.StringIO()
+                with contextlib.redirect_stdout(out):
+                    status = repo_audit.main(["--root", str(root), "--no-links", "--strict"])
+                self.assertEqual(status, expected, out.getvalue())
+                warned = f"[WARNING] MACHINE_SPECIFIC_PATH analysis/{name}.py:1 -- "
+                self.assertEqual(warned in out.getvalue(), expected == 2, out.getvalue())
+
+    def test_pinned_hashes_are_unnumbered_scripts_with_machine_paths(self) -> None:
+        # Each pinned hash is the text of exactly one unnumbered script in analysis/
+        # with a machine path; a pinned script that is edited, cleaned or removed puts
+        # its hash out of date (re-pin or drop it).
+        found: dict[str, list[str]] = {}
+        for path in sorted((ROOT / "analysis").glob("*.py")):
+            if repo_audit.ROUND_SCRIPT_RE.match(path.name):
+                continue
+            text = repo_audit._read_text(path)
+            if text is None:
+                continue
+            if repo_audit._path_hits(text):
+                found.setdefault(repo_audit._text_sha256(text), []).append(path.name)
+        for digest in sorted(repo_audit.LEGACY_UNNUMBERED_SHA256):
+            self.assertEqual(len(found.get(digest, [])), 1, (digest, found.get(digest)))
+        # The module docstring states the rule the constants implement.
+        self.assertIn(
+            f"numbered r{repo_audit.LEGACY_ROUND_MAX:03d} or lower", repo_audit.__doc__
+        )
 
 
 class CorpusDeltaTests(unittest.TestCase):

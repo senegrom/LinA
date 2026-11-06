@@ -12,15 +12,21 @@ checks:
 * broken local Markdown links; and
 * machine-specific absolute paths.
 
-Historical absolute paths inside ``analysis/`` are summarised as legacy notes,
-not emitted one-by-one.  New maintained code outside that archive is held to the
-stricter portable-path rule.  The audit is read-only, deterministic, and uses
-only the Python standard library.
+Machine-specific paths in the frozen legacy set of ``analysis/`` are summarised
+in one LEGACY_ABSOLUTE_PATHS note, not emitted one-by-one.  The frozen legacy set
+is the scripts directly in ``analysis/`` numbered r573 or lower (R573 was the
+archive's newest round when this audit was added, in ae2761d) and the unnumbered
+archive scripts pinned by content in ``LEGACY_UNNUMBERED_SHA256``.  A machine
+path in any other analysis script (a later round, a new or edited unnumbered
+script, a script in a subfolder) is a MACHINE_SPECIFIC_PATH warning, as it is in
+maintained code outside the archive.  The audit is read-only, deterministic, and
+uses only the Python standard library.
 """
 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -113,6 +119,48 @@ PAIRING_EXCEPTIONS: dict[str, str] = {
         "a test file deleted in a1661ca"
     ),
 }
+
+# The frozen legacy set of analysis/, where a machine-specific path is counted in the
+# LEGACY_ABSOLUTE_PATHS note instead of warned about: the scripts directly in
+# analysis/ numbered LEGACY_ROUND_MAX or lower, and the unnumbered scripts pinned in
+# LEGACY_UNNUMBERED_SHA256.  R573 was the archive's newest round when this audit was
+# added (ae2761d), and its note has asked for repo-relative paths in new rounds
+# since; each pinned script was in the archive then.  On 2026-11-06 every analysis
+# script with a machine path was in this set and unchanged since ae2761d.  A machine
+# path in any other analysis script is a MACHINE_SPECIFIC_PATH warning.
+LEGACY_ROUND_MAX = 573
+# The unnumbered scripts are pinned by content, not by name: the sha256 of each
+# script's text as this audit reads it (UTF-8 with LF line ends, which is the hash of
+# the committed blob).  Four of them are scripts R714's inventory would remove, and
+# tests/test_r714_round_inventory.py forbids tools/ from naming those in code.  A
+# pinned script that is edited leaves the set.  tests/test_tools.py checks that each
+# hash is still the text of one unnumbered analysis script with a machine path.
+LEGACY_UNNUMBERED_SHA256 = frozenset(
+    {
+        # sound_correspondences_test.py
+        "004e5fba0d2e65b9870506d32dd043accf16ffc88505ac1703f61662fbd0a314",
+        # comparative_method.py
+        "451bb694cd7d54ec2a32861ae338eb76eab6b763a4a4bd3647184185d080bd28",
+        # comprehensive_glossary.py
+        "564453fd571fe304d811659192f4a7b12598073b30c7f30e01a1777eae0874f3",
+        # sound_correspondence_strict_audit.py
+        "6f17a284aea7b92d1760d0fd80dcf83b19aa1f7c57c2e6fb2f0697bfdf911763",
+        # formula_full_translation.py
+        "71d3aeec794f798c807a6243f261684a72e90ebfe24c1a2289ce05452975129b",
+        # swadesh_comparison.py
+        "87331460e2d258bd697b66d967c591761c6a12f38f7d7e493c6caa7cb45cabf2",
+        # full_translation_HT31.py
+        "9b640c00fce78892108f176ddab30a296f276df1db18a9a67f8669844b96015b",
+        # tablet_translations.py
+        "ca4c1867041ef3680d35698b78c501f6e37ccb4e13abfb583ee5ecd8a284fd63",
+    }
+)
+LEGACY_PATH_RULE = (
+    "the frozen legacy set is the scripts directly in analysis/ numbered "
+    f"r{LEGACY_ROUND_MAX:03d} or lower and the {len(LEGACY_UNNUMBERED_SHA256)} "
+    "unnumbered scripts pinned by content in LEGACY_UNNUMBERED_SHA256 "
+    "(tools/repo_audit.py)"
+)
 
 SKIP_LINK_SCHEMES = (
     "http://",
@@ -378,6 +426,26 @@ def _path_hits(text: str) -> list[tuple[int, str]]:
     return hits
 
 
+def _text_sha256(text: str) -> str:
+    """The sha256 of a text as _read_text returns it (UTF-8, LF line ends)."""
+
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def is_legacy_analysis_script(rel: Path, text: str) -> bool:
+    """Whether a script is in the frozen legacy set of analysis/: directly in
+    analysis/ and numbered LEGACY_ROUND_MAX or lower (``rNNN_*.py``), or unnumbered
+    with its text pinned in LEGACY_UNNUMBERED_SHA256.  ``rel`` is the script's
+    repository-relative path and ``text`` its text as _read_text returns it."""
+
+    if len(rel.parts) != 2 or rel.parts[0] != "analysis":
+        return False
+    match = ROUND_SCRIPT_RE.match(rel.name)
+    if match:
+        return int(match.group("round")) <= LEGACY_ROUND_MAX
+    return _text_sha256(text) in LEGACY_UNNUMBERED_SHA256
+
+
 def audit_absolute_paths(root: Path) -> list[Finding]:
     findings: list[Finding] = []
     legacy_files = 0
@@ -393,7 +461,7 @@ def audit_absolute_paths(root: Path) -> list[Finding]:
         if not hits:
             continue
         rel = path.relative_to(root)
-        if rel.parts and rel.parts[0] == "analysis":
+        if is_legacy_analysis_script(rel, text):
             legacy_files += 1
             legacy_hits += len(hits)
             continue
@@ -404,13 +472,21 @@ def audit_absolute_paths(root: Path) -> list[Finding]:
             run_record_files += 1
             run_record_hits += len(hits)
             continue
+        # Any other analysis script is held to the portable-path rule, like
+        # maintained code; its warning states the legacy set it is not in.
+        rule = ""
+        if rel.parts[0] == "analysis":
+            rule = (
+                " -- outside the frozen legacy set, so use a repo-relative path. "
+                f"Rule: {LEGACY_PATH_RULE}"
+            )
         for line, excerpt in hits:
             findings.append(
                 Finding(
                     "WARNING",
                     "MACHINE_SPECIFIC_PATH",
                     rel.as_posix(),
-                    excerpt,
+                    excerpt + rule,
                     line,
                 )
             )
@@ -424,7 +500,8 @@ def audit_absolute_paths(root: Path) -> list[Finding]:
                 (
                     f"{legacy_hits} machine-specific path occurrence(s) in "
                     f"{legacy_files} frozen archive script(s); preserve the "
-                    "record, but require repo-relative paths in new rounds"
+                    f"record. Rule: {LEGACY_PATH_RULE}; a machine path in any "
+                    "other analysis script is a MACHINE_SPECIFIC_PATH warning"
                 ),
             )
         )

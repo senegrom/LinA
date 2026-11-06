@@ -51,4 +51,4 @@ A propose-and-test program set out the dichotomy. Class-level function, metrolog
 
 ---
 
-*Project archive: `E:/OneDrive/Coding/LinA/`. Definitive state document: `STATE.md`. Round-by-round analysis scripts and saved outputs: `analysis/`. The affiliation inference remains a ~16%-posterior (prior-dominated, [0.05-0.30]) hypothesis, firewalled from the descriptive reconstruction and held lightly.*
+*Project archive: this repository. Definitive state document: `STATE.md`. Round-by-round analysis scripts and saved outputs: `analysis/`. The affiliation inference remains a ~16%-posterior (prior-dominated, [0.05-0.30]) hypothesis, firewalled from the descriptive reconstruction and held lightly.*
