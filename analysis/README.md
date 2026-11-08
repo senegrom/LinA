@@ -508,7 +508,8 @@ variants whose loci step G6 moves (R731's IO Za 2 variant gives up its `layer` e
 in 458 records, 197 open variants in 146 records, 10 resolved and 36 flags on 30 records. Against the final build its
 text differs in 154 records (155 on R734's layer), each explained, and HT 96a now equals the build. The leads where LinA
 has a correction the build lacks (KH 94, KH 85, KH 99, THE Zb 3) are recorded, not acted on; whether any goes into a
-later pull request is the user's call. build(with_r735=False) rebuilds R734's layer byte for byte.
+later pull request is the user's call (*2026-11-08: KH 94, KH 99 and THE Zb 3 went into PR #14 as optional commits 24
+and 25; KH 85 did not*). build(with_r735=False) rebuilds R734's layer byte for byte.
 `r735_current_corpus_adoption.py` re-runs everything that reads the current corpus. R711 stays CURRENT_CORPUS_RUN_FAIL
 (R703) with no current-corpus label moved, and R699 INDETERMINATE (p 0.151); seed-0 values move in nine of the 16 rounds
 that run, and R705's power is 0.65 (0.70), UNDERPOWERED as before. R712 stays SYNOPSIS_REVISED, with C10 and C22
