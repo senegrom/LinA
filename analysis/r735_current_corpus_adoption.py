@@ -35,8 +35,9 @@ What is re-run.
   H3 50,000) or, for a test whose calls over p +/- 2 SE are not decided on one of the layers, at R733's registered
   1,000,000: the calls, and C22's status under L on each layer, beside R733's registered statuses (HOLDS on R731's and
   R732's layers). A test run at the registered count on pools equal to R732's reproduces R733's registered result
-  exactly (H2's pool under L on R734's layer is R732's: a positive control of the engine and the seeds); the comparison
-  is recorded, and the adoption's test asserts it wherever a pool has R732's units and observed mean.
+  exactly (H2's pool under L on R734's layer is R732's: a control of the engine and the seeds, not of R525's tests,
+  which still have no positive control); the comparison is recorded, and the adoption's test asserts it wherever a
+  pool has R732's units and observed mean.
 - The KU-RO and KI-RO rounds R716 ran in R712's sandbox (R397, R459, R533, R558) run on three corpora:
   - the baseline;
   - the current corpus as it stood before this round (R710 without R735: R734's layer, rebuilt byte for byte);
