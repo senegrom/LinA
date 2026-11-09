@@ -1839,6 +1839,9 @@ HT 87, HT 93a, HT 94b, HT 45b and HT 11a, for the later census of GORILA I–IV'
 upstream merges PR #14 and a round of its own decides whether "the site's text" moves with it. PR #14 is not merged;
 if its later commits are rewritten, a new build needs a new round.
 
+*2026-11-09: the user dropped the layer entry for GO 2r: none is added, and R654's GO 2 variant keeps R729's note.
+R735-06's [?]-SE at GO 2r .4 stays in the layer and its change log.*
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*
