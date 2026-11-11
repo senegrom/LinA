@@ -19,8 +19,17 @@ archive's newest round when this audit was added, in ae2761d) and the unnumbered
 archive scripts pinned by content in ``LEGACY_UNNUMBERED_SHA256``.  A machine
 path in any other analysis script (a later round, a new or edited unnumbered
 script, a script in a subfolder) is a MACHINE_SPECIFIC_PATH warning, as it is in
-maintained code outside the archive.  The audit is read-only, deterministic, and
-uses only the Python standard library.
+maintained code outside the archive.
+
+The path check reads ``*.py`` files only, not results files, reports or Markdown.
+It knows drive paths with a slash or backslash after the colon, backslash UNC
+paths, ``/home/<name>/`` and ``/Users/<name>/`` paths, and drive paths as Git
+Bash, WSL and Cygwin write them (``/e/...``, ``/mnt/e/...``, ``/cygdrive/e/...``).
+It does not know other forms, such as a drive letter with no slash after the
+colon, ``~`` or environment variables.  A ``*.py`` file that cannot be read as
+UTF-8 is an UNREADABLE_PYTHON_FILE warning, because its paths cannot be checked.
+
+The audit is read-only, deterministic, and uses only the Python standard library.
 """
 
 from __future__ import annotations
@@ -47,6 +56,14 @@ WINDOWS_ABS_RE = re.compile(
     r"(?<![A-Za-z0-9_])(?:[A-Za-z]:[\\/]|\\\\[A-Za-z0-9_.-]{2,}[\\/]+[A-Za-z0-9_.-])"
 )
 POSIX_HOME_RE = re.compile(r"(?<![A-Za-z0-9_])/(?:Users|home)/[A-Za-z0-9_.-]+/")
+# Drive paths as Git Bash (MSYS), WSL and Cygwin write them: a one-letter drive
+# segment, alone or after mnt/ or cygdrive/, then a further segment and a slash.
+# The slash must open the path: after a name character, a dot, a tilde, a slash, "<"
+# or "-" it is part of a URL, a longer path, a closing tag or an option.
+POSIX_DRIVE_RE = re.compile(
+    r"(?<![A-Za-z0-9_.~/<-])/(?:[A-Za-z]|mnt/[A-Za-z]|cygdrive/[A-Za-z])/[A-Za-z0-9_.-]+/"
+)
+MACHINE_PATH_PATTERNS = (WINDOWS_ABS_RE, POSIX_HOME_RE, POSIX_DRIVE_RE)
 
 CANONICAL_PATHS = (
     "README.md",
@@ -413,13 +430,16 @@ def _iter_python_files(root: Path) -> Iterable[Path]:
 def _path_hits(text: str) -> list[tuple[int, str]]:
     hits: list[tuple[int, str]] = []
     seen_lines: set[int] = set()
-    for pattern in (WINDOWS_ABS_RE, POSIX_HOME_RE):
+    # Lines are split at LF only, as _line_number counts them: str.splitlines() also
+    # splits at a form feed and at U+2028, and would then show another line's text.
+    lines = text.split("\n")
+    for pattern in MACHINE_PATH_PATTERNS:
         for match in pattern.finditer(text):
             line = _line_number(text, match.start())
             if line in seen_lines:
                 continue
             seen_lines.add(line)
-            excerpt = text.splitlines()[line - 1].strip()
+            excerpt = lines[line - 1].strip()
             if len(excerpt) > 180:
                 excerpt = excerpt[:177] + "..."
             hits.append((line, excerpt))
@@ -454,13 +474,22 @@ def audit_absolute_paths(root: Path) -> list[Finding]:
     run_record_hits = 0
 
     for path in sorted(_iter_python_files(root)):
+        rel = path.relative_to(root)
         text = _read_text(path)
         if text is None:
+            # A script that cannot be read is not a script without machine paths.
+            findings.append(
+                Finding(
+                    "WARNING",
+                    "UNREADABLE_PYTHON_FILE",
+                    rel.as_posix(),
+                    "cannot be read as UTF-8 text, so its paths are not checked",
+                )
+            )
             continue
         hits = _path_hits(text)
         if not hits:
             continue
-        rel = path.relative_to(root)
         if is_legacy_analysis_script(rel, text):
             legacy_files += 1
             legacy_hits += len(hits)
