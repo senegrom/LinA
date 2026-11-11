@@ -1825,9 +1825,12 @@ fragment.
 
 *2026-11-08: by the user's decision of 2026-11-06, KH 94 .1 and the erasures at KH 99 and THE Zb 3 went into PR #14
 as its optional commits 25 and 24, offered as refinements the editions support: PR #14's own inventories had judged
-the site's trailing marks at KH 99 and THE Zb 3 not false. KH 85 did not, since the editions disagree there and the
-same inventories judged the site's two rows not an error. The census above reads the 23-commit build (a527928);
-commits 24 and 25 came after it.*
+the site's trailing marks at KH 99 and THE Zb 3 not false. KH 85 did not: the user did not choose it. There GORILA
+III 99's tabular copy and Younger's table write `*304` and CYP as two entries on line .3, which the site follows,
+GORILA V's sign list counts the pair as one complex sign (A 633), and PR #14's first inventory had judged the site's
+two rows not an error. The census above reads the 23-commit build (a527928); commits 24 and 25 came after it.
+Corrected on 2026-11-11: this note first gave "since the editions disagree there" as the reason for KH 85, which was
+wrong.*
 
 Left open: a layer entry for GO 2r on R654's GO 2 variant, which the plan calls optional (it would need a new form of
 layer update, and nobody has decided it); censuses of Younger's hyphenated bullets in the records for which Younger is

@@ -42,7 +42,9 @@ git blob `f0b67addb2bab3cb145202360810bec8d26b2936`; sha256
 `2e191de5846ce51a087f9f44ce06536b2c05f381477691522c56fcd6a48a1a3f`; read
 through `LINA_PR14_BUILD`, default
 `data/intake/local/lineara_pr14/LinearAInscriptions.js`). R735 compares the
-layer with the final build of 23 commits (head a527928; sha256
+layer with the final build of 23 commits (head a527928, to which the pull
+request added the optional commits 24 and 25 on 2026-11-08, head c8c0eb1, which
+R735 does not read; sha256
 `cf741f036a1108e306aff8ac10c4aded5acc50e89042c4057bc4364bc9a053de`; git blob
 `cde281941293e4957fa4d32aa147f2af19f30d14`, commit 23's
 `LinearAInscriptions.js`; read through `LINA_PR14_FINAL_BUILD`, default

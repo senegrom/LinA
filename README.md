@@ -289,7 +289,7 @@ cd LinA
 python analysis/<round-script>.py     # any analysis/rNNN_*.py — prints and writes *_results.txt
 ```
 
-The committed corpus snapshot is in `data/lineara.xyz/inscriptions.json` (1,721 database records, JSON) and `data/linear_a_corpus.tsv` (compact TSV). No API calls, no network dependencies — everything is local and deterministic. The test suite runs with `python -m unittest discover -s tests`. On 2026-11-06, after R735, it has 768 tests; the full run on Windows passes with 13 skips, or 3 with the local research inputs. The last recorded run on a fresh checkout was at 446 tests (1f3b10e, 2026-09-28). The pre-registered predictions ledger is `analysis/r563_predictions_ledger_results.txt`.
+The committed corpus snapshot is in `data/lineara.xyz/inscriptions.json` (1,721 database records, JSON) and `data/linear_a_corpus.tsv` (compact TSV). No API calls, no network dependencies — everything is local and deterministic. The test suite runs with `python -m unittest discover -s tests`. On 2026-11-11 it has 775 tests; the full run on Windows passes with 13 skips, or 3 with the local research inputs (in both counts one skip is a subtest of a test that passes). The last recorded run on a fresh checkout was at 446 tests (1f3b10e, 2026-09-28). The pre-registered predictions ledger is `analysis/r563_predictions_ledger_results.txt`.
 
 ---
 
