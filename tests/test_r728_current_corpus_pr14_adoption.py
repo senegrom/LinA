@@ -17,6 +17,9 @@ REPORT = ROOT / "reports" / "r728"
 # R733 (a registered round) names the current corpus's path only to read R731's and R732's layers from git blobs
 # at pinned revisions: it reads no current corpus and has no adoption round of its own to classify it.
 NOT_CONSUMERS = {"analysis/r733_r525_notation_retest.py"}
+# R736's census (a round with no adoption round) reads the current corpus as R735 left it and pins that layer's
+# sha256 in its report: a reader that the next adoption round has to classify.
+LATER_READERS = {"analysis/r736_younger_bullets_census.py"}
 
 
 def _load(name, rel):
@@ -108,7 +111,7 @@ class R728CurrentCorpusAdoption(unittest.TestCase):
         r735 = _load("r735_adoption_for_r728_test", "analysis/r735_current_corpus_adoption.py")
         new = ((set(r729.CONSUMERS) | set(r730.CONSUMERS) | set(r731.CONSUMERS) | set(r732.CONSUMERS)
                 | set(r734.CONSUMERS) | set(r735.CONSUMERS)) - set(self.mod.CONSUMERS))
-        new |= NOT_CONSUMERS
+        new |= NOT_CONSUMERS | LATER_READERS
         self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(sorted(set(cons["found"]) - new), self.data["consumers"]["found"])

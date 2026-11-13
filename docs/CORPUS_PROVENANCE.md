@@ -57,6 +57,26 @@ decisions where the later commits write a place otherwise; if upstream merges
 the pull request, a round of its own decides whether "the site's text" moves
 with it.
 
+R736, a census of Younger's bullets that changes no data, reads two further
+local inputs. Neither is committed: the commentary is John Younger's, and the
+report quotes it only around a bullet. The site's copy of the commentary is the
+1,694 files `commentary/*.html` of lineara.xyz, each equal to its blob at
+upstream master 9c81beb. It is read through `LINA_YOUNGER_COMMENTARY` (default
+`data/intake/local/r736/commentary`) and pinned by the sha256 of the sorted
+lines "record name, tab, sha256 of the file"
+(`58d0a1d623daa70fd33780e04122a8408f69c5b2cd4528c5357166094a25b434`). Younger's
+own pages are read as the Wayback Machine holds them, through
+`LINA_R736_INPUTS` (default `data/intake/local/r736`, folder `younger_pages`):
+HTtexts.html and misctexts.html in the captures 20190416193018 and
+20190416192926, the state whose bullets the copy holds, and 20231208100907 and
+20231103092052, the last captures with content, each file pinned by sha256,
+together with the archive's index of the two pages as fetched on 2026-11-12.
+The script checks that each file's SHA-1 is the index's digest for its capture,
+that every later capture is the same content or an error page, and that the
+copy holds the bullets of the page of 2019 (all but one, at SKO Zc 1); without
+the local copies the committed report stands, and the test that needs them
+skips.
+
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
 crosswalk.

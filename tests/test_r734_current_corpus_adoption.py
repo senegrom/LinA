@@ -161,6 +161,8 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         cons = self.mod.consumers()
         r735 = _load("r735_adoption_for_r734_test", "analysis/r735_current_corpus_adoption.py")
         new = set(r735.CONSUMERS) - set(self.mod.CONSUMERS)
+        # R736's census: a later reader of the current corpus, not yet classified by an adoption round
+        new |= {"analysis/r736_younger_bullets_census.py"}
         self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(len(set(cons["found"]) - new), 21)      # 20, and R733's script (classified: not a reader)

@@ -272,6 +272,14 @@ rescoring) read translatedWords: none names the field, in its own code or in a l
 R730's adoption rounds check this, and R731's, R732's, R734's and R735's repeat the check; on R735's layer the 46
 scripts are those of R734's check, and none names the field).
 
+R736's census of Younger's bullets (`analysis/r736_younger_bullets_census.py`) reads the layer as R735 left it and pins
+its sha256. It changes nothing in this folder. No adoption round has classified it as a reader yet: the next one has to,
+and has to run the census on its layer. On R735's layer the census finds five unread or lost signs that Younger counts
+and the layer neither writes nor records, each a lost element of a complex sign: CR Zg 3's `VINum+[•]`, KH 8 .3's
+`VIR+[•]` and MA 6 a.1, c.1 and c.2's `*180+[•]`. At the last four the token is `VIR+[?]` or `HIDE+[?]`, the site's name
+of the sign, which stands for the plain sign as well. SY Za 3's signs stay an open variant, and Younger's later page
+reads IO Za 2 .2 as I-DA-•[ where the layer has `I-[?]-[?]`, and PE Zb 7 .b as JA-WA-VIR [•] where it has `JA-WA-PI 1`.
+
 **Files:**
 - `changelog.tsv`: one row per change (record, class, locus, before, after, source).
 - `manifest.json`: the hashes of the inputs and outputs. Since R729 the data modules are hashed as text with LF line

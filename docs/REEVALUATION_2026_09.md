@@ -1462,6 +1462,7 @@ differences between the glyph strings and the token lists; Younger's bullets in 
 alternatives beyond the sample R732 records; and the PH(?)31b facsimile's image map, one sign off (upstream). R734
 takes up KH 79's token lists, KN Zc 6's line breaks, the gaps of unknown length (they keep their [?], with a flag) and,
 for GORILA V's corrigenda, the editions' alternatives; GORILA I–IV's own apparatus is a later census (§30).
+R736 is the census of Younger's bullets (§32).
 
 ## 29. R525's entry ordering with a notation-aware parser (R733)
 
@@ -1639,6 +1640,7 @@ bullets, the PH(?)31b image map). *R735: step G6 writes Younger's bullets as [?]
 build writes them, five by LinA's rules (ZA 6a, where GORILA's normalised copy prints the dot too, and GO 2r, IO Za 11,
 SY Za 12 and SY Za 8, for which Younger is the only edition held) and three by the answer B to Q1 (SY Za 1, ARKH 4a,
 IO Za 2); a census of Younger's bullets is still to be done, and the other items stay open (§31).*
+*R736: that census is done (§32).*
 
 ## 31. PR #14's final build (R735)
 
@@ -1844,6 +1846,191 @@ if its later commits are rewritten, a new build needs a new round.
 
 *2026-11-09: the user dropped the layer entry for GO 2r: none is added, and R654's GO 2 variant keeps R729's note.
 R735-06's [?]-SE at GO 2r .4 stays in the layer and its change log.*
+
+*2026-11-13: R736 is the two censuses of Younger's bullets that this section left open, as one census (§32). It finds no
+further unrecorded place of either kind, and five unrecorded lost elements of complex signs; the other items stay open.*
+
+## 32. A census of Younger's bullets (R736)
+
+R735's step G6 wrote the unread and lost signs that Younger prints in a word in eight records and recorded a ninth such
+place, MI 2 .1, as an open variant. §31 left two censuses open: of Younger's hyphenated bullets in the records for which
+Younger is the only edition held (places like GO 2r, IO Za 11, SY Za 12 and SY Za 8), and of the places where Younger
+counts a sign and GORILA writes only the hyphen into the break (like SY Za 1, ARKH 4a and IO Za 2). R736 is one census
+for both (`analysis/r736_younger_bullets_census.py`). It classes every bullet of the site's copy of Younger's commentary
+by its form and asks, of each bullet that is no divider by its form, whether the layer writes it or records why not. It
+is post hoc and changes no data: it reads the layer as R735 left it (sha256 `34cde298…`) and reports. An independent
+review of the round's first results corrected two of them and tightened its checks: the matcher had taken the `[?]` in
+two of the site's sign names for a lost sign that is written, and the last state of Younger's pages had been read
+without the bullets that he pasted in UTF-8. What follows is the corrected round.
+
+**What is read.** Part 1 reads the site's copy of Younger's commentary, the 1,694 files `commentary/*.html` of
+lineara.xyz, each equal to its blob at upstream master 9c81beb. The copy is a local input, read through
+`LINA_YOUNGER_COMMENTARY` and pinned by a hash over its record names and file hashes; it is not committed. It is
+pretty-printed HTML, so the white space between inline elements is lost. The parser therefore keeps two boundaries
+apart: a hard space, which Younger typed inside one piece of text, and a soft boundary, where a tag parts two pieces of
+text and the copy cannot show whether a space stood there. Part 2 reads Younger's own pages as the Wayback Machine holds
+them (HTtexts.html and misctexts.html; local inputs read through `LINA_R736_INPUTS`, pinned by sha256, not committed):
+the capture of 2019-04-16, whose bullets the copy holds, all but one (below), and the last capture with content, of
+2023-12-08 for HTtexts and of 2023-11-03 for misctexts. The archive's index of the two pages, as fetched on 2026-11-12,
+is pinned as well. By it each file is the capture it is cited as (its SHA-1 is the index's digest), the last content was
+first captured on 2023-07-19 (HTtexts) and on 2023-08-05 (misctexts) and was last seen on 2024-01-09, and every capture
+from 2024-02-24 on is an error page. The pages are Windows-1252 with some text that Younger pasted in UTF-8, in the
+later ones eleven bullets among it; the script reads both and counts the bullets on the bytes as a check.
+
+**The classes.** Younger writes a bullet for a word divider, for an unread sign and, in brackets, for a lost or
+illegible sign. The copy holds 672 bullet characters, 46 of them on nine pages that repeat another page (HT 62 and HT 73
+repeat HT 62+73), and the census classes the other 626, on 235 pages, by the form of the unit they stand in. 449 are
+dividers by their form: a bullet alone, set apart by spaces (356); a bullet set against a group with no hyphen (66); a
+bullet alone beside a break mark (22); and a bullet that is all its cell holds (5). The other 177, in 135 groups on 92
+pages, are the census's class: a bullet or a run of bullets in brackets, inside a group (89 bullets) or alone (30); a
+bullet joined to a group by a hyphen (29); a bullet as an element of a complex sign (24); two or more bare bullets in a
+row, which cannot be dividers (3, on one page); and a bullet between erasure brackets (2). A unit that fits two classes
+takes the first of: erased, a bracket alone, complex sign, bracketed, hyphenated. These are the bullets that Younger
+counts as unread or lost signs, with six that are lost or erased dividers written the same way (HT 140 .2, HT 27 b.6, IO
+Za 2 .1, HT 123+124 a.8 and two in ARKH 2's commentary). 79 of the 135 groups stand in the rows of Younger's tables and
+56 in running text, which holds the transcriptions of the texts that have no table as well as his commentary.
+
+**Against the layer.** Each group is matched, by its signs, against the tokens of its page's records. A `[?]` that a
+plus joins to a sign does not count: it is part of the sign's name. The site names AB 100/102 `VIR+[?]` (31 times as a
+token of its own) and AB 180 `HIDE+[?]` (8 times) wherever they stand, and the layer writes a lost element of a complex
+sign as `+[ ]`. 83 groups are written: a token holds the group with [?] at every bullet (81), or adjacent tokens do (2).
+47 are not written and have a reason. For 32 the reason states something about the layer, and a check shows that the
+thing it points at is there: the same reading in the layer's notation (17: a lost element as `+[ ]`, a sign's label,
+another division into tokens, a lost divider as a divider token); an open variant at that place (9); a rule or a
+decision (3: AP Za 2's two gaps, where GORILA IV 5 prints an open gap between the fragments and R730-07 undid two
+merges, and KH 99's erased sign, which R732-07 removed); a lead that a note or a flag already holds (3: HT 128a's
+GRA[+•] twice, in R734's note on leads, and THE Zb 11's line, in R734's flag on THE Zb 13). For 15 the reason stands on
+Younger's text: the bullet is in his commentary or in an alternative that he offers (12), or the page is no record (3).
+Five groups are candidates, signs that Younger counts and the layer neither writes nor records (below).
+
+**The control.** R735 dealt with nine places of the kind the census looks for: it wrote eight and recorded the ninth. On
+R734's layer (R710's build without R735, its sha256 checked) the census must find exactly those nine as the candidates
+that are no candidates on the current layer; on the current layer the eight must be written and the ninth a variant. It
+does: ARKH 4a, GO 2r, IO Za 11, IO Za 2, SY Za 1, SY Za 12, SY Za 8 and ZA 6a are written, and MI 2 .1 is R735's open
+variant. The variant is looked for at its locus, since an older variant of MI 2, for line .4, quotes the same bullet in
+passing. On R734's layer 75 groups are written; the current 83 are those and the eight. All nine are hyphenated bullets,
+as the census classes them: the control answers for that class, and the bracketed and the ligatured classes have no such
+known answer.
+
+**Five checks of the census itself.** First, every bullet character of the copy is classed: the files hold 672, the
+repeated pages 46, and the classes sum to 626. Second, the copy is compared with Younger's own page of 2019 bullet for
+bullet, entry by entry. The page has 605 bullets, and the copy holds all of them but one, the divider of SKO Zc 1's
+first fragment, whose two lines of transcription it lacks (the layer has the divider). The copy's other 22 are text that
+it repeats: the lines of AP Za 1 and AP Za 2 under the heading "Types of Supports", two lines of commentary on AP Za 2,
+and a paragraph on HT 34. Five entries stand on a page of another name (HT 116's table, PH(?) 31's second table, HT W
+231 C, the notes to HT Zd 155-157, KN Wa 40). The copy is not that capture itself: two of its files hold text that the
+capture lacks, with no bullet in it (the heading IO Zb 10, a later name of IO Za 10, and an analysis appended to HT 85).
+Third, the census is of pages, not of records. 100 records of the layer are named by no page, since names are matched as
+they stand (Younger's THE tablet 4 is the record THE tab. 4, and one page serves KH Wa 1001 and 1002), and 169 pages
+name no record. Three of those pages hold a bullet, and each is in the census's rows: two topical pages and THE Zb 11.
+Fourth, the match is by signs, not by line, so a written group could hide a second place with the same signs. Where a
+page prints a written group more often than its records hold a token for it, the round wants a note; there are three
+such groups, each one place printed twice, in the text and again in the commentary (HT 31 .1, KN Za 10 .b, KN Zc 7).
+Fifth, the soft boundaries are checked against the spaces that Younger typed. In his page of 2019 the groups of the
+census's class are the census's groups in 82 entries and differ in 10. In four the copy repeats or moves text (the
+heading "Types of Supports", HT 34, and PH(?) 31 with its second table). In three a tag hides a space in the commentary
+(HT 97, where Younger's spacing gives a fourth group that is printed twice, HT 122 and HT 140). In three Younger's
+spacing divides otherwise: at AP Za 2 the bracket of six bullets stands against I-KU-PA3-NA-TU-NA-TE, at KAM Zb 1 the
+three unread signs are a group apart from NU-RO, and SY Za 3 is taken up below. No difference moves a group between
+written and not written.
+
+**What the census finds.** No further unrecorded place of either kind that §31 named. Every hyphenated bullet of a
+transcription is written, is written in another division of tokens (PK Za 11) or stands in an open variant of the layer:
+MI 2 .1, SY Za 3, and PK Za 15, whose variant weighs GORILA's divider and cites Younger's sign. Three more are no
+transcription: Owens's reading of KN Ze 44, quoted on another page and written in that record; the group of KN Zc 7 as
+Younger's remark restates it, which is written; and a conjecture in Younger's commentary on HT 122. What the census does
+find is of a third kind, a lost element of a complex sign, which Younger prints as `+[•]`: five groups in four records
+that the layer neither writes nor records. Six places need a word.
+
+- CR Zg 3, a candidate. It is a sealstone (Hermitage 511; CMS XI 311). Younger prints `VINum+[•]/FIC` and adds "JGY:
+  doubtful signs": a wine sign with an unread element, a slash and FIC. The record writes `VIN ≈ NI ≈ VIN+RA` (the site
+  writes `≈` for Younger's "or" and for his slash, as at PE Zc 4); none of its three sign tokens is VIN with a lost
+  element. Its glyph string for VIN carries a lacuna mark, and the record has no variant, flag or note. Which editions
+  hold the stone was not established: the record links no edition page (187 records link none, GORILA's documents among
+  them), R736 did not look in GORILA or in CMS, and Younger's last page adds Del Freo and Zurbach 2011, p. 86, to the
+  heading.
+- KH 8 .3 and MA 6 a.1, c.1 and c.2, four candidates. Younger prints `VIR+[•][` and `*180+[•]`: VIR and *180, the site's
+  HIDE, with a lost ligatured element. The layer's tokens there are `VIR+[?]` and `HIDE+[?]`. Those are the site's names
+  of the plain signs: the same tokens stand where Younger prints `VIR[` (HT 68 .1) and `]*180` (MA 6b and 6d), and
+  R733's registration already reads their `[?]` as part of a label (§29). So the layer does not tell the lost element
+  apart, and no variant, flag or note holds it. By R730's census of GORILA V's printed attestations, a local input of
+  R730's, GORILA V files a complex sign with a lost element at all four places (A 567, 100/102+[.], at KH 8 .3; A 599,
+  180+[.], at MA 6a, c.1 and c.2), so both editions count the element; GORILA's pages were not read in this round. None
+  of the five candidates is a new place: R709's cross-check against Younger lists KH 8, MA 6 and CR Zg 3, and R732's
+  note on lost signs names CR Zg 3 among the screening's candidates that were not read. R734's lead on Younger's lost
+  ligatured elements (§30) names none of them.
+- SY Za 3, where Younger is the only edition held for the second fragment and the layer already records his reading.
+  R732 left an OPEN_EDITION variant there and did not write the signs: its note calls unsettled whether SE-KA-NA-SI, the
+  lost sign and TE are one group, since the copy's HTML drops the spacing. Younger's own page prints
+  `]•-•-•SE-KA-NA-SI[•]TE[`, in 2019 and in 2023: no space stands at the three joints that the copy left open, and no
+  hyphen either. So the copy hid nothing, and Younger's text neither parts the three unread signs, SE-KA-NA-SI, the lost
+  sign and TE nor joins them as one word. The token lists lack the three unread signs, the lost sign and TE. The first
+  edition of the second fragment (ArchEph 2008) is not held. Whether the layer writes them, and in how many tokens, is
+  the user's call: the decisions of 2026-10-21 write one [?] for each lost sign where both editions agree on the count
+  (Q1 A) and let the post-GORILA records follow Younger where he is their only edition held (Q3 a), and SY Za 3's first
+  fragment is GORILA's.
+- IO Za 2 .2, a reading that Younger changed after the site copied him. The page of 2019 and the copy have I-•-•[; the
+  last state has I-DA-•[, with DA underlined as doubtful. Younger now reads DA, as GORILA V 19 does, and one unread sign
+  after it. The layer writes I-[?]-[?] (R735-13, from the copy and the user's answer B to Q1) and holds GORILA's I-DA[
+  as an open variant. With the later reading both editions give I, DA and a third sign position.
+- PE Zb 7 .b, a second reading that Younger changed. In 2019 the text is ]-A and JA-WA-PI 1, with the remark that the 1
+  is a tall vertical stroke, perhaps too tall to be a number. The last state has `.a: ]-A` and `.b: JA-WA-VIR (100/102)
+  [•]`; its remark now speaks of the last sign of line b and still of "the PI". By position VIR stands for PI and a lost
+  or illegible sign for the numeral, which Younger does not say. The layer writes ]A and JA-WA-PI 1, and the record has
+  no variant. Younger cites Hallager 2008, 359, which R736 did not consult.
+- THE Zb 11, the only bare bullets in a row. Younger's line `.1: • • • VIN+TE 120` stands on a page that names no
+  record. R734's flag `concordance_uncertain` on THE Zb 13 already quotes the line and weighs whether Younger's THE Zb
+  11 describes that pithos, so the census files it as a lead that is noted.
+
+**Lone bullets.** The form does not settle what a lone bullet is, and the census adjudicates none. It checks 93 of them
+against the layer's divider tokens: those set against a group (66), beside a break (22) or all that their cell holds
+(5). At 71 the layer has a divider token beside the group. At 9 no group stands beside the bullet, and the record has a
+divider at a line's edge or beside a damage mark, which is not tied to the place. The other 13 are noted. Four stand on
+the two topical pages, and two in Younger's commentary on AP Za 2. Four are open variants of the layer, each of them the
+question whether the bullet is a sign (KH 12 .2, MI 2 .4, HT 28 b.6, HT W 231 C). At two the divider is in the layer in
+another form (HT 93a's GRA+PA3, PO Zc 1 after a remark of Younger's). And the whole text of KN Wb 51 is one bullet, an
+unread sign, which the layer writes as [?] at KN Wa 51 (R734). The 356 bullets alone between spaces are counted, not
+checked; one of them, at HT 86 b.1, stands in an erased passage. Where a bullet stands at the edge of a text in a record
+that links no edition page, the layer's divider is only the site's rendering of that bullet, and it may be an unread
+sign: PSI Za 2, whose whole text is `•[`, KN 49 (`]•L[`), SY Za 11 (`• RO-QA[`) and the first bullet of SY Za 12 (`]•
+A-•[`), of which PR #14's notes say that it cannot be decided without ArchEph 2008. Younger's text cannot decide these,
+and the layer has no note on them.
+
+**Younger's pages, 2019 to 2023.** Part 2 compares, entry by entry, the bullet tokens other than a bare bullet between
+the page of 2019 and its last state. The pages are cut at their headings into 599 and 613 entries (HTtexts) and 511 and
+537 (misctexts); HTtexts goes from 282 bullets to 286, misctexts from 323 to 324. Two readings changed: IO Za 2 .2 and
+PE Zb 7 .b (above). Two differences are commentary only: PH 2's note on .1 no longer offers a divider as an alternative
+to the numeral 1, and a new paragraph on HT 93 restates the O-TI-[•] of row a.6-7. Five entries have a new name and keep
+their bullet: KN Wc 43 is KN Wy 43, KN Wa 40 is KN 49, PSI Za 2 is PSE Zb 2, THE tablet 5 is "THE page? tablet 5", and
+PE Zg 6 is PE 6, where each of the two words now has a divider after it that the layer does not have. Among the bare
+bullets, which that comparison leaves out, four entries changed their count: the main table of HT 123+124 lost the
+divider after *188-DU at b.3, which the entry's second table and the layer keep; IO Za 16 lost its continuous text of
+.a-.b; HT 96 and HT Wc 3004 gained commentary. The report also lists the names that only one state has (none and one in
+HTtexts, 20 and 46 in misctexts): renames and entries that Younger added later, such as KE 6, LACH Za 1 and PK Za 27,
+whose line has two dividers where the layer's record has none. The names are not adjudicated; every bullet of those
+entries is listed, and none is of the census's class, bar those of the renamed KN Wy 43 and PE 6.
+
+**Limits.** The census reads Younger's text only: an illegible sign that only GORILA prints is not found here. It reads
+bullets only: Younger's "vest.", his empty brackets (among them the '+[ ]' of R734's lead) and his question marks are
+other notations. Lone bullets are counted and partly checked, not adjudicated. The reasons' checks are existence checks:
+they show that a variant stands at the place or that a token, a correction, a note or a flag is there, not that the
+reason is right; the 47 reasons were read against the layer and the cited rounds by the round and by its review. The
+control answers for hyphenated bullets alone. GORILA, CMS and the first editions were not consulted: what GORILA prints
+is cited from earlier rounds. Part 2 compares bullets, not readings: what else Younger changed after 2019 is outside it.
+
+**Nothing is changed.** Six things are the user's call, and each would change the current corpus and so need an adoption
+round: whether the layer writes SY Za 3's signs, and in how many tokens; a note, a variant or a lost element for CR Zg
+3; how the layer shows the lost element of GORILA V's A 567 and A 599 at KH 8 .3 and MA 6, where its token is the site's
+name of the plain sign; IO Za 2 .2 as I-DA-[?], on Younger's later reading; PE Zb 7 .b, where Younger's later page reads
+JA-WA-VIR and a lost sign for JA-WA-PI 1; and whether the lone bullets at the edge of PSI Za 2, KN 49, SY Za 11 and SY
+Za 12 get a note. R736 makes none of these changes. The census script reads the current corpus and pins its sha256, so
+it is a reader of the layer that no adoption round has classified: R728's to R735's tests of the readers name it as a
+later reader, and the next adoption round, which R736's own test of the layer's hash will stop, has to classify it and
+run the census on its layer. The report quotes Younger's text only as far as a bullet needs, a cell cut to 60 characters
+on each side. `tests/test_r736_younger_bullets_census.py` checks the parser, the classes and the reading of Younger's
+pages on made-up text; derives every row's outcome and every checked divider's answer again from the committed report
+and the committed layer; and, where the local inputs are present, runs the round again to the committed report byte for
+byte.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

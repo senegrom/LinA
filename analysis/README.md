@@ -12,7 +12,7 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r735`
+- 2026 reevaluation programme: `r687`–`r736`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with
   `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734` and
   `r735` (the errata data and the adoption re-runs).
@@ -567,6 +567,37 @@ check under L, R727's re-run, the rescoring, the sources of the moves) agree wit
 gains step G6; R734's tests rebuild R734's layer with build(with_r735=False) and read R734's numbers from R734's own
 reports, and R734's adoption test reads the R711-R714 values and the manifest as R734 left them from
 `reports/r735/before_r735.json`; R728's to R732's consumer tests include R735's two scripts.
+
+R736 is a census of Younger's bullets against the current corpus (`r736_younger_bullets_census.py`; post hoc; no data
+changes). R735 left it open: are there other places where Younger counts an unread or lost sign and the layer neither
+writes it nor records why not? The script reads two local inputs, neither committed: the site's copy of Younger's
+commentary (`LINA_YOUNGER_COMMENTARY`; 1,694 files, pinned by a hash over record names and file hashes) and Younger's
+own pages as the Wayback Machine holds them, with the archive's index of them (`LINA_R736_INPUTS`; pinned by sha256).
+Without them it stops with a message. It classes all 626 bullets of the copy's 235 distinct pages by their form (449
+dividers, 177 of the census's class) and matches each of the 135 groups of the second kind against the tokens of the
+layer as R735 left it: 83 are written, 47 have a reason, 32 of them with a check on the layer, and five are candidates,
+each a lost element of a complex sign (CR Zg 3, KH 8 .3, MA 6 a.1, c.1 and c.2). A `[?]` that a plus joins to a sign is
+part of the sign's name (`VIR+[?]`, `HIDE+[?]`) and does not count as a lost sign that is written. The control holds: on
+R734's layer, build(with_r735=False), the candidates that are none on the current layer are R735's nine places, the
+eight it wrote and MI 2 .1, which it recorded. The script writes no report if the layer is not R735's, if the control
+fails, if the candidates are not those of `CANDIDATES_EXPECTED`, or if a divider that the layer does not show, a written
+group that a page prints twice or a difference from Younger's pages has no note. Part 2 compares the copy with Younger's
+page of 2019 bullet for bullet (the copy lacks one, at SKO Zc 1), checks the census's rows against the spaces that
+Younger typed (82 entries agree, 10 are noted) and compares that page with its last state on record, of 2023: two
+readings changed, IO Za 2 .2 (I-DA-•[ for I-•-•[) and PE Zb 7 .b (JA-WA-VIR [•] for JA-WA-PI 1). The outputs are
+`reports/r736/younger_bullets_census.json` and `r736_younger_bullets_census_results.txt`; the report quotes Younger's
+text only around a bullet.
+
+R736's tests. `tests/test_r736_younger_bullets_census.py` has three groups. The first checks the parser, the classes,
+the rule for sign names, the checks of the reasons and the reading of Younger's pages on made-up text. The second checks
+the committed report against the committed layer with no local input: every row's outcome and every checked divider's
+answer is derived again from the report's own units and the layer, every reason is used and its check holds on the layer
+and fails on an empty one, and the counts, the control, the candidates and Part 2's records are the report's. These
+tests recompute with the round's own functions, so they guard against a change of the layer or of the functions, not
+against an error that both share. The third, where the local inputs are present, runs the round again to the committed
+report byte for byte. The census describes the layer as R735 left it, so a later round that changes the current corpus
+meets the test of the layer's hash and has to run the census again on its layer. R728's to R732's tests of the readers
+name the script as a later reader, R734's adds it to its set, and R735's takes it out of its scan.
 
 ## Cretan Hieroglyphic legacy guard
 
