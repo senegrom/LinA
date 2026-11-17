@@ -1,0 +1,54 @@
+==============================================================================
+R737 -- R736'S FINDS AND THE CURRENT CORPUS: STEP G7, AS DATA (post hoc)
+==============================================================================
+
+DECISIONS  the user's, of 2026-11-15, on the six places R736 left open:
+  IO Za 2 .2: write I-DA-[?]: both editions now give I, DA and a third sign position (R737-01)
+  PE Zb 7 .b: Younger's later reading is an open variant; no change of the text without Hallager 2008 (R737-02)
+  KH 8 .3, MA 6 a.1, c.1, c.2: a note on the four tokens, not a new token form (R737-03)
+  CR Zg 3: an open variant, after a look at GORILA V and at Del Freo and Zurbach 2011, 86 (R737-04)
+  SY Za 3: R732's open variant stays, with what Younger's own page shows; the signs are not written until ArchEph 2008 is at hand (R737-05)
+  four lone bullets: one note, no change of the text: PSI Za 2, KN 49, SY Za 11, SY Za 12 (R737-06)
+
+STEP G7  1 record, 2 rows:
+  IOZa2    sign_as_both_editions    words, transliteratedWords token 15    'I-[?]-[?]' -> 'I-DA-[?]'
+  IOZa2    sign_as_both_editions    parsedInscription, transcription       '𐘚#|#' -> '𐘚𐘀#|#'
+         against R735's layer the text moves in IOZa2 alone, in the token and the two string fragments named, with the gloss kept: True
+STEP H   R732's rule, unchanged: rows 607 -> 607; gone 0, added 0, changed 0; edge marks 11 (as recorded: True); inner losses as recorded: True; withheld marks 111 -> 111 (the same marks: True)
+
+LOST SIGNS tokens with a [?] outside a complex sign: 94 in 74 records -> 94 in 74 ({'alone': 13, 'inner': 28, 'leading': 24, 'trailing': 29} -> {'alone': 13, 'inner': 28, 'leading': 24, 'trailing': 29}); uncounted gaps keep their [?] and carry the flag: True
+GLYPH STRINGS parsedInscription equal to the concatenated glyph tokens / differs / empty: 1596 / 110 / 15 -> 1596 / 110 / 15; now equal: none; now empty: none; now differing: none
+WORDS    standard damage filter (R687/R692/R698): 593 types / 852 tokens -> 593 / 852; types lost: none; gained: none; tokens moved: none
+WORDS    R705's lexicon: 593 types / 852 tokens -> 593 / 852; types lost: none; gained: none; tokens moved: none
+TRANSLATEDWORDS records out of step: 0; stale glosses (R735's census, which leaves out the records of F, G and G2, IO Za 2 among them): 0; IO Za 2's token keeps the site's gloss: True
+
+OPEN VARIANTS (R737: 2 in 2 records; not applied):
+  PEZb7    line .b (tokens 2-3): JA-WA-PI | 1 (kept) / JA-WA-VIR (100/102) [•] (Younger's page in its last state): three signs, the third A 100/102, and a bracketed bullet, where his page of 2019 and the record have JA-WA-PI and the numeral 1 (OPEN_EDITION)
+  CRZg3    token 0 (with tokens 1-4, the record's alternatives): VIN ≈ NI ≈ VIN+RA (three sign tokens with the site's '≈' between them; token 0's glyph is VIN LACUNA) (kept) / VINum+[•]/FIC (Younger): a wine sign with a lost or unread element in ligature, or the fig sign; two alternatives, both 'doubtful signs' (OPEN_EDITION)
+RESOLVED (variants step G7 settles): IOZa2 R731-IOZa2 (I-DA-[?])
+NOTES ON VARIANTS: SYZa3 between tokens 1 and 2 (the glyph strings' SI LACUNA TE LACUNA SI); note checks that give way: IOZa2 line .2 (token 15) (R735: token 15 I-[?]-[?] -> I-DA-[?])
+FLAGS    CRZg3 attribution_disputed; KH8 lost_element_not_in_label; KN49 divider_or_unread_sign; MA6a lost_element_not_in_label; MA6c lost_element_not_in_label; PSIZa2 divider_or_unread_sign; SYZa11 divider_or_unread_sign; SYZa12 divider_or_unread_sign
+LAYER    open variants 197 in 146 records -> 198 in 147; resolved 10 -> 11 (in 11 records); flags 36 on 30 records -> 44 on 38
+         the annotations move in 11 records, those that R737's tables name, each as its table says: True
+         R710's build sha256 8c6ee7ec29b3e033... (R735's layer 34cde29883b2af4f...); the committed layer is this build: True
+
+R736'S CENSUS  run again on both layers (135 groups of the census's class, 93 dividers checked): on R735's layer it reproduces R736's committed rows and dividers: True
+         outcomes on R735's layer: CANDIDATE 5, COMMENTARY 12, LEAD_NOTED 3, LINA_NOTATION 17, LINA_RULE 3, NOT_A_RECORD 3, VARIANT 9, WRITTEN 81, WRITTEN_SPLIT 2
+         outcomes on the new layer: COMMENTARY 12, LATER_READING 1, LEAD_NOTED 3, LINA_NOTATION 17, LINA_RULE 3, NOTE_ON_RECORD 4, NOT_A_RECORD 3, VARIANT 10, WRITTEN 80, WRITTEN_SPLIT 2
+  CRZg3        VINum+[•]/FIC    CANDIDATE -> VARIANT
+  IOZa2        I-•-•[           WRITTEN -> LATER_READING
+  KH8    .3    VIR+[•][         CANDIDATE -> NOTE_ON_RECORD
+  MA6    a.1   ]*180+[•]        CANDIDATE -> NOTE_ON_RECORD
+  MA6    c.1   *180+[•]         CANDIDATE -> NOTE_ON_RECORD
+  MA6    c.2   ]*180+[•]        CANDIDATE -> NOTE_ON_RECORD
+         candidates left: none; no divider's answer moves: True; Younger's later I-DA-•[, matched directly: OTHER on R735's layer, WRITTEN IOZa2 I-DA-[?] on the new one
+FINAL BUILD  a527928 (sha256 cf741f036a1108e3...): the layer's text differs from it in 154 records on R735's layer and in 154 on the new one, the same records; unexplained: none; IO Za 2's fields that differ: words, translatedWords, parsedInscription, transcription -> words, transliteratedWords, translatedWords, parsedInscription, transcription
+
+NOTE R736's finds (R737): R736's census changed no data and left six places to the user, who decided all six on 2026-11-15, each as it was recommended when R736's results were reported to the user (DECISIONS; the recommendations stand in no committed text). One changes the text (IO Za 2 .2, step G7); two are open variants (PE Zb 7 .b, CR Zg 3); two are notes, written as flags (the lost elements at KH 8 .3 and MA 6; the four lone bullets); one adds a note to an open variant that stays (SY Za 3). The flag attribution_disputed on CR Zg 3 is not one of the six: it records what the look at Del Freo and Zurbach 2011, 86, which the decision on CR Zg 3 asked for, found
+NOTE IO Za 2 .2 (R737): since R737 the last word of line .2 reads I-DA-[?]: DA is GORILA V 19's reading and, since the last state of his page, Younger's (doubtful); the third sign position is R735-13's. The glyph token is I DA LACUNA, both glyph strings take DA before the site's mark of the illegible sign, and the gloss stays 'I'. R731's open variant is resolved. PR #14's final build follows the site's copy of Younger's page of 2019 and writes the second sign as lost: the layer now differs from it in that sign (a lead for upstream; the user's call)
+NOTE lost elements of complex signs (R737): the layer writes a lost element of a complex sign as '+[ ]' in thirteen tokens: in eleven the site's token has it (HT 34's E+[ ], HT 39's KU+[ ] and DU+[ ]), and at TY 3a R730's step G2 wrote it for the site's NE-KI and KI (NE+KI+[ ] and KI+[ ]: GORILA V's A 514 and A 544, Younger's '+[ ]'). At KH 8 .3 and MA 6 a.1, c.1 and c.2 the evidence is of TY 3a's kind (a complex sign of GORILA V with a lost element, Younger's '+[•]'), but the site's token is its name of the plain sign, VIR+[?] and HIDE+[?], whose '[?]' is part of the name: the label does not show the lost element, and written as at TY 3a it would be VIR+[?]+[ ] and HIDE+[?]+[ ], a form the layer does not have. By the user's decision the tokens stay and a flag on each record says so; the decision was taken on a report to the user that did not name the precedent at TY 3a. At CR Zg 3 the record's VIN has the lacuna in its glyph only (step H marks no logogram), and Younger's 'VINum+[•]/FIC' is the open variant. R736's five candidates are these
+NOTE lone bullets at the edge of a text (R737): four dividers of the layer render a lone bullet of Younger's at the edge of a text for which he is the only edition held: before the break (PSI Za 2), after it (KN 49, SY Za 12) or at the start of the text (SY Za 11). A bullet is his divider and also his sign that could not be read, and with no group on one side of it his text does not decide. Each record carries the flag divider_or_unread_sign; no token changes. Where an edition or an earlier step gave a reason, the layer already holds such a bullet as an open variant (HT W 231 C, MI 2 .4, HT 28 b.6, KH 12 .2) or reads it as a sign (KN Wa 51)
+NOTE Younger's later pages (R737): the site copied Younger's commentary as it stood in 2019; his pages changed until 2023, and from 2024-02-24 on the archive holds error pages (R736, part 2: the Wayback Machine's captures, local inputs). R737 uses the last state as Younger's reading: where it agrees with GORILA against the site's copy, the layer takes the reading both editions print (IO Za 2 .2); where it differs from his own page of 2019 and no edition is held, the later reading is an open variant (PE Zb 7 .b). R736 compared the bullets of the two states, not the readings: what else Younger changed is not known
+NOTE leads (R737): recorded, not acted on. PSI Za 1 and PSI Za 2: Younger's entries are a pithos shoulder fragment and a pithos rim fragment from Pseira (PS 4370, PS 4163; Floyd 1995), which he renamed PSE Zb 1 and PSE Zb 2 in the last state of his page; the records, which carry the later names as second names, file both under Psykhro as stone vessels (site and support are metadata, step M's class). PE Zg 6: in Younger's last state the entry is PE 6, with a divider after each of its two words; the record has none (R736). PK Za 27: the entry that Younger added has two dividers that the record, which links its own edition, lacks (R736). Upstream: IO Za 2 .2 and PE Zb 7 .b bear on PR #14, which follows the site's copy of Younger's page of 2019; any step there is the user's call
+NOTE step H (R737): R737 keeps R732's step H unchanged (R731's wide line with R732-04's edge marks). Step G7 moves no row: token 15 of IO Za 2 ends with [?] before and after, and its glyph's closing lacuna is that sign's. Step H writes 607 rows, 11 of them edge marks; 111 marks stay withheld; R732's INNER_LOSSES do not move
+NOTE superseded (R737): R737's notes supersede earlier ones where it changes what they describe; the earlier modules stay pinned and unedited. R735's note on R731's IO Za 2 variant ('the alternative I-DA[ ... stays open') and R735 NOTES['lost signs (R735)']'s 'IO Za 2 .2 I-[?]-[?]' describe the layer before R737: the token is I-DA-[?] and the variant is resolved. R736's census describes R735's layer: its five candidates carry R737's variant and flags, and IO Za 2's group, written there, is Younger's reading of 2019. R735's errata module reads R710's build() and must not be re-run after R737: its census describes R735's layer, which its tests rebuild with build(with_r737=False)

@@ -60,10 +60,11 @@ claim's correction text (current_results.tsv); in the results file's tail, on th
 MARKED line after it and on the round's line in the HIGH list; and in inventory.json's downgrades_marked (round, claim,
 marking round, decision, source, values, note). inventory.json's downgraded list keeps the plain round ids.
 Every later adoption refreshes the column with its own name and keeps the mark where R712's regenerated row allows it
-(R735's: --refresh-corrections r735, on the layer with step G6). What parser L gives on that layer is the adoption's
-check, not R714's: R734's review checked R525's inputs under L on R734's layer and asked every later adoption that keeps
-the mark to repeat it, and R735's adoption records it (reports/r735/current_corpus_adoption.json, r525_parser_l). R714
-runs before the adoption, so it neither runs nor reads that check.
+(R735's: --refresh-corrections r735, on the layer with step G6; R737's: r737, on the layer with step G7). What parser L
+gives on that layer is the adoption's check, not R714's: R734's review checked R525's inputs under L on R734's layer and
+asked every later adoption that keeps the mark to repeat it, and R735's and R737's adoptions record it
+(reports/r735/current_corpus_adoption.json and reports/r737/current_corpus_adoption.json, r525_parser_l). R714 runs
+before the adoption, so it neither runs nor reads that check.
 
 Claim ceiling. Bookkeeping over the programme's own records. No reading, value, name or affiliation.
 Standard library only; deterministic.

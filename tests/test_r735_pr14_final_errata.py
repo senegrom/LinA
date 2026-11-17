@@ -1,5 +1,6 @@
-"""R735: PR #14's final build and the current corpus, step G6 as data. build(with_r735=False) is R734's layer byte for
-byte; the baseline-anchored records name the tokens they expect and a broken record raises; a G6 record whose earlier
+"""R735: PR #14's final build and the current corpus, step G6 as data. Since R737 the layer has moved on: the tests
+rebuild R735's layer with build(with_r737=False) and read the manifest's values as R735 left them from
+reports/r737/before_r737.json. build(with_r735=False) is R734's layer byte for byte; the baseline-anchored records name the tokens they expect and a broken record raises; a G6 record whose earlier
 steps differ from the declared ones stops the build; step G6 does what its evidence says (HT 97a's, MI 2's and PH 28b's
 token lines, MA 1a's *903 and HT 96a's TE apart, PYR Wc 4's *829, ZA 6a's I-SE-[?], HT 72's SI-VIR+[?]-[?], Younger's
 signs at GO 2r, IO Za 11, SY Za 12 and SY Za 8, AP Za 2's parsedInscription, MA 4b's 137, and under the user's answer Q1
@@ -29,6 +30,8 @@ MANIFEST = ROOT / "data" / "corpus_current" / "manifest.json"
 NL, DIV, LAC = "\n", "\U00010101", "\U0001076B"
 R734_LAYER = "9dfbc914ce0b50066af0bafc632fa6a460efdd43529872b961e8969ed7dd6f3c"
 R734_LOG = "9c58e14d1e4008fe4befcd9b768a149d5315b25449653b9d6f343261b883090f"
+R735_LAYER = "34cde29883b2af4f063eb5d15bcbbc86d068b679118332a19df74c5057e72d5c"
+BEFORE_R737 = ROOT / "reports" / "r737" / "before_r737.json"       # the manifest's values as R735 left them
 
 
 def _load(name, rel):
@@ -53,11 +56,12 @@ class R735PR14FinalErrata(unittest.TestCase):
     def setUpClass(cls):
         cls.r710 = _load("r710_for_r735_test", "analysis/r710_current_corpus.py")
         cls.mod = cls.r710.r735
-        cls.base, cls.layer, cls.log, *_ = cls.r710.build()
+        cls.base, cls.layer, cls.log, *_ = cls.r710.build(with_r737=False)         # R735's layer (R737 came later)
         cls.pre, cls.pre_log = cls.r710.build(with_r735=False)[1:3]                # R734's layer
         cls.data = json.loads((REPORT / "pr14_final_errata.json").read_text(encoding="utf-8"))
         cls.r734_data = json.loads(R734_REPORT.read_text(encoding="utf-8"))
-        cls.manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        cls.manifest = json.loads(BEFORE_R737.read_text(encoding="utf-8"))["layer"]    # as R735 left it
+        cls.manifest_now = json.loads(MANIFEST.read_text(encoding="utf-8"))
         cls.undo = cls.mod.h_undo(cls.log.rows)
 
     def tw(self, rid):
@@ -472,10 +476,13 @@ class R735PR14FinalErrata(unittest.TestCase):
         self.assertEqual(self.data["input_hashes"]["baseline"], self.mod.text_sha(self.mod.BASELINE))
         self.assertEqual(self.data["input_hashes"]["r735_module"],          # the report is the module's current output
                          self.mod.text_sha(ROOT / "analysis" / "r735_pr14_final_errata.py"))
-        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(CURRENT.read_bytes()).hexdigest())
+        text = json.dumps(self.layer, ensure_ascii=False, indent=0) + "\n"
+        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(text.encode("utf-8")).hexdigest())
+        self.assertEqual((self.data["layer"]["sha256"], self.manifest["sha256"]), (R735_LAYER, R735_LAYER))
+        self.assertNotEqual(hashlib.sha256(CURRENT.read_bytes()).hexdigest(), R735_LAYER)     # R737 moved the layer on
         self.assertTrue(self.data["layer"]["committed"])
         self.assertEqual(json.loads(json.dumps(self.mod.TEXT, ensure_ascii=False)), self.data["text"])
-        self.assertEqual(self.manifest["inputs"]["r735_module"],
+        self.assertEqual(self.manifest_now["inputs"]["r735_module"],
                          self.r710.text_sha256(ROOT / "analysis" / "r735_pr14_final_errata.py"))
         source = (ROOT / "analysis" / "r735_pr14_final_errata.py").read_text(encoding="utf-8")
         self.assertNotIn('environ.get("LINA_PR14_BUILD"', source)     # the 8-commit build stays R728-R734's input

@@ -1,7 +1,7 @@
 """R736: the census of Younger's bullets against the current corpus (post hoc; no data changes).
 
 Three groups of tests. Parser and classes: on made-up snippets, no input needed. Report: the committed report against
-the committed layer, with no local input -- every row's outcome and every checked divider's answer is derived again
+the layer it describes, with no local input -- every row's outcome and every checked divider's answer is derived again
 from the report's own units and the layer. Live: with the site's copy of Younger's commentary
 (LINA_YOUNGER_COMMENTARY) and Younger's archived pages (LINA_R736_INPUTS), the whole round runs again and must give
 the committed report byte for byte.
@@ -10,9 +10,11 @@ The Report tests pin the report and recompute it with the round's own functions:
 layer, of the functions or of the report, not against an error that the functions and the report share. The Parser
 tests and the Live test are what test the functions and the inputs.
 
-The census describes the layer as R735 left it. A later round that changes the current corpus has to run the census
-again on its layer, or make these tests rebuild R735's layer (R710's build with the later round switched off).
+The census describes the layer as R735 left it. R737 adopted its finds and changed the current corpus, so the script
+and these tests rebuild R735's layer (R710's build with with_r737=False) and check its sha256; R737's errata module
+runs the census again on the new layer.
 """
+import hashlib
 import importlib.util
 import json
 import sys
@@ -91,7 +93,7 @@ class ParserAndClasses(unittest.TestCase):
         self.assertEqual(c(f"QI{s}f-TU-[{b}]"), "BRACKETED")            # a soft boundary inside a group is markup
 
     def test_a_sign_name_is_not_a_lost_sign(self):
-        """The site names AB 100/102 'VIR+[?]' and AB 180 'HIDE+[?]' wherever they stand. A '[?]' joined by a plus is
+        """The site names A 100/102 'VIR+[?]' and AB 180 'HIDE+[?]' wherever they stand. A '[?]' joined by a plus is
         part of a name and is left out, so a bullet that Younger sets on such a sign is not written by the name. A
         slash and a comma end a group."""
         b, m = self.b, self.m
@@ -309,14 +311,19 @@ class Report(unittest.TestCase):
     def setUpClass(cls):
         cls.m = _load("r736_census_report_test", "analysis/r736_younger_bullets_census.py")
         cls.data = json.loads(REPORT.read_text(encoding="utf-8"))
-        cls.layer = json.loads(cls.m.CURRENT.read_text(encoding="utf-8"))
+        cls.layers = cls.m.layers()                  # R734's layer and R735's, as R710 rebuilds them
+        cls.layer = cls.layers["current"]
         cls.cur = cls.data["current"]
 
     def test_the_layer_is_the_one_the_census_describes(self):
-        """The census is of the layer as R735 left it. If this fails, a later round has changed the current corpus:
-        run the census on the new layer, or rebuild R735's layer for these tests."""
+        """The census is of the layer as R735 left it, which R710 rebuilds byte for byte with with_r737=False (R737
+        changed the current corpus); its control runs on R734's layer (with_r735=False)."""
         self.assertEqual(self.data["inputs"]["layer_sha256"], self.m.LAYER_SHA256)
-        self.assertEqual(self.m.text_sha(self.m.CURRENT), self.m.LAYER_SHA256)
+        for name, want in (("current", self.m.LAYER_SHA256), ("pre_r735", self.m.PRE_R735_SHA256)):
+            text = json.dumps(self.layers[name], ensure_ascii=False, indent=0) + "\n"
+            self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(), want, name)
+        self.assertEqual(sorted(self.data["inputs"]), ["commentary", "layer_sha256", "pre_r735_layer_sha256",
+                                                       "younger_index", "younger_pages"])
         self.assertEqual(self.data["inputs"]["pre_r735_layer_sha256"], self.m.PRE_R735_SHA256)
         self.assertEqual(self.data["inputs"]["commentary"],
                          {"files": self.m.COMMENTARY_FILES, "sha256": self.m.COMMENTARY_SHA256,

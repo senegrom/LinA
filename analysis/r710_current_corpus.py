@@ -102,6 +102,12 @@ What is applied (every change asserts its 'before' value):
       Younger reads an unread sign and GORILA writes the word into the break (SY Za 1 JA-[?], ARKH 4a PI-TI-NE-A-[?],
       IO Za 2 I-[?]-[?]). 17 records, with G5's guards (each record names the earlier steps, T, G3, G4 and G5
       included, that touched it); every G6 record ends with its three token lists in step.
+  G7  what R736's census of Younger's bullets found (analysis/r737_younger_census_errata.py, adopted by R737, the
+      user's decisions of 2026-11-15; after G6 and before H): IO Za 2 .2's last word reads I-DA-[?], DA being GORILA V
+      19's reading and, in the last state of his page, Younger's; the token takes DA in its glyph and transliteration,
+      both glyph strings take it before the site's mark of the illegible sign, and the gloss stays. One record, with
+      G6's guards (it names the earlier steps, G6 included, that touched it), ending with its three token lists in
+      step. R737's other five decisions change no text: they are annotations (below).
   H   hidden damage made explicit: a syllabic token whose glyph carries a lacuna gets the break in its transliteration
       (']' before, '[' after, '[?]' inside, as in the printed editions), so transliteration-only readers see what the
       glyph field already records. Numerals and fractions keep their glyph marks only. Since R731 (the user's decisions
@@ -115,14 +121,16 @@ What is applied (every change asserts its 'before' value):
       [?]-[?]-TA-NE[, ...). R734 keeps R732's rule; on its layer step H writes 613 rows and withholds 111 marks (step G5
       removes the rows on KH 79 and HT 9b, and HT 128a's new GRA adds a withheld mark). R735 keeps it too: on its layer
       step H writes 607 rows, 11 of them edge marks (step G6 removes six rows where a token now ends with [?], and GO
-      2r's ]SE[ becomes the edge mark [?]-SE[), and withholds 111 marks. Before R731
+      2r's ]SE[ becomes the edge mark [?]-SE[), and withholds 111 marks. R737 keeps it as well, and step G7 moves no
+      row (607 rows, 11 edge marks, 111 marks withheld). Before R731
       (build(with_r731=False)) the test was R710's sign test on the label, which also bracketed single logograms (R730
       counts at least 79 on its layer), and every inner lacuna was written '[?]'.
 translatedWords keeps the site's glosses. Since R731's step T every record has its three token lists in step (the same
 length, dividers and line breaks at the same indices; checked when the layer is written); relabels keep the site's gloss
 by design (usually the old label: step C's *560 and *904, G's *560 and *560-RE, G2's and G3's relabels), and F, G, G2, G3,
 G4, G5 and G6 set it for their own records (F with the PR's values; the others with the site's glosses; G4's, G5's and
-G6's glosses follow the readings they adopt, and a word with a lost sign keeps its gloss). Without R731, records that
+G6's glosses follow the readings they adopt, and a word with a lost sign keeps its gloss; G7's token keeps the site's
+gloss). Without R731, records that
 A, B or E re-indexed have translatedWords of a different length from the other two lists, and records that A, C or E
 corrected in place keep the old gloss there (R729 and R730 count both).
 Recorded, not applied (record-level 'r710' annotations): the R654 OPEN_VARIANT decisions (baseline and alternative
@@ -156,9 +164,17 @@ GORILA prints the break alone and Younger reads an unread sign), notes on the in
 moves (MA 1a, MI 2, PH 28b, HT 96a, HT 72; IO Za 2's R731 variant, whose 'layer' entry gives way to I-[?]-[?]), and
 flags (attribution_disputed, KN Ze 44; and on MI 2, PH 28b and PYR Wc 4, the resolution of R732's flags). Steps G6 and
 H run on the corpus forked a fourth time, after G5: the copy runs R734's tail (R732's step H and R734's pass), and
-R735's pass re-checks every inherited annotation against the new layer (R734's own resolution as R734 made it).
+R735's pass re-checks every inherited annotation against the new layer (R734's own resolution as R734 made it). R737
+adds two open variants (PE Zb 7 .b, Younger's later reading against his page of 2019 and the record; CR Zg 3, his lost
+element and alternative against the record's three sign tokens), a note on R732's SY Za 3 variant (Younger's own page
+prints the run with no space at its joints), flags (lost_element_not_in_label, KH 8, MA 6a and MA 6c;
+divider_or_unread_sign, PSI Za 2, KN 49, SY Za 11 and SY Za 12; attribution_disputed, CR Zg 3), and moves R731's IO Za
+2 variant, which step G7 settles, to 'resolved_variants' (with R735's note on it, whose token check gives way). Steps
+G7 and H run on the corpus forked a fifth time, after G6: the copy runs R735's tail (R732's step H and R735's pass),
+and R737's pass re-checks every inherited annotation against the new layer.
 Not included: RILA-S1 (no lawful copy), readings from the 2026 volume that the printed edition does not support.
-build() is the current layer; build(with_r735=False) is R734's layer (9dfbc914...); build(with_r734=False) is R732's
+build() is the current layer; build(with_r737=False) is R735's layer (34cde298...); build(with_r735=False) is R734's
+layer (9dfbc914...); build(with_r734=False) is R732's
 (1300f4e6...); build(with_r732=False) is R731's (6b7bdb99...); build(with_r731=False) is R730's (7693d51e...);
 build(with_r730=False) is R729's (d8a5fedc...); build(with_r729=False) is R728's (f42b392e...); build(with_r728=False)
 is R716's (7ad438c9...); build(with_r715=False, with_r728=False) is the layer before R716 (3bc21e1c...).
@@ -213,6 +229,7 @@ r731 = _load("r731_for_r710", "analysis/r731_open_leads_errata.py")
 r732 = _load("r732_for_r710", "analysis/r732_fields_round_errata.py")
 r734 = _load("r734_for_r710", "analysis/r734_corrigenda_duplicates_errata.py")
 r735 = _load("r735_for_r710", "analysis/r735_pr14_final_errata.py")
+r737 = _load("r737_for_r710", "analysis/r737_younger_census_errata.py")
 
 _out: list[str] = []
 
@@ -561,6 +578,29 @@ def apply_r735(corpus, base, log, reindexed: set) -> int:
     return n
 
 
+def apply_r737(corpus, base, log, reindexed: set) -> int:
+    """Step G7, after G6 and before H, with step G6's guards: each record names the correction classes earlier steps
+    logged for it (M aside, T and G3 to G6 included), and they must be exactly those; a record no earlier step touched
+    is edited at baseline indices and must still equal the baseline in all five text fields and must not have been
+    re-indexed; every G7 record ends with its three token lists in step."""
+    n = 0
+    for rid in sorted(r737.TEXT):
+        prior = [c for c in log.by_rec.get(rid, []) if c != "M"]
+        declared = list(r737.TEXT[rid]["after_steps"])
+        if prior != declared:
+            raise AssertionError(f"G7 {rid}: earlier steps {prior} != declared {declared}")
+        if not declared:
+            if rid in reindexed:
+                raise AssertionError(f"G7 {rid}: re-indexed by an earlier step")
+            moved = [f for f in r737.TEXT_FIELDS if corpus[rid].get(f) != base[rid].get(f)]
+            if moved:
+                raise AssertionError(f"G7 {rid}: {moved} differ from the baseline before step G7")
+        for kind, locus, before, after, ref in r737.apply_record(rid, corpus[rid]):
+            log.add(rid, "G7", kind, locus, before, after, ref)
+            n += 1
+    return n
+
+
 def pre_g2_view(corpus: dict, pre_g2: dict) -> dict:
     """The corpus with step G2's records as they stood before G2, with step H's marks applied to them: what R729's
     annotation pass was written against (its notes name tokens that G2 rewrites, e.g. step A's merged token in AP Za 2)."""
@@ -720,10 +760,21 @@ def _r734_tail(corpus, log, variants, flags, resolved):
     return n_hid, variants, flags, resolved
 
 
+def _r735_tail(corpus, log, variants, flags, resolved):
+    """R732's step H, unchanged, and R735's annotation pass on the objects given (which it changes): the build's tail as
+    R735 wrote it. Returns (n_hid, variants, flags, resolved)."""
+    n_hid = apply_hidden_damage(corpus, log, eligible=r731.eligible, marker=r731.restored_form, held=log.held,
+                                edge=r732.edge_marks)
+    variants, resolved, flags = r735.annotate(corpus, variants, resolved, flags, log.rows, log.held,
+                                              r654d.DECISIONS, r729=r729, r730=r730, r731=r731, r732=r732, r734=r734)
+    return n_hid, variants, flags, resolved
+
+
 def build(with_r715: bool = True, with_r728: bool = True, with_r729: bool | None = None,
           with_r730: bool | None = None, with_r731: bool | None = None, with_r732: bool | None = None,
-          with_r734: bool | None = None, with_r735: bool | None = None):
-    """The current corpus. with_r735=False gives the layer as it stood before R735 (step G6 and its annotations);
+          with_r734: bool | None = None, with_r735: bool | None = None, with_r737: bool | None = None):
+    """The current corpus. with_r737=False gives the layer as it stood before R737 (step G7 and its annotations);
+    with_r735=False gives the layer as it stood before R735 (step G6 and its annotations);
     with_r734=False the layer before R734 (step G5 and its annotations);
     with_r732=False the layer before R732 (step G4, R732's step H and its annotations); with_r731=False the layer
     before R731 (steps T and G3, R731's step H and its annotations);
@@ -744,8 +795,11 @@ def build(with_r715: bool = True, with_r728: bool = True, with_r729: bool | None
     corpus then gets step G5, and without R735 R732's step H, unchanged, and R734's pass, which re-checks every inherited
     annotation. with_r735=None means with_r734 as resolved, and asking for R735 without R734 raises. With R735 it forks
     a fourth time, after G5: a copy runs R734's tail (R732's step H and R734's pass), which gives the inherited
-    annotations; the corpus then gets step G6 and R732's step H, unchanged, and R735's pass re-checks every inherited
-    annotation."""
+    annotations; the corpus then gets step G6 and, without R737, R732's step H, unchanged, and R735's pass, which
+    re-checks every inherited annotation. with_r737=None means with_r735 as resolved, and asking for R737 without R735
+    raises. With R737 it forks a fifth time, after G6: a copy runs R735's tail (R732's step H and R735's pass), which
+    gives the inherited annotations; the corpus then gets step G7 and R732's step H, unchanged, and R737's pass
+    re-checks every inherited annotation."""
     if with_r729 is None:
         with_r729 = with_r715 and with_r728
     elif with_r729 and not (with_r715 and with_r728):
@@ -770,6 +824,10 @@ def build(with_r715: bool = True, with_r728: bool = True, with_r729: bool | None
         with_r735 = with_r734
     elif with_r735 and not with_r734:
         raise ValueError("step G6 and R735's annotations are defined on top of R734 (with_r734)")
+    if with_r737 is None:
+        with_r737 = with_r735
+    elif with_r737 and not with_r735:
+        raise ValueError("step G7 and R737's annotations are defined on top of R735 (with_r735)")
     base = json.loads(BASELINE.read_text(encoding="utf-8"))
     corpus = copy.deepcopy(base)
     log = Log()
@@ -818,11 +876,18 @@ def build(with_r715: bool = True, with_r728: bool = True, with_r729: bool | None
                     _, variants, flags, resolved = _r734_tail(snap4, snap4_log, variants, flags, resolved)
                     reindexed |= {rid for rid, spec in r734.TEXT.items() if spec["edits"]}
                     apply_r735(corpus, base, log, reindexed)
-                    n_hid = apply_hidden_damage(corpus, log, eligible=r731.eligible, marker=r731.restored_form,
-                                                held=log.held, edge=r732.edge_marks)
-                    variants, resolved, flags = r735.annotate(corpus, variants, resolved, flags, log.rows, log.held,
-                                                              r654d.DECISIONS, r729=r729, r730=r730, r731=r731,
-                                                              r732=r732, r734=r734)
+                    if with_r737:
+                        snap5, snap5_log = copy.deepcopy(corpus), copy.deepcopy(log)    # the fifth fork: R735's tail
+                        _, variants, flags, resolved = _r735_tail(snap5, snap5_log, variants, flags, resolved)
+                        reindexed |= {rid for rid, spec in r735.TEXT.items() if spec["edits"]}
+                        apply_r737(corpus, base, log, reindexed)
+                        n_hid = apply_hidden_damage(corpus, log, eligible=r731.eligible, marker=r731.restored_form,
+                                                    held=log.held, edge=r732.edge_marks)
+                        variants, resolved, flags = r737.annotate(corpus, variants, resolved, flags, log.rows,
+                                                                  log.held, r654d.DECISIONS, r729=r729, r730=r730,
+                                                                  r731=r731, r732=r732, r734=r734, r735=r735)
+                    else:
+                        n_hid, variants, flags, resolved = _r735_tail(corpus, log, variants, flags, resolved)
                 else:
                     n_hid, variants, flags, resolved = _r734_tail(corpus, log, variants, flags, resolved)
             else:
@@ -868,11 +933,12 @@ def main():
       f"G4 R732 corrections {kinds['G4']} in {len({r[0] for r in log.rows if r[1] == 'G4'})} records; "
       f"G5 R734 corrections {kinds['G5']} in {len({r[0] for r in log.rows if r[1] == 'G5'})} records; "
       f"G6 R735 corrections {kinds['G6']} in {len({r[0] for r in log.rows if r[1] == 'G6'})} records; "
+      f"G7 R737 corrections {kinds['G7']} in {len({r[0] for r in log.rows if r[1] == 'G7'})} records; "
       f"H hidden damage made explicit {n_hid} ({len(log.held)} marks withheld by R731's rule; "
       f"{sum(1 for r in log.rows if r[1] == 'H' and r[6] == r732.EDGE_REF)} edge marks on lost-sign tokens, R732)")
     w(f"annotated only: {sum(len(v) for v in variants.values())} open variants in {len(variants)} records; "
-      f"{sum(len(v) for v in resolved.values())} variants resolved by later steps (R654's and, since R734, R732's MA 6a), "
-      f"in {len(resolved)} records; flags on {', '.join(sorted(flags))}")
+      f"{sum(len(v) for v in resolved.values())} variants resolved by later steps (R654's and, since R734, R732's MA 6a; "
+      f"since R737, R731's IO Za 2), in {len(resolved)} records; flags on {', '.join(sorted(flags))}")
     # invariance: every record without a logged correction is identical to the baseline except the annotation key
     untouched_diff = [rid for rid in base if rid not in log.by_rec
                       and {k: v for k, v in corpus[rid].items() if k != "r710"} != base[rid]]
@@ -902,7 +968,8 @@ def main():
                            "r731_module": text_sha256(ROOT / "analysis" / "r731_open_leads_errata.py"),
                            "r732_module": text_sha256(ROOT / "analysis" / "r732_fields_round_errata.py"),
                            "r734_module": text_sha256(ROOT / "analysis" / "r734_corrigenda_duplicates_errata.py"),
-                           "r735_module": text_sha256(ROOT / "analysis" / "r735_pr14_final_errata.py")},
+                           "r735_module": text_sha256(ROOT / "analysis" / "r735_pr14_final_errata.py"),
+                           "r737_module": text_sha256(ROOT / "analysis" / "r737_younger_census_errata.py")},
                 "outputs": {"linear_a_current.json": sha256(OUT_JSON), "changelog.tsv": sha256(OUT_LOG)},
                 "records": len(corpus), "changed_records": len(changed), "corrections": dict(sorted(kinds.items())),
                 "open_variant_records": len(variants), "open_variants": sum(len(v) for v in variants.values()),

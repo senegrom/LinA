@@ -21,8 +21,8 @@ The current corpus,
 is the baseline with every adopted correction applied. It is derived:
 `analysis/r710_current_corpus.py` (R710) regenerates it byte for byte from the
 frozen baseline and the committed overlays. R716, R728, R729, R730, R731, R732,
-R734 and R735 added the correction classes E, F, G, G2, T, G3, G4, G5 and G6, and
-R731 and R732 revised class H.
+R734, R735 and R737 added the correction classes E, F, G, G2, T, G3, G4, G5, G6
+and G7, and R731 and R732 revised class H.
 Each of them regenerated R711 (the verdict rounds), R712 (the synopsis claims)
 and R713 on the new layer. New work should
 read the current corpus, but some rounds since R710 read the frozen baseline.
@@ -76,6 +76,18 @@ that every later capture is the same content or an error page, and that the
 copy holds the bullets of the page of 2019 (all but one, at SKO Zc 1); without
 the local copies the committed report stands, and the test that needs them
 skips.
+
+R737, which adopts R736's finds, reads no further input by script: its census
+uses the first of R736's two inputs above, the site's copy of the commentary,
+and PR #14's final build. Its tables cite pages that were read for it, none of
+them committed: GORILA V 19, V 128-129, V p. XXII and V p. XXV, III 33, and I
+275 and 277, from the PDFs of the local upstream intake; Younger's entries in
+the two states of his page; and page 86 of Del Freo and Zurbach 2011 (BCH 135),
+read as the page image that Persée serves (fetched on 2026-11-15:
+`https://www.persee.fr/renderPage/bch_0007-4217_2011_num_135_1_7827/bch_0007-4217_2011_num_135_1_T5_0086_0000_1431.jpg`,
+sha256 `352e1dadbf6e34c5047c57d5f3b97a80e5b04a8533254a3633db982999ff623e`).
+Persée refused the article's PDF to a script, so that page alone was read: it
+lists CR (?) Zg 3 among the doubtful documents and prints no reading.
 
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
@@ -438,8 +450,8 @@ evidence presently held by the repository.
 6. score r563 predictions before changing any model;
 7. adjudicate changed readings against edition pages; and
 8. only then adopt the accepted corrections into the current corpus
-   (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732, R734 and R735
-   did); the frozen baseline is not edited.
+   (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732, R734, R735
+   and R737 did); the frozen baseline is not edited.
 
 The source field `translatedWords` is excluded from evidentiary analysis because
 it contains legacy glosses. It may remain for provenance, but it cannot validate

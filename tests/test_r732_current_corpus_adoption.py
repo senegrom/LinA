@@ -31,9 +31,6 @@ REPORT = ROOT / "reports" / "r732"
 # R733 (a registered round) names the current corpus's path only to read R731's and R732's layers from git blobs
 # at pinned revisions: it reads no current corpus and has no adoption round of its own to classify it.
 NOT_CONSUMERS = {"analysis/r733_r525_notation_retest.py"}
-# R736's census (a round with no adoption round) reads the current corpus as R735 left it and pins that layer's
-# sha256 in its report: a reader that the next adoption round has to classify.
-LATER_READERS = {"analysis/r736_younger_bullets_census.py"}
 ADOPTION = REPORT / "current_corpus_adoption.json"
 
 
@@ -504,13 +501,14 @@ class R732CurrentCorpusAdoption(unittest.TestCase):
             self.assertEqual(resc["default_reader"]["pre_r732"], resc["default_reader"]["current"])
 
     def test_every_reader_of_the_current_corpus_is_accounted_for(self):
-        """R732's readers, and the scripts R733-R735 added (R734's and R735's classified by their adoption rounds; R733's
-        is none)."""
+        """R732's readers, and the scripts R733-R737 added (R734's, R735's and R737's classified by their adoption
+        rounds, R736's census by R737's; R733's is none)."""
         cons = self.mod.consumers()
         r734 = _load("r734_adoption_for_r732_test", "analysis/r734_current_corpus_adoption.py")
         r735 = _load("r735_adoption_for_r732_test", "analysis/r735_current_corpus_adoption.py")
-        new = (set(r734.CONSUMERS) | set(r735.CONSUMERS)) - set(self.mod.CONSUMERS)
-        new |= NOT_CONSUMERS | LATER_READERS
+        r737 = _load("r737_adoption_for_r732_test", "analysis/r737_current_corpus_adoption.py")
+        new = (set(r734.CONSUMERS) | set(r735.CONSUMERS) | set(r737.CONSUMERS)) - set(self.mod.CONSUMERS)
+        new |= NOT_CONSUMERS
         self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(sorted(set(cons["found"]) - new), self.data["consumers"]["found"])

@@ -17,9 +17,6 @@ REPORT = ROOT / "reports" / "r728"
 # R733 (a registered round) names the current corpus's path only to read R731's and R732's layers from git blobs
 # at pinned revisions: it reads no current corpus and has no adoption round of its own to classify it.
 NOT_CONSUMERS = {"analysis/r733_r525_notation_retest.py"}
-# R736's census (a round with no adoption round) reads the current corpus as R735 left it and pins that layer's
-# sha256 in its report: a reader that the next adoption round has to classify.
-LATER_READERS = {"analysis/r736_younger_bullets_census.py"}
 
 
 def _load(name, rel):
@@ -101,7 +98,8 @@ class R728CurrentCorpusAdoption(unittest.TestCase):
             self.assertEqual(resc["readers"][tag]["baseline"].keys(), resc["readers"][tag]["current"].keys())
 
     def test_every_reader_of_the_current_corpus_is_accounted_for(self):
-        """R728's readers, and the scripts R729-R735 added (classified by their adoption rounds); R733's is none."""
+        """R728's readers, and the scripts R729-R737 added (classified by their adoption rounds,
+        R736's census by R737's); R733's is none."""
         cons = self.mod.consumers()
         r729 = _load("r729_adoption_for_r728_test", "analysis/r729_current_corpus_adoption.py")
         r730 = _load("r730_adoption_for_r728_test", "analysis/r730_current_corpus_adoption.py")
@@ -109,9 +107,10 @@ class R728CurrentCorpusAdoption(unittest.TestCase):
         r732 = _load("r732_adoption_for_r728_test", "analysis/r732_current_corpus_adoption.py")
         r734 = _load("r734_adoption_for_r728_test", "analysis/r734_current_corpus_adoption.py")
         r735 = _load("r735_adoption_for_r728_test", "analysis/r735_current_corpus_adoption.py")
+        r737 = _load("r737_adoption_for_r728_test", "analysis/r737_current_corpus_adoption.py")
         new = ((set(r729.CONSUMERS) | set(r730.CONSUMERS) | set(r731.CONSUMERS) | set(r732.CONSUMERS)
-                | set(r734.CONSUMERS) | set(r735.CONSUMERS)) - set(self.mod.CONSUMERS))
-        new |= NOT_CONSUMERS | LATER_READERS
+                | set(r734.CONSUMERS) | set(r735.CONSUMERS) | set(r737.CONSUMERS)) - set(self.mod.CONSUMERS))
+        new |= NOT_CONSUMERS
         self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(sorted(set(cons["found"]) - new), self.data["consumers"]["found"])

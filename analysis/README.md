@@ -12,10 +12,10 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r736`
+- 2026 reevaluation programme: `r687`–`r737`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with
-  `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734` and
-  `r735` (the errata data and the adoption re-runs).
+  `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`,
+  `r735` and `r737` (the errata data and the adoption re-runs).
 
 The filename gap is intentional. A substantive correction belongs in a new
 round that cites the old one; cosmetic rewrites of historical scripts destroy
@@ -550,7 +550,10 @@ post-hoc check at R525's own counts, escalated where a call is undecided, not a 
 verdict stays R733's. The adoption accounts for all 23 tracked scripts that name the current corpus,
 and none of the scripts run on it names translatedWords. R729's to R734's errata modules read R710's default build() and
 must not be re-run after R735; R734's adoption script stops with a message if run again, as R716's and R728's to R732's
-do.
+do. *R737: the current corpus has moved on (step G7, below): IO Za 2 .2 reads `I-DA-[?]` and R731's variant is
+resolved, and the counts above are those of R735's layer. build(with_r737=False) rebuilds that layer byte for byte,
+R735's adoption script now stops with a message if run again, and R735's errata module must not be re-run after R737
+either.*
 
 R735's tests. `tests/test_r735_pr14_final_errata.py` pins step G6 as data: build(with_r735=False) rebuilds R734's layer
 and change log byte for byte; the guards and a wrong after_steps stop the build; step G6 moves exactly its 17 records,
@@ -597,7 +600,71 @@ tests recompute with the round's own functions, so they guard against a change o
 against an error that both share. The third, where the local inputs are present, runs the round again to the committed
 report byte for byte. The census describes the layer as R735 left it, so a later round that changes the current corpus
 meets the test of the layer's hash and has to run the census again on its layer. R728's to R732's tests of the readers
-name the script as a later reader, R734's adds it to its set, and R735's takes it out of its scan.
+name the script as a later reader, R734's adds it to its set, and R735's takes it out of its scan. *2026-11-15: since
+R737 the script rebuilds the layer that the census describes (R710 with with_r737=False) and checks its hash, so the
+third group still runs to the committed report; R728's to R735's tests of the readers take the script from R737's table
+of readers. In these two paragraphs "the current layer" and "the committed layer" are the layer as R735 left it.*
+
+R737 adopts R736's finds (`r737_younger_census_errata.py`, `r737_current_corpus_adoption.py`; post hoc). The errata
+module records the user's decisions of 2026-11-15 on the six places R736 left open, as data: TEXT (step G7, one record:
+IO Za 2 .2's `I-DA-[?]`), OPEN_VARIANTS (PE Zb 7 .b, CR Zg 3), RESOLVED_VARIANTS (R731's IO Za 2 variant), LAYER_UPDATES
+(a note on R732's SY Za 3 variant), NOTE_CHECKS_SUPERSEDED (R735's note on the resolved variant names the old token, and
+this table exempts that one check of the annotation pass), FLAGS (eight: seven are the decisions', and the eighth, CR Zg
+3's `attribution_disputed`, records what the page that the decision on CR Zg 3 asked to be looked at says) and NOTES.
+R710's build applies it behind build(with_r737): it forks a fifth time, after step G6, runs R735's tail on the copy,
+then step G7, R732's step H unchanged and R737's annotation pass, which re-checks every inherited annotation and raises
+on a failure that its tables do not name. The module's census (main()) reads build() and build(with_r737=False): step
+G7's two rows and its edit against R735's layer; step H, of which no row moves; the lost-sign, glyph-string and word
+censuses, none of which moves; the annotations, each record's derived again from R735's layer and the tables; R736's
+census run again on both layers (with `LINA_YOUNGER_COMMENTARY`; without it the recorded values stand), which must give
+R736's committed rows on R735's layer, move six rows on the new one and leave no candidate; and the comparison with PR
+#14's final build (with `LINA_PR14_FINAL_BUILD`), which must differ in the records in which R735's layer differs. The
+outputs are `reports/r737/younger_census_errata.json` and `r737_younger_census_errata_results.txt`. R736's script now
+rebuilds the layer it describes and the control's layer and checks both hashes, so it runs after R737 as before; its
+report no longer records the hash of R710's script.
+
+`r737_current_corpus_adoption.py` re-runs everything that reads the current corpus, as R735's adoption did. Nothing
+moves. R711 stays CURRENT_CORPUS_RUN_FAIL (R703) with no current-corpus label, seed-0 p-value or power moved, and R699
+INDETERMINATE (p 0.151). R712 stays SYNOPSIS_REVISED, with C10 and C22 failing and no claim moved in value or status.
+R713's X1-X3 do not move. R714, regenerated with `--refresh-corrections r737`, keeps 136 results that hold, the same
+downgrades, its 23 corrected rounds, its corrections column and its mark on R525's downgrade. The standard filter and
+R705's lexicon count 593 types and 852 tokens, as before. The KU-RO rounds keep every value R716 tracks, and their four
+results files are identical on R735's layer and on the new layer; the report records the hashes of the three corpora
+that the runs were handed. R727, run again on the new layer outside its registered outputs
+(`reports/r737/r727_on_corrected_layer.json`), keeps both verdicts and its qualifier; against R735's re-run no rate, arm
+or stage C value moves (1,337 words and 139 pairs, none lost or gained), and against the registered report the same
+three rates move as on R735's re-run. IO Za 2 is not a held-out document of the sign reader, so no held-out gold moves
+and no reader's score; IO Za 2's own gold gains DA, a class of the previous and of the default reader (35 signs, then
+36). The adoption also checks R714's mark on the new layer, post hoc. R525's inputs do not move, under R525's committed
+parser or under R733's parser L. R525's four tests under L, with R733's engine and fresh seeds, give H1 REJECTED (20,000
+shuffles), H2 SUPPORTED (20,000; p 0.0068), H4 UNDETERMINED (20,000) and H3 UNDETERMINED (50,000) on both layers, R525's
+committed labels, so C22 holds under L on both. Every call is decided at R525's own counts, so no test runs at R733's
+1,000,000 and none is compared with R733's registered result; R735's adoption ran H2 there, because its call was
+undecided on R734's layer, and got p 0.0066 on the pool that both layers now have. H1, H4 and H3 reproduce R735's
+recorded results in every field. This is a post-hoc check, not a registered re-test, and R733's verdict stays R733's.
+One post-hoc test layer, R735's layer with IO Za 2 as the new layer has it, would show at which step a value moves; as
+none moves, nothing is attributed. The adoption accounts for all 26 tracked scripts that name the current corpus (R735's
+23, R736's census and R737's two), and none of the 46 scripts run on it names translatedWords. R729's to R735's errata
+modules read R710's default build() and must not be re-run after R737; R735's adoption script stops with a message if
+run again, as R716's and R728's to R734's do. A second run reproduces every output byte for byte.
+
+R737's tests. `tests/test_r737_younger_census_errata.py` pins step G7 as data: build(with_r737=False) rebuilds R735's
+layer and change log byte for byte; the edit names the tokens and the fragments it expects, and a wrong list of earlier
+steps stops the build; step G7 moves exactly IO Za 2 and no row of step H; the variants, the note, the flags and the
+resolution are where the tables put them, and every other inherited annotation is R735's; the pass's guards raise (a
+failing inherited entry, a note check that no table covers, a superseded check that still holds or that its variant's
+resolution does not carry, a resolution whose row is gone); the censuses are the report's and do not move; R736's census
+is recorded, every reason's check holds on the new layer and fails on R735's, and the whole is repeated where the local
+inputs are present; what the flags say of the layer is true of the layer; and the report records the module's text
+sha256. `tests/test_r737_current_corpus_adoption.py` pins the adoption: the layer before R737 rebuilds byte for byte;
+the text, the change log and the annotations move only where R737 changes them; the word census and R717's TY 2 check
+hold; the test layer differs from R735's layer in IO Za 2 alone; R525's inputs do not move; the sign reader's gold moves
+in IO Za 2 alone; every reader of the current corpus is accounted for, and R735's adoption stops; the snapshot of the
+values before R737 reproduces from git; and the adoption's report and transcript exist, and their recorded values agree
+with the committed reports. R710's test gains step G7; R735's tests rebuild R735's layer with build(with_r737=False),
+and its adoption test reads the R711-R714 values and the manifest as R735 left them from
+`reports/r737/before_r737.json`; R736's tests rebuild the layer that the census describes; R728's to R735's tests of the
+readers take R736's census and R737's two scripts from R737's table of readers.
 
 ## Cretan Hieroglyphic legacy guard
 

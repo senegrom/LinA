@@ -19,8 +19,10 @@ What is read.
   a hard space (white space inside one text node, which Younger typed) and a soft boundary (two pieces of text
   separated by a tag: the copy cannot show whether a space stood there). A hyphen or a plus at a soft boundary
   joins, and so does a subscript. Pages with the same parsed content are one page (HT 62, HT 73 and HT 62+73).
-- The current corpus (the layer as R735 left it) and, as the control, R734's layer (R710 with with_r735=False; its
-  sha256 is checked).
+- The current corpus as R735 left it (data/corpus_current/linear_a_current.json at that round; since R737, which
+  adopted this census's finds, R710's build with with_r737=False) and, as the control, R734's layer (R710 with
+  with_r735=False). Both are rebuilt and their sha256 is checked, so the census still runs after later rounds have
+  moved the layer on.
 - Part 2, Younger's own pages as the Wayback Machine holds them (HTtexts.html and misctexts.html; local inputs, not
   committed): the capture of 2019-04-16, whose bullets the site's copy holds (all but one), and the last capture
   with content, of 2023-12-08 (HTtexts) and 2023-11-03 (misctexts). The archive's index of the two pages, as fetched on
@@ -49,7 +51,7 @@ a bracket of bullets alone, plus, bracketed, hyphenated.
 Outcome of a group of the census's class, against a layer.
 - WRITTEN: a token of the record holds the group's signs with [?] at each bullet; WRITTEN_SPLIT: adjacent tokens do.
   A '[?]' that a plus joins to a sign in a token is part of the sign's name, not a lost sign (the site names
-  AB 100/102 'VIR+[?]' and AB 180 'HIDE+[?]' wherever they stand): see signs(). The match is by signs, not by line.
+  A 100/102 'VIR+[?]' and AB 180 'HIDE+[?]' wherever they stand): see signs(). The match is by signs, not by line.
   Where a page prints a written group more often than its records hold a token for it, the round wants a note that
   it is one place printed twice (PRINTED_TWICE: three groups).
 - Otherwise the row needs a reason from EXPLAINED: VARIANT (the layer records the place as an open variant),
@@ -103,7 +105,6 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CURRENT = ROOT / "data" / "corpus_current" / "linear_a_current.json"
 COMMENTARY = Path(os.environ.get("LINA_YOUNGER_COMMENTARY", ROOT / "data" / "intake" / "local" / "r736" / "commentary"))
 PAGES = Path(os.environ.get("LINA_R736_INPUTS", ROOT / "data" / "intake" / "local" / "r736")) / "younger_pages"
 OUT_DIR = ROOT / "reports" / "r736"
@@ -152,7 +153,7 @@ CONTROL_RECORDED = {"MI2": "MI2"}
 # - CR Zg 3 (a sealstone, Hermitage 511, CMS XI 311): 'VINum+[bullet]/FIC', "doubtful signs"; the record writes VIN,
 #   NI and VIN+RA, with the site's '≈' between them, and has no lost element, variant or note.
 # - KH 8 .3 'VIR+[bullet][' and MA 6 a.1, c.1, c.2 '*180+[bullet]': the layer's tokens are VIR+[?] and HIDE+[?],
-#   which are the site's names of AB 100/102 and AB 180 and stand as well where Younger prints the plain sign
+#   which are the site's names of A 100/102 and AB 180 and stand as well where Younger prints the plain sign
 #   (HT 68 .1; MA 6b, 6d). So the layer does not tell the lost element apart, and no variant, flag or note holds it.
 # None is a new place: R709's cross-check against Younger lists the three pages.
 CANDIDATES_EXPECTED: dict = {"CRZg3": 1, "KH8": 1, "MA6": 3}
@@ -161,10 +162,6 @@ CANDIDATES_EXPECTED: dict = {"CRZg3": 1, "KH8": 1, "MA6": 3}
 # ------------------------------------------------------------------------------------------------ small helpers
 def sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def text_sha(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def _load(name: str, rel: str):
@@ -449,7 +446,7 @@ def signs(text: str, alias: bool = False) -> list:
     """A group as signs: a bullet, a bracketed bullet and [?] are '[?]'; an empty bracket is '[ ]'; brackets, soft
     boundaries, question marks and Younger's '--' go; subscripts become digits; upper case.
 
-    A '[?]' that a plus joins to a sign is no lost sign. It is part of a sign's name: the site names AB 100/102
+    A '[?]' that a plus joins to a sign is no lost sign. It is part of a sign's name: the site names A 100/102
     'VIR+[?]' and AB 180 'HIDE+[?]' wherever they stand, and writes 'QA2+[?]+PU' for A 510 (Younger's 'I+[?]' and
     'QA+[?]+PU' are of the same kind). It is left out, so that the name does not pass for a lost sign that is
     written. (A lost element of a complex sign is '+[ ]' in the layer.) A slash and a comma part alternatives and
@@ -1407,10 +1404,11 @@ def revisions(folder: Path) -> dict:
 
 # ------------------------------------------------------------------------------------------------------------ main
 def layers() -> dict:
-    """R734's layer (R710 without R735) and the layer as R735 left it, both as R710 builds them."""
+    """R734's layer (R710 without R735) and the layer as R735 left it (R710 without R737, the next round to change
+    the layer), both as R710 builds them."""
     sys.path.insert(0, str(ROOT / "analysis"))
     r710 = _load("r710_for_r736", "analysis/r710_current_corpus.py")
-    return {"pre_r735": r710.build(with_r735=False)[1], "current": r710.build()[1]}
+    return {"pre_r735": r710.build(with_r735=False)[1], "current": r710.build(with_r737=False)[1]}
 
 
 def r734_lead_records() -> list:
@@ -1450,16 +1448,15 @@ def run(commentary: Path, pages_folder: Path) -> dict:
     ident = commentary_identity(commentary)
     if (ident["files"], ident["sha256"]) != (COMMENTARY_FILES, COMMENTARY_SHA256):
         raise SystemExit(f"the commentary copy is not the pinned one: {ident}")
-    if text_sha(CURRENT) != LAYER_SHA256:
-        raise SystemExit("the current corpus is not the layer as R735 left it: R736's census describes that layer")
     lay = layers()
-    committed = json.loads(CURRENT.read_text(encoding="utf-8"))
-    if lay["current"] != committed:
-        raise SystemExit("R710's build() is not the committed current corpus")
-    # R734's layer as R710 writes a layer to its file: the control runs on the layer that R735 found
-    pre_text = json.dumps(lay["pre_r735"], ensure_ascii=False, indent=0) + "\n"
-    if hashlib.sha256(pre_text.encode("utf-8")).hexdigest() != PRE_R735_SHA256:
-        raise SystemExit("R710's build(with_r735=False) is not R734's layer")
+    # both layers as R710 writes a layer to its file: the census describes the layer as R735 left it, and its control
+    # runs on the layer that R735 found
+    for name, flag, what, want in (("current", "with_r737", "the layer as R735 left it", LAYER_SHA256),
+                                   ("pre_r735", "with_r735", "R734's layer, the control's", PRE_R735_SHA256)):
+        text = json.dumps(lay[name], ensure_ascii=False, indent=0) + "\n"
+        if hashlib.sha256(text.encode("utf-8")).hexdigest() != want:
+            raise SystemExit(f"R710's build({flag}=False) is not {what} ({want[:8]}...)")
+    committed = lay["current"]
     names = list(committed)
     loaded = load_pages(commentary, names)
     leads = r734_lead_records()
@@ -1534,7 +1531,6 @@ def run(commentary: Path, pages_folder: Path) -> dict:
                   "around its bullet; an ellipsis marks a cut.",
         "inputs": {"commentary": {**ident, "upstream_commit": UPSTREAM_COMMIT},
                    "layer_sha256": LAYER_SHA256, "pre_r735_layer_sha256": PRE_R735_SHA256,
-                   "r710_module": text_sha(ROOT / "analysis" / "r710_current_corpus.py"),
                    "younger_pages": {f: {"capture": cap, "sha256": digest}
                                      for f, (cap, digest) in sorted(YOUNGER_PAGES.items())},
                    "younger_index": dict(sorted(YOUNGER_INDEX.items()))},

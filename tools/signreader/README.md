@@ -98,8 +98,9 @@ HT 86a, ZA 15a) touch only logogram tokens, which the scorer does not count. For
 The previous default's scores against the corrected corpus: on drawings signs 80.5 % → 80.9 % and numerals 56.4 % →
 56.7 %; on photographs signs 64.7 % → 65.3 % (332 of 513 → 333 of 510); whole words 28.1 % → 28.5 % (photographs) and
 41.8 % → 42.0 % (drawings). Rescoring against the baseline reproduces the stored scores exactly. R728, R729,
-R730, R731, R732, R734 and R735 rerun the scoring on the baseline, on the layer before their step and on the corrected
-layer (the adoption reports from R730 on give all three readers' numbers). Only R728's and R730's steps move a score.
+R730, R731, R732, R734, R735 and R737 rerun the scoring on the baseline, on the layer before their step and on the
+corrected layer (the adoption reports from R730 on give all three readers' numbers). Only R728's and R730's steps move
+a score.
 
 Since R731 the current corpus writes restored signs at a restoration edge with edge brackets inside the token (IO Za
 2's `JA-SA-SA-RA[-ME`, TL Za 1's `I-PI-]NA-MA`) and ZA 11a's damaged space between two read signs as `ME[-]TA₂`.
