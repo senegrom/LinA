@@ -15,7 +15,10 @@ concurrency:
 
 jobs:
   audit:
-    runs-on: ubuntu-latest
+    # The image is pinned with the interpreter below: actions/setup-python has no build of Python 3.14.5 for
+    # Ubuntu 26.04, which ubuntu-latest gave on 2026-11-20 (the run for c34e41e failed there and skipped the
+    # unit tests; the run of 2026-11-15 was on ubuntu-24.04). Move this pin together with the interpreter's.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
         with:
