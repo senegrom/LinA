@@ -2152,6 +2152,29 @@ on R735's layer, and equals it in 1,567; no difference is unexplained. IO Za 2 n
 the build follows the site's copy of Younger's page of 2019 and writes the second sign as lost. That and PE Zb 7 .b bear
 on the pull request; any step there is the user's call.
 
+**2026-11-20: the user's answers, and what went upstream.** The three questions put with this round were answered on
+2026-11-18 ("1 yes / 2 as you recommend / 3 push upstream") and acted on two days later. (1) c34e41e is pushed. (2) The
+four tokens at KH 8 .3 and MA 6 a.1, c.1 and c.2 stay, with their flag. The answer is read as the recommendation on
+record, the flag; that reading is this round's, not the user's words, and TY 3a's form would be a further round. (3) PR
+#14 has an optional commit 26 (df5ad1f, on c8c0eb1): IO Za 2 .2 as `I-DA-[?]`, a map entry and an explorer area for DA
+on both pictures, and DA with the lost sign after it in a tabulation row of their own for side c. With it kept, the pull
+request and the layer agree at that place. PE Zb 7 .b went upstream as a noted difference only: the layer's text there
+equals the build's, and only the open variant is the layer's (the question had named both places as differing from the
+build). The commit and its texts were reviewed independently in three rounds before the push; the working files are
+outside this repository.
+
+The review showed what R736's census had left unsaid. The census compares the bullets of Younger's two states. By a
+rough count about a quarter of the entries on each page differ in some way between the capture of 2019 and the last one,
+commentary included (SA-RO is `SA-*315/RO` at HT 9a.1, HT 17 .2 and HT 19 .2-3, for example), and neither the layer nor
+the pull request has been compared with Younger's last text beyond the bullets. Three of the bullet differences bear on
+the pull request's own evidence and are now named there: HT 123+124 b.3, where the main table's divider after `*188-DU`
+is gone (commit 10's optional divider; the layer has the divider, as R736 notes), PH 2 .1, where the note `1 or •` gave
+way to one that weighs an up-stroke of RA (commit 3's box), and IO Za 16, where a restated line is gone (commit 9). And
+at SKO Zc 1 the site's commentary file lacks the two lines of Younger's transcription, which both captures have: the
+second reads `]QA-KI-TI[`, each sign underlined, the reading that the pull request's commit 2 changes to QA-KI-ZU after
+the first edition. The layer has QA-KI-ZU from step F (R728), with no open variant for Younger's reading: a lead, not
+acted on. Nothing in the layer moves, and no verdict.
+
 **Nothing moves.** R737's adoption (`analysis/r737_current_corpus_adoption.py`) has R711 to R714 regenerated on the new
 layer and compares them with their values before the round. R711's verdict stays CURRENT_CORPUS_RUN_FAIL (R703 cannot
 run, and its post-hoc diagnostic does not move); no current-corpus label moves, and no seed-0 p-value or power. R699
