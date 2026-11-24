@@ -21,8 +21,8 @@ The current corpus,
 is the baseline with every adopted correction applied. It is derived:
 `analysis/r710_current_corpus.py` (R710) regenerates it byte for byte from the
 frozen baseline and the committed overlays. R716, R728, R729, R730, R731, R732,
-R734, R735 and R737 added the correction classes E, F, G, G2, T, G3, G4, G5, G6
-and G7, and R731 and R732 revised class H.
+R734, R735, R737 and R738 added the correction classes E, F, G, G2, T, G3, G4,
+G5, G6, G7 and G8, and R731 and R732 revised class H.
 Each of them regenerated R711 (the verdict rounds), R712 (the synopsis claims)
 and R713 on the new layer. New work should
 read the current corpus, but some rounds since R710 read the frozen baseline.
@@ -89,6 +89,14 @@ read as the page image that Persée serves (fetched on 2026-11-15:
 sha256 `352e1dadbf6e34c5047c57d5f3b97a80e5b04a8533254a3633db982999ff623e`).
 Persée refused the article's PDF to a script, so that page alone was read: it
 lists CR (?) Zg 3 among the doubtful documents and prints no reading.
+
+R738 reads no further input by script either. For SKO Zc 1's open variant the
+first edition was read again in the PDF of the local upstream intake (Perna,
+Kanta and Tyree 2005, pp. 327-328), and Younger's entry in the two archived
+states of his page (R736's input). What GORILA prints at KH 8 .3 and MA 6 is
+quoted from R737's flags; the independent review of R738 read GORILA III 33, I
+275, I 277 and V p. XXV again, and counted GORILA V's formulas in R730's census
+of printed attestations (a local input of R730's).
 
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
@@ -451,8 +459,8 @@ evidence presently held by the repository.
 6. score r563 predictions before changing any model;
 7. adjudicate changed readings against edition pages; and
 8. only then adopt the accepted corrections into the current corpus
-   (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732, R734, R735
-   and R737 did); the frozen baseline is not edited.
+   (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732, R734, R735,
+   R737 and R738 did); the frozen baseline is not edited.
 
 The source field `translatedWords` is excluded from evidentiary analysis because
 it contains legacy glosses. It may remain for provenance, but it cannot validate

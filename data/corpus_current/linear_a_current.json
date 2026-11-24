@@ -48654,7 +48654,7 @@
 "CYP",
 "¹⁄₄",
 "\n",
-"VIR+[?]",
+"VIR+[?]+[ ]",
 "\n",
 "NI",
 "¹⁄₄",
@@ -48701,10 +48701,8 @@
 "E",
 "T",
 "G4",
+"G8",
 "H"
-],
-"flags": [
-"lost_element_not_in_label: token 19 (line .3), VIR+[?], is a complex sign with a lost element. GORILA III 33 prints A 100/102 with a bracketed dot in ligature and a break after it, in both copies, and its apparatus has '.3 Signe en ligature avec' the sign 'non identifiable'; GORILA V files the sign as A 567, 100/102+[·] (p. XXV; at KH 8.3 by R730's census of GORILA V's printed attestations); Younger prints 'VIR+[•]['. The label is the site's name of A 100/102 wherever the sign stands (17 tokens VIR+[?] standing alone whose glyph has no lacuna), and the lacuna that closes the glyph stands for a break as well (HT 68 .1, Younger 'VIR['), so neither field tells the lost element apart. No token form is changed (R736's candidate; the user's decision of 2026-11-15)"
 ]
 }
 },
@@ -61176,7 +61174,7 @@
 "45"
 ],
 "transliteratedWords": [
-"HIDE+[?]",
+"HIDE+[?]+[ ]",
 "941",
 "\n",
 "HIDE+B",
@@ -61191,7 +61189,8 @@
 ],
 "r710": {
 "corrections": [
-"G5"
+"G5",
+"G8"
 ],
 "resolved_variants": [
 {
@@ -61210,9 +61209,6 @@
 "translatedWords": "in step since R734's step G5: '45' for 45"
 }
 }
-],
-"flags": [
-"lost_element_not_in_label: token 0 (line .1), HIDE+[?], is a complex sign with a lost element. GORILA I 275 draws two short strokes on top of AB 180 in both copies; GORILA V files the sign as A 599, 180+[·] with 180 underdotted (p. XXV; at MA 6a by R730's census of GORILA V's printed attestations); Younger prints ']*180+[•]'. The label is the site's name of AB 180 wherever the sign stands (MA 6b and MA 6d, where both editions print the plain sign), and the lacuna that closes the glyph stands for a break as well, so neither field tells the lost element apart. No token form is changed (R736's candidate; the user's decision of 2026-11-15)"
 ]
 }
 },
@@ -61283,10 +61279,10 @@
 "HIDE+B",
 "4",
 "\n",
-"HIDE+[?]",
+"HIDE+[?]+[ ]",
 "87",
 "\n",
-"HIDE+[?]",
+"HIDE+[?]+[ ]",
 "233"
 ],
 "words": [
@@ -61300,8 +61296,8 @@
 "𐄚𐄒𐄉𐝫"
 ],
 "r710": {
-"flags": [
-"lost_element_not_in_label: tokens 3 (line .1) and 6 (line .2), HIDE+[?], are a complex sign with a lost element. GORILA I 277 prints AB 180 with an empty bracket in ligature at both places, in both copies; GORILA V files the sign as A 599, 180+[·] with 180 underdotted (p. XXV; at MA 6c.1 and c.2 by R730's census of GORILA V's printed attestations); Younger prints '*180+[•]' and ']*180+[•]'. The label is the site's name of AB 180 wherever the sign stands (MA 6b and MA 6d, where both editions print the plain sign), and the lacuna that closes the glyph stands for a break as well, so neither field tells the lost element apart. No token form is changed (R736's candidate; the user's decision of 2026-11-15)"
+"corrections": [
+"G8"
 ]
 }
 },
@@ -67779,6 +67775,21 @@
 "corrections": [
 "F",
 "H"
+],
+"open_variants": [
+{
+"locus": "token 3 (fragment B)",
+"baseline": "]QA-KI-ZU[ (the layer's reading since step F, after the first edition, Perna, Kanta and Tyree 2005, 327: ']AB 16-AB 67-AB 79[', each sign underdotted)",
+"alternative": "]QA-KI-TI[ (Younger: 'fragment 2: ]QA-KI-TI[', each sign underlined; the site's token read QA-KI-TI before step F)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R738: Younger SKO Zc 1 ('fragment 1: ]vest. • NA-TU-*301-NE[', 'fragment 2: ]QA-KI-TI[', with QA, KI and TI each underlined, as TU and 301 are; the same text in the Wayback Machine's captures of 2019-04-16 and of 2023-11-03, the last state of his page) against the first edition, which he cites and the layer follows since step F (R728-C06): M. Perna, A. Kanta and L. Tyree 2005, 327 (']AB 16-AB 67-AB 79[', QA-KI-ZU, each sign underdotted; the third sign 'is compatible with AB 79, particularly in its variant that appears in the painted clay inscription KN Zc 6.3' and 'presents a dot rather than a line within the oval'; pp. 327-328 do not mention TI). The site's token before step F, QA-KI-TI, is the reading that Younger prints. R728-C06 cites the edition and PR #14 and says 'No other reading of fragment B is published'; the site's copy of Younger's commentary lacks both lines of his transcription (its page holds the heading and the remark on fragment 1). That sentence of R728's is superseded. Found by the review of PR #14's commit 26 (2026-11-20); the user's decision of 2026-11-22 (an open variant)",
+"layer": {
+"round": "R738",
+"step": "H",
+"reading": "]QA-KI-ZU[",
+"note": "step F (R728-C06) wrote the first edition's ZU for the baseline's TI; step H marks the breaks at both ends"
+}
+}
 ]
 }
 },

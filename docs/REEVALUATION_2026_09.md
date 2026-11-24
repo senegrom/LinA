@@ -1184,7 +1184,8 @@ readings were already in the current corpus. R728 adopts the rest as R710's step
 - PE 1's first word is two words, U-KA-RE and A-SE-SI-NA;
 - on the Syme libation table SY Za 2, JA-SU-MA-TU and U-NA-KA-NA-SI stand apart from the olive and oil signs, and a
   divider had been read as the numeral 1;
-- SKO Zc 1's fragment B ends in ZU, not TI;
+- SKO Zc 1's fragment B ends in ZU, not TI *(R738: TI is the reading that Younger prints, in both archived states
+  of his page; it is an open variant since R738, §34)*;
 - ZA 6a loses a divider that is an illegible sign, and takes GORILA's line breaks;
 - GO Wc 3's "20,2" is two numerals;
 - KN Zg 57b's glyph text had been copied from the other face of the ring, and its own face is now transliterated;
@@ -1965,7 +1966,7 @@ that the layer neither writes nor records. Six places need a word.
   180+[.], at MA 6a, c.1 and c.2), so both editions count the element; GORILA's pages were not read in this round. None
   of the five candidates is a new place: R709's cross-check against Younger lists KH 8, MA 6 and CR Zg 3, and R732's
   note on lost signs names CR Zg 3 among the screening's candidates that were not read. R734's lead on Younger's lost
-  ligatured elements (§30) names none of them.
+  ligatured elements (§30) names none of them. *R738: step G8 writes the element at the four places (§34).*
 - SY Za 3, where Younger is the only edition held for the second fragment and the layer already records his reading.
   R732 left an OPEN_EDITION variant there and did not write the signs: its note calls unsettled whether SE-KA-NA-SI, the
   lost sign and TE are one group, since the copy's HTML drops the spacing. Younger's own page prints
@@ -2111,7 +2112,9 @@ break as well, so neither field tells the lost element apart. By the user's deci
 so. The decision was taken on a report that did not name a precedent, which the review then found: at TY 3a, R730's step
 G2 wrote a lost element where the site's token had none (`NE+KI+[ ]` and `KI+[ ]` for the site's NE-KI and KI, on GORILA
 V's A 514 and A 544 and Younger's `+[ ]`). Written the same way, the four tokens would be `VIR+[?]+[ ]` and `HIDE+[?]+[
-]`, a form the layer does not have; whether to write them so is the user's call. `divider_or_unread_sign` on PSI Za 2,
+]`, a form the layer does not have; whether to write them so is the user's call. *R738: the user's answer of
+2026-11-22 left the form to the lead, who decided to write the element; step G8 writes the four tokens so, and the
+three flags are withdrawn (§34).* `divider_or_unread_sign` on PSI Za 2,
 KN 49, SY Za 11 and SY Za 12: the layer's divider renders a lone bullet of Younger's at the edge of the text, before the
 break (PSI Za 2, whose whole text is `•[`), after it (KN 49, SY Za 12) or at the start of the text (SY Za 11). A bullet
 is Younger's divider and also his sign that could not be read; with no group on one side of it his text does not decide,
@@ -2175,7 +2178,8 @@ where a restated line is gone (commit 9). And at SKO Zc 1 the site's commentary 
 transcription, which both captures have: the second reads `]QA-KI-TI[`, each sign underlined, the reading that the pull
 request's commit 2 changes to QA-KI-ZU after the first edition. The layer has QA-KI-ZU from step F (R728), whose note
 says 'No other reading of fragment B is published', and no open variant for Younger's reading: a lead, not acted on.
-Nothing in the layer moves, and no verdict.
+Nothing in the layer moves, and no verdict. *R738 records Younger's reading as an open variant, and R739 is the census
+of his last text against the layer (§34, §35).*
 
 **Nothing moves.** R737's adoption (`analysis/r737_current_corpus_adoption.py`) has R711 to R714 regenerated on the new
 layer and compares them with their values before the round. R711's verdict stays CURRENT_CORPUS_RUN_FAIL (R703 cannot
@@ -2233,7 +2237,8 @@ and `tests/test_r737_current_corpus_adoption.py` pin the step, the annotations, 
 the adoption's recorded values.
 
 **Not adopted, and open.** SY Za 3's signs, until ArchEph 2008 is at hand; PE Zb 7 .b, until Hallager 2008 is; and the
-four tokens at KH 8 and MA 6, if the user prefers TY 3a's form to a flag. R737 records three leads and does not act on
+four tokens at KH 8 and MA 6, if the user prefers TY 3a's form to a flag *(R738: written in TY 3a's form, §34)*. R737
+records three leads and does not act on
 them. PSI Za 1 and PSI Za 2 are, in Younger, a pithos shoulder fragment and a pithos rim fragment from Pseira (PS 4370,
 PS 4163; Floyd 1995), which he renamed PSE Zb 1 and PSE Zb 2; the records carry the later names as second names and file
 both under Psykhro as stone vessels (site and support are metadata, step M's class). PE Zg 6 is PE 6 in Younger's last
@@ -2241,6 +2246,160 @@ state, with a divider after each of its two words that the record lacks. PK Za 2
 dividers that the record lacks. R736 compared the bullets of Younger's two states, not the readings: what else he
 changed after 2019 is not known.
 
+## 34. The lost elements written, and Younger's reading of SKO Zc 1 (R738)
+
+R737 closed with two things that the user had not yet settled or had not been asked: the form of the four tokens
+at KH 8 .3 and MA 6, and Younger's reading of SKO Zc 1, which the review of PR #14's commit 26 had found (§33). The
+user answered on 2026-11-22: the three local commits were to be pushed (done on 2026-11-23, c34e41e..8ad9119; the
+run on GitHub is green again, 846 tests, the first on Linux since R737); the token form was left to the lead ("no
+idea you decide"); a census of Younger's last text was to be run (R739, §35); and Younger's reading of SKO Zc 1
+was to be recorded as an open variant ("do it"). R738 is the layer round for the second and the fourth answer.
+`analysis/r738_lost_elements_errata.py` records them as data, R710's build applies them behind `build(with_r738)`,
+and `analysis/r738_current_corpus_adoption.py` re-runs what reads the layer. The round is post hoc.
+
+**The decision on the token form.** It is the lead's, on the user's delegation, and it reverses the flag of R737:
+the element is written. Both editions print a complex sign whose second element is not read at all four places.
+GORILA III 33 prints A 100/102 with a bracketed dot in ligature at KH 8 .3 (its apparatus: a sign "non
+identifiable"); GORILA I 277 prints AB 180 with an empty bracket in ligature at MA 6 c.1 and c.2; at MA 6 a.1 GORILA
+I 275 draws two short strokes on top of AB 180, traces of the element with no bracket; GORILA V's list of complex
+signs files the two as A 567, 100/102+[·], and A 599, 180+[·]; and Younger prints `+[•]` at all four. In the
+layer's adoption rounds a reading that both editions share against the record has been written as a correction.
+The layer already wrote a lost element of a complex sign as `+[ ]` in thirteen tokens, two of them written by R730's
+step G2 at TY 3a, where the site's token had none; GORILA V's list prints the element as lost, `[ ]`, at six of the
+thirteen and as not identified, `[·]`, at seven, and the layer writes `+[ ]` for both. Of the places where Younger
+prints `+[•]`, which R736 counted, these four were the ones left where GORILA agrees and the layer did not write the
+element; where the editions differ on it (PH(?) 31a .3, R731's open variant) or Younger alone prints one (CR Zg 3,
+R737's open variant) the layer writes none. GORILA V numbers the two ligatures as signs of their own, so a token
+that reads as the plain sign under-describes the entry: MA 6a .1's 941 are not plain hides in either edition. The
+flag said the same in prose, where no reader of the token lists sees it. The lead's recommendation of 2026-11-13
+had been a flag; it was made without the precedent at TY 3a, which the review of R737 then found. The cost is that
+the round is no longer one of annotations alone: 24 scripts under `analysis/` name `VIR+[?]` or `HIDE+[?]` exactly,
+five of them among the 46 that are run on the current corpus, so the re-runs had to show what moves, and why
+(below). The decision is reversible: `build(with_r738=False)` is R737's layer.
+
+**Step G8.** After step G7 and before step H, four tokens of `transliteratedWords` change in three records
+(R738-01): KH 8 token 19, `VIR+[?]` to `VIR+[?]+[ ]`; MA 6a token 0 and MA 6c tokens 3 and 6, `HIDE+[?]` to
+`HIDE+[?]+[ ]`. The `[?]` is part of the site's name of the sign, which the site writes so wherever the sign stands;
+the `+[ ]` is the element that is not read. As at TY 3a, the glyph, the gloss and both glyph strings stay. MA 6b and
+MA 6d keep `HIDE+[?]`: both editions print the plain sign there. What the editions print is quoted from R737's
+flags, which were checked on the pages in R737; the review of this round read GORILA III 33, I 275, I 277 and V p.
+XXV again. R737's three flags `lost_element_not_in_label` said "No token form is changed" and are withdrawn from the
+layer; the module's table FLAGS_WITHDRAWN names each by its text in R737's module, and the annotation pass stops
+unless it finds each exactly once. Step H moves no row: none of the four tokens takes a mark or is a withheld one,
+before the step or after (R731's rule marks no logogram, and R732's edge marks leave out tokens with `+`). The
+analysis scripts do not all read the two brackets as the layer names them: under R547's damage rule, which R559 and
+R572 share, `+[ ]` is damage and `+[?]` an unidentified member of a ligature, not damage; R525's parsers (R733) and
+R736's census read `[?]` in a `+` token as part of a label.
+
+**SKO Zc 1.** The layer reads fragment B `]QA-KI-ZU[` since step F (R728, from PR #14, after the first edition).
+Younger's page reads `fragment 2: ]QA-KI-TI[`, each sign underlined, in the capture of 2019 and in the last one. The
+site's copy of his commentary holds the page's heading and his remark on fragment 1, and neither line of his
+transcription. R728's entry cites the edition and PR #14 and says "No other reading of fragment B is published";
+that sentence is superseded. The site's token before step F, QA-KI-TI, is the reading that Younger prints. R738
+records it as an open variant (OPEN_EDITION_VS_YOUNGER, R738-02) and changes no text. The variant's field
+`baseline` holds the reading that the layer keeps, `]QA-KI-ZU[`, as in R734's variants; the site's token is named
+in its `alternative` and in the note of its `layer` entry. (The layer's variants use that field in two ways: 25
+hold the site's token there, with the layer's reading in the `layer` entry, and 43, R734's among them, the reading
+that the layer keeps; in 75 the two are the same token, and 56 describe the place in words. A test now counts the
+uses.) For the variant the first edition's
+page was read again (Perna, Kanta and Tyree 2005, 327-328): `]AB 16-AB 67-AB 79[` with a dot under each number; the
+third sign "is compatible with AB 79, particularly in its variant that appears in the painted clay inscription KN
+Zc 6.3" and "presents a dot rather than a line within the oval"; neither page mentions TI.
+
+**The layer.** 1,262 corrections in 459 records (1,258 in 458): step G8 4, step H 607 (607). MA 6c is the new
+record among the corrected ones. The text moves in KH 8, MA 6a and MA 6c alone, and the annotations in four
+records, those three and SKO Zc 1. Open variants: 199 in 148 records (198 in 147); resolved: 11 (11); flags: 41 on
+35 records (44 on 38). The layer's sha256 is `cd506675…` and its change log's `49e96415…`; without R738 the old
+layer and its change log rebuild byte for byte (`8c6ee7ec…`, `93a2f6f0…`). The tokens with `+[ ]` go from 13 to
+17. Three censuses do not move: tokens with a [?] outside a complex sign (94 in 74 records), parsedInscription
+against the glyph tokens (equal in 1,596 records, different in 110, empty in 15), and the words of the standard
+damage filter and of R705's lexicon (593 types, 852 tokens). R735's census of stale glosses does not know step G8
+and counts MA 6a and MA 6c; with step G8's tokens set aside it finds none, as before, and the glosses are kept.
+
+**R736's census on the new layer.** R738's module runs R736's census on both layers. On R737's layer, with R737's
+reasons, it gives what R737's report records. On the new layer four rows move from NOTE_ON_RECORD to LINA_NOTATION:
+KH 8 .3 and MA 6 a.1, c.1 and c.2, whose element the layer now writes. The outcome comes from R738's reasons and
+their checks on the tokens of KH 8, MA 6a and MA 6c. R736's own matcher does not find Younger's `+[•]` in the new
+tokens: for KH 8 it finds no token that holds the group, and for the three rows of MA 6 it names MA 6b, the first
+record of the tablet whose token holds the bare sign; the record that the report's rows name there is the
+matcher's, not a statement about MA 6b. CR Zg 3 and IO Za 2 keep R737's reasons, no candidate is left, and no
+divider's answer moves.
+
+**Against PR #14's final build.** The layer's text differs from the build (a527928) in 156 records (154): MA 6a
+and MA 6c are new, in their transliteration; KH 8 differed already. No difference is unexplained. The four tokens
+now differ from lineara.xyz and from the pull request, which keep the site's names: a lead for upstream, and the
+user's call.
+
+**What moves: two values in their last digit, and four tokens.** R738's adoption has R711 to R714 regenerated on
+the new layer and compares them with their values before the round. No verdict, label or claim status moves.
+R711's verdict stays CURRENT_CORPUS_RUN_FAIL (R703 cannot run); no current-corpus label moves, and no seed-0
+p-value or power; R699 stays INDETERMINATE (entry-initial p 0.151), and R705's lexicon keeps its 593 types and 852
+tokens. R712 stays SYNOPSIS_REVISED with every status as before (C10 and C22 fail, C21 is not reproduced, C28
+cannot run). Two of its claims move in a value: C11, R572's coverage on lexical tokens, reads 15.7% of them where
+it read 15.8% (on R572's fixed denominator of 3,591), and C23, R555's Jaccard overlap between the word types of
+Khania's tablets and roundels, is 0.0208 where it was 0.0209 (p 0.0005 as before). Two of its post-hoc
+diagnostics move with them. D1, the coverage on the current corpus's own denominators: 563 read tokens of 2,988
+where there were 567 of 2,992, so the shares are 18.8 / 67.8 / 13.4% where they were 19.0 / 67.7 / 13.3%; the types
+do not move (84 read, 627 function-assigned, 242 opaque of 953). D5, the lexical universe: 2,988 tokens (2,992),
+with 625 damage-marked tokens left out (621). R713's corrections do not move. R714, regenerated with
+`--refresh-corrections r738`, keeps its 136 important results that hold, its eight downgrades, the 23 rounds whose
+results carry R712's or R713's corrections and its mark on R525's downgrade; its corrections column moves in one
+row, R572's, which quotes D1's shares.
+
+The mechanisms were traced in the scripts by the round's independent review. R572 and R559 follow R547's damage
+rule, under which a token that holds `[ ]` is damaged and is dropped: the four tokens, which counted as read
+logograms, leave the lexical universe, as the thirteen earlier `+[ ]` tokens do. That is C11, D1 and D5. R555's
+line tables use another test of damage, which does not count `+[ ]`: there KH 8's `VIR+[?]+[ ]` enters the type set
+of Khania's tablets as a new clean type beside `VIR+[?]`, the union grows by one and J falls in its fourth
+decimal. R555 treats Khania's five earlier `+[ ]` tokens in the same way. So each script treats the four as it
+treats the thirteen, and the two rules differ from each other, as they did before the round. One move is in no
+report: R547's own descriptive census counts four more `+[ ]` members, and its damage scores of the three records
+rise under its token rule; the values that R712 takes from R547 do not move. Of the five scripts that are run on
+the current corpus and name one of the two labels exactly (R458, R527, R532, R547, R564), none lets one of the four
+tokens fall out of or into a registered count unseen: R458 reads the head sign as before, R527 reads only records
+with KU-RO, R532 left such tokens out before and after, and R564 reads TY 2 alone.
+
+**Where the moves come from.** One post-hoc test layer stands between the two layers: R737's layer with the three
+records carrying the new layer's text and R737's annotations. Every value that moves, moves at the test layer,
+that is, with step G8's tokens; none moves between the test layer and the new layer, which differ in annotations
+alone (the adoption stops if one does). R699 gives the same values on all three.
+
+**What the adoption adds.** The KU-RO rounds (R397, R459, R533 and R558), run on the baseline and on both layers,
+keep every value R716 tracks, and their four results files are identical on the two layers. R727, registered on the
+layer before F and run again on the new layer, keeps both verdicts and its qualifier (UNRELIABLE,
+DEGREE_NULL_UNPOWERED, CH_LA_INTERMEDIATE); against R737's re-run no rate, arm or stage C value moves (1,337 words,
+139 repository pairs). In the sign reader's rescoring no gold moves: a logogram with `+` is never a gold sign, so
+the four tokens were not gold before and are not now, and every reader scores as on R737's layer. The adoption
+finds 28 consumers of the current corpus (R737's 26 and R738's two scripts), none unclassified, and of the 46
+scripts run on it none names translatedWords. A second run of the adoption reproduces every output byte for byte.
+
+**R714's mark, checked on the new layer.** R712's C22 row on the new layer fails with the status and labels R733
+examined, so R714's refresh writes the mark on R525's downgrade again (the user's decision of 2026-10-26), and the
+adoption repeats, post hoc, the check of the mark's premise. R525's inputs do not move: KH 8 and MA 6 are not
+Haghia Triada tablets. Under parser L the pools are the same on both layers (H1 193 tablets, H2 48, its hoisted
+control 65, H4 13, and H3 7 tablet pairs), every call is decided at R525's own shuffle counts (H1 REJECTED, H2
+SUPPORTED with p 0.0068, H4 UNDETERMINED with p 0.046, H3 UNDETERMINED), and each test reproduces R737's result in
+every field. C22 holds under L on both layers. R733's registration counts the brackets inside complex signs on
+the layers it read (67 `[?]`, 13 `[ ]`, 6 edge brackets); on R738's layer the `[ ]` are 17, and its rule that they
+are not damage under either parser is why R525's inputs do not move.
+
+**The review, and the second run.** The round's data were reviewed independently after the first re-runs, with a
+recount from the pages before the module was read. The review found one unsupported sentence in a string that the
+layer carries (the variant's source said that R728 had read the site's copy of Younger's commentary; R728's entry
+names the edition and PR #14) and wording in two more; it also found the mechanisms above. The strings were
+corrected and reviewed again, the layer was regenerated (the text of every record is the same; SKO Zc 1's variant
+and the reference of MA 6a's change-log row differ), and R711 to R714 and the adoption were run again on it. The
+values are those of the first run.
+
+**Earlier rounds.** R737's adoption script now stops with a message if run again, like the earlier ones; its
+layers rebuild (R710 with `with_r738=False`), and its tests read the values before R738 from
+`reports/r738/before_r738.json`. R729's to R737's errata modules read R710's default build and are not re-run
+after R738. R736's census rebuilds its own layer and still runs. `tests/test_r738_lost_elements_errata.py` and
+`tests/test_r738_current_corpus_adoption.py` pin the step, the annotations, the guards of the annotation pass and
+the adoption's recorded values.
+
+**Not adopted, and open.** SY Za 3's signs, until ArchEph 2008 is at hand; PE Zb 7 .b, until Hallager 2008 is. The
+token form at KH 8 and MA 6 is no longer open. What R739's census found is in §35 and is the user's to decide.
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

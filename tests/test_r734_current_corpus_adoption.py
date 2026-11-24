@@ -156,12 +156,13 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
 
     def test_every_reader_of_the_current_corpus_is_accounted_for(self):
         """21 tracked scripts named the current corpus when R734 ran, every one of them classified (R733's script among
-        them, which reads no current corpus), and the report records the same; the scripts R735 to R737 added are
-        classified by R735's and R737's adoption rounds (R736's census by R737's)."""
+        them, which reads no current corpus), and the report records the same; the scripts R735 to R738 added are
+        classified by R735's, R737's and R738's adoption rounds (R736's census by R737's)."""
         cons = self.mod.consumers()
         r735 = _load("r735_adoption_for_r734_test", "analysis/r735_current_corpus_adoption.py")
         r737 = _load("r737_adoption_for_r734_test", "analysis/r737_current_corpus_adoption.py")
-        new = (set(r735.CONSUMERS) | set(r737.CONSUMERS)) - set(self.mod.CONSUMERS)
+        r738 = _load("r738_adoption_for_r734_test", "analysis/r738_current_corpus_adoption.py")
+        new = (set(r735.CONSUMERS) | set(r737.CONSUMERS) | set(r738.CONSUMERS)) - set(self.mod.CONSUMERS)
         self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(len(set(cons["found"]) - new), 21)      # 20, and R733's script (classified: not a reader)

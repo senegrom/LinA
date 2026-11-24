@@ -9,7 +9,7 @@ C07	HOLDS	r489_robustness_audit	Entry-template C is resampling-stable: 0.992 [0.
 C08	HOLDS	r489_robustness_audit	Isolating-leaning typology: within-word MI gap 0.60 bits [0.51, 0.68] (ROBUST)	{"gap": 0.6, "lo": 0.51, "label": "ROBUST"}	{"gap": 0.62, "lo": 0.52, "label": "ROBUST"}	{}
 C09	HOLDS_MOVED	r489_robustness_audit	Commodity-basket modularity Q = 0.21 [0.04, 0.47] is soft (FRAGILE / WIDE)	{"Q": 0.21, "label": "FRAGILE / WIDE"}	{"Q": 0.15, "label": "FRAGILE / WIDE"}	{}
 C10	FAILS	r572_coverage_v3	Coverage v3, word types: 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE	{"types": 1237.0, "read": 6.5, "func": 74.8, "opaque": 18.7}	{"types": 1237.0, "read": 6.8, "func": 50.7, "opaque": 19.6}	{}
-C11	HOLDS_MOVED	r572_coverage_v3	Coverage v3, lexical tokens: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE	{"tokens": 3591.0, "read": 15.9, "func": 68.1, "opaque": 16.0}	{"tokens": 3591.0, "read": 15.8, "func": 56.4, "opaque": 11.1}	{}
+C11	HOLDS_MOVED	r572_coverage_v3	Coverage v3, lexical tokens: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE	{"tokens": 3591.0, "read": 15.9, "func": 68.1, "opaque": 16.0}	{"tokens": 3591.0, "read": 15.7, "func": 56.4, "opaque": 11.1}	{}
 C12	HOLDS	r572_coverage_v3	Read signs carry 85.8% of sign occurrences (41.2% of signs read)	{"share": 85.8, "read_signs_pct": 41.2}	{"share": 85.8, "read_signs_pct": 41.2}	{}
 C13	HOLDS_MOVED	r572_coverage_v3	The open-and-opaque residue is 210 tokens, 3.99% of the corpus	{"residue": 210.0, "residue_pct": 3.99}	{"residue": 220.0, "residue_pct": 4.73}	{}
 C14	HOLDS_MOVED	r572_coverage_v3	Reachable ceiling: READ + FUNCTION <= 84.5% of types / 94.0% of tokens	{"ceiling_types_pct": 84.5, "ceiling_tokens_pct": 94.0}	{"ceiling_types_pct": 82.2, "ceiling_tokens_pct": 93.1}	{}
@@ -21,7 +21,7 @@ C19	HOLDS	r528_vowel_harmony_ocp	No vowel harmony	{"identity": "NULL-1 NULL (wit
 C20	HOLDS	r522_calendar_temporal_test	No calendar	{"label": "NULL"}	{"label": "NULL"}	{}
 C21	NOT_REPRODUCED	r520_cross_document_linkage	No traceable cross-document transaction flow (the archive is independent snapshots)	{"label": "LARGELY NULL"}	{"label": "LARGELY NULL"}	{}
 C22	FAILS	r525_entry_ordering_conventions	No within-tablet entry-sort (quantity-sort rejected; commodity grouping supported)	{"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}	{"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "REJECTED"}	{}
-C23	HOLDS	r555_khania_tablet_archive	Khania's tablets and roundels are parallel systems, not a receipt -> ledger pipeline	{"J": 0.0165, "p": 0.0005}	{"J": 0.0209, "p": 0.0005}	{}
+C23	HOLDS	r555_khania_tablet_archive	Khania's tablets and roundels are parallel systems, not a receipt -> ledger pipeline	{"J": 0.0165, "p": 0.0005}	{"J": 0.0208, "p": 0.0005}	{}
 C24	HOLDS	r558_kiro_debtor_prosopography	The archive tracks documents, not individuals	{"label": "NO cross-document individual tracking"}	{"label": "NO cross-document individual tracking"}	{}
 C25	HOLDS_MOVED	r547_damage_survivorship_audit	The operator chancery is a Haghia Triada house practice, damage-robust (outside HT the operators are essentially absent even when damage is matched)	{"expected": 32.4, "observed": 2.0}	{"expected": 20.4, "observed": 2.0}	{}
 C26	HOLDS	r552_survivorship_corrected_economy	Commodity ladder grain > oil > wine ~ figs ~ olives > aromatics > livestock survives survivorship correction	{"rho_claimed": 0.854, "p_claimed": 0.00536}	{"rho_claimed": 0.854, "p_claimed": 0.00536}	{}
