@@ -98,6 +98,32 @@ quoted from R737's flags; the independent review of R738 read GORILA III 33, I
 275, I 277 and V p. XXV again, and counted GORILA V's formulas in R730's census
 of printed attestations (a local input of R730's).
 
+R739, a census of Younger's later pages that changes no data, reads R736's two
+inputs again: the site's copy of the commentary, and Younger's two pages of
+texts in the four captures, with the archive's index of them. Beside these it
+needs five further local files in the same folder `younger_pages`, none of them
+committed and each pinned by sha256 in the script: Younger's log of updates and
+his homepage as the Wayback Machine held them in 2023 (fetched on 2026-11-11;
+the captures' timestamps were not recorded), his third page of texts,
+"Presumably Religious Inscriptions", in two files of the same bytes (the
+capture 20131111225324, fetched on 2026-11-24, and the file of 2023 that stood
+beside R736's inputs), and the archive's index of that page as fetched on
+2026-11-24. The script checks that the page's SHA-1 is the one digest that the
+index has for its 41 captures with content from 2013-11-11 to 2023-06-09. These
+three pages are controls and are not compared. PR #14's build of 26 commits
+(head df5ad1f) and the pull request's base (upstream master 9c81beb), each the
+file LinearAInscriptions.js, are read through `LINA_PR14_BUILD_26` and
+`LINA_PR14_BASE` and pinned by sha256; where they are absent the recorded part
+of the report stands. The script's tables cite pages that were read for it,
+none of them committed, from the PDFs of the local upstream intake: GORILA I
+117, 147, 159, 243, 298 and 311, III 55, and V p. XXII, 70, 73, 75, 78, 176,
+196 and 197; the first editions of PK Za 27 (Knappett, Del Freo and Zurbach
+2017, 78-79) and of LACH Za 1 (Finkelberg, Uchitel and Ussishkin 1996,
+197-203); and page 86 of Del Freo and Zurbach 2011 again (R737's page image).
+The independent review read GORILA I 65 and GORILA V's table of complex signs
+for HT 34 .5. Without the local files the committed report stands, and the test
+that needs them skips.
+
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
 crosswalk.

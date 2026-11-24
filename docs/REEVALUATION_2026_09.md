@@ -2400,6 +2400,185 @@ the adoption's recorded values.
 
 **Not adopted, and open.** SY Za 3's signs, until ArchEph 2008 is at hand; PE Zb 7 .b, until Hallager 2008 is. The
 token form at KH 8 and MA 6 is no longer open. What R739's census found is in §35 and is the user's to decide.
+
+## 35. Younger's pages after the site's copy (R739)
+
+lineara.xyz copied John Younger's commentary as it stood in 2019, and the corpus's rounds have read Younger through
+that copy. R736 compared the two archived states of his pages in their bullets only (§32), and the review of PR
+#14's commit 26 found that about a quarter of the entries differ in some way, and that the copy lacks Younger's
+transcription of SKO Zc 1 (§33, §34). So two things were not known: what else Younger changed in his transcriptions
+after 2019, and what else the copy lacks. The user asked for the census on 2026-11-22.
+`analysis/r739_younger_later_pages_census.py` counts both. It changes no data: it reads the layer as R738 left it
+(`cd506675…`) and reports, and what follows from its finds is the user's to decide. The round is post hoc.
+
+**What is read, and how.** Younger's two pages of texts as the Wayback Machine holds them (R736's local inputs):
+the captures of 2019-04-16 and the last ones with content, of 2023-12-08 (HTtexts) and 2023-11-03 (misctexts); the
+site's copy of the commentary (1,694 files); the layer; PR #14's build of 26 commits with its base; and, as
+controls that are not compared, his log of updates, his homepage and his third page of texts with the archive's
+index of it. An entry is the text from one heading to the next, cut at a section heading; a table row or a line of
+running text is one item. Matched entries are compared item by item. A changed table row, and a changed line with
+no word of Younger's own beside labels (a line of transcription, a ruling, a "vest."), must be explained by hand in
+the script's table CHANGES, or the round writes no report; other running text is commentary, which is counted, and
+every changed line of it was read. Each explanation that says something about the layer has a check on the layer.
+The pages are written by hand, and the first version of the census read them with R736's parser, which was made for
+the site's pretty-printed copy: it drops the text of a table cell that the page leaves open. That made KH 8 .3 look
+changed and led to a wrong statement about the copy's date. The independent review found it with a recount of its
+own from the pages, before it read the census; the census now reads tags as a browser does and checks, for every
+entry of the four files, that its items hold the entry's text (2,368 of 2,370 item for item, two with the same
+characters in another order).
+
+**The two states.** The page of 2019 has 599 entries on Haghia Triada and 511 on the other sites (eight of the
+1,110 are bold lines that head no inscription), the last state 600 and 537. Every entry of 2019 is matched, 1,090
+by its name's first number and 20 by a table of renames (Younger now writes PSE, POR, SA and HAR for PSI, PO, SAM
+and TEL, IO Zb 10 for IO Za 10, KN 49 for KN Wa 40, PE 6 for PE Zg 6); ten Haghia Triada entries stand under their
+joins. 282 entries changed. Most of the change is commentary: 541 changed lines of it, most of them the classes of
+Montecchi 2010 and the findspots, which Younger added to the headings of the Haghia Triada tablets. 79 rows and
+lines of transcription changed, in 55 places. By place: 18 are the same signs (the table's layout, a label, a
+sign's number, the column in which Younger sets a sign), 9 are no transcription, 2 differ only in something that
+the layer's notation does not write, 3 the layer's text already has, 8 an open variant of the record holds, 2 a
+flag names, 2 a committed note of an earlier round names, and at 11 the layer writes the reading of 2019, or
+another, and nothing recorded names the later one.
+
+**Where Younger's later text is the edition's.** In the layer's adoption rounds a reading that GORILA and Younger
+share against the record has been written as a correction, and one on which they differ recorded as an open
+variant. Younger's later text is the edition's reading against the record at these places, beside IO Za 2 .2, which
+R737 wrote. HT 154 .1: he now reads QIf, the sign of GORILA V 75's corrigendum, where GORILA I, his page of 2019
+and the record read TI; R734 holds the corrigendum's sign as an open variant. PK Za 27, an entry that he added: two
+dividers, and U-NA-KA-[ with NA-SI a restoration, as the first edition has it (Knappett, Del Freo and Zurbach 2017,
+78-79; read for this round); the record has no divider and writes U-NA-KA-NA-SI whole. LACH Za 1, also added: the
+first edition (Finkelberg, Uchitel and Ussishkin 1996, 197; read) and Younger agree against the record in one
+point, that SE is a logogram followed by a fraction and not a word SE-JE; in the dividers, the fraction (one sign
+JE, or J and E) and the break they differ. At HT 97b his later text has the three signs that GORILA draws, in a
+group of his own, where he read SA-RA2 with the record; R732 holds GORILA's reading as an open variant. At HT 8b
+his main table follows the columns of GORILA V 70's corrigendum, which sets *188 apart as a logogram where the
+record has SU-PU2-*188 and PA3-*188; GORILA V's own index keeps the two groups, which is why R734 kept the tokens
+"as Younger and every field do", and the second table of his entry still has them. His main table also has a
+doubtful numeral 1 after PA3, where the corrigendum sets a mark; what the mark is, the census does not decide. At
+HT 93a .9 he now prints GORILA's hyphen out of the break, which the layer's notation does not write, and at PH 9b
+GORILA's numeral 1, which the record has.
+
+**Sign 315.** Since 30 April 2023 Younger cites sign 315 as `*315/RO` in his rows, RO underlined. His homepage says
+why: GORILA's volume 5 cites *315 at six places, its volumes of the texts draw "it as if it were simply sign A02
+RO", and "I have followed their lead and have cited the sign as *315/RO". Six rows change, every place where the
+pages of 2019 had the string SA-RO (five) or *315 (one); the strings were counted, and no SA-RO is left in the last
+state. At four of them (HT 9 a.1, HT 17 .2, HT 19 .2-3, HT 42[+]59 .2-3) GORILA V reads 31-315 and the layer holds
+SA-*315 as R734's open variant; there his later text is partly the edition's: the number is GORILA V's, and the RO
+beside it is the sign of the older volumes and of the record. Those variants, and HT 154's and HT 97b's, set the
+edition against Younger in the words of his page of 2019; in the last state he is no longer the other side of them,
+or only in part. HT 73 .3 is not in his own list, and GORILA I and V read RO there: the change looks like the
+replacement of a string, and of the two signs that he now sets side by side the RO is the edition's and the number
+is not. At HT 49a .4, which is in his list and where the layer holds GORILA V's ]*315 as an open variant, his page
+has "vest." in both states.
+
+**Readings of Younger's own, and KH 21 .3.** Later readings that stand against the edition, or with no edition
+held: PH 22a (E E[ for GORILA I 311's ]J J), PH 9a (a break mark before the group, where GORILA I 298 prints none),
+PH 9b's vase sign (he doubts GORILA V's *412VAS), ZA Zg 34 (a double ax, A, for Raison-Pope's TELA), MA Zb 15, an
+added entry (`*405VAS+E?`, where the record has the adjunct that the site numbers *906), and the seal text of SA Wa
+1 (A-SA for JA-SA <-SA-RA>). SA We 4 and PK Zb 24 lose their line of text; the records keep a token. PE 6 loses its
+second ruling to "inf mut", where the record has a ruling after each word. KH 21 .3 is another matter. The record's
+`*306-QE-DU[` is Younger's text of 2019. GORILA III 55 prints *306, a circle that its tabular copy reads as the
+numeral 100, underdotted, and the break; its apparatus adds traces to the right, perhaps U, and GORILA V 78's
+corrigendum makes that perhaps DU (the pages and GORILA V's table of signs were read; the two signs were identified
+by their shapes). Younger reads the circle as QE in both states; his third sign was the sign of the corrigendum in
+2019, though he cited GORILA III alone, and is the older apparatus's U now. So the layer joins into one word a sign
+that only Younger reads and a sign that GORILA offers as "perhaps" in its apparatus, and no variant names GORILA's
+text. The census found the place because the third sign changed; that the record follows Younger against GORILA's
+numeral there is older than the change.
+
+**Commentary and doubt marks.** Of the 541 changed lines of commentary, 29 state or bear on a reading (they read,
+restore or doubt signs, or divide what is written otherwise than the row does) and are listed in the report, not
+adjudicated: among them a numeral that Younger restores in a break (HT 11 a.3-5), his restoration VIR]-KA at HT 93a
+.9, the removal of his remark that GRA and PA3 stand apart at HT 93 a.1 (the layer writes GRA+PA3 there, GORILA V's
+A 577, by the user's decision of 2026-10-14), and the reason why he now marks the ligature of TEL Zb 1 as doubtful.
+Underlining is Younger's mark of a doubtful sign. Fifteen changed places lose or gain one, and three rows differ in
+their underlining alone. No token of the layer carries a mark of doubt; its open variants and flags quote such
+marks, from the editions and from Younger's page of 2019.
+
+**Entries that only the last state has.** 31. 15 print no Linear A text, and no record with a text is found under
+their names (four of the 15 are section headings; one, an ivory band that he files as KN Zh, is likely the object
+that the corpus holds as KN Zg 57 and 58, which was not checked); one has the record's text (IN Zb 1); three are a
+new name or a cross-reference for a text that the page of 2019 had under another name. Six more print no text, or a
+reference only, where the record of the name holds one (DRA Zg 1, KN Ze <56>, KN Zb sherd <53>, PK Zb 26, POR Zf 2,
+VRY Zb 2). Three print a text that no record holds: KN Zb 57 (a jug, PO-ZU-QI; Kanta 2018), SA Wc 1 (a roundel from
+Samothrace with "Linear A KA") and KE Zb (a disc with one sign). Three differ from their record: PK Za 27 and LACH
+Za 1, above, and MA Zb 15, where he reads `*405VAS+E?` and the record writes the vase sign with an adjunct that the
+site numbers *906. His KN Zg 58 is a steatite seal with Hieroglyphic signs, not the ivory object that the record of
+that name is; and the record ARKH Zc 8 carries the name of another document, ARKH Zb <10>, which Del Freo and
+Zurbach list beside it as unpublished.
+
+**What the copy is, and what it lacks.** The census asks three ways. Entry by entry: the copy holds every entry of
+the page of 2019 whole but seven. Of six it lacks an item, of one the name: HT Zf 163, whose DA stands on another
+page with nothing that says whose it is. Of Younger's transcription it lacks two lines, both of SKO Zc 1 (§34);
+what else it lacks is remarks (HT 72, HT Wa 1321, HT Zd 155-157 and five paragraphs of his notes on those graffiti,
+which bear on the NE and *319 that R732 read there), the foot of his pages, and the introductions of six sections,
+among them his note that he transliterated the Syme documents himself from Olivier's sign numbers. By the way the
+copy was cut: the site made a page for each `<dt>` element of his page that holds bold text, under its first bold
+text. Of the 1,093 that begin with bold text one lacks text in the copy, the notes on those graffiti; of the 31
+others, 23 are on no page, and SKO Zc 1's two are the only lines of transcription among them. For the `<dt>`
+without bold text this gives the losses whole. And the other way round: of 8,071 items on the copy's pages, ten are
+in neither capture of 2019. Nine are a passage of Younger's homepage, his analysis of HT 85, which stands on that
+tablet's page; one is the heading of the page IO Zb 10, which is that of the last state and stands beside a page IO
+Za 10 with the capture's text. So the copy is the text of the capture of 2019-04-16 with one page more, which has
+the correction that Younger's log dates to 21 April 2019, and without those that it dates to 8 September 2019;
+neither capture has both entries, so the copy was not made from one state of his page, or from a state that the two
+captures do not show. At every changed row or line that could be looked for, it has the text of the capture. Two
+entries are cut over two pages of the copy, eighteen stand on a page of another name, and thirteen have a part
+twice on their page: the review read the markup of all thirteen, and the site's tool wrote, for each `<dt>`, its
+text and every `<dd>` after it up to the next `<dt>`, wherever they stand, so that a `<dd>` inside the `<dt>` or
+inside another `<dd>` is written with the element around it and once more on its own. The copy's 1,694 files hold
+1,094 distinct texts. Item by item it lacks 38 of the 6,806 items of the page of 2019 that were looked for; none is
+a table row, and two are lines of transcription, SKO Zc 1's.
+
+**Del Freo and Zurbach 2011.** Younger's last state cites their list of documents throughout; 20 entries cite it
+with a status, and four for a name alone (one of the twenty, HAR Zb 1, also says that the inscription used to be
+filed under TEL). Page 86, the one page held (§33), marks six of the documents that he cites as doubtful and two as
+uninscribed. CR Zg 3 carries R737's flag; the records of ARG Zg 1, ARM Zg 1, DRA Zg 1, TEL Zb 1 (their HAR Zb 1)
+and IN Zb 1 hold a text and no note of the doubt. By Younger's citations of pages that are not held, LACH Za 1 and
+MI Zb 3 are doubtful too, and KN Ze <56> with a question mark of his own (MI Zb 3 is flagged), and PK Zb 26, POR Zf
+2 and VRY Zb 2 unpublished, where the records hold texts.
+
+**Younger's third page, and IO Za 2 .2.** Younger has a third page of texts, "Presumably Religious Inscriptions",
+which the census does not compare. It gives 12 October 2013 as its last update, and the archive's index has one
+content for it in all 41 captures with content from 2013-11-11 to 2023 (the capture of 2013-11-11 was fetched for
+this round and is byte for byte the file that R736's inputs hold from 2023). It has the reading DA at IO Za 2.2
+(`I-DA-[`, there with no mark of doubt and without the unread sign that follows on his page of texts) and the name
+IO Zb 10, both of which his page of texts took on after April 2019. So at IO Za 2 .2 his page of texts caught up
+with a reading that he had printed elsewhere since 2013 at the latest. What §32 and §33 say of "Younger's later
+pages" is said of his page of texts and holds for it; step G7 rests on GORILA V 19 and on his text and is not
+touched.
+
+**Controls.** Younger's own log of updates has 13 entries after the capture of 2019; each is found in the
+comparison, and two changes that it names the pages do not show (HT 108, KH 6 .6-7). The log does not name most of
+the changed readings, and it ends on 30 April 2023, where the heads of the last captures give 4 July and 1 August
+2023 as their last update. The control runs one way: it shows that the comparison finds what the log names.
+
+**PR #14.** The pull request changes 15 of the 60 records that the census names; of the candidates' fifteen records
+it changes two, HT 62[+]73 and PE Zg 6, and neither at the candidate's place (the tokens of HT 73 .3's group and of
+PE Zg 6's second ruling are the base's). Its texts as pushed on 2026-11-20 already name several of these changes
+(HT 123+124 b.3, IO Za 16, PH 2, PE Zg 6's dividers, IO Za 2 .2, HT 93 a.9, PE Zb 7 .b, PK Za 27, and SA-*315/RO at
+three places "for example"). New for it: at PK Za 27 its text says that the first edition was not consulted, and
+this round read it; at SAM Wa 1 the build keeps the seal's JA-SA as a token and its evidence cites Younger for
+JA-SA <-SA-RA>, where his last state prints A-SA; at KH 94 .1 his last state has the sign's number in the row,
+where the optional commit 25 cites him for "perhaps A 510"; at HT 95b .2 he adds what the trace may be; and his
+third page had I-DA-[ since 2013. Whether anything goes upstream is the user's call.
+
+**Limits.** Younger's two pages of texts only, and only what differs between their two states or between the page
+of 2019 and the copy: a reading in which Younger and the layer have differed all along is not found here (some were
+seen on the way and are in the report's notes: HT 34 .5, KH 21 .3's QE, HT 93 a.1, the labels of TEL Zb 1 and ZA Zg
+34). The archive holds further captures between the two; they would date each change and were not read. The
+outcomes are the lead's reading of short texts against the layer. They were reviewed independently in four rounds,
+with a recount from the pages, and the review's finds reshaped the census; none of this is a collation of an
+object. The pages of the editions were read as renders of the local PDFs; a sign's identity in a hand-drawn copy is
+a reading of its shape.
+
+**Not changed, and open (the user's call).** Each of these would change the current corpus and needs an adoption
+round: HT 154 .1 as QIf; PK Za 27's dividers and its restored NA-SI; LACH Za 1's SE and fraction; HT 97b; HT 8b's
+*188 and the mark after PA3; KH 21 .3; a variant or a note for PH 22a, PH 9a, PH 9b's vase sign, ZA Zg 34, MA Zb
+15, HT 73 .3 and KH 82 .3; PE 6's second ruling; a note on PK Zb 24 and SA We 4, whose text Younger withdrew; the
+open variants that quote his page of 2019 as the other side (HT 154, HT 97b and the four places of sign 315); flags
+for the documents that Del Freo and Zurbach call doubtful; and the records that hold a text where the document is
+called unpublished.
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

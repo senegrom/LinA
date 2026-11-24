@@ -304,6 +304,13 @@ class R738CurrentCorpusAdoption(unittest.TestCase):
         script among them, which reads no current corpus); R737's two are reclassified (its errata module is not re-run
         after R738, its adoption stops with a message), R736's census still runs, and the report records the same."""
         cons = self.mod.consumers()
+        # R739's census came after this round, the last adoption round: it reads the layer as R738 left it and pins its
+        # sha256, and the next adoption round has to classify it. It is taken out of the scan here.
+        later = {"analysis/r739_younger_later_pages_census.py"}
+        self.assertEqual(set(cons["unclassified"]) - later, set())
+        cons = {"found": [f for f in cons["found"] if f not in later],
+                "unclassified": [f for f in cons["unclassified"] if f not in later],
+                "classified_not_found": cons["classified_not_found"]}
         self.assertEqual(cons["unclassified"], [])
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(len(cons["found"]), 28)

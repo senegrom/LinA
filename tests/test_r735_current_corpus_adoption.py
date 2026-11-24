@@ -358,6 +358,8 @@ class R735CurrentCorpusAdoption(unittest.TestCase):
                                          "analysis/r737_younger_census_errata.py",
                                          "analysis/r738_current_corpus_adoption.py",
                                          "analysis/r738_lost_elements_errata.py"])
+        # R739's census reads the layer as R738 left it; no adoption round has classified it yet
+        later |= {"analysis/r739_younger_later_pages_census.py"}
         self.assertEqual(set(cons["unclassified"]) - later, set())
         cons = {"found": [f for f in cons["found"] if f not in later],
                 "unclassified": [f for f in cons["unclassified"] if f not in later],

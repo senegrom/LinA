@@ -12,7 +12,7 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r738`
+- 2026 reevaluation programme: `r687`–`r739`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with
   `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`,
   `r735`, `r737` and `r738` (the errata data and the adoption re-runs).
@@ -733,6 +733,36 @@ and the adoption's report and transcript exist, with the values above pinned. R7
 rebuild R737's layer with build(with_r738=False), and its adoption test reads the R711-R714 values and the manifest as
 R737 left them from `reports/r738/before_r738.json`; R728's to R737's tests of the readers take R738's two scripts from
 R738's table of readers.
+
+**R739: Younger's pages after the site's copy** (`r739_younger_later_pages_census.py`; a census; post hoc; no data
+changes). lineara.xyz copied Younger's commentary as it stood in 2019, and R736 compared his two archived states in
+their bullets only. The script compares the captures of 2019-04-16 with the last ones, entry by entry, and the page of
+2019 with the copy, against the layer as R738 left it (pinned by sha256) and PR #14's build of 26 commits. An entry is
+a list of items, each a table row or a line of running text; tags are read as a browser reads them, and the round
+checks for every entry of the four files that its items hold the entry's text. Every changed row and line of
+transcription must be explained by an entry of the table CHANGES, with a check on the layer where it says something
+about the layer, or no report is written; changed commentary is counted, and the lines that bear on a reading are
+listed. It finds 79 changed rows and lines in 55 places: 18 are the same signs, 9 no transcription, 2 differ in what
+the layer's notation does not write, 3 the layer has, 8 an open variant holds, 2 a flag names, 2 an earlier note
+names, and 11 are candidates. 31 entries are in the last state alone. The copy holds every entry of 2019 whole but
+seven and lacks two lines of transcription, SKO Zc 1's. Controls, which a run needs: Younger's log of updates, his
+homepage and his third page of texts with the archive's index of it; the two builds of the pull request are read
+when present. Nothing is adopted: the finds are the user's to decide, and the next adoption round has to classify
+the script as a reader of the layer. Outputs: `reports/r739/younger_later_pages_census.json` and
+`r739_younger_later_pages_census_results.txt`.
+
+R739's tests (`tests/test_r739_younger_later_pages_census.py`) come in three groups. Parser and forms, on made-up
+snippets: open cells, open rows and broken tags are read as a browser reads them (R736's parser, made for the site's
+pretty-printed copy, drops the text of an open cell); an entry ends at the next section heading; the form rule; the
+pairing of changed items; which state the copy holds; the walk of a page with an entry's items; names; the tables are
+well formed; a run needs its eleven files, and a file of other bytes stops it. Report, with no local input: the
+report is of this script and this layer; the counts of the two states; every row is explained and every check holds
+on the layer; the outcomes; sign 315; the doubt marks; the commentary and the log; the added entries; the copy both
+ways and the rule of its pages; the other pages; Del Freo and Zurbach's rows; the pull request and the candidates'
+places; the leads that the layer shows; no long quotation of Younger; and the transcript is the report's. Live, with
+the local inputs: the whole round runs again to the committed report byte for byte. R728's to R738's tests of the
+readers take R739's script out of their scan.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.

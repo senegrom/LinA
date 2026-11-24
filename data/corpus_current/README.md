@@ -328,6 +328,20 @@ R738 left it 21 stand in the layer's notation and none is noted by a flag. R738'
 layers; its own matcher does not find Younger's `+[•]` in the new tokens and names MA 6b for the rows of MA 6, and
 the outcome comes from R738's reasons, which check the tokens of KH 8, MA 6a and MA 6c.*
 
+R739's census of Younger's later pages (`analysis/r739_younger_later_pages_census.py`) describes the layer as R738
+left it, which it reads and checks by its sha256; it changes nothing in this folder. Between the capture that the site
+copied (2019) and their last state (2023) Younger's two pages of texts changed in 79 rows and lines of transcription,
+in 55 places. At 11 of them, and at three entries that he added, the layer writes the reading of 2019, or another, and
+nothing recorded names the later one. His later reading is the edition's against the record at HT 154 .1 (which R734
+holds as an open variant), at PK Za 27 and, in one point, at LACH Za 1. Six open variants of the kind
+OPEN_EDITION_VS_YOUNGER (HT 154, HT 97b and the four places where GORILA V reads sign 315) quote his page of 2019 as
+the other side, where his last state has the edition's reading, or has it in part. Two sentences of the layer were
+written from his page of 2019 and are overtaken by his last state, which has `PE Wy 5 … (formerly PE Zg 5)`: `PE Wy 5
+has no source` (the flag of PE Wy 5) and `not in GORILA, Younger or SigLA` (quoted in PE Zg 5's variant); and SAM Wa
+1's flag quotes the seal's text as his page of 2019 had it. None of this is changed here: each is the user's decision
+and would need an adoption round, which also has to classify R739's script as a reader of this layer
+(`docs/REEVALUATION_2026_09.md` §35).
+
 **Files:**
 - `changelog.tsv`: one row per change (record, class, locus, before, after, source).
 - `manifest.json`: the hashes of the inputs and outputs. Since R729 the data modules are hashed as text with LF line

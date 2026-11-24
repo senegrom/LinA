@@ -21,7 +21,9 @@ ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r730"
 # R733 (a registered round) names the current corpus's path only to read R731's and R732's layers from git blobs
 # at pinned revisions: it reads no current corpus and has no adoption round of its own to classify it.
-NOT_CONSUMERS = {"analysis/r733_r525_notation_retest.py"}
+# R739 (a census, no data changes) reads the layer as R738 left it and pins its sha256; no adoption round has
+# classified it yet, and the next one has to.
+NOT_CONSUMERS = {"analysis/r733_r525_notation_retest.py", "analysis/r739_younger_later_pages_census.py"}
 
 
 def _load(name, rel):

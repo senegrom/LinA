@@ -163,6 +163,8 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         r737 = _load("r737_adoption_for_r734_test", "analysis/r737_current_corpus_adoption.py")
         r738 = _load("r738_adoption_for_r734_test", "analysis/r738_current_corpus_adoption.py")
         new = (set(r735.CONSUMERS) | set(r737.CONSUMERS) | set(r738.CONSUMERS)) - set(self.mod.CONSUMERS)
+        # R739's census reads the layer as R738 left it; no adoption round has classified it yet
+        new |= {"analysis/r739_younger_later_pages_census.py"}
         self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(len(set(cons["found"]) - new), 21)      # 20, and R733's script (classified: not a reader)
