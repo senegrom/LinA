@@ -12,7 +12,12 @@ of the pull request are inputs of their own: where they are absent the recorded 
 The Report tests pin the report and recompute what the layer alone can show: they guard against a change of the
 layer, of the tables or of the report, not against an error in the reading of Younger's pages, which only the Parser
 tests and the Live test exercise.
+
+The census describes the layer as R738 left it. R740 adopted its finds and changed the current corpus, so the script
+and these tests rebuild R738's layer (R710's build with with_r740=False) and check its sha256; R740's errata module
+runs the census's tables again on the new layer.
 """
+import hashlib
 import importlib.util
 import json
 import sys
@@ -254,13 +259,15 @@ class Report(unittest.TestCase):
     def setUpClass(cls):
         cls.m = _load("r739_census_report_test", "analysis/r739_younger_later_pages_census.py")
         cls.data = json.loads(REPORT.read_text(encoding="utf-8"))
-        cls.layer = json.loads(CURRENT.read_text(encoding="utf-8"))
+        cls.layer = cls.m.layer_as_r738_left_it()          # R738's layer, as R710 rebuilds it (R740 came later)
         cls.cen = cls.data["census"]
 
     def test_the_report_is_of_this_script_and_this_layer(self):
         self.assertEqual(self.data["input_hashes"]["script"], self.m.text_sha(SCRIPT))
         self.assertEqual(self.data["layer_sha256"], self.m.LAYER_SHA256)
-        self.assertEqual(self.m.text_sha(CURRENT), self.m.LAYER_SHA256)
+        text = json.dumps(self.layer, ensure_ascii=False, indent=0) + "\n"
+        self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(), self.m.LAYER_SHA256)
+        self.assertNotEqual(self.m.text_sha(CURRENT), self.m.LAYER_SHA256)      # R740 moved the layer on
         self.assertEqual((self.data["round"], self.data["post_hoc"]), ("r739", True))
         self.assertEqual(self.data["notes"], self.m.NOTES)
         self.assertEqual(self.data["captures"], {"HTtexts_wayback_2019.html": "20190416193018",

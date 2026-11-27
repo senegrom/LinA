@@ -9,7 +9,7 @@ CLAIMS (committed value -> current-corpus value; status)
       source r478_admin_entry_template
       C_hoisted                0.9925 -> 0.9941      
       C_raw                    0.9919 -> 0.9936      
-      entries                     915 -> 932         
+      entries                     915 -> 933         
       p                         5e-05 -> 5e-05       
   C02 HOLDS           The template predicts held-out entries at 99.3% (vs ~46% random)
       source r485_predictive_validation
@@ -43,7 +43,7 @@ CLAIMS (committed value -> current-corpus value; status)
   C08 HOLDS           Isolating-leaning typology: within-word MI gap 0.60 bits [0.51, 0.68] (ROBUST)
       source r489_robustness_audit
       gap                         0.6 -> 0.62        
-      lo                         0.51 -> 0.52        
+      lo                         0.51 -> 0.51        
       label                    ROBUST -> ROBUST      
   C09 HOLDS_MOVED     Commodity-basket modularity Q = 0.21 [0.04, 0.47] is soft (FRAGILE / WIDE)
       source r489_robustness_audit
@@ -54,8 +54,8 @@ CLAIMS (committed value -> current-corpus value; status)
       source r572_coverage_v3
       types                      1237 -> 1237        
       read                        6.5 -> 6.8         
-      func                       74.8 -> 50.7        
-      opaque                     18.7 -> 19.6        
+      func                       74.8 -> 50.6        
+      opaque                     18.7 -> 19.5        
       why: criterion not met
   C11 HOLDS_MOVED     Coverage v3, lexical tokens: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE
       source r572_coverage_v3
@@ -75,7 +75,7 @@ CLAIMS (committed value -> current-corpus value; status)
       why: moved beyond tolerance: ['residue_pct']
   C14 HOLDS_MOVED     Reachable ceiling: READ + FUNCTION <= 84.5% of types / 94.0% of tokens
       source r572_coverage_v3
-      ceiling_types_pct          84.5 -> 82.2        
+      ceiling_types_pct          84.5 -> 82.3        
       ceiling_tokens_pct           94 -> 93.1        
       why: moved beyond tolerance: ['ceiling_types_pct']
   C15 HOLDS_MOVED     95.5% of everything written is formula, names and numbers
@@ -91,9 +91,9 @@ CLAIMS (committed value -> current-corpus value; status)
       why: moved beyond tolerance: ['time_chi2', 'time_perm_p']
   C17 HOLDS_MOVED     Spelling is 75-90% standardized, with no certifiable site-localism
       source r538_orthographic_standardization
-      m0                        0.751 -> 0.776       
-      m1                        0.807 -> 0.823       
-      cert_p                   0.9064 -> 0.2919      
+      m0                        0.751 -> 0.772       
+      m1                        0.807 -> 0.82        
+      cert_p                   0.9064 -> 0.2949      
       why: moved beyond tolerance: ['cert_p']
   C18 HOLDS           No grammatical-number agreement: the isolating reading passed a falsifiable agreement test
       source r532_number_agreement_test
@@ -127,7 +127,7 @@ CLAIMS (committed value -> current-corpus value; status)
       label              NO cross-document individual tracking -> NO cross-document individual tracking
   C25 HOLDS_MOVED     The operator chancery is a Haghia Triada house practice, damage-robust (outside HT the operators are essentially absent even when damage is matched)
       source r547_damage_survivorship_audit
-      expected                   32.4 -> 20.4        
+      expected                   32.4 -> 20.3        
       observed                      2 -> 2           
       why: moved beyond tolerance: ['expected']
   C26 HOLDS           Commodity ladder grain > oil > wine ~ figs ~ olives > aromatics > livestock survives survivorship correction
@@ -182,15 +182,15 @@ VERDICT
         HOLDS otherwise. Moved values and stale text are wording corrections, outside the verdict.
 
 POST-HOC DIAGNOSTICS (written after the verdict was scored; they do not alter it)
-  D1 coverage over the actual lexical universe, types: 84 / 627 / 242 of 953 = READ 8.8% / FUNCTION 65.8% / OPAQUE 25.4%
-  D1 coverage over the actual lexical universe, tokens: 563 / 2026 / 399 of 2988 = READ 18.8% / FUNCTION 67.8% / OPAQUE 13.4%
+  D1 coverage over the actual lexical universe, types: 84 / 626 / 241 of 951 = READ 8.8% / FUNCTION 65.8% / OPAQUE 25.3%
+  D1 coverage over the actual lexical universe, tokens: 563 / 2025 / 399 of 2987 = READ 18.8% / FUNCTION 67.8% / OPAQUE 13.4%
      (r572's ledger divides by its hard-coded baseline denominators, 1237 types and 3591 tokens; on the
       current corpus the damage-marked tokens leave the lexical universe, so its printed shares do not sum
       to 100. C10's criterion, READ < 10 and FUNCTION > 60, holds on the recomputed type shares.)
-  D2 ceiling: r572 claims <= 1017 reachable types against a current universe of 953: NOT VALID on the current corpus (baseline-derived count over a hard-coded denominator)
+  D2 ceiling: r572 claims <= 1018 reachable types against a current universe of 951: NOT VALID on the current corpus (baseline-derived count over a hard-coded denominator)
   D3 r520: the baseline rerun moves the committed null statistics (PN+comm+qty p 8.00e-02 -> 1.03e-01; string-hash order); the verdict is LARGELY NULL committed, LARGELY NULL on the baseline rerun and LARGELY NULL on the current corpus
   D4 r564: 7 of the 12 *309 entries on TY2 carry glyph damage; on the current corpus the damage marks enter the transliteration, and r564 does not run on it (C28's run error). The verdict rests on one tablet whose *309 entries are mostly damaged and cannot be rechecked by its own code.
-  D5 lexical universe: baseline 3591 tokens / 1237 types (19 damaged tokens dropped); current 2988 / 953 (625 dropped: the glyph-only damage R710 writes into the transliteration)
+  D5 lexical universe: baseline 3591 tokens / 1237 types (19 damaged tokens dropped); current 2987 / 951 (627 dropped: the glyph-only damage R710 writes into the transliteration)
 
 NULL CLAIMS AND POSITIVE CONTROLS (R688's rule; read, not rerun): reports/r712/null_controls.tsv
   POWER_PARTIAL   No calendar
@@ -212,7 +212,7 @@ NULL CLAIMS AND POSITIVE CONTROLS (R688's rule; read, not rerun): reports/r712/n
 
 INPUT HASHES
   baseline: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
-  current: cd5066754f164a09220a809b2c9565cd679479590908a92391f7409f6c1ccec7
+  current: 48ddd0cb1e95c6ab01281137d58d7b84521dcad5812358c1643b2d7b7de90f0e
 
 Outputs:
   reports/r712/synopsis_recheck.json

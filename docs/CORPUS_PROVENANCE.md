@@ -21,15 +21,15 @@ The current corpus,
 is the baseline with every adopted correction applied. It is derived:
 `analysis/r710_current_corpus.py` (R710) regenerates it byte for byte from the
 frozen baseline and the committed overlays. R716, R728, R729, R730, R731, R732,
-R734, R735, R737 and R738 added the correction classes E, F, G, G2, T, G3, G4,
-G5, G6, G7 and G8, and R731 and R732 revised class H.
-Each of them regenerated R711 (the verdict rounds), R712 (the synopsis claims)
-and R713 on the new layer. New work should
-read the current corpus, but some rounds since R710 read the frozen baseline.
-R715 lists errata of the baseline itself. R718 and R723–R726 read it through
-the earlier instruments they re-run, and R720 and R721 take scribe and site
-from it. [`data/corpus_current/README.md`](../data/corpus_current/README.md)
-lists the correction classes and the scripts run on the current corpus.
+R734, R735, R737, R738 and R740 added the correction classes E, F, G, G2, T,
+G3, G4, G5, G6, G7, G8 and G9, and R731 and R732 revised class H. Each of them
+regenerated R711 (the verdict rounds), R712 (the synopsis claims) and R713 on
+the new layer. New work should read the current corpus, but some rounds since
+R710 read the frozen baseline. R715 lists errata of the baseline itself. R718
+and R723–R726 read it through the earlier instruments they re-run, and R720 and
+R721 take scribe and site from it.
+[`data/corpus_current/README.md`](../data/corpus_current/README.md) lists the
+correction classes and the scripts run on the current corpus.
 
 Two builds of lineara.xyz pull request #14 are references for the current
 corpus. Neither is committed: each is a local copy, read through an environment
@@ -123,6 +123,47 @@ none of them committed, from the PDFs of the local upstream intake: GORILA I
 The independent review read GORILA I 65 and GORILA V's table of complex signs
 for HT 34 .5. Without the local files the committed report stands, and the test
 that needs them skips.
+
+R740, which adopts R739's finds, reads one further local input by script, when
+it is present: the eight page images of Del Freo and Zurbach 2011 (BCH 135),
+section III, "Liste des documents et des éditions princeps respectives", pp.
+86-93, through `LINA_R740_INPUTS` (default `data/intake/local/r740`, folder
+`persee_delfreo_zurbach_2011/pages`), each pinned by sha256 in the errata
+module. None is committed. Page 86 is the image that R737 fetched on
+2026-11-15. Pages 87 to 93 were read on 2026-11-25 in Persée's own page viewer,
+in a browser driven by a script (Playwright's Chromium): two runs within three
+minutes loaded `https://www.persee.fr/doc/bch_0007-4217_2011_num_135_1_7827`
+twice and the viewer's images of twelve pages (the article's first two, which
+the viewer opens with and the zoom reloaded at larger sizes, and pages 85 to 94
+at the largest size, 1431 pixels wide: twenty image requests in the second
+run's log, four of them answered with an error; the first run kept no list of
+its requests); the images of pages 87 to 93 were kept. The script's own check
+for the words of a human check fired on the article page: the words are in the
+page's HTML, in the hidden widget of the PDF download, a captcha, which was not
+touched; the lead judged that the page itself is served with no human check,
+and went on. The article's PDF is not held. Persée's `robots.txt` disallows the
+whole site to robots other than four named search engines; the visit was made
+on the user's instruction to try a real browser and was reported to the user as
+the lead's reading of that instruction. The list was read by eye, by the lead
+and independently by the round's reviewer, and is recorded as tables in the
+errata module: its twenty doubtful, 26 excluded and 22 unpublished documents,
+each against the layer, and eighteen of Younger's citations of it against the
+page. The tables that R740 writes cite further pages that were read for it,
+none of them committed, from the PDFs and pictures of the local upstream
+intake: GORILA V 301 and 317 (sign 332 and the fraction E at HT 97b) and GORILA
+I 310 (PH 22a's drawing), beside the pages that R739 lists; the first editions
+of PK Za 27 (Knappett, Del Freo and Zurbach 2017, 73-80) and of LACH Za 1
+(Finkelberg, Uchitel and Ussishkin 1996, 195-199) again; Schoep's note on the
+inscriptions of Palaikastro (BSA 93, 1998, 264-268: PK Wy 22, PK Zb 23, PK Zb
+24); Fol and Schmitt 2000 (DRA Zg 1); Perna 2011 and the same volume's
+catalogue (IN Zb 1); Karnava 2005 (the Tel Haror inscription); Godart 1989 (NE
+Za 1); Tzachili and Karnava 2016 (THE Zb 15); Tzachili and Georgakopoulos on
+the inscribed finds from Vrysinas; and the site's two pictures of MA Zb 15.
+Without the page images the committed report stands, and the test that needs
+them skips. R740's adoption writes its test layer into
+`data/intake/local/r740_layers`, inside the repository and gitignored, because
+R689's script cannot run on a corpus outside the repository (it prints the
+corpus's path relative to it); its run caches are under `LINA_R740_RUNS`.
 
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
@@ -486,7 +527,7 @@ evidence presently held by the repository.
 7. adjudicate changed readings against edition pages; and
 8. only then adopt the accepted corrections into the current corpus
    (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732, R734, R735,
-   R737 and R738 did); the frozen baseline is not edited.
+   R737, R738 and R740 did); the frozen baseline is not edited.
 
 The source field `translatedWords` is excluded from evidentiary analysis because
 it contains legacy glosses. It may remain for provenance, but it cannot validate

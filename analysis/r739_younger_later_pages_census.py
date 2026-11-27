@@ -16,7 +16,9 @@ What is read.
   pinned there by sha256 and checked against the archive's index): the captures of 2019-04-16 and the last ones
   with content, of 2023-12-08 (HTtexts) and 2023-11-03 (misctexts).
 - The site's copy of the commentary (1,694 files; R736's local input, pinned by its identity).
-- The current corpus as R738 left it (data/corpus_current/linear_a_current.json, checked against LAYER_SHA256).
+- The current corpus as R738 left it (data/corpus_current/linear_a_current.json at that round; since R740, which
+  adopted this census's finds, R710's build with with_r740=False). It is rebuilt and its sha256 is checked against
+  LAYER_SHA256, so the census still runs after later rounds have moved the layer on.
 - PR #14's build of 26 commits (head df5ad1f) and the pull request's base (upstream master 9c81beb), each the file
   LinearAInscriptions.js (local inputs, pinned by sha256; used when present). The base holds the key KH101 twice;
   the later entry is taken.
@@ -136,7 +138,6 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CURRENT = ROOT / "data" / "corpus_current" / "linear_a_current.json"
 R737_REPORT = ROOT / "reports" / "r737" / "younger_census_errata.json"
 OUT_DIR = ROOT / "reports" / "r739"
 OUT_JSON = OUT_DIR / "younger_later_pages_census.json"
@@ -2205,6 +2206,12 @@ def problems(report: dict) -> dict:
     return {k: v for k, v in found.items() if v}
 
 
+def layer_as_r738_left_it() -> dict:
+    """The layer as R738 left it, as R710 builds it: R710 without R740, the next round to change the layer."""
+    r710 = _load("r710_for_r739", "analysis/r710_current_corpus.py")
+    return r710.build(with_r740=False)[1]
+
+
 def run(draft: bool = False) -> dict:
     missing = inputs_missing()
     if missing:
@@ -2215,10 +2222,10 @@ def run(draft: bool = False) -> dict:
     ident = r736.commentary_identity(r736.COMMENTARY)
     if (ident["files"], ident["sha256"]) != (r736.COMMENTARY_FILES, r736.COMMENTARY_SHA256):
         raise SystemExit(f"the commentary copy is not R736's pinned one: {ident}")
-    layer_sha = text_sha(CURRENT)                 # the layer is not a -text file: line ends are normalised
-    if layer_sha != LAYER_SHA256:
-        raise SystemExit(f"the layer is not the one this census was made on: {layer_sha}")
-    layer = json.loads(CURRENT.read_text(encoding="utf-8"))
+    layer = layer_as_r738_left_it()
+    layer_sha = hashlib.sha256((json.dumps(layer, ensure_ascii=False, indent=0) + "\n").encode("utf-8")).hexdigest()
+    if layer_sha != LAYER_SHA256:                 # the layer as R710 writes it to its file
+        raise SystemExit(f"R710's build(with_r740=False) is not the layer this census was made on: {layer_sha}")
     r737_notes = json.loads(R737_REPORT.read_text(encoding="utf-8"))["notes"]
     leads = r736.r734_lead_records()
     index = r736.archive_index(r736.PAGES)

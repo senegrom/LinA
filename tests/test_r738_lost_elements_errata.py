@@ -10,7 +10,10 @@ with '+[ ]' go from 13 to 17; R736's census, run again, is recorded (on R737's l
 records; four rows move to LINA_NOTATION; no candidate is left), every reason's check holds on the new layer and fails
 on R737's, and the whole is repeated where LINA_YOUNGER_COMMENTARY holds the site's copy; the layer differs from PR
 #14's final build in R737's records and in MA 6a and MA 6c (repeated where LINA_PR14_FINAL_BUILD holds the pinned copy);
-the report records the module it was made from."""
+the report records the module it was made from.
+
+Since R740 the layer has moved on: the tests rebuild R738's layer with build(with_r740=False) and read the manifest's
+values as R738 left them from R738_MANIFEST (the manifest committed with R738, unchanged up to 96bf2ce)."""
 import copy
 import hashlib
 import importlib.util
@@ -29,6 +32,14 @@ VIR, HIDE = "\U00010647", "\U00010652"
 R737_LAYER = "8c6ee7ec29b3e0336342a5506b1b731bf1486d80a04279d399ca1ad81c423385"
 R737_LOG = "93a2f6f0f287515455efb3bc32d13367a4aced6880a14ca82f9cb5508c5e9769"
 NAMED = ["KH8", "MA6a", "MA6c", "SKOZc1"]
+R738_LAYER = "cd5066754f164a09220a809b2c9565cd679479590908a92391f7409f6c1ccec7"
+R738_LOG = "49e964153ecb4e4b9e665fbcc33df48c7d556ef856fff4be6880adc73212d824"
+R738_MANIFEST = {                       # the manifest's values as R738 left them (R740 moved the layer on)
+    "outputs": {"linear_a_current.json": R738_LAYER, "changelog.tsv": R738_LOG},
+    "changed_records": 459,
+    "corrections": {"A": 69, "B": 6, "B2": 4, "C": 10, "D": 1, "E": 13, "F": 17, "G": 21, "G2": 95, "G3": 46,
+                    "G4": 200, "G5": 24, "G6": 18, "G7": 2, "G8": 4, "H": 607, "M": 53, "T": 72},
+    "open_variant_records": 148, "open_variants": 199, "resolved_variant_records": 11}
 G8 = [("KH8", 19, "VIR+[?]", "VIR+[?]+[ ]"), ("MA6a", 0, "HIDE+[?]", "HIDE+[?]+[ ]"),
       ("MA6c", 3, "HIDE+[?]", "HIDE+[?]+[ ]"), ("MA6c", 6, "HIDE+[?]", "HIDE+[?]+[ ]")]
 
@@ -60,11 +71,12 @@ class R738LostElementsErrata(unittest.TestCase):
         cls.r710 = _load("r710_for_r738_test", "analysis/r710_current_corpus.py")
         cls.mod = cls.r710.r738
         cls.r737 = cls.r710.r737
-        cls.base, cls.layer, cls.log, *_ = cls.r710.build()
+        cls.base, cls.layer, cls.log, *_ = cls.r710.build(with_r740=False)         # R738's layer (R740 came later)
         cls.pre, cls.pre_log = cls.r710.build(with_r738=False)[1:3]                # R737's layer
         cls.data = json.loads(REPORT.read_text(encoding="utf-8"))
         cls.r737_data = json.loads(R737_REPORT.read_text(encoding="utf-8"))
-        cls.manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        cls.manifest = R738_MANIFEST                                               # as R738 left it
+        cls.manifest_now = json.loads(MANIFEST.read_text(encoding="utf-8"))
         cls.kw = dict(r729=cls.r710.r729, r730=cls.r710.r730, r731=cls.r710.r731, r732=cls.r710.r732,
                       r734=cls.r710.r734, r735=cls.r710.r735, r737=cls.r710.r737)
 
@@ -540,16 +552,21 @@ class R738LostElementsErrata(unittest.TestCase):
         self.assertEqual(self.data["input_hashes"]["baseline"], self.mod.text_sha(self.mod.BASELINE))
         self.assertEqual(self.data["input_hashes"]["r738_module"],          # the report is the module's current output
                          self.mod.text_sha(ROOT / "analysis" / "r738_lost_elements_errata.py"))
-        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(CURRENT.read_bytes()).hexdigest())
+        text = json.dumps(self.layer, ensure_ascii=False, indent=0) + "\n"
+        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(text.encode("utf-8")).hexdigest())
+        self.assertEqual((self.data["layer"]["sha256"], self.manifest["outputs"]["linear_a_current.json"]),
+                         (R738_LAYER, R738_LAYER))
+        self.assertEqual(hashlib.sha256(log_text(self.log.rows).encode("utf-8")).hexdigest(), R738_LOG)
+        self.assertNotEqual(hashlib.sha256(CURRENT.read_bytes()).hexdigest(), R738_LAYER)     # R740 moved the layer on
         self.assertTrue(self.data["layer"]["committed"])
         self.assertEqual(json.loads(json.dumps(self.mod.TEXT, ensure_ascii=False)), self.data["text"])
         for key in ("open_variants", "flags_withdrawn", "resolved_variants", "layer_updates", "note_checks_superseded",
                     "flags", "notes", "census_reasons", "census_moves"):
             self.assertEqual(json.loads(json.dumps(getattr(self.mod, key.upper()), ensure_ascii=False)),
                              self.data[key], key)
-        self.assertEqual(self.manifest["inputs"]["r738_module"],
+        self.assertEqual(self.manifest_now["inputs"]["r738_module"],
                          self.r710.text_sha256(ROOT / "analysis" / "r738_lost_elements_errata.py"))
-        self.assertEqual(self.manifest["inputs"]["r737_module"],      # R737's module stays as R737 left it
+        self.assertEqual(self.manifest_now["inputs"]["r737_module"],  # R737's module stays as R737 left it
                          "986c22365e7044048d04cccf5769bc882c00654df9811e4b2408617de46856bc")
         self.assertEqual(self.manifest["outputs"]["linear_a_current.json"], self.data["layer"]["sha256"])
 
