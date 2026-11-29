@@ -7,9 +7,9 @@ CLAIM CEILING: re-runs and re-reading of existing statistics; no reading, value,
 CLAIMS (committed value -> current-corpus value; status)
   C01 HOLDS           Admin entry template PN < CLASSIFIER < COMMODITY < NUMERAL is near-rigid (order-consistency C = 0.992) against a permutation null
       source r478_admin_entry_template
-      C_hoisted                0.9925 -> 0.9941      
-      C_raw                    0.9919 -> 0.9936      
-      entries                     915 -> 933         
+      C_hoisted                0.9925 -> 0.9932      
+      C_raw                    0.9919 -> 0.9927      
+      entries                     915 -> 934         
       p                         5e-05 -> 5e-05       
   C02 HOLDS           The template predicts held-out entries at 99.3% (vs ~46% random)
       source r485_predictive_validation
@@ -37,8 +37,8 @@ CLAIMS (committed value -> current-corpus value; status)
       label              ROBUST-VALUE / SMALL-N -> ROBUST-VALUE / SMALL-N
   C07 HOLDS           Entry-template C is resampling-stable: 0.992 [0.984, 0.998] (ROBUST)
       source r489_robustness_audit
-      C                         0.992 -> 0.994       
-      lo                        0.984 -> 0.988       
+      C                         0.992 -> 0.993       
+      lo                        0.984 -> 0.987       
       label                    ROBUST -> ROBUST      
   C08 HOLDS           Isolating-leaning typology: within-word MI gap 0.60 bits [0.51, 0.68] (ROBUST)
       source r489_robustness_audit
@@ -54,15 +54,15 @@ CLAIMS (committed value -> current-corpus value; status)
       source r572_coverage_v3
       types                      1237 -> 1237        
       read                        6.5 -> 6.8         
-      func                       74.8 -> 50.6        
-      opaque                     18.7 -> 19.5        
+      func                       74.8 -> 50.5        
+      opaque                     18.7 -> 19.6        
       why: criterion not met
   C11 HOLDS_MOVED     Coverage v3, lexical tokens: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE
       source r572_coverage_v3
       tokens                     3591 -> 3591        
       read                       15.9 -> 15.7        
       func                       68.1 -> 56.4        
-      opaque                       16 -> 11.1        
+      opaque                       16 -> 11.2        
       why: moved beyond tolerance: ['func', 'opaque']
   C12 HOLDS           Read signs carry 85.8% of sign occurrences (41.2% of signs read)
       source r572_coverage_v3
@@ -75,12 +75,12 @@ CLAIMS (committed value -> current-corpus value; status)
       why: moved beyond tolerance: ['residue_pct']
   C14 HOLDS_MOVED     Reachable ceiling: READ + FUNCTION <= 84.5% of types / 94.0% of tokens
       source r572_coverage_v3
-      ceiling_types_pct          84.5 -> 82.3        
+      ceiling_types_pct          84.5 -> 82.1        
       ceiling_tokens_pct           94 -> 93.1        
       why: moved beyond tolerance: ['ceiling_types_pct']
   C15 HOLDS_MOVED     95.5% of everything written is formula, names and numbers
       source r559_formulaicity_index
-      formula_pct                95.5 -> 94.4        
+      formula_pct                95.5 -> 94.3        
       why: moved beyond tolerance: ['formula_pct']
   C16 HOLDS_MOVED     The corpus is diachronically flat: commodity differences are place (HT vs Khania chi2 ~148), not time (early vs late chi2 ~20, permutation p ~0.16)
       source r458_diachronic_axis
@@ -182,15 +182,15 @@ VERDICT
         HOLDS otherwise. Moved values and stale text are wording corrections, outside the verdict.
 
 POST-HOC DIAGNOSTICS (written after the verdict was scored; they do not alter it)
-  D1 coverage over the actual lexical universe, types: 84 / 626 / 241 of 951 = READ 8.8% / FUNCTION 65.8% / OPAQUE 25.3%
-  D1 coverage over the actual lexical universe, tokens: 563 / 2025 / 399 of 2987 = READ 18.8% / FUNCTION 67.8% / OPAQUE 13.4%
+  D1 coverage over the actual lexical universe, types: 84 / 625 / 243 of 952 = READ 8.8% / FUNCTION 65.7% / OPAQUE 25.5%
+  D1 coverage over the actual lexical universe, tokens: 563 / 2024 / 402 of 2989 = READ 18.8% / FUNCTION 67.7% / OPAQUE 13.4%
      (r572's ledger divides by its hard-coded baseline denominators, 1237 types and 3591 tokens; on the
       current corpus the damage-marked tokens leave the lexical universe, so its printed shares do not sum
       to 100. C10's criterion, READ < 10 and FUNCTION > 60, holds on the recomputed type shares.)
-  D2 ceiling: r572 claims <= 1018 reachable types against a current universe of 951: NOT VALID on the current corpus (baseline-derived count over a hard-coded denominator)
+  D2 ceiling: r572 claims <= 1016 reachable types against a current universe of 952: NOT VALID on the current corpus (baseline-derived count over a hard-coded denominator)
   D3 r520: the baseline rerun moves the committed null statistics (PN+comm+qty p 8.00e-02 -> 1.03e-01; string-hash order); the verdict is LARGELY NULL committed, LARGELY NULL on the baseline rerun and LARGELY NULL on the current corpus
   D4 r564: 7 of the 12 *309 entries on TY2 carry glyph damage; on the current corpus the damage marks enter the transliteration, and r564 does not run on it (C28's run error). The verdict rests on one tablet whose *309 entries are mostly damaged and cannot be rechecked by its own code.
-  D5 lexical universe: baseline 3591 tokens / 1237 types (19 damaged tokens dropped); current 2987 / 951 (627 dropped: the glyph-only damage R710 writes into the transliteration)
+  D5 lexical universe: baseline 3591 tokens / 1237 types (19 damaged tokens dropped); current 2989 / 952 (626 dropped: the glyph-only damage R710 writes into the transliteration)
 
 NULL CLAIMS AND POSITIVE CONTROLS (R688's rule; read, not rerun): reports/r712/null_controls.tsv
   POWER_PARTIAL   No calendar
@@ -212,7 +212,7 @@ NULL CLAIMS AND POSITIVE CONTROLS (R688's rule; read, not rerun): reports/r712/n
 
 INPUT HASHES
   baseline: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
-  current: 48ddd0cb1e95c6ab01281137d58d7b84521dcad5812358c1643b2d7b7de90f0e
+  current: c0fa041d9d6bfea04749e26cd6385b00ca1ae1f4bf97a1332ae0d9b07241efd1
 
 Outputs:
   reports/r712/synopsis_recheck.json

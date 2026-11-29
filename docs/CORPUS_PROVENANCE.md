@@ -21,13 +21,13 @@ The current corpus,
 is the baseline with every adopted correction applied. It is derived:
 `analysis/r710_current_corpus.py` (R710) regenerates it byte for byte from the
 frozen baseline and the committed overlays. R716, R728, R729, R730, R731, R732,
-R734, R735, R737, R738 and R740 added the correction classes E, F, G, G2, T,
-G3, G4, G5, G6, G7, G8 and G9, and R731 and R732 revised class H. Each of them
-regenerated R711 (the verdict rounds), R712 (the synopsis claims) and R713 on
-the new layer. New work should read the current corpus, but some rounds since
-R710 read the frozen baseline. R715 lists errata of the baseline itself. R718
-and R723–R726 read it through the earlier instruments they re-run, and R720 and
-R721 take scribe and site from it.
+R734, R735, R737, R738, R740 and R741 added the correction classes E, F, G, G2,
+T, G3, G4, G5, G6, G7, G8, G9 and G10, and R731 and R732 revised class H. Each
+of them regenerated R711 (the verdict rounds), R712 (the synopsis claims) and
+R713 on the new layer. New work should read the current corpus, but some rounds
+since R710 read the frozen baseline. R715 lists errata of the baseline itself.
+R718 and R723–R726 read it through the earlier instruments they re-run, and R720
+and R721 take scribe and site from it.
 [`data/corpus_current/README.md`](../data/corpus_current/README.md) lists the
 correction classes and the scripts run on the current corpus.
 
@@ -43,8 +43,9 @@ git blob `f0b67addb2bab3cb145202360810bec8d26b2936`; sha256
 through `LINA_PR14_BUILD`, default
 `data/intake/local/lineara_pr14/LinearAInscriptions.js`). R735 compares the
 layer with the final build of 23 commits (head a527928, to which the pull
-request added the optional commits 24 and 25 on 2026-11-08, head c8c0eb1, and
-the optional commit 26 on 2026-11-20, head df5ad1f, none of which R735 reads;
+request added the optional commits 24 and 25 on 2026-11-08, head c8c0eb1, the
+optional commit 26 on 2026-11-20, head df5ad1f, and the optional commit 27 on
+2026-11-29, head 5334b59, none of which R735 reads;
 sha256
 `cf741f036a1108e306aff8ac10c4aded5acc50e89042c4057bc4364bc9a053de`; git blob
 `cde281941293e4957fa4d32aa147f2af19f30d14`, commit 23's
@@ -164,6 +165,82 @@ them skips. R740's adoption writes its test layer into
 `data/intake/local/r740_layers`, inside the repository and gitignored, because
 R689's script cannot run on a corpus outside the repository (it prints the
 corpus's path relative to it); its run caches are under `LINA_R740_RUNS`.
+
+R741, which follows the user's answers of 2026-11-29 to R740's open questions,
+reads four editions that R740 did not hold (three of them stand in its list of
+what was not at hand), through `LINA_R741_INPUTS` (default
+`data/intake/local/r741`) when they are present; each file is pinned by sha256
+in the errata module, the two visits' logs with them, and none is committed. Two
+were read on Persée, in its own page viewer, in a visible browser driven by a
+script (Playwright's Chromium), on 2026-11-29, after the user had allowed
+further visits ("its ok. you can visit as much as you like"): O. Pelon,
+"Empreintes de sceaux et signe incisé sur deux tessons de Malia" (BCH 119, 1995,
+575-589; `https://www.persee.fr/doc/bch_0007-4217_1995_num_119_2_4639`), and
+J.-J. Maffre, "Collection de l'École française d'Athènes. III. Céramique" (BCH
+96, 1972, 21-72; in the document
+`https://www.persee.fr/doc/bch_0007-4217_1972_num_96_1_2129`, which begins at
+page 5). In each visit the script loaded the document's address once and clicked
+the viewer's zoom four times (the script is kept with the logs,
+`persee_visit_script.py`; it is not pinned). The first requested nineteen page
+images for eleven pages (the article's first two, which the viewer opens with
+and the zoom reloaded at five sizes, six of those requests answered with an
+error, and pages 581 to 589 at the largest size); the images of pages 583 to 589
+were kept (folder `persee_pelon_1995/pages`). The second requested sixteen
+images for eight pages (pages 5 and 6 at five sizes, six requests answered with
+an error, and pages 23 to 28); the images of pages 25 to 27 were kept (folder
+`persee_maffre_1972/pages`). The script looks for a human check that a reader
+would see (challenge words in the page's visible text, a captcha widget that is
+shown) and stops if one appears; its logs record none on either visit. The
+hidden captcha widget of the PDF download, which the page carries, is listed in
+each log as present and not shown; the script clicks nothing but the zoom; its
+log lists the requests for page images and, by its own filter, no others (each
+folder also keeps the document page's HTML as loaded, which holds the running
+text of the two pages that the viewer opens with and of no other: pp. 575-576 of
+Pelon's article, the opening of its part on the stamped handle, and pp. 5-6 of
+the volume's document, which are not Maffre's; the file is not pinned, and the
+round cites nothing from it). Neither article's PDF is held. Persée's
+`robots.txt` disallows the whole site to robots other than four named search
+engines; the visits rest on the user's word quoted above. The logs are
+`log_pages.json` in each folder. The other two are open-access files, downloaded
+on 2026-11-29: E. Hallager, "Literacy at Petras and three hitherto unpublished
+Linear A inscriptions", in M. Tsipopoulou (ed.), *Petras, Siteia: 25 years of
+excavations and studies* (Monographs of the Danish Institute at Athens 16,
+2012), 265-275 (the whole volume, one PDF of 181,992,451 bytes; file
+`hallager_2012/petras_25_years_127204.pdf`, from
+`https://tidsskrift.dk/MoDIA/article/download/127204/173518/268446`), and A.
+Michailidou, "Indications of literacy in Bronze Age Thera" (Minos 35-36,
+2000-2001, 7-30; file `michailidou_2000/minos_35_michailidou.pdf`, from
+`https://revistas.usal.es/dos/index.php/0544-3733/article/download/16423/17036/56785`),
+each with one GET (redirects followed). The pages were read by eye, by the lead
+and independently by the round's reviewer, who wrote a recount before opening
+the lead's notes. Of the editions that R741 cites, these are still not held:
+Tsipopoulou and Hallager 1996 (the first edition of PE Wy 5), Perna 2003, CTLA
+and Raison-Pope 1994, Thera IV, Hallager 2008, Boulotis 2008, Karnava 2008b and
+Tzachili 2006, and Pelon's pages 575-582 (no page image; of pp. 575-576 the kept
+HTML has the text, as said above). For the first (SMEA 37, 1996, 7-46) the
+publisher's archive, the journal's old site `smea.isma.cnr.it`, was asked on
+2026-11-29: each of five requests was answered with an expired certificate, and
+the certificate check was not bypassed (a fetch with the check switched off was
+refused by the session's permission check and not retried). The Wayback
+Machine's index of that host (prefix queries: 1,798 addresses, 388 of them PDF
+files; the queries for its `www.` name failed) has two files with the first
+author's name, both of other articles, and none with the second author's name,
+"Petras" or the year in its address. By the fetch agent's report the institute's
+page on the journal links no volume of the old series, and the new series' site
+answered 403. Nothing was downloaded; the record is
+`smea_1996/lookup_log_2026-11-29.txt` under the round's inputs. The errata
+module records these outward steps as data (OUTWARD: the two visits' counts, the
+two addresses, what was not fetched, and what the pull request's commit 27 holds
+of step G10), and a test compares the counts with the logs where they are
+present. The same folder keeps the layer and the reports of the round's first
+chain, on the build that left PE Wy 5 under the site's 'Tablet'
+(`impl/chain1_state`; pinned in the module as FIRST_CHAIN), and the lead's split
+of R712's sources between the Petras pair and the six other records
+(`impl/lead_split_layers.py`, `impl/split_check_output.txt`), which is no
+committed output. Without the local files the committed report stands, and the
+test that needs them skips. R741's adoption writes its test layer into
+`data/intake/local/r741_layers`, as R740's does, and its run caches are under
+`LINA_R741_RUNS`.
 
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
@@ -527,7 +604,7 @@ evidence presently held by the repository.
 7. adjudicate changed readings against edition pages; and
 8. only then adopt the accepted corrections into the current corpus
    (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732, R734, R735,
-   R737, R738 and R740 did); the frozen baseline is not edited.
+   R737, R738, R740 and R741 did); the frozen baseline is not edited.
 
 The source field `translatedWords` is excluded from evidentiary analysis because
 it contains legacy glosses. It may remain for provenance, but it cannot validate

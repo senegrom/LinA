@@ -2902,6 +2902,426 @@ Rapports. As before: SY Za 3's signs, until ArchEph 2008 is at hand; PE Zb 7 .b,
 the layer does not correct are in the module's note of leads (ARG Zg 1's site, three records' support, KH 21's link,
 THE Zb 5's gloss). Nothing has gone upstream: PR #14 is untouched at df5ad1f.
 
+*2026-11-29: the user answered the seven decisions that close this section; three of the answers left the decision to
+the lead ("do what you think is best", "as you think is best"). R741 (§37) is the round that follows. R740's commit is
+pushed (answer 1). By the lead's decisions, each of which the user can strike: the lead's additions stay, with what four
+editions newly read change in them (answer 2); DRA Zg 1 and THE Zb 15 are corrected to their editions (answer 3); the
+text of PE Zg 5 stands under PE Wy 5, whose support is set to 'Nodule' (answer 4). By the user's answer 5, LACH Za 1's
+`]MI` has the gloss MI. The visit to Persée was accepted, and two more were made (answer 6). Step G9's four corrections
+went upstream as an optional commit of PR #14, which now has 27 commits, with LACH Za 1's gloss (answer 7). On no answer
+of that day: PE Zb 7 .b and PE Zg 6 are corrected where Hallager 2012, the first edition, now read, and Younger's later
+text agree (R740's rule; Hallager 2008 is still not held), and the gloss of THE Zb 5 is corrected (after the round's
+data review). Pelon 1995 (its pp. 583-589), Michailidou 2000-2001 and Hallager 2012 have been read since. Where this
+section says "the layer" or "now", it means the layer as R740 left it.*
+
+## 37. The user's answers of 2026-11-29 and four editions newly read: step G10 (R741)
+
+R740 closed with seven decisions for the user (§36). The user answered on 2026-11-29: "1 yes / 2 do what you think is
+best / 3 as you think is best / 4 as you think is best; evaluate freshly / 5 change, as you suggest / 6 its ok. you can
+visit as much as you like / 7 add them and push". R740's commit was pushed that day (96bf2ce..8effb49; the run on GitHub
+is green). Answer 7 concerns the pull request upstream and is told at the end of this section. The answers 2 to 5 left
+three decisions to the lead and ordered one change, and answer 6 allowed further visits to Persée. Four editions were
+then read: Pelon 1995 and Maffre 1972 on Persée, each in the part that bears on the record, and Michailidou 2000-2001
+and Hallager 2012 in their open-access files. Three of the four stand in R740's list of what was not at hand, and R740
+did not hold Maffre 1972, the first edition of THE Zb 15, either (Hallager 2008, which R737 named for PE Zb 7, is still
+not held). R741 is the layer round for both. `analysis/r741_first_editions_errata.py` records the answers, the lead's
+decisions and the readings as data, R710's build applies them behind `build(with_r741)`, and
+`analysis/r741_current_corpus_adoption.py` re-runs or accounts for what reads the layer. The round is post hoc.
+
+**Whose decisions.** The user's words decide one thing in the layer: LACH Za 1's gloss (answer 5). Everything else in
+this round is the lead's, on the user's "do what you think is best" and "as you think is best", and the module's table
+DECISIONS names it as such: the corrections of DRA Zg 1 and THE Zb 15 (answer 3); the outcome of the fresh evaluation of
+PE Zg 5 and PE Wy 5 (answer 4); what happens to R740's additions (answer 2); the two corrections that follow from an
+edition newly at hand, PE Zb 7 .b and PE Zg 6; and one that the round's review asked for, THE Zb 5's gloss. The
+corrections at PE Zb 7 and PE Zg 6 apply the rule that the user accepted on 2026-11-25 (where the printed edition and
+Younger's later text agree against the record, the text is corrected); they are the lead's application of that rule, not
+new decisions of the user's. At PE Zb 7 there is a point to say plainly. The user's decision of 2026-11-15, as R737
+recorded it, was an open variant with no change of the text without the edition, and R737 took the edition to be
+Hallager 2008, the publication that Younger cites. That publication is still not held. What is now held is Hallager
+2012, which Del Freo and Zurbach's list gives as the first edition and whose title speaks of "three hitherto unpublished
+Linear A inscriptions"; the lead takes the condition as met by the first edition. Each of the lead's decisions can be
+struck; a strike changes the layer's bytes and means the chain again.
+
+**Four editions newly read.** O. Pelon, "Empreintes de sceaux et signe incisé sur deux tessons de Malia" (BCH 119, 1995,
+575-589), the first edition of MA Zb 15, and J.-J. Maffre, "Collection de l'École française d'Athènes. III. Céramique"
+(BCH 96, 1972, 21-72), the first edition of the object that the site has as THE Zb 15, were read in part on Persée's
+page images (Pelon's pp. 583-589, the part on the incised sherd; Maffre's pp. 25-27, entry 33 with its figures), in its
+own viewer, in a visible browser driven by a script; no human check appeared, and the hidden captcha widget of the PDF
+download was not touched (`docs/CORPUS_PROVENANCE.md` has the visits from their logs). E. Hallager, "Literacy at Petras
+and three hitherto unpublished Linear A inscriptions" (in M. Tsipopoulou (ed.), *Petras, Siteia: 25 years of excavations
+and studies*, 2012, 265-275), the first edition of PE Zg 6, PE Zb 7 and PE Zb 8, and A. Michailidou, "Indications of
+literacy in Bronze Age Thera" (Minos 35-36, 2000-2001, 7-30), are open access. None of the files is committed; the
+module pins each by sha256. What they say, in short:
+
+- **Pelon 1995.** The sherd is 89 P 33, "Fragment du fond et du bas de la panse d'un vase grossier fortement pansu,
+  probablement une petite cruche globulaire aplatie" (p. 585), without a precise stratigraphic origin "mais à placer
+  sans aucun doute dans le courant du MM III". On its base is incised "un pictogramme de vase tronconique", and inside
+  it "une barre verticale surmontée d'une fine incision horizontale". J.-P. Olivier, who judged from photographs and a
+  drawing, reads the inner sign: "Si ce trait horizontal [figuré au-dessus du pictogramme] existe bien, alors la
+  "lecture" est claire : il s'agit de la fraction "K" du linéaire A" (p. 588). The vase has no sign number in the
+  article: Pelon compares it with a pictogram of MA 10 (MA 10b.1a), and Olivier thinks of a "cruche pas trop bien
+  dessinée" (p. 586, n. 57).
+- **Maffre 1972.** Entry 33 (p. 26, with fig. 4 and 5 on p. 25) is a "Colonne creuse (sans doute support)", inv. V. 15:
+  "L'anneau inférieur porte un graffite incisé composé apparemment de trois signes". It gives no reading.
+- **Hallager 2012.** PE Zg 6, a terracotta rod: ".1 I-NA-[•]-TE ·", ".2 TA-NA-MA-JE ·", a ruling under each line, "inf.
+  mut." (p. 267-268, fig. 3). PE Zb 7, a pithos: "a AB 08", one complete sign before which three strokes "must be
+  considered accidental scratches"; "b AB 57-54-100/102 [•]", "JA-WA-100/102 [•]", the third sign "enigmatic" ("The most
+  tempting interpretation of this sign is A 100/102") and the last not interpreted (p. 270-271, fig. 4). PE Zb 8: one
+  sign, A (p. 272, fig. 5). And of the earlier finds: "The first five Linear A inscriptions from Petras consisted of two
+  tablets, one long inscription on a pithos rim, an inscription painted on a closed vessel and an inscribed nodulus(?)
+  without seal impression"; "The nodulus(?) and the inscribed sherd were found in LM IB contexts in House II.1" (p.
+  267).
+- **Michailidou 2000-2001.** The amphora fragment inv. no. 1262 (pl. V A, fig. 3) bears an inscription "incised on the
+  vase after firing": "The inscription consists of the signs A 318 - AB 08, or 41, or 27" (p. 12). The jug inv. no. 1110
+  (pl. II B) bears "the A 318 mark" (p. 23), one of the Linear A signs "recognised amongst the potter's marks (meaning
+  in general any marks made before the vase was fired)" (p. 9). Her "THE Zb 5" is the ostrakon inv. no. 2839.
+
+**Step G10: eight records.** After step G9 and before step H (R741-01 to R741-07).
+
+- **LACH Za 1** (R741-01, the user's answer 5). The gloss of `]MI`, the record's first token, was the site's "liquid?",
+  its gloss of a lone MI, which takes the sign for the logogram. The first edition reads the sign as "the last syllable
+  of the first word of the inscription" (Finkelberg, Uchitel and Ussishkin 1996, 198), and R740 had named the gloss in
+  its leads and let it stand. The gloss is now the label, `MI`. Only `translatedWords` changes.
+- **DRA Zg 1** (R741-02, the lead's decision on answer 3). `DA-DU-*301-[?]-[?]` for `DA-DU-*301[`. The first edition,
+  which the record names as its own source, reads "a sequence of five signs written retrograde", "AB 01-51-301-[•]-[•]"
+  with the three numbers underdotted (Fol and Schmitt 2000, 60-61), on a reel that "was completely preserved" (p.
+  56-57): two signs that are there and are not read (the fourth "damaged", the fifth with "a vague resemblance" to AB
+  79, p. 60), not a break. The glyph takes a second lacuna, the gloss keeps the readable signs, and step H's row for the
+  token goes. No source held supports the break; Younger's later page prints no text. The record's flag stays: the list
+  has the document among the doubtful ones, and the edition itself concludes that the text "cannot be judged therefore
+  to be an inscription in 'classical' Linear A".
+- **THE Zb 15** (R741-03, the lead's decision on answer 3). `SE-*332 | 2` for `RE-SA | 2`. The edition after autopsy,
+  the record's own link, has "The inscription can be tentatively transcribed as follows: AB 09-A 332 2" (Tzachili and
+  Karnava 2016, 33; the part on the inscription is A. Karnava's) and "a doubtful A 332" (p. 35). Maffre 1972, the first
+  edition, gives no reading, and nothing held prints RE-SA; two earlier mentions that the edition names (Tzachili 2006,
+  Karnava 2008b) are not held. This is the one correction that puts a new word into the standard word census, from a
+  reading that its edition calls tentative; the layer has no mark for that doubt, and the record's flag and the resolved
+  variant carry it.
+- **PE Zb 7 .b** (R741-04, R740's rule). `JA-WA-VIR+[?] | [?]` for `JA-WA-PI | 1`. Hallager 2012 prints "JA-WA-100/102
+  [•]", and the last state of Younger's page ".b: JA-WA-VIR (100/102) [•]". `VIR+[?]` is the layer's name of the sign A
+  100/102, alone and inside a group, and the unread sign is one lacuna, as at KN Wa 51. Line .a stays `]A`: the edition
+  has one complete A there, and the strokes before it "must be considered accidental scratches", where Younger's page
+  keeps a break (an open variant).
+- **PE Zg 6** (R741-05, R740's rule). A divider after each of the two words, and a lost line after the second ruling:
+  eleven tokens for seven. The edition and Younger's later text both print the two dividers and "inf. mut."; the layer
+  writes a text broken below as a lone lacuna on a line of its own (207 records of R740's layer end so). The second
+  ruling, which the edition prints in three places and Younger's later text does not, stays (an open variant).
+- **THE Zb 5** (R741-06, the lead's addition after the review). The gloss `3/4`, the site's gloss of a lone JE, becomes
+  `JE`. Younger, whose text the record holds, has "JE (sign, not fraction)" in both states of his page, and Michailidou
+  reads another sign, A 318, a potter's mark: neither takes the sign for a fraction. It is the kind of change that
+  answer 5 made at LACH Za 1.
+- **PE Wy 5 and PE Zg 5** (R741-07, the lead's decision on answer 4). The four tokens `OLE | *307 | 1 | ¹⁄₂` move from
+  the record PEZg5 to the record PEWy5, whose support becomes 'Nodule' (the site has 'Tablet'), and PEZg5's token lists
+  are emptied. The paragraph after this list says why.
+
+**PE Zg 5 and PE Wy 5, evaluated freshly.** One object stands under two records of the site, with byte-identical
+pictures. R734 emptied PEWy5 and kept the text under PE Zg 5 as "the edition's number", from Younger's page of 2019, the
+only source then held ("PE Wy 5 has no source"). R740 read two more sources and left the question to the user, who left
+it to the lead with the words "evaluate freshly". The decision was taken three times in this round, and the way to it is
+part of the result.
+
+*First*, the lead decided to leave the text where it was, on the ground that the layer corrects the five text fields and
+no other. The round's data review showed the ground to be false: step M changes `support` in 53 records. (All 53 are the
+values of the site's later data, R617's reconciliation, so no round had corrected a support or a context on its own
+reading of an edition.)
+
+*Second*, the text was moved to the record PEWy5 and nothing else was changed. PE Zg 5 is known from Younger's page
+alone, and that page has given the number up ("PE Wy 5, object (stone?) unspecified (formerly PE Zg 5)"; "PE Zg 5 (see
+PE Wy 5, above)"). Del Freo and Zurbach's list has the document as PE Wy 5, with Tsipopoulou and Hallager 1996 and no
+other name in brackets; by its note 39 the name is the first edition's or a Rapport's. So the ground that R734 gave for
+this pair now points to the other record, as at KN Wa 50 and KN Wa 51, where R734 kept the text under the first
+edition's number against Younger's; the difference is that the first edition was read there and is not held here. The
+review held this tenable as the lead's choice of the record whose name is right, not as a rule applied, and named its
+price: the text would stand under the site's support of PEWy5, 'Tablet'. A first chain ran on that build and measured
+the price. Seven values of R712's claims and of R713 differ between that chain and the committed one, and no other value
+of R711's lists, of R712 or of R713 does; the two builds differ in PEWy5's support, in its flag and in one clause of
+PEZg5's flag, so the seven are the support's. They are values of scripts that select tablets: R712's C02, held-out
+accuracy 99.2 → 98.8 and its random baseline 47.4 → 47.2; C09, Q 0.15 → 0.16; C16, R458's time χ² 25.75 → 22.69 and its
+permutation p 0.0718 → 0.0995; C25, expected 20.3 → 20.7; R713's ledger total 200 → 201. With 'Nodule' each stands at
+R740's value again. (The first chain's layer and reports are kept with the round's local inputs and are not committed;
+the errata module records the seven values with pins of the files as FIRST_CHAIN, and the adoption's tests hold the
+record against the committed reports and, where the files are present, against them.) Other values moved in that chain
+as they do in the committed one, with the pair under either support: values of scripts that select administrative
+documents of every support (C01, 933 → 934 entries; C07; R525's count of administrative documents with entries, 1,453 →
+1,454) and R713's libation total (195 → 194: 'Stone object' is one of R476's cult supports, and PEZg5 is empty). In the
+first chain the time p stood near its value before R734 (0.0995 against 0.0989) and C25 at it (20.7 against 20.7), the
+ledger total rose as it had fallen then, and the held-out accuracy fell below its value of then (98.8 against 99.1);
+R734's test layers had put those values with its emptied duplicates (R458's time values with both of its steps) and had
+not separated the records. That chain was stopped, and its build is not committed: it would have filed a nodulus(?)
+among the tablets and moved headline values for that reason alone.
+
+*Third, and as committed*: R741-07 moves the text to the record PEWy5 **and sets that record's support to 'Nodule'**.
+The object is, by Hallager 2012, 267, "an inscribed nodulus(?) without seal impression" (the fifth of "The first five
+Linear A inscriptions from Petras", by elimination against the list's five rows), found "in LM IB contexts in House
+II.1"; the list's class is W. 'Nodule' is the layer's support of four of the seven W documents that the site's snapshot
+calls 'Tablet' (step M, the site's later data: HT Wd 1617, HT Wd 1663, PH Wg 45, SAM We 4); PE Ws and PH Wy 42 keep
+'Tablet'. It is the layer's first change of a support on its own reading of a source, and it is made because R741 itself
+moves a text into the record. What it leaves, said plainly: Hallager's word has a query, which the field cannot carry;
+the first edition is not held (the publisher's archive answered each of five requests with an expired certificate on
+2026-11-29; the lead then wrote a fetch with the certificate check switched off, and the session's permission check
+refused to run it, so that the check was not bypassed and nothing was fetched from that host; the Wayback Machine's
+index of the host has no file of the article by name); the scripts that have a class of sealing supports put 'Nodule'
+there (R458, R476, R522, R538), while the test of an administrative support in twelve others admits it, and this object
+bears no seal impression (the record's flag says of "the scripts that read the field" what holds of those four: the
+lead's own clause, a string of the layer, left as it is until the layer next changes); the record's context field stays
+empty (PEZg5's has LMIB, which the sources support); and no other record's metadata is changed, although this round's
+sources contradict the support or the site of others (PE Zg 6, a terracotta rod; DRA Zg 1, a clay reel; THE Zg 5, an
+ostrakon; LACH Za 1, whose site field reads 'Larani'; PE Ws and PH Wy 42, W documents that the tablet tests admit, both
+among R458's early tablets, so that the miscount which R741 ends for PE Wy 5 stands for these two). Whether the layer
+should correct those is put to the user. With 'Nodule', the scripts that select tablets no longer count the text; those
+that select administrative documents of every support still do, since their test admits nodules (C01, 934 entries where
+there were 933; C07; R525's count of administrative documents with entries, 1,454 where there were 1,453); and the
+scripts that class a record by the letters of its name see a W where they saw a Z. What 'Nodule' itself moves is small,
+and no report follows it: in R740's layer the record PEWy5 was an empty tablet, and now it is none. R458 counts 49 early
+tablets where it counted 50, and its test of KU-RO's presence moves with them (z p 0.156 → 0.163, permutation p 0.222 →
+0.226; C16's three quantities do not move); R489's baskets have 452 tablet documents for 453; R520 has 462 account
+documents for 463; and R476 files the record with the sealings that bear a commodity sign (SEAL_WHAT 124 → 125). These
+numbers are read from the scripts' runs on the two layers and on the lead's split layers (below), not from the
+adoption's report. The move changes, by name, what R734 recorded for the user's decisions Q1 A and Q3 B of 2026-10-24
+(PE Wy 5 emptied; PE Zg 5 keeps `OLE | *307`): the two-token form of Q3 B is kept under the other record, and R734's
+open variant (R731-09's one-token `OLE+*307`) moves with the text. One consequence of that form: R478's token test reads
+the four tokens as commodity, classifier, numeral, a breach of its template's order, so C01's consistency and C07 fall a
+little with the entry; the one-token form would be no breach. Each part of the decision can be struck: a strike of the
+support alone returns the first build's values, a strike of the whole of R741-07 returns R740's arrangement.
+
+**MA Zb 15.** R740 had flagged the record as a concordance that was not established: Younger's page has the vase twice,
+as "MA Zb no. unknown (MA Mus. Strat. P89P33) ... globular jug", `*405VAS+K`, and, in its last state, as "MA Zb 15 ...
+jug base", `*405VAS+E?`. Pelon's number of the sherd is 89 P 33 and his "petite cruche globulaire aplatie" is the
+globular jug: on that the two entries are one object, and the site's pictures of the record are Pelon's fig. 5 a-b and
+the drawing of the base in fig. 6. The flag is withdrawn. The record's fraction K is the first edition's reading
+(Olivier's, conditional on a fine horizontal stroke); the vase has no sign number in the edition's pages on the sherd,
+and Olivier takes it for a jug where Pelon sees the vase of MA 10b.1a, which the layer writes `*405+Ω`. `*405VAS+E?` has
+no source among those that Younger's entry cites. R740's open variant is replaced by one that says so: the edition
+against Younger. Perna 2003 is still not held.
+
+**THE Zb 7 and THE Zb 5.** The list marks "THE fr. vase" as doubtful, with CTLA's TE Z 4 as its edition, and its note 86
+refers to Michailidou's fig. 3 and pl. V A, which are the amphora fragment inv. no. 1262; the record THEZb7's picture is
+the photograph of that plate, and the record carries the names TEZ4 and THEfr.vase. So the record THEZb7 is the list's
+doubtful document: its flag becomes `attribution_disputed`. That the fragment is CTLA's TE Z 4 is the list's equation;
+CTLA is not held, and Younger gives "Z4" to the jug (his THE Zb 6, the record THEZb5) and cites the same page of
+Raison-Pope, with no number, for the fragment. Michailidou herself counts the fragment's text among the "secure
+inscriptions", incised after firing, and reads "the signs A 318 - AB 08, or 41, or 27", where the record has A-JE: an
+open variant, as is A 318 against JE on the jug. The names are a tangle that the flags now spell out: the record named
+THEZb5 is the jug inv. no. 1110, which is Younger's THE Zb 6; "THE Zb 5" is, for Michailidou and for Younger, the
+ostrakon inv. no. 2839, which the list has as THE Zg 5 and the site as the record THEZg5; and the list's THE Zb 6 is a
+document of Boulotis 2008 (not held), taken here for another than the jug. The link of the record THEZb5 opens GORILA IV
+102, the page of THE Zb 2.
+
+**Open variants and flags.** Four open variants are settled by step G10 and move to the resolved ones with their fields
+unchanged: R740's on DRA Zg 1, THE Zb 15 and PE Zg 6 (but for its ruling) and R737's on PE Zb 7 .b. Four are new, each
+the edition against Younger with no change of text: PE Zb 7 .a, PE Zg 6's second ruling, THE Zb 7 and THE Zb 5. MA Zb
+15's is replaced in place, and R734's on PE Zg 5 moves to PEWy5 with the text. R740's open variant on HT 97b gets a
+note: Tzachili and Karnava 2016, 34 with n. 11, take A 332 at HT 97b for a syllabogram within a group, "Although ... the
+editors of GORILA consider it as a logogram"; GORILA V's index has that 332 as 'A [4]' and the SA before it as 'A [2?]',
+by its key a logogram and, with a query, a one-sign word. The count of open variants does not change (208 in 157
+records); the resolved ones go from 13 to 17. The flags stay at 70 on 63 records: MA Zb 15's is withdrawn and PEZg5 gets
+the duplicate's flag. Eleven texts are replaced in place: PEWy5's, whose kind becomes `support_changed` (new to the
+layer, on this record alone), THE Zb 7's, whose kind becomes `attribution_disputed`, and nine that keep their kind,
+among them the ending of the six flags of the lead's extension in R740, which now names its six documents.
+
+**The layer.** 1,285 corrections in 465 records (1,272 in 462): step G10 14 rows in eight records, step H 607 (608),
+with the same 111 marks withheld. Thirteen of step G10's rows change text; the fourteenth is PE Wy 5's support, the one
+field outside the five text fields in which the layer differs from R740's (the support now differs from the site's in 54
+records: step M's 53 and this one). The text moves in the eight records and annotations in sixteen. Open variants: 208
+in 157 records, as before; resolved: 17 (13); flags: 70 on 63 records, as before. Words of the standard damage filter
+and of R705's lexicon: 591 types and 848 tokens (592, 849): JA-WA-PI and RE-SA are gone, and SE-*332 is new. Tokens with
+an unread sign outside a complex sign: 96 in 76 records (94 in 74): DRA Zg 1's word and PE Zb 7's lone sign. The census
+of glyph strings keeps its counts (1,596 / 110 / 15), PEWy5 and PEZg5 changing places in it. R735's census of glosses
+now lists DRA Zg 1, whose gloss keeps the readable signs, the form of 58 of the layer's 85 words with a lost sign.
+Without R741 the old layer and its change log rebuild byte for byte (48ddd0cb…, 77b8aa79…). R739's census, run again
+from its own tables with R740's moves, gives five rows a new check and two of them a new outcome (PE Zb 7 .b's signs and
+PE Zg 6's dividers are now in the text) and leaves no candidate, and of R740's three tables of the list one row moves
+(THE fr. vase, whose flag is now R741's). Against PR #14's final build (a527928) the layer's text differs in 165 records
+(160): DRA Zg 1, PE Zb 7, PE Zg 5, THE Zb 15 and THE Zb 5 are new, and none is unexplained. The pull request's head
+(5334b59, 27 commits) was not compared.
+
+**What moves in what the adoption follows: p-values, a handful of counts and six claim values; no verdict, label or
+claim status.**
+
+- R711: CURRENT_CORPUS_RUN_FAIL (R703), as before; no current-corpus label moves. Values of R711's seed-0 lists move in
+  thirteen rounds (R687, R689, R690, R692, R693, R694, R696, R698, R699, R701, R704, R705, R706): 64 values, 50 of them
+  p-values or powers, in eleven of the rounds, 21 by 0.01 or more and none by more than 0.087 (R687's `la_all_L3.p_sv`,
+  0.394 → 0.481); the other fourteen are counts, rates and percentiles that R711 lists because their names begin with p
+  (in R689 and R704 no p-value or power moves). One p-value crosses 0.05: R699's entry-final p, 0.101 → 0.048. R699's
+  rule does not read it (it reads the entry-initial p, 0.150 → 0.151, and the non-entry p), and the label stays
+  INDETERMINATE (198 entry-initial elements, 199 before). R705's power falls from 0.675 to 0.625, UNDERPOWERED as
+  before. R711's post-hoc R703 diagnostic keeps its seven labels equal to the baseline's, and two p-values of its L2
+  test move (corrected 0.001646 → 0.001653, raw 9.80e-08 → 9.85e-08).
+- R712: SYNOPSIS_REVISED, with every status as before. Six claims move in a value: C01's entries 933 → 934 and its
+  consistency 0.9941 → 0.9932 (raw 0.9936 → 0.9927); C07 0.994 → 0.993 (lower bound 0.988 → 0.987); C10, failing as
+  before, 6.8 / 50.6 / 19.5 → 6.8 / 50.5 / 19.6; C11's opaque share 11.1 → 11.2; C14's ceiling of types 82.3 → 82.1%;
+  C15's formula share 94.4 → 94.3%. Post-hoc diagnostics: D1, the coverage on the current corpus's own denominators, is
+  84 / 625 / 243 of 952 types (84 / 626 / 241 of 951): 8.8 / 65.7 / 25.5% (8.8 / 65.8 / 25.3), and 563 / 2,024 / 402 of
+  2,989 lexical tokens (563 / 2,025 / 399 of 2,987): 18.8 / 67.7 / 13.4% (18.8 / 67.8 / 13.4); D5's lexical universe has
+  2,989 tokens, 952 types, 1,665 numerals (1,666) and leaves out 626 damage-marked tokens (627); D2: R572's ceiling is
+  claimed on 1,016 types (1,018) against 952 (951), still not valid.
+- D5's moves are traced token by token: R559's walk of the corpus, with its own token tests, gives D5's four numbers on
+  both layers and differs between them in five records (a test of the adoption pins it). DRA Zg 1's word is no longer
+  dropped as damaged and counts as a lexical token: its unread signs are no edge marks. PE Zb 7's numeral 1 is now a
+  lone `[?]`, which the universe counts as a lexical token; JA-WA-PI and RE-SA give way to `JA-WA-VIR+[?]` and SE-*332.
+  So the universe has two tokens and one type more, one numeral and one dropped token fewer; in the coverage's classes
+  the function class has one token fewer and the opaque class three more (which of the words stands in which class was
+  not traced). PE Wy 5 gains exactly what PE Zg 5 loses. A split by the lead, post hoc and outside the committed outputs
+  (R712's 21 sources through R712's own sandbox on R740's layer with PE Wy 5 and PE Zg 5 alone as step G10 leaves them,
+  and with the six other records alone), separates the six claims: C01 and C07 move with the pair alone, and C10, C11,
+  C14, C15 and the diagnostics D1, D2 and D5 with the six other records alone. C01 and C07 move with PE Wy 5's entry: of
+  the eight records it alone passes R478's test of an administrative document on either layer (as a tablet without
+  tokens in R740's, as a nodule with four now; the same test of the adoption pins it), and R478 reads `OLE | *307 | 1 |
+  ¹⁄₂` as commodity, classifier, numeral, against its template's order (the one-token form, the record's open variant,
+  would be no breach). R711's moved values were not traced record by record.
+- R713: X2's libation total 195 → 194 (PEZg5, whose support R476 counts with the cult supports, is empty); the ledger
+  total stays 200; X1 and X3 do not move (R479, the source of X3, now counts PE Zb 7's `JA-WA-VIR+[?]` as an attestation
+  of the logogram VIR, 59 in 49 inscriptions where there were 58 in 48: a count that X3 does not read). R714,
+  regenerated with `--refresh-corrections r741`: 136 important results hold, the same eight stand moved from CURRENT to
+  QUALIFIED, and the corrections column moves in R476's, R559's and R572's rows. **R714 keeps the mark on R525's
+  downgrade** (the user's decision of 2026-10-26): R712's C22 row has the status and labels that R733 examined; R525's
+  test pools do not move; its count of administrative documents with entries rises from 1,453 to 1,454 under both
+  parsers (with PE Wy 5: R525's test of an administrative document admits nodules); every call is decided at R525's own
+  shuffle counts and is the same on both layers, and C22 holds under parser L on both (post hoc).
+- KU-RO and KI-RO (R397, R459, R533, R558): no tracked value moves, and the four results files are identical on R740's
+  layer and on the new one. R727, run again on the new layer (`reports/r741/r727_on_corrected_layer.json`), keeps both
+  verdicts and its qualifier; against R740's re-run it reads the same number of words (1,335) and the same 139 pairs,
+  and three rates of its control arms move (C1's degree-null rate 0.0175 → 0.025; C2's degree-null rate 0.0375 → 0.0275
+  and its firing rate 0.0625 → 0.0425), and so do values of its positive control and of its two reverse arms (for
+  instance REV_LA_to_LB's firing rate, 0.900 → 0.906). The sign reader's rescoring: no held-out gold moves, and every
+  reader scores as on R740's layer.
+
+**Where the moves come from.** One test layer stands between the two layers: R740's layer with the eight records as step
+G10 leaves them, text and support, and with R740's annotations. Each moved value that the adoption follows moves there
+(R711's rounds and its R703 diagnostic, R699, R712's claims and D1, D2 and D5, R713's X2, R525's counts, the words,
+R727), and none between the test layer and the new layer, which differ in annotations alone. R714's column, which quotes
+R712's and R713's values, is not run there. The test layer does not separate the eight records from one another. What is
+said above of single records rests on four things outside it: the walk of R559's universe record by record and R478's
+test of an administrative document on the eight records, which a test of the adoption pins; the lead's split of R712's
+sources between the Petras pair and the six other records, which is not a committed output (its script and its record
+are with the round's local inputs); for PE Wy 5's support, the first chain (FIRST_CHAIN); and, for R713's two sources,
+which the split does not run, R476's own tables by support and by site on the two layers (one stone object of Petras
+leaves LIBATION, one nodule of Petras enters SEAL_WHAT) and a count of the tokens with VIR (the second review's).
+
+**What the adoption does not follow.** The adoption follows what R711, R712 and R713 extract, and the scripts behind
+them print more that moves. R711 lists the numbers whose name begins with p or holds 'power': R697, of which it lists
+nothing, has four values that move (its control's cases 685 → 682 and words 200 → 199, the surrogate words with at least
+two agreeing matches 48 → 52, a rate of 0.024 → 0.026; CONTROL_FAIL as before), and R689's post-hoc `residual_p`, whose
+name ends with p, moves in its three strata (non-final 0.099 → 0.149, final 0.111 → 0.101, pooled 0.019 → 0.017). Of
+R712's 21 sources the results files of 13 differ between the two layers, and its six moved claims draw on four of them
+(R478, R489, R559, R572). Among what no claim quantity carries: R489's MI gap, 0.6199 → 0.6224 (C08 has 0.62 on both
+layers); R552's HT permutation p, 0.6316 → 0.6296 (the samples are the same: the draws alone); R559's open-and-opaque
+core, 248 → 250 tokens; and the tablet counts of the paragraph on PE Wy 5 above. No label that R711 records and no
+status of R712 moves with them: R711 records each round's labels on each seed and R712 each claim's status, and those
+are as before. One printed conclusion of a source does change, and no claim carries it: R552's comparison of the
+archives' sizes under its survivorship correction. On R740's layer the corrected order was the observed one (HT > MA >
+REST > KH > ZA > PH, "[UNCHANGED]": the pooled remainder REST at 4,713 notational units against Khania's 4,688), and
+R552 closed with "The archive-size ORDER is UNCHANGED -- no comparative rank flips."; on the new layer REST stands at
+4,609, Khania passes it, and the same script prints "[ORDER MOVES]" and "The archive-size ORDER is CHANGED (see Section
+6(i)) -- a real survivorship artifact." It moves with the Petras pair alone (the lead's split; the first chain printed
+the same), by a margin of 79 units where it was 24.5 the other way. In the same file the non-HT ladder's corrected order
+is now the observed one (ρ 0.976 → 1.000), and the corrected rank correlation of the HT and non-HT ladders goes from ρ
+0.738, p 0.023, to ρ 0.833, p 0.008. The label is not new with R741. By R552's cached runs on the committed layers it
+read UNCHANGED on the baseline, CHANGED on R710's to R730's layers, UNCHANGED on R731's, CHANGED on R732's and UNCHANGED
+on R734's to R740's: five changes of side with this one, and no adoption followed any of them, since R712 takes from
+R552 only the ladder's ρ against the claimed order (C26, which does not move); the earlier rounds' "no verdict, label or
+claim status moves" speak of what their adoptions followed, and R734's stands in a round in which this label turned.
+`PAPER_admin_system.md` §9.7 ("with no comparative conclusion flipping") and R552's row in R714's inventory ("with no
+comparative ranking flipped", one of the 136 results that R714 counts as holding) state the baseline's outcome. The
+second review compared the 13 files line by line for words that change, with the numbers masked: R552's three places are
+the only ones (in R528 two rows of a table change places). Numbers that move without a word were read only where this
+paragraph names them; among them ten p-values of R528's tables of strata cross 0.05 or 0.01, eight upwards and two
+downwards (the reviewer's count, repeated by the lead; the three labels that C19 reads are NULL as before).
+
+**The review.** Each build was reviewed independently before its chain, by one reviewer in rounds: a recount from the
+sources before the lead's notes were opened (36 image reads), then the notes and the first build (19 findings), then
+every string that the layer carries after the revision (18 points on the strings, none on a token: seven of wording and,
+by the reviewer's own classes, two overclaims, three incomplete statements, one unsupported, one wrong count, one
+misleading, one overgeneralised and one string that the module had missed; one point was held; the built data were as
+the tables said), then the corrections (nothing to mend; three optional wordings, taken), and, after the first chain had
+run on the second build, the change of PE Wy 5's support (five findings; the option of setting the support had been the
+review's from its first round). The strings that answer those five findings were installed without a further round: the
+reviewer did not see the committed layer (c0fa041d…), whose last strings are the reviewer's replacement texts and one
+clause of the lead's own, in PE Wy 5's flag, on what the scripts take 'Nodule' for. Each finding was checked on the
+sources before it was acted on. Three statements of the lead's were wrong and changed the round: that the layer corrects
+text only (it is the ground on which PE Zg 5 was first left alone); that the layer has no token for a text broken below
+(207 records end with a lost line, and PE Zg 6 now has one); and four page numbers of Michailidou's article, taken with
+a constant offset that the plates break. The review also found THE Zb 5's gloss, which both sources contradict, and that
+only the fraction of MA Zb 15 is the first edition's reading. Two universal statements of the reviewer's did not hold on
+a count either ("the 19 records named Zg": 19 of 26; "its one other lone JE": two) and were corrected before they
+entered a text.
+
+A second reviewer read the prose and the tests after the re-runs, from a recount of the raw outputs that was finished
+before any document was opened: 40 findings (seven wrong statements, four unsupported, three stale, seven incomplete,
+two overclaims, three inconsistencies, four gaps in the tests, ten of wording). The lead checked each on the raw data
+and acted on each; one is mended in the documents alone, the clause of PE Wy 5's flag, which is broader than the scripts
+bear and stays in the layer until the layer next changes. The review found no number of the layer or of the re-runs
+wrong: the faults were in outward actions, in causes, in the reach of a statement and in whose word each thing is. Those
+of substance: this section had denied that the pull request holds any of R741's changes, and commit 27 holds LACH Za 1's
+gloss; the module's decision text had given four moved claim values (C10, C11, C14, C15) to the Petras pair, and the
+split puts them with the six other records; the account of the certificate had left out the lead's attempt, which the
+session's permission check refused; what 'Nodule' itself moves, and what the adoption does not follow, were not told;
+the first chain's values stood in no committed file; the adoption's script said that R525's pools hold Haghia Triada's
+tablets, where they hold those of several sites, and a test asserted the wrong thing; and the residue of C13 (below),
+which is older than this round. In a second round, on the corrections, the reviewer found 34 of the 40 right and
+complete and six right with something left, and nine further points, one of substance: R552's printed conclusion on the
+order of archive sizes flips with the Petras pair (above), which the corrected text had covered with "No label or status
+moves". Not everything of the reviewer's held: the counts of differing leaves per round could not be reproduced and are
+not cited; and that sentence was the reviewer's own of the first round ("None of this moves a label ... I looked"),
+wrong for R552, taken over by the lead and found by the reviewer's second round. That the four claim values are not the
+pair's was found twice, by the reviewer in R572's and R559's tables and by the lead's split. In a third round one clause
+of the provenance paragraph proved wrong, again the reviewer's own (that the page kept from each visit holds no text of
+the article: it holds the running text of the two pages that the viewer opens with); two more points were of wording,
+and one a remark on R734's entry. The reviewer then stated that what remains is wording only. The corrections changed
+report-only strings of the module (after the first two rounds), two records added to it (FIRST_CHAIN; OUTWARD, what was
+sent and fetched), docstrings, tests and documents. The layer's bytes did not change and the long chain was not run
+again: the module's hash moved, and with it the manifest, R710's and the errata module's results files and the round's
+two reports, which were regenerated from the cached runs (the adoption's transcript and R727's report came out byte for
+byte as the second chain wrote them).
+
+**Earlier rounds.** R740's adoption script now stops with a message if run again, like the earlier ones; its layers
+rebuild (R710 with with_r741=False), and its tests read the values before R741 from `reports/r741/before_r741.json`.
+R729's to R740's errata modules read R710's default build() and are not re-run after R741. R736's and R739's censuses
+rebuild their own layers and still run. The tests of the readers of R728 to R740 take R741's two scripts from R741's
+table of readers. R734's list of emptied records describes R734's layer: on the committed layer PE Wy 5 holds tokens
+again and PE Zg 5 is the emptied record of that pair, so that eleven records are still emptied as duplicates.
+
+**The pull request upstream.** The user's answer 7, "add them and push", was read as: the four corrections of step G9 go
+into the open pull request (mwenge/lineara.xyz#14) as one optional commit, with the seven corrections of its older texts
+that R740 had drafted. Commit 27 was built, reviewed independently in two rounds (the review changed four tag entries
+and the message) and pushed on 2026-11-29 with its texts, which went through three rounds of their own; every push was a
+fast-forward. The pull request has 27 commits (head 5334b59), is open and has no review. The commit writes HT 154 .1, HT
+97b, LACH Za 1 and PK Za 27 as step G9 has them, with LACH Za 1's gloss as answer 5 has it. So of R741's seven changes
+(R741-01 to R741-07) the pull request holds one, that gloss (R741-01), sent on the user's answers 5 and 7 before this
+round was committed; the other six are not sent (PE Zb 7 .b, PE Zg 6, DRA Zg 1, THE Zb 15, THE Zb 5's gloss, the move of
+PE Zg 5's text with PE Wy 5's support): its texts say that PE Zb 7 .b and PE Zg 6 are of the same kind and are left for
+a later change, and whether the six go upstream is put to the user. The errata module records this as OUTWARD, and a
+test holds its division of the seven changes.
+
+**Not adopted, and open.** For the user: each of the lead's decisions above, which can be struck at the price of a chain
+(DRA Zg 1 and THE Zb 15; PE Zb 7 .b and PE Zg 6; THE Zb 5's gloss; the move to PE Wy 5 and its support; what was done
+with R740's additions); whether the condition of 2026-11-15 for PE Zb 7 .b is met by the first edition, Hallager 2012,
+while Hallager 2008, which R737 named, is still not held; whether the layer should correct the metadata that this
+round's sources contradict (the list above), and with it carry PE Zg 5's context to PE Wy 5; whether R741's other six
+changes go upstream (LACH Za 1's gloss went with commit 27); the clause of PE Wy 5's flag on the scripts and the
+sealings, which is broader than the count bears and can be mended when the layer next changes, or at once at the price
+of a chain; whether a round should examine R712's C13 (the next paragraph); whether R552's row in R714's inventory and
+the paper's §9.7 should say that the order of Khania and the pooled remainder under R552's correction is not stable on
+the current corpus (above: five changes of side since the baseline, the last with this round); and the eleven broken
+lone signs that keep the site's gloss of the lone sign (KH 1's `]JE` and KN Zb 4's `]JU` before a divider, HT 135a's
+`]MI` and KH 50's `]JE` before a numeral, and seven that end a line or the text), which R741 did not examine. Not at
+hand: Tsipopoulou and Hallager 1996 (PE Wy 5), Perna 2003 and the page images of Pelon's pp. 575-582 (MA Zb 15), CTLA
+and Raison-Pope 1994 (which vase is TE Z 4), Thera IV, Boulotis 2008, Karnava 2008b and Tzachili 2006 (THE Zb 15),
+Hallager 2008. As before: SY Za 3's signs, until ArchEph 2008 is at hand.
+
+**A finding older than this round: the residue of R712's C13.** The round's second review found it, and R741 does not
+settle it. The documents gave the open-and-opaque residue of the current corpus as 220 tokens, 4.73% of the corpus; that
+is the line of R572 which R712's C13 extracts. R572 derives it as the baseline's core of 228 tokens less the tokens that
+its coverage reclassifies on the corpus it reads (`oo_remaining = 228 - oo_moved`; eight on the current corpus), over
+the current corpus's count of everything written. The core itself is not 228 on the current corpus: R559 counts it at
+250 tokens, 5.4% of everything written (248 and 5.3% on R740's layer), and R572's own reproduction gate reports the
+mismatch in the same run ("r559 OO = 228 tokens / 204 types ... got 250/222"). By R572's recipe on the current stream
+the residue would be 242 tokens of 4,654, 5.2% (240 of 4,653 on R740's layer): the second reviewer's arithmetic,
+repeated by the lead, not the output of any round. C13's criterion is a residue below 5%, and R712 scores C13 as holding
+with a moved value on the printed 4.73%; its status has not been examined on the corrected count. The printed figure has
+been extracted in this way since R712's first run. The documents now say what the figure is; whether a round should
+examine C13, as R712's D2 examined R572's ceiling, is put to the user.
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

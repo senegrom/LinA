@@ -12,10 +12,10 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r740`
+- 2026 reevaluation programme: `r687`–`r741`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with `r722` unused and two
-  scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738` and
-  `r740` (the errata data and the adoption re-runs).
+  scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
+  `r740` and `r741` (the errata data and the adoption re-runs).
 
 The filename gap is intentional. A substantive correction belongs in a new
 round that cites the old one; cosmetic rewrites of historical scripts destroy
@@ -837,7 +837,10 @@ first's (the hashes are in the run cache, not in a committed file). The committe
 which started from R711's to R713's reports as committed at 96bf2ce, so that their transcripts are written by that
 chain, from the first chain's cached runs. The round's data were reviewed independently in three rounds before the
 chain ran, and its prose and tests by a second reviewer after it; what the second review found, in two rounds, was
-corrected, and the adoption, which then followed D2 and the R703 diagnostic too, ran again on the same layer.
+corrected, and the adoption, which then followed D2 and the R703 diagnostic too, ran again on the same layer. *R741: the
+current corpus has moved on (step G10, below): eight records are corrected, and the counts above are those of R740's
+layer. build(with_r741=False) rebuilds that layer byte for byte, R740's adoption script now stops with a message if run
+again, and R740's errata module must not be re-run after R741 either.*
 
 R740's tests. `tests/test_r740_younger_later_text_errata.py` pins step G9 as data: build(with_r740=False) rebuilds
 R738's layer and change log byte for byte; the edits name the tokens and fragments they expect, and a wrong list of
@@ -870,6 +873,129 @@ their number and kinds: 45 p-values or powers in ten rounds, twelve of them by 0
 G9; R738's tests rebuild R738's layer with build(with_r740=False), and its adoption test reads the R711-R714 values
 and the manifest as R738 left them from `reports/r740/before_r740.json`; R739's test rebuilds R738's layer too;
 R728's to R738's tests of the readers take R739's census and R740's two scripts from R740's table of readers.
+
+R741 follows the user's answers of 2026-11-29 to the seven decisions that closed R740 (`r741_first_editions_errata.py`,
+`r741_current_corpus_adoption.py`; post hoc). The errata module records the answers as data and, named as such in its
+table DECISIONS, the lead's decisions on the answers 2, 3 and 4, the lead's application of R740's rule to an edition
+newly at hand and the lead's addition after the round's data review; RULES gives the ground of each correction. TEXT
+(step G10, eight records, 14 rows): LACH Za 1's `]MI` glossed with its label, MI, for the site's "liquid?" (the user's
+answer 5); DRA Zg 1 `DA-DU-*301-[?]-[?]` for `DA-DU-*301[` and THE Zb 15 `SE-*332` for RE-SA (the record's own cited
+edition; the lead's decision on answer 3); PE Zb 7 .b `JA-WA-VIR+[?]` and `[?]` for JA-WA-PI and the numeral 1, and PE
+Zg 6 a divider after each word and a lost line after the second ruling (R740's rule, applied by the lead to Hallager
+2012); THE Zb 5's `JE` glossed JE for the site's "3/4" (the lead's addition after the review); and the four tokens of PE
+Zg 5 (`OLE`, `*307`, `1`, `¹⁄₂`) moved from PEZg5 to PEWy5, whose support becomes 'Nodule' in a row of its own, and
+PEZg5's token lists emptied (the lead's decision on answer 4). OPEN_VARIANTS: four, each the edition against Younger
+with no change of text (PE Zb 7 .a, PE Zg 6's second ruling, THE Zb 7, THE Zb 5). RESOLVED_VARIANTS: R740's on DRA Zg 1,
+THE Zb 15 and PE Zg 6, and R737's on PE Zb 7 .b. R740's variant on MA Zb 15 is replaced in place and its flag
+`concordance_uncertain` withdrawn; R734's variant on PE Zg 5 moves with the text; HT 97b's variant gains a note. Eleven
+flag texts are replaced in place, two of them with another kind (PE Wy 5's `duplicate_record` becomes `support_changed`,
+THE Zb 7's `concordance_uncertain` becomes `attribution_disputed`), and PE Zg 5 gains a `duplicate_record` flag. The
+round's sources (Pelon 1995 and Maffre 1972 on Persée's page images, Hallager 2012 and Michailidou 2000-2001) are local
+inputs pinned by sha256, the two visits' logs with them (`LINA_R741_INPUTS`): the pins go into the report, and no file
+is committed. Two records of the module are report-only as well: FIRST_CHAIN, the seven values of R712 and R713 that the
+round's first chain gave on the build that left PEWy5 under the site's 'Tablet', beside R740's and the committed ones,
+with pins of that chain's kept layer and reports; and OUTWARD, what was sent and fetched on 2026-11-29 (the pull
+request's commit 27, which holds one of step G10's seven changes, LACH Za 1's gloss; the two visits to Persée by their
+logs; the addresses of the two open-access files; the first edition of PE Wy 5, which was not fetched). R710's build
+applies the module behind build(with_r741): it forks an eighth time, after step G9, runs R740's tail on the copy, then
+step G10, R732's step H unchanged and R741's annotation pass. The module's census (main()) reads build() and
+build(with_r741=False): step G10's 14 rows and its edit against R740's layer; step H, which loses DRA Zg 1's row (608
+rows, then 607); the tokens with `+[ ]` (17) and the glyph strings (1,596 / 110 / 15), which keep their counts, and the
+tokens with an unread sign outside a complex sign (94 in 74 records, then 96 in 76); the word census (592 types and 849
+tokens, then 591 and 848); the annotations (16 records move, each as its table says); R739's census run again from
+R739's tables with R740's moves (five rows get a new check, two of them a new outcome, and no candidate is left); R740's
+three tables of Del Freo and Zurbach's list (one row moves, THE fr. vase); the comparison with PR #14's final build
+(with `LINA_PR14_FINAL_BUILD`), in which 165 records differ, five of step G10's newly; the numbers that its texts state
+about R740's layer; and the scripts run on the layer that read the field support or context (28 of the 46). The outputs
+are `reports/r741/first_editions_errata.json` and `r741_first_editions_errata_results.txt`.
+
+`r741_current_corpus_adoption.py` accounts for every script that names the current corpus and re-runs those whose
+outputs describe it, as R740's adoption did (R711 to R714 are regenerated before it; it runs the KU-RO rounds, R727 and
+the sign reader's rescoring itself). No verdict, label or claim status that the adoption follows moves (a printed
+conclusion of R552, which it does not follow, does: §37). R711 stays CURRENT_CORPUS_RUN_FAIL (R703) with no
+current-corpus label moved; 64 values of its seed-0 lists move in thirteen rounds, 50 of them p-values or powers, in
+eleven rounds (21 by 0.01 or more, none by more than 0.087; the other fourteen are counts, rates and percentiles whose
+names begin with p); R699's entry-final p crosses 0.05 (0.101 to 0.048), a p that R699's rule does not read, and R699
+stays INDETERMINATE (its entry-initial p 0.151); R705's power falls from 0.675 to 0.625, UNDERPOWERED as before; and two
+p-values of the L2 test of R711's post-hoc R703 diagnostic move (corrected 0.001646 → 0.001653, raw 9.80e-08 →
+9.85e-08). R712 stays SYNOPSIS_REVISED with every status as before; six claims move in a value (C01's entries 933 → 934
+and its C 0.9941 → 0.9932, C07's resampled C 0.994 → 0.993 with its lower bound 0.988 → 0.987, C10's shares as it fails,
+C11's opaque share 11.1 → 11.2, C14's ceiling of types 82.3 → 82.1 and C15's formula share 94.4 → 94.3), and the
+post-hoc diagnostics D1, D2 and D5 move (952 types and 2,989 lexical tokens where there were 951 and 2,987; 626 tokens
+left out as damaged where there were 627; R572's ceiling claimed on 1,016 types where it was 1,018). R713's X2 moves by
+one document (a libation total of 194); X1 and X3 do not. R714, regenerated with `--refresh-corrections r741`, keeps 136
+results that hold, the same downgrades and its mark on R525's downgrade; its corrections column moves in R476's, R559's
+and R572's rows. One post-hoc test layer, R740's layer with the eight records as step G10 leaves them, text and support,
+and with R740's annotations, stands between the two layers: each moved value that the adoption follows moves there
+(R711's rounds and its R703 diagnostic, R699, R712's claims and D1, D2 and D5, R713's X2, R525's counts, the words,
+R727), and the adoption stops if one moves between the test layer and the new layer, which differ in annotations alone.
+R714's column, which quotes R712's and R713's values, is not run there. The test layer is written into the gitignored
+folder `data/intake/local/r741_layers`, as R740's was. The standard filter and R705's lexicon count 591 types and 848
+tokens (592 and 849): JA-WA-PI and RE-SA leave, SE-*332 enters. The KU-RO rounds keep every value that R716 tracks, and
+their four results files are identical on R740's layer and on the new layer. R727, run again on the new layer outside
+its registered outputs (`reports/r741/r727_on_corrected_layer.json`), keeps both verdicts and its qualifier; against
+R740's re-run it reads the same number of words (1,335) and the same 139 pairs, three rates of its control arms move
+(C1's degree-null rate 0.0175 → 0.025; C2's degree-null rate 0.0375 → 0.0275 and its firing rate 0.0625 → 0.0425), and
+so do values of its positive control and of its two reverse arms; on the test layer it gives the new layer's values. In
+the sign reader's rescoring no held-out gold moves, and every reader scores as on R740's layer. The adoption also checks
+R714's mark on the new layer, post hoc: R525's test pools do not move, under R525's committed parser or under R733's
+parser L, and its count of administrative documents with entries rises from 1,453 to 1,454 under both (with PE Wy 5:
+R525's test of an administrative document admits nodules); the four tests under L give the same calls on both layers,
+each at R525's own shuffle counts, so C22 holds under L on both. The adoption accounts for all 33 tracked scripts that
+name the current corpus (R740's 31 and R741's two), and finds that none of the 46 scripts run on it names
+translatedWords, the records' annotations or one of step G10's words exactly. R729's to R740's errata modules read
+R710's default build() and must not be re-run after R741; R740's adoption script stops with a message if run again. The
+committed outputs are the second chain's, but for the manifest, R710's and the errata module's results files and the
+round's two reports, which were written again after the second review: a first chain ran on an earlier build, in which
+PE Wy 5's support was still the site's 'Tablet', and was stopped (the module's DECISIONS cites what it measured); in the
+second the adoption ran twice, the second time from the first run's caches (15 seconds against 95 minutes), and the
+chain's comparison of the sha256 of 84 files, the round's outputs among them, finds the second run's files identical to
+the first's: the reports are written the same way twice from the same cached runs, and no computation was repeated (the
+hashes are in the run cache, not in a committed file). Each build was reviewed independently before its chain, by one
+reviewer in rounds, the last of them after the first chain, on the change of PE Wy 5's support; the strings that answer
+that round were installed without a further one. A second reviewer read prose and tests after the re-runs, in three
+rounds (40 findings, then nine and four on the corrections; `docs/REEVALUATION_2026_09.md` §37): report-only strings of
+the errata module, FIRST_CHAIN and OUTWARD, docstrings and tests were changed after its first two rounds, and those five
+files were regenerated from the cached runs (the adoption's transcript and R727's report came out byte for byte as the
+second chain wrote them), with the layer's bytes unchanged. The adoption follows what R711, R712 and R713 extract; what
+moves outside that, and a split of R712's sources between the Petras pair and the six other records that the lead ran
+outside the committed outputs (C01 and C07 move with the pair, C10, C11, C14, C15, D1, D2 and D5 with the six others),
+are told in §37.
+
+R741's tests. `tests/test_r741_first_editions_errata.py` pins step G10 as data: build(with_r741=False) rebuilds R740's
+layer and change log byte for byte; the edits name the tokens and fragments they expect (a gloss edit guards its label
+and glyph; the move of PE Zg 5's text reads its tokens from the source record and asserts them), and a wrong list of
+earlier steps stops the build; step G10 moves exactly its eight records, each field as the table gives it; step H loses
+DRA Zg 1's row and gains none, with the same marks withheld; the inherited annotations are R740's except where R741's
+tables change them (four variants resolved, MA Zb 15's replaced in place, R734's moved with the text, HT 97b's noted, MA
+Zb 15's flag withdrawn, flag texts replaced in place), and R741's four variants and PE Zg 5's flag are where the tables
+put them; the pass's guards raise; the censuses are the report's; R739's census moves the rows of CENSUS_MOVES and no
+other, and Del Freo and Zurbach's list exactly the row THE fr. vase; the comparison with PR #14's final build is
+recorded, and repeated where the build is present; the numbers that the texts state about R740's layer hold (step M's 53
+supports, 19 of 26 Zg records with 'Stone object', the W records with 'Tablet', the records that end with a lost line);
+the round's sources are the pinned files, the two visits' logs among them, which give OUTWARD's counts (a test of its
+own, which skips without them); OUTWARD divides step G10's seven changes between what the pull request's commit 27 holds
+and what was not sent; the readers of support or context are counted among the scripts of R740's adoption; and the
+report records the module's text sha256, FIRST_CHAIN and OUTWARD. `tests/test_r741_current_corpus_adoption.py` pins the
+adoption: the layer before R741 and its change log rebuild byte for byte; the text moves in exactly step G10's records,
+and the change log only by G10 rows and the step H rows that the module names; the annotations move in the records that
+R741's tables name; the word census is the errata report's, and R717's TY 2 check holds; the test layer differs from
+R740's layer in the eight records' text and PE Wy 5's support alone; R525's inputs under both parsers are computed on
+both layers; the sign reader's gold is recomputed for the eight records and the held-out documents; every reader of the
+current corpus is accounted for, none of the scripts run on it names translatedWords or the records' annotations, and
+R740's adoption stops; the snapshot of the values before R741 reproduces from git and is R740's state; R559's lexical
+universe is walked record by record on both layers with the scripts' own token tests (the walk gives D5's four numbers
+on each layer and differs in five records), and R478's own test of an administrative document admits PE Wy 5 alone of
+the eight records; FIRST_CHAIN's outer columns are the snapshot's and the committed reports', and where the first
+chain's kept files are present no other value of R711's rows, R712 or R713 differs between the two chains; exactly one
+moved p-value crosses 0.05 (R699's entry-final p) and none 0.01; every moved claim and check is among what was followed
+on the test layer; no held-out document's gold moves; none of step G10's records is in a pool of R525; and the
+adoption's report and transcript exist, with the values above pinned (the pins were filled from the report after the
+chain, by a script: R711's moved values, 64 of them, 50 p-values or powers in eleven rounds, 21 of them by 0.01 or more;
+R712's moved claims and its diagnostics D1, D2 and D5; R713's X2; R714's column). R710's test gains step G10; R740's
+tests rebuild R740's layer with build(with_r741=False), and its adoption test reads the R711-R714 values and the
+manifest as R740 left them from `reports/r741/before_r741.json`; R728's to R738's tests of the readers, and R740's, take
+R741's two scripts from R741's table of readers.
 
 ## Cretan Hieroglyphic legacy guard
 

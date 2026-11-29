@@ -7,18 +7,18 @@ affiliation. A verdict that holds is one the corrections do not overturn; that d
 
 DATA
   baseline data/lineara.xyz/inscriptions.json  sha256 630abcd0b8aff0c1...
-  current  data/corpus_current/linear_a_current.json  sha256 48ddd0cb1e95c6ab... (R710)
-  R710 changes: 1272 in 462 of 1721 records (A 69, B 6, B2 4, C 10, D 1, E 13, F 17, G 21, G2 95, G3 46, G4 200, G5 24, G6 18, G7 2, G8 4, G9 9, H 608, M 53, T 72)
+  current  data/corpus_current/linear_a_current.json  sha256 c0fa041d9d6bfea0... (R710)
+  R710 changes: 1285 in 465 of 1721 records (A 69, B 6, B2 4, C 10, D 1, E 13, F 17, G 21, G10 14, G2 95, G3 46, G4 200, G5 24, G6 18, G7 2, G8 4, G9 9, H 607, M 53, T 72)
 
 RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0, and 0-2 for r692 r693 r697 r701 r704 r705 r706)
   r687: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "UNDERPOWERED_OR_NULL"}
-      .la_full_null.la_all_L2.p_sc: 9.999e-05 -> 0.0004
-      .la_full_null.la_all_L2.p_sv: 0.05609 -> 0.0386
-      .la_full_null.la_final_L2.p_sc: 0.0003 -> 0.0046
-      .la_full_null.la_final_L2.p_sv: 0.1419 -> 0.1516
-      .la_full_null.la_all_L3.p_sc: 0.007799 -> 0.036
-      .la_full_null.la_all_L3.p_sv: 0.5529 -> 0.3939
+      .la_full_null.la_all_L2.p_sc: 9.999e-05 -> 0.0005
+      .la_full_null.la_all_L2.p_sv: 0.05609 -> 0.0422
+      .la_full_null.la_final_L2.p_sc: 0.0003 -> 0.0037
+      .la_full_null.la_final_L2.p_sv: 0.1419 -> 0.1643
+      .la_full_null.la_all_L3.p_sc: 0.007799 -> 0.0324
+      .la_full_null.la_all_L3.p_sv: 0.5529 -> 0.4808
   r689: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "POSITIVE_CONTROL_FAIL"}
       .calibration_full.la.p_sc: 0.05515 -> 0.05961
@@ -31,31 +31,32 @@ RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0
       baseline {"verdict": "ORTHOGRAPHIC_VARIATION_FAVOURED"}
       .linear_a.la_final.p_g: 0.65 -> 0.6562
       .linear_a.la_final.p_concentration: 0.8899 -> 0.9639
+      .linear_a.la_nonfinal.p_g: 0.3703 -> 0.3139
+      .linear_a.la_nonfinal.p_concentration: 0.3518 -> 0.2863
       .gates.power_n_final: 34 -> 30
       .gates.p1: 0.65 -> 0.6562
-      .post_hoc_power_lb_strength: 0.8586 -> 0.8773
   r692: seeds [0, 1, 2]; reproduced=yes; holds
       baseline {"outcomes": "3 of 8 DETECTED"}
       .q1_entry.initial.p: 0.0005999 -> 0.0002
-      .q1_entry.final.p: 0.6794 -> 0.7668
+      .q1_entry.final.p: 0.6794 -> 0.7731
       .q1_non_entry.initial.p: 0.1082 -> 0.1545
       .q1_non_entry.final.p: 0.9781 -> 0.8972
       .q1_robustness_consonant_initial.initial.p: 0.0002 -> 9.999e-05
-      .q1_robustness_consonant_initial.final.p: 0.6329 -> 0.638
+      .q1_robustness_consonant_initial.final.p: 0.6329 -> 0.6438
   r693: seeds [0, 1, 2]; reproduced=yes; holds
       baseline {"verdict": "FORMANT_TRANSFER_SUPPORTED"}
-      .c1_surrogates.unattested.p: 0.007996 -> 0.001499
-      .c1_surrogates.attested_allowed.p: 0.3468 -> 0.3198
-      .c2_frequency.singleton.p: 0.0119 -> 0.006399
+      .c1_surrogates.unattested.p: 0.007996 -> 0.002999
+      .c1_surrogates.attested_allowed.p: 0.3468 -> 0.2979
+      .c2_frequency.singleton.p: 0.0119 -> 0.007199
       .c2_frequency.multi.p: 0.0035 -> 0.0014
       .c3_site.ht_only.p: 0.0006999 -> 9.999e-05
-      .c3_site.non_ht.p: 0.0118 -> 0.006699
+      .c3_site.non_ht.p: 0.0118 -> 0.007199
   r694: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "NO_MARKER_CLASS"}
       .final_restricted.p_greater: 0.4313 -> 1
-      .final_restricted.p_less: 0.9135 -> 0.5707
-      .initial_restricted.p_greater: 0.4298 -> 0.4398
-      .initial_restricted.p_less: 0.917 -> 0.909
+      .final_restricted.p_less: 0.9135 -> 0.5567
+      .initial_restricted.p_greater: 0.4298 -> 0.4218
+      .initial_restricted.p_less: 0.917 -> 0.9185
   r695: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "REGISTER_SUBINVENTORY_NOT_ROBUST"}
       .t1_counts.p: 0.0204 -> 0.0143
@@ -63,52 +64,53 @@ RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0
       .t3_presence_len3to5.p: 0.164 -> 0.2972
   r696: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "EQUATIONS_NOT_ENRICHED"}
-      .t2.p: 0.2374 -> 0.2144
+      .t2.p: 0.2374 -> 0.2064
   r697: seeds [0, 1, 2]; reproduced=yes; holds
       baseline {"verdict": "CONTROL_FAIL"}
   r698: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "INDETERMINATE"}
-      .results.vowel_alternant_final.p_same_document_less: 0.4924 -> 0.555
-      .results.other_final.p_same_document_greater: 0.3632 -> 0.665
-      .results.other_final.p_same_document_less: 0.7745 -> 0.5122
-      .results.non_final.p_same_document_greater: 0.6226 -> 0.5712
-      .results.non_final.p_same_document_less: 0.5581 -> 0.6113
+      .results.vowel_alternant_final.p_same_document_less: 0.4924 -> 0.5533
+      .results.other_final.p_same_document_greater: 0.3632 -> 0.6685
+      .results.other_final.p_same_document_less: 0.7745 -> 0.5004
+      .results.non_final.p_same_document_greater: 0.6226 -> 0.5676
+      .results.non_final.p_same_document_less: 0.5581 -> 0.6159
   r699: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "INDETERMINATE"}
-      .results.entry_initial.p: 0.1723 -> 0.1505
-      .results.entry_final.p: 0.06689 -> 0.1013
+      .results.entry_initial.p: 0.1723 -> 0.1513
+      .results.entry_final.p: 0.06689 -> 0.0484
       .results.non_entry_initial.p: 0.3226 -> 0.1282
   r701: seeds [0, 1, 2]; reproduced=yes; holds
       baseline {"verdict": "CONTROL_FAIL"}
-      .families.F1.p95: 0.03977 -> 0.03409
-      .families.F1.p99: 0.0625 -> 0.05114
-      .families.F1.p: 0.001499 -> 0.0004998
-      .families.F2.p95: 0.02841 -> 0.02273
-      .families.F2.p99: 0.04545 -> 0.03977
+      .families.F1.p95: 0.03977 -> 0.03429
+      .families.F1.p99: 0.0625 -> 0.05714
+      .families.F1.p: 0.001499 -> 0.0009995
+      .families.F2.p95: 0.02841 -> 0.02286
+      .families.F2.p99: 0.04545 -> 0.04571
   r703: seeds [0]; reproduced=yes; RUN_FAIL
       baseline {"status": {"L1": "POST_HOC_LEAD", "L2": "POST_HOC_LEAD", "L3": "WEAK_LEAD", "L4": "OBSERVATION", "L5": "OBSERVATION", "L6": "WEAK_LEAD", "L7": "OBSERVATION"}}
       current (seed 0) -
       error (seed 0): AssertionError: PK alignment word missing: A-DI-KI-TE-TE / A-DI-KI-TE
   r704: seeds [0, 1, 2]; reproduced=yes; holds
       baseline {"verdict": "FORMANT_LINK_CALIBRATED"}
-      .c3.p95: 0.01136 -> 0.005682
-      .c3.p99: 0.03409 -> 0.02273
-      .c3.instrument.proposed.positional_initial: 3.864e+05 -> 3.755e+05
-      .c3.instrument.accepted.positional_initial: 1.118e+05 -> 1.136e+05
+      .c3.p95: 0.01136 -> 0.005714
+      .c3.p99: 0.03409 -> 0.02286
+      .c3.instrument.proposed.positional_initial: 3.864e+05 -> 3.719e+05
+      .c3.instrument.accepted.positional_initial: 1.118e+05 -> 1.127e+05
   r705: seeds [0, 1, 2]; reproduced=yes; holds
       baseline {"verdict": "UNDERPOWERED"}
-      .results.LA.primary.p_right: 0.07973 -> 0.804
-      .results.LA.primary.p_left: 0.9236 -> 0.1993
-      .results.LA.S1.p_right: 0.2658 -> 0.7874
-      .results.LA.S1.p_left: 0.7375 -> 0.2159
-      .results.LA.S2.p_right: 0.4784 -> 0.8704
-      .results.LA.S2.p_left: 0.5249 -> 0.1329
+      .results.LA.primary.p_right: 0.07973 -> 0.7807
+      .results.LA.primary.p_left: 0.9236 -> 0.2226
+      .results.LA.S1.p_right: 0.2658 -> 0.7508
+      .results.LA.S1.p_left: 0.7375 -> 0.2525
+      .results.LA.S2.p_right: 0.4784 -> 0.8571
+      .results.LA.S2.p_left: 0.5249 -> 0.1462
   r706: seeds [0, 1, 2]; reproduced=yes; holds
       baseline {"labels": {"q6": "Q6_GENRE_ROBUST", "r705": "R705_GENRE_LIMITED"}, "status": "POST_HOC_DIAGNOSTIC"}
-      .d2_entropy.LA name-slot types.p_less: 0.2419 -> 0.3128
-      .d2_entropy.LA name-slot types.p_greater: 0.7586 -> 0.6877
+      .d2_entropy.LA name-slot types.p_less: 0.2419 -> 0.3483
+      .d2_entropy.LA name-slot types.p_greater: 0.7586 -> 0.6522
       .d2_entropy.LA non-entry types.p_less: 0.8811 -> 0.9525
       .d2_entropy.LA non-entry types.p_greater: 0.1194 -> 0.04798
+      .d3_power.power: 1 -> 0.9667
   r707: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "R690_GENRE_ROBUST"}
       .strata.la_final.p_g: 0.65 -> 0.6562
@@ -117,7 +119,7 @@ RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0
       .strata.la_name_slot_final.p_concentration: 0.9862 -> 0.9751
       .g2.power_lb_names: 0.9849 -> 0.9871
       .g2.power_lb_all_r690: 0.8586 -> 0.8773
-  R705 Linear A lexicon: baseline 936 types / 1290 tokens; current 592 types / 849 tokens
+  R705 Linear A lexicon: baseline 936 types / 1290 tokens; current 591 types / 848 tokens
 
 VERDICT
   CURRENT_CORPUS_RUN_FAIL: r703
@@ -128,8 +130,8 @@ POST-HOC DIAGNOSTIC (written after R703 failed to run on the current corpus; it 
   R703 with only L4's word check replaced runs on the current corpus; its seven status labels equal the baseline's
       .L1_roster.pairs: 1.436e+04 -> 9045
       .L1_roster.p_corrected: 0.01323 -> 0.01216
-      .L2_architecture.p_raw: 1.98e-07 -> 9.8e-08
-      .L2_architecture.p_corrected: 0.004762 -> 0.001646
+      .L2_architecture.p_raw: 1.98e-07 -> 9.85e-08
+      .L2_architecture.p_corrected: 0.004762 -> 0.001653
       .L3_nasi_headings.p_raw: 0.001442 -> 0.008145
       .L3_nasi_headings.p_corrected: 0.7582 -> 1
   L4 (PK Za 11 / PK Za 12 aligned), as the current corpus writes the words:
@@ -142,7 +144,7 @@ POST-HOC DIAGNOSTIC (written after R703 failed to run on the current corpus; it 
 
 INPUT HASHES
   baseline: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
-  current: 48ddd0cb1e95c6ab01281137d58d7b84521dcad5812358c1643b2d7b7de90f0e
+  current: c0fa041d9d6bfea04749e26cd6385b00ca1ae1f4bf97a1332ae0d9b07241efd1
 
 Outputs:
   reports/r711/current_corpus_reruns.json

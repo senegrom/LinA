@@ -13,7 +13,7 @@ with the committed reports, and none of the scripts run on the current corpus ma
 R699, R727 and parser-L probe runs are not repeated here. The run's recorded values are asserted (post hoc).
 Since R738 added step G8, R737's own layer is R710's build without R738 (it rebuilds byte for byte), its R711-R714
 values and manifest are those R738 found before regenerating them (reports/r738/before_r738.json), and the scripts that
-R738 added are classified by R738's adoption round (R739's and R740's by R740's)."""
+R738 added are classified by R738's adoption round (R739's and R740's by R740's, R741's by R741's)."""
 import hashlib
 import importlib
 import importlib.util
@@ -298,17 +298,20 @@ class R737CurrentCorpusAdoption(unittest.TestCase):
         of them classified (R733's script among them, which reads no current corpus); R735's two are reclassified (its
         errata module is not re-run after R737, its adoption stops with a message), R736's census is classified for the
         first time (it rebuilds the layer it describes and still runs), and the report records the same. The scripts
-        that R738 to R740 added are classified by R738's and R740's adoption rounds and taken out of the scan
+        that R738 to R741 added are classified by R738's, R740's and R741's adoption rounds and taken out of the scan
         here."""
         cons = self.mod.consumers()
         r738 = _load("r738_adoption_for_r737_test", "analysis/r738_current_corpus_adoption.py")
         r740 = _load("r740_adoption_for_r737_test", "analysis/r740_current_corpus_adoption.py")
-        later = (set(r738.CONSUMERS) | set(r740.CONSUMERS)) - set(self.mod.CONSUMERS)
+        r741 = _load("r741_adoption_for_r737_test", "analysis/r741_current_corpus_adoption.py")
+        later = (set(r738.CONSUMERS) | set(r740.CONSUMERS) | set(r741.CONSUMERS)) - set(self.mod.CONSUMERS)
         self.assertEqual(sorted(later), ["analysis/r738_current_corpus_adoption.py",
                                          "analysis/r738_lost_elements_errata.py",
                                          "analysis/r739_younger_later_pages_census.py",
                                          "analysis/r740_current_corpus_adoption.py",
-                                         "analysis/r740_younger_later_text_errata.py"])
+                                         "analysis/r740_younger_later_text_errata.py",
+                                         "analysis/r741_current_corpus_adoption.py",
+                                         "analysis/r741_first_editions_errata.py"])
         self.assertEqual(set(cons["unclassified"]) - later, set())
         cons = {"found": [f for f in cons["found"] if f not in later],
                 "unclassified": [f for f in cons["unclassified"] if f not in later],

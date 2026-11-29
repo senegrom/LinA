@@ -14,7 +14,10 @@ R738's), leaves no candidate, and every other check still holds; the three table
 (doubtful, excluded, unpublished: its two columns of status and the entry 'inédit' of its column of editions) are on
 the layer as the tables say, and a record that loses its flag is seen (the page images in a test of their own);
 the layer differs from PR #14's final build in R738's records and in step G9's four (repeated where
-LINA_PR14_FINAL_BUILD holds the pinned copy); the report records the module it was made from."""
+LINA_PR14_FINAL_BUILD holds the pinned copy); the report records the module it was made from.
+
+Since R741 the layer has moved on: the tests rebuild R740's layer with build(with_r741=False) and read the manifest's
+values as R740 left them from R740_MANIFEST (the manifest committed with R740 at 8effb49)."""
 import copy
 import hashlib
 import importlib.util
@@ -33,6 +36,14 @@ NL, DIV, LAC = "\n", "\U00010101", "\U0001076B"
 R738_LAYER = "cd5066754f164a09220a809b2c9565cd679479590908a92391f7409f6c1ccec7"
 R738_LOG = "49e964153ecb4e4b9e665fbcc33df48c7d556ef856fff4be6880adc73212d824"
 G9_RECORDS = ["HT154.", "HT97b", "LACHZa1", "PKZa27"]
+R740_LAYER = "48ddd0cb1e95c6ab01281137d58d7b84521dcad5812358c1643b2d7b7de90f0e"
+R740_LOG = "77b8aa796f5002fb979aa039084bf37d54843857bd0eeeac082cce014ebf0846"
+R740_MANIFEST = {                       # the manifest's values as R740 left them (R741 moved the layer on)
+    "outputs": {"linear_a_current.json": R740_LAYER, "changelog.tsv": R740_LOG},
+    "changed_records": 462,
+    "corrections": {"A": 69, "B": 6, "B2": 4, "C": 10, "D": 1, "E": 13, "F": 17, "G": 21, "G2": 95, "G3": 46,
+                    "G4": 200, "G5": 24, "G6": 18, "G7": 2, "G8": 4, "G9": 9, "H": 608, "M": 53, "T": 72},
+    "open_variant_records": 157, "open_variants": 208, "resolved_variant_records": 13}
 
 
 def _load(name, rel):
@@ -66,12 +77,13 @@ class R740YoungerLaterTextErrata(unittest.TestCase):
         cls.r710 = _load("r710_for_r740_test", "analysis/r710_current_corpus.py")
         cls.mod = cls.r710.r740
         cls.r738 = cls.r710.r738
-        cls.base, cls.layer, cls.log, *_ = cls.r710.build()
+        cls.base, cls.layer, cls.log, *_ = cls.r710.build(with_r741=False)         # R740's layer (R741 came later)
         cls.pre, cls.pre_log = cls.r710.build(with_r740=False)[1:3]                # R738's layer
         cls.data = json.loads(REPORT.read_text(encoding="utf-8"))
         cls.r738_data = json.loads(R738_REPORT.read_text(encoding="utf-8"))
         cls.r739_data = json.loads(R739_REPORT.read_text(encoding="utf-8"))
-        cls.manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        cls.manifest = R740_MANIFEST                                               # as R740 left it
+        cls.manifest_now = json.loads(MANIFEST.read_text(encoding="utf-8"))
         cls.kw = dict(r729=cls.r710.r729, r730=cls.r710.r730, r731=cls.r710.r731, r732=cls.r710.r732,
                       r734=cls.r710.r734, r735=cls.r710.r735, r737=cls.r710.r737, r738=cls.r710.r738)
 
@@ -587,7 +599,12 @@ class R740YoungerLaterTextErrata(unittest.TestCase):
         self.assertEqual(self.data["input_hashes"]["baseline"], self.mod.text_sha(self.mod.BASELINE))
         self.assertEqual(self.data["input_hashes"]["r740_module"],          # the report is the module's current output
                          self.mod.text_sha(ROOT / "analysis" / "r740_younger_later_text_errata.py"))
-        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(CURRENT.read_bytes()).hexdigest())
+        text = json.dumps(self.layer, ensure_ascii=False, indent=0) + "\n"
+        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(text.encode("utf-8")).hexdigest())
+        self.assertEqual((self.data["layer"]["sha256"], self.manifest["outputs"]["linear_a_current.json"]),
+                         (R740_LAYER, R740_LAYER))
+        self.assertEqual(hashlib.sha256(log_text(self.log.rows).encode("utf-8")).hexdigest(), R740_LOG)
+        self.assertNotEqual(hashlib.sha256(CURRENT.read_bytes()).hexdigest(), R740_LAYER)     # R741 moved the layer on
         self.assertTrue(self.data["layer"]["committed"])
         self.assertEqual(json.loads(json.dumps(self.mod.TEXT, ensure_ascii=False)), self.data["text"])
         for key in ("open_variants", "resolved_variants", "layer_updates", "note_checks_superseded", "flags_replaced",
@@ -595,9 +612,9 @@ class R740YoungerLaterTextErrata(unittest.TestCase):
                     "list_unpublished", "younger_citations", "list_other"):
             self.assertEqual(json.loads(json.dumps(getattr(self.mod, key.upper()), ensure_ascii=False)),
                              self.data[key], key)
-        self.assertEqual(self.manifest["inputs"]["r740_module"],
+        self.assertEqual(self.manifest_now["inputs"]["r740_module"],
                          self.r710.text_sha256(ROOT / "analysis" / "r740_younger_later_text_errata.py"))
-        self.assertEqual(self.manifest["inputs"]["r738_module"],      # R738's module stays as R738 left it
+        self.assertEqual(self.manifest_now["inputs"]["r738_module"],  # R738's module stays as R738 left it
                          self.r738_data["input_hashes"]["r738_module"])
         self.assertEqual(self.manifest["outputs"]["linear_a_current.json"], self.data["layer"]["sha256"])
 

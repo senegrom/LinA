@@ -51,7 +51,7 @@ class R710CurrentCorpus(unittest.TestCase):
                    "r731_module": "r731_open_leads_errata.py", "r732_module": "r732_fields_round_errata.py",
                    "r734_module": "r734_corrigenda_duplicates_errata.py", "r735_module": "r735_pr14_final_errata.py",
                    "r737_module": "r737_younger_census_errata.py", "r738_module": "r738_lost_elements_errata.py",
-                   "r740_module": "r740_younger_later_text_errata.py"}
+                   "r740_module": "r740_younger_later_text_errata.py", "r741_module": "r741_first_editions_errata.py"}
         for key, rel in modules.items():                    # pinned as LF text: the same on any checkout
             self.assertEqual(self.manifest["inputs"][key], self.mod.text_sha256(ROOT / "analysis" / rel), key)
 
@@ -266,9 +266,11 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertEqual(tw("HT9b")[3], "WA-JA-PI-[?]")                    # G5: GORILA V 71's illegible sign
         self.assertEqual(tw("KNZc6")[:3], ["*34-TI-RI", "\n", "A-DI-DA-KI-TI-PA-KU"])   # G5: GORILA IV 121's lines
         self.assertEqual((tw("MYZf2"), tw("KNWa51")), (["AI"], ["[?]"]))
-        for rid in r734.DUPLICATES:                                        # G5: the KH 79 rule
-            self.assertEqual(tw(rid), [], rid)
+        for rid in r734.DUPLICATES:              # G5: the KH 79 rule, on R734's layer (R741-07 refills PE Wy 5)
+            self.assertEqual(r734_layer[rid]["transliteratedWords"], [], rid)
+            self.assertEqual(r734_layer[rid]["transcription"], self.base[rid]["transcription"], rid)
             self.assertEqual(self.committed[rid]["transcription"], self.base[rid]["transcription"], rid)
+        self.assertEqual([rid for rid in r734.DUPLICATES if tw(rid)], ["PEWy5"])
         self.assertEqual(self.committed["MA6a"]["r710"]["resolved_variants"][-1]["resolution"]["round"], "R734")
         self.assertEqual(len(r734_log.held), 111)
         with self.assertRaises(ValueError):                            # R734 is defined on top of R732
@@ -432,13 +434,16 @@ class R710CurrentCorpus(unittest.TestCase):
 
     def test_step_g9(self):
         """R740: the layer without it is R738's (cd506675..., change log 49e96415...); the text moves in exactly step
-        G9's records, HT 154 ., PK Za 27, LACH Za 1 and HT 97b, three of which change length; step H's row on HT 154's
-        TI goes (G9 writes *21F[ itself) and rows on LACH Za 1's MI (]MI) and PK Za 27's U-NA-KA (U-NA-KA[) come, 607
-        rows before and 608 after, the same 111 marks withheld; PK Za 27 keeps its line break; G9's and H's rows are
-        the manifest's; every record's three token lists are in step; the annotations move in the records that R740's
-        tables name (two variants resolved, six notes, two flags' texts replaced, eleven variants and 29 flags added);
-        R740 needs R738."""
+        G9's records, HT 154 ., PK Za 27, LACH Za 1 and HT 97b, three of which change length (on R740's layer,
+        build(with_r741=False)); step H's row on HT 154's TI goes (G9 writes *21F[ itself) and rows on LACH Za 1's MI
+        (]MI) and PK Za 27's U-NA-KA (U-NA-KA[) come, 607 rows before and 608 after, the same 111 marks withheld; PK Za
+        27 keeps its line break; G9's rows are the manifest's, and G9's and H's rows on R740's layer are those of
+        R740's report (the manifest moved with R741); every record's three token lists are in step; the annotations
+        move in the records that R740's tables name (two variants resolved, six notes, two flags' texts replaced,
+        eleven variants and 29 flags added); R740 needs R738."""
         _, before, before_log, *_ = self.mod.build(with_r740=False)
+        _, r740_layer, r740_log, *_ = self.mod.build(with_r741=False)              # R740's layer (R741 came later)
+        prev = json.loads((ROOT / "reports" / "r740" / "younger_later_text_errata.json").read_text(encoding="utf-8"))
         text = json.dumps(before, ensure_ascii=False, indent=0) + "\n"
         self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(),
                          "cd5066754f164a09220a809b2c9565cd679479590908a92391f7409f6c1ccec7")
@@ -447,29 +452,30 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertEqual(hashlib.sha256(log.encode("utf-8")).hexdigest(),
                          "49e964153ecb4e4b9e665fbcc33df48c7d556ef856fff4be6880adc73212d824")
         r740 = self.mod.r740
-        moved = {r for r in self.built if {k: v for k, v in self.built[r].items() if k != "r710"}
+        moved = {r for r in r740_layer if {k: v for k, v in r740_layer[r].items() if k != "r710"}
                  != {k: v for k, v in before[r].items() if k != "r710"}}
         self.assertEqual(moved, {"HT154.", "HT97b", "LACHZa1", "PKZa27"})
         self.assertEqual(moved, set(r740.TEXT))
         hrows = lambda lg, rid: sorted((r[3], r[4], r[5]) for r in lg.rows if r[0] == rid and r[1] == "H")  # noqa: E731
-        h_moved = {r: (sorted(set(hrows(before_log, r)) - set(hrows(self.log, r))),
-                       sorted(set(hrows(self.log, r)) - set(hrows(before_log, r))))
-                   for r in self.built if hrows(self.log, r) != hrows(before_log, r)}
+        h_moved = {r: (sorted(set(hrows(before_log, r)) - set(hrows(r740_log, r))),
+                       sorted(set(hrows(r740_log, r)) - set(hrows(before_log, r))))
+                   for r in r740_layer if hrows(r740_log, r) != hrows(before_log, r)}
         self.assertEqual(h_moved, {"HT154.": ([("token 3", "TI", "TI[")], []),
                                    "LACHZa1": ([], [("token 0", "MI", "]MI")]),
                                    "PKZa27": ([], [("token 5", "U-NA-KA", "U-NA-KA[")])})
-        for step in ("G9", "H"):
-            self.assertEqual(len([r for r in self.log.rows if r[1] == step]), self.manifest["corrections"][step], step)
-        self.assertEqual((self.manifest["corrections"]["G9"], self.manifest["corrections"]["H"]), (9, 608))
-        self.assertEqual((sum(self.manifest["corrections"].values()), self.manifest["changed_records"]), (1272, 462))
+        self.assertEqual([list(r) for r in r740_log.rows if r[1] == "G9"], prev["g9_rows"])
+        self.assertEqual(len([r for r in r740_log.rows if r[1] == "H"]), prev["step_h"]["r740_rows"])
+        self.assertEqual((len(prev["g9_rows"]), prev["step_h"]["r740_rows"]), (9, 608))
+        self.assertEqual(len([r for r in self.log.rows if r[1] == "G9"]), self.manifest["corrections"]["G9"])
+        self.assertEqual((len(r740_log.rows), len(r740_log.by_rec)), (1272, 462))
         self.assertIn("r740_module", self.manifest["inputs"])
-        self.assertEqual([rid for rid, rec in self.committed.items() if not r740.in_step(rec)], [])
+        self.assertEqual([rid for rid, rec in r740_layer.items() if not r740.in_step(rec)], [])
         self.assertEqual({rid: len(before[rid]["words"]) for rid in sorted(moved)},
                          {"HT154.": 14, "HT97b": 1, "LACHZa1": 5, "PKZa27": 3})
-        self.assertEqual({rid: len(self.committed[rid]["words"]) for rid in sorted(moved)},
+        self.assertEqual({rid: len(r740_layer[rid]["words"]) for rid in sorted(moved)},
                          {"HT154.": 14, "HT97b": 3, "LACHZa1": 6, "PKZa27": 6})
         lac, div = "\U0001076B", "\U00010101"
-        ht154, pk, lach, ht97 = (self.committed[r] for r in ("HT154.", "PKZa27", "LACHZa1", "HT97b"))
+        ht154, pk, lach, ht97 = (r740_layer[r] for r in ("HT154.", "PKZa27", "LACHZa1", "HT97b"))
         self.assertEqual((ht154["transliteratedWords"][3], ht154["translatedWords"][3], ht154["words"][3]),
                          ("*21F[", "*21F", "\U00010610" + lac))
         self.assertEqual(pk["transliteratedWords"], [lac, div, "JA-SA-SA-RA-ME", div, "\n", "U-NA-KA["])
@@ -477,25 +483,109 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertEqual(lach["transliteratedWords"], ["]MI", div, "RI-DA-U", div, "SE", "³⁄₄"])
         self.assertEqual(ht97["transliteratedWords"], ["SA", "*332", "¹⁄₄"])
         self.assertEqual(ht97["parsedInscription"], ht97["transcription"])
-        self.assertEqual({rid: self.committed[rid]["r710"]["corrections"] for rid in sorted(moved)},
+        self.assertEqual({rid: r740_layer[rid]["r710"]["corrections"] for rid in sorted(moved)},
                          {"HT154.": ["G9", "H"], "HT97b": ["G9"], "LACHZa1": ["G9", "H"], "PKZa27": ["G9", "H"]})
         self.assertEqual([(x["locus"], x["resolution"]["round"]) for x in ht154["r710"]["resolved_variants"]],
                          [("line .1 (token 3)", "R740")])
         self.assertEqual([(x["locus"], x["resolution"]["round"]) for x in ht97["r710"]["resolved_variants"]],
                          [("token 0", "R740")])
         self.assertNotIn("open_variants", ht154["r710"])                # R734's variant is settled
-        annotated = {r for r in self.built if self.built[r].get("r710") != before[r].get("r710")}
+        annotated = {r for r in r740_layer if r740_layer[r].get("r710") != before[r].get("r710")}
         named = (set(r740.TEXT) | set(r740.OPEN_VARIANTS) | set(r740.RESOLVED_VARIANTS) | set(r740.FLAGS_REPLACED)
                  | {u["record"] for u in r740.LAYER_UPDATES} | set(r740.FLAGS))
         self.assertEqual(annotated, named)
         self.assertEqual(len(annotated), 45)
+        self.assertEqual((prev["layer"]["open_variant_records"], prev["layer"]["open_variants"],
+                          prev["layer"]["resolved_variant_records"], prev["layer"]["flags"]), (157, 208, 13, 70))
+        self.assertEqual(len(r740_log.held), 111)
+        self.assertEqual(r740_log.held, before_log.held)
+        with self.assertRaises(ValueError):                            # R740 is defined on top of R738
+            self.mod.build(with_r738=False, with_r740=True)
+
+    def test_step_g10(self):
+        """R741: the layer without it is R740's (48ddd0cb..., change log 77b8aa79...); the text moves in exactly step
+        G10's records, DRA Zg 1, LACH Za 1, PE Wy 5, PE Zb 7, PE Zg 5, PE Zg 6, THE Zb 15 and THE Zb 5, of which PE Zg
+        6, PE Wy 5 and PE Zg 5 change length (PE Zg 5's text moves to PE Wy 5); step H's row on DRA Zg 1 goes (the token
+        ends with its lost signs' [?]) and none comes, 608 rows before and 607 after, the same 111 marks withheld; G10's
+        and H's rows are the manifest's; every record's three token lists are in step; the annotations move in the
+        records that R741's tables name (four variants resolved, one replaced, one moved with the text, one noted, one
+        flag withdrawn, eleven flags' texts replaced, four variants and one flag added); R741 needs R740."""
+        _, before, before_log, *_ = self.mod.build(with_r741=False)
+        text = json.dumps(before, ensure_ascii=False, indent=0) + "\n"
+        self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(),
+                         "48ddd0cb1e95c6ab01281137d58d7b84521dcad5812358c1643b2d7b7de90f0e")
+        log = "record\tcorrection\tkind\tlocus\tbefore\tafter\tref\n" + "".join(
+            "\t".join(str(x).replace("\t", " ").replace("\n", "\\n") for x in row) + "\n" for row in before_log.rows)
+        self.assertEqual(hashlib.sha256(log.encode("utf-8")).hexdigest(),
+                         "77b8aa796f5002fb979aa039084bf37d54843857bd0eeeac082cce014ebf0846")
+        r741 = self.mod.r741
+        moved = {r for r in self.built if {k: v for k, v in self.built[r].items() if k != "r710"}
+                 != {k: v for k, v in before[r].items() if k != "r710"}}
+        self.assertEqual(moved, {"DRAZg1", "LACHZa1", "PEWy5", "PEZb7", "PEZg5", "PEZg6", "THEZb15", "THEZb5"})
+        self.assertEqual(moved, set(r741.TEXT))
+        hrows = lambda lg, rid: sorted((r[3], r[4], r[5]) for r in lg.rows if r[0] == rid and r[1] == "H")  # noqa: E731
+        h_moved = {r: (sorted(set(hrows(before_log, r)) - set(hrows(self.log, r))),
+                       sorted(set(hrows(self.log, r)) - set(hrows(before_log, r))))
+                   for r in self.built if hrows(self.log, r) != hrows(before_log, r)}
+        self.assertEqual(h_moved, {"DRAZg1": ([("token 0", "DA-DU-*301", "DA-DU-*301[")], [])})
+        for step in ("G10", "H"):
+            self.assertEqual(len([r for r in self.log.rows if r[1] == step]), self.manifest["corrections"][step], step)
+        self.assertEqual((self.manifest["corrections"]["G10"], self.manifest["corrections"]["H"]), (14, 607))
+        self.assertEqual((len(before_log.rows), len(before_log.by_rec)), (1272, 462))
+        self.assertEqual((sum(self.manifest["corrections"].values()), self.manifest["changed_records"]), (1285, 465))
+        self.assertIn("r741_module", self.manifest["inputs"])
+        self.assertEqual([rid for rid, rec in self.committed.items() if not r741.in_step(rec)], [])
+        self.assertEqual({rid: (len(before[rid]["words"]), len(self.committed[rid]["words"])) for rid in sorted(moved)},
+                         {"DRAZg1": (1, 1), "LACHZa1": (6, 6), "PEWy5": (0, 4), "PEZb7": (4, 4), "PEZg5": (4, 0),
+                          "PEZg6": (7, 11), "THEZb15": (2, 2), "THEZb5": (1, 1)})
+        lac, div, nl, rule = "\U0001076B", "\U00010101", "\n", "—"
+        dra, lach, pe7, pe6, the = (self.committed[r] for r in ("DRAZg1", "LACHZa1", "PEZb7", "PEZg6", "THEZb15"))
+        self.assertEqual((dra["transliteratedWords"], dra["translatedWords"]), (["DA-DU-*301-[?]-[?]"], ["DA-DU-*301"]))
+        self.assertEqual(dra["words"][0], before["DRAZg1"]["words"][0] + lac)          # a second lacuna
+        self.assertEqual((lach["translatedWords"][0], before["LACHZa1"]["translatedWords"][0]), ("MI", "liquid?"))
+        self.assertEqual(lach["transliteratedWords"], before["LACHZa1"]["transliteratedWords"])
+        self.assertEqual(pe7["transliteratedWords"], ["]A", nl, "JA-WA-VIR+[?]", "[?]"])
+        self.assertEqual(pe7["words"][2:], ["\U00010631\U0001062E\U00010647", lac])  # A 100/102's glyph, a lacuna
+        self.assertEqual(pe6["transliteratedWords"],
+                         ["I-NA-[?]-TE", div, nl, rule, nl, "TA-NA-MA-JE", div, nl, rule, nl, lac])
+        self.assertEqual([x[-1] for x in (pe6["words"], pe6["translatedWords"])],
+                         [self.committed["HT96a"][f][-1] for f in ("words", "translatedWords")])    # the lost line
+        for f in ("parsedInscription", "transcription"):                # a divider after each word, the lost line
+            self.assertEqual(pe6[f].replace(div + nl, nl), before["PEZg6"][f] + nl + lac, f)
+        self.assertEqual((the["transliteratedWords"], the["words"][0]), (["SE-*332", "2"], "\U00010608\U00010678"))
+        self.assertEqual((self.committed["THEZb5"]["translatedWords"], before["THEZb5"]["translatedWords"]),
+                         (["JE"], ["3/4"]))
+        wy, zg = self.committed["PEWy5"], self.committed["PEZg5"]
+        for f in ("words", "transliteratedWords", "translatedWords"):     # the text moves with its glyphs and glosses
+            self.assertEqual((wy[f], zg[f], before["PEWy5"][f]), (before["PEZg5"][f], [], []), f)
+        for f in ("parsedInscription", "transcription"):
+            self.assertEqual((wy[f], zg[f]), (before["PEZg5"][f], before["PEZg5"][f]), f)
+        self.assertEqual((wy["support"], wy.get("context"), zg["support"], zg.get("context")),
+                         ("Nodule", "", "Stone object", "LMIB"))      # R741-07: PE Wy 5's support alone
+        self.assertEqual({rid: self.committed[rid]["r710"]["corrections"] for rid in sorted(moved)},
+                         {"DRAZg1": ["G10"], "LACHZa1": ["G9", "G10", "H"], "PEWy5": ["G3", "G5", "G10"],
+                          "PEZb7": ["G10", "H"], "PEZg5": ["G10"], "PEZg6": ["A", "T", "G10"], "THEZb15": ["G10"],
+                          "THEZb5": ["G10"]})
+        self.assertEqual({rid: [(x["locus"], x["resolution"]["round"]) for x in self.committed[rid]["r710"].get(
+            "resolved_variants", [])] for rid in ("DRAZg1", "PEZb7", "PEZg6", "THEZb15")},
+            {"DRAZg1": [("token 0", "R741")], "PEZb7": [("line .b (tokens 2-3)", "R741")],
+             "PEZg6": [("lines .1 and .2 (tokens 0-6)", "R741")], "THEZb15": [("tokens 0-1", "R741")]})
+        self.assertEqual([x["source"][:5] for x in wy["r710"]["open_variants"]], ["R734:"])     # moved with the text
+        self.assertNotIn("open_variants", zg["r710"])
+        annotated = {r for r in self.built if self.built[r].get("r710") != before[r].get("r710")}
+        named = (set(r741.TEXT) | set(r741.OPEN_VARIANTS) | set(r741.RESOLVED_VARIANTS) | set(r741.VARIANTS_REPLACED)
+                 | {m[k] for m in r741.VARIANTS_MOVED for k in ("from", "to")}
+                 | {u["record"] for u in r741.LAYER_UPDATES}
+                 | set(r741.FLAGS_WITHDRAWN) | set(r741.FLAGS_REPLACED) | set(r741.FLAGS))
+        self.assertEqual(annotated, named)
+        self.assertEqual(len(annotated), 16)
         self.assertEqual((self.manifest["open_variant_records"], self.manifest["open_variants"],
-                          self.manifest["resolved_variant_records"]), (157, 208, 13))
+                          self.manifest["resolved_variant_records"]), (157, 208, 17))
         self.assertEqual(sum(len(v) for v in self.manifest["flags"].values()), 70)
         self.assertEqual(len(self.log.held), 111)
         self.assertEqual(self.log.held, before_log.held)
-        with self.assertRaises(ValueError):                            # R740 is defined on top of R738
-            self.mod.build(with_r738=False, with_r740=True)
+        with self.assertRaises(ValueError):                            # R741 is defined on top of R740
+            self.mod.build(with_r740=False, with_r741=True)
 
     def test_token_and_glyph_lists_stay_aligned(self):
         for rid, rec in self.committed.items():

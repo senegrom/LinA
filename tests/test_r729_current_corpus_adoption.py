@@ -138,8 +138,8 @@ class R729CurrentCorpusAdoption(unittest.TestCase):
             self.assertEqual(resc["readers"][tag]["pre_r729"], resc["readers"][tag]["current"], tag)
 
     def test_every_reader_of_the_current_corpus_is_accounted_for(self):
-        """R729's readers, and the scripts R730-R740 added (classified by their adoption rounds,
-        R736's census by R737's, R739's by R740's); R733's is none."""
+        """R729's readers, and the scripts R730-R741 added (classified by their adoption rounds,
+        R736's census by R737's, R739's by R740's, R741's by R741's); R733's is none."""
         cons = self.mod.consumers()
         r730 = _load("r730_adoption_for_r729_test", "analysis/r730_current_corpus_adoption.py")
         r731 = _load("r731_adoption_for_r729_test", "analysis/r731_current_corpus_adoption.py")
@@ -149,8 +149,10 @@ class R729CurrentCorpusAdoption(unittest.TestCase):
         r737 = _load("r737_adoption_for_r729_test", "analysis/r737_current_corpus_adoption.py")
         r738 = _load("r738_adoption_for_r729_test", "analysis/r738_current_corpus_adoption.py")
         r740 = _load("r740_adoption_for_r729_test", "analysis/r740_current_corpus_adoption.py")
+        r741 = _load("r741_adoption_for_r729_test", "analysis/r741_current_corpus_adoption.py")
         new = ((set(r730.CONSUMERS) | set(r731.CONSUMERS) | set(r732.CONSUMERS) | set(r734.CONSUMERS)
-                | set(r735.CONSUMERS) | set(r737.CONSUMERS) | set(r738.CONSUMERS) | set(r740.CONSUMERS))
+                | set(r735.CONSUMERS) | set(r737.CONSUMERS) | set(r738.CONSUMERS) | set(r740.CONSUMERS)
+                | set(r741.CONSUMERS))
                - set(self.mod.CONSUMERS))
         new |= NOT_CONSUMERS
         self.assertEqual(set(cons["unclassified"]) - new, set())

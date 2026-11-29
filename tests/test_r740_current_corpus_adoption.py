@@ -14,7 +14,10 @@ Everything above is computed from build() and build(with_r740=False) and from th
 lead's revision of the tables after the independent review changes the counts. What only the chain yields (R711-R714
 regenerated on the new layer, then the adoption) is in the block of pins below, each None until the lead fills it from
 the adoption's report; the tests that need the report skip until it exists, and fail on a pin that is still None once it
-does. The sandbox, R699, R711-round, R727 and parser-L probe runs are not repeated here."""
+does. The sandbox, R699, R711-round, R727 and parser-L probe runs are not repeated here.
+Since R741 added step G10, R740's own layer is R710's build without R741 (it rebuilds byte for byte), its R711-R714
+values and manifest are those R741 found before regenerating them (reports/r741/before_r741.json), and the scripts that
+R741 added are classified by R741's adoption round."""
 import collections
 import hashlib
 import importlib
@@ -30,8 +33,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r740"
 ADOPTION = REPORT / "current_corpus_adoption.json"
-R714_CURRENT = ROOT / "reports" / "r714" / "current_results.tsv"
 TOOL = ROOT / "tools" / "signreader"
+# the reports as R740 left them, before R741 regenerated them (before_r741.json): 8effb49, by its full hash
+R741_SNAPSHOT_REV = "8effb491c4bcd3f711f43e7770e7fabf8dd370ee"
 R738_LAYER = "cd5066754f164a09220a809b2c9565cd679479590908a92391f7409f6c1ccec7"
 R738_LOG = "49e964153ecb4e4b9e665fbcc33df48c7d556ef856fff4be6880adc73212d824"
 NEW_SCRIPTS = ["analysis/r739_younger_later_pages_census.py", "analysis/r740_current_corpus_adoption.py",
@@ -143,13 +147,6 @@ PIN_RESCORE_MOVES = False
 # ======================================================================================================================
 
 
-def _r714_column() -> dict:
-    """R714's committed corrections column: round -> text."""
-    import csv
-    with R714_CURRENT.open(encoding="utf-8", newline="") as fh:
-        return {r["round"]: r["corrected_by_r712_r713"] for r in csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE)}
-
-
 def _load(name, rel):
     spec = importlib.util.spec_from_file_location(name, ROOT / rel)
     mod = importlib.util.module_from_spec(spec)
@@ -174,11 +171,12 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         cls.r740 = cls.r710.r740
         cls.g9 = sorted(cls.r740.TEXT)
         cls.prev = json.loads((REPORT / "before_r740.json").read_text(encoding="utf-8"))
+        cls.prev741 = json.loads((ROOT / "reports" / "r741" / "before_r741.json").read_text(encoding="utf-8"))
         cls.data = json.loads(ADOPTION.read_text(encoding="utf-8")) if ADOPTION.exists() else None
         cls.r738 = json.loads((ROOT / "reports" / "r738" / "current_corpus_adoption.json").read_text(encoding="utf-8"))
         cls.errata = json.loads((REPORT / "younger_later_text_errata.json").read_text(encoding="utf-8"))
         _, cls.before, cls.before_log, *_ = cls.r710.build(with_r740=False)
-        _, cls.after, cls.after_log, *_ = cls.r710.build()
+        _, cls.after, cls.after_log, *_ = cls.r710.build(with_r741=False)          # R740's layer (R741 came later)
         cls.inv = cls.mod.invariants(cls.before, cls.after, cls.before_log, cls.after_log, cls.r740)
         m = cls.r740
         cls.named = sorted(set(m.TEXT) | set(m.OPEN_VARIANTS) | set(m.RESOLVED_VARIANTS) | set(m.RESOLUTION_UPDATES)
@@ -211,7 +209,7 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual((self.errata["layer"]["r738_sha256"], self.errata["layer"]["r738_changelog_sha256"]),
                          (self.mod.PRE_R740_SHA, self.mod.PRE_R740_LOG_SHA))
         new = hashlib.sha256(self.mod.layer_text(self.after).encode("utf-8")).hexdigest()
-        self.assertEqual(self.mod.text_sha(self.mod.CURRENT), new)                   # the committed layer is the build
+        self.assertEqual(self.mod.POST_R740_SHA, new)                               # R740's layer, rebuilt
         self.assertEqual(self.errata["layer"]["sha256"], new)                       # ... and the errata report's
         if self.data is not None:
             self.assertEqual((self.data["layer_sha256"]["pre_r740"], self.data["changelog_sha256"]["pre_r740"]),
@@ -280,9 +278,8 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         lex = self.data["r711"]["r705_lexicon_current"]              # R711's own R705 runs on the two layers agree
         self.assertEqual([[x["LA_types"], x["LA_tokens"]] for x in lex],
                          [[wc["r705"]["types"][i], wc["r705"]["tokens"][i]] for i in (0, 1)])
-        r711 = json.loads((ROOT / "reports" / "r711" / "current_corpus_reruns.json").read_text(encoding="utf-8"))
-        self.assertEqual([self.prev["r711"]["lexicons_r705"]["current"],          # the snapshot; R711 as committed
-                          next(r.get("lexicons") for r in r711["rows"] if r["round"] == "r705")["current"]], lex)
+        self.assertEqual([self.prev["r711"]["lexicons_r705"]["current"],          # R711 as committed until R741
+                          self.prev741["r711"]["lexicons_r705"]["current"]], lex)
 
     def test_test_layer(self):
         """Post hoc: the test layer is R738's with step G9's records carrying the new layer's text and R738's
@@ -449,11 +446,20 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         self.assertTrue(resc["test_layer_equals_new_layer"])
 
     def test_every_reader_of_the_current_corpus_is_accounted_for(self):
-        """31 tracked scripts name the current corpus (R738's 28, R739's census and R740's two), every one of them
-        classified (R733's script among them, which reads no current corpus); R738's two are reclassified (its errata
-        module is not re-run after R740, its adoption stops with a message), R739's census is classified for the first
-        time (it rebuilds R738's layer and still runs), and the report records the same."""
+        """31 tracked scripts named the current corpus when R740 ran (R738's 28, R739's census and R740's two), every
+        one of them classified (R733's script among them, which reads no current corpus); R738's two are reclassified
+        (its errata module is not re-run after R740, its adoption stops with a message), R739's census is classified for
+        the first time (it rebuilds R738's layer and still runs), and the report records the same. The scripts that
+        R741 added are classified by R741's adoption round and taken out of the scan here."""
         cons = self.mod.consumers()
+        r741 = _load("r741_adoption_for_r740_test", "analysis/r741_current_corpus_adoption.py")
+        later = set(r741.CONSUMERS) - set(self.mod.CONSUMERS)
+        self.assertEqual(sorted(later), ["analysis/r741_current_corpus_adoption.py",
+                                         "analysis/r741_first_editions_errata.py"])
+        self.assertEqual(set(cons["unclassified"]) - later, set())
+        cons = {"found": [f for f in cons["found"] if f not in later],
+                "unclassified": [f for f in cons["unclassified"] if f not in later],
+                "classified_not_found": cons["classified_not_found"]}
         self.assertEqual(cons["unclassified"], [])
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(len(cons["found"]), 31)
@@ -497,7 +503,7 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         """R714's docstring names R740's refresh (--refresh-corrections r740), as it names R735's to R738's."""
         r714 = (ROOT / "analysis" / "r714_round_inventory.py").read_text(encoding="utf-8")
         self.assertIn("R740's: r740, on the layer with step G9", r714)
-        self.assertIn("reports/r740/current_corpus_adoption.json", r714)
+        self.assertIn("reports/r740/ and reports/r741/current_corpus_adoption.json", r714)    # R741's wording
 
     def test_no_script_run_on_the_current_corpus_reads_translated_words(self):
         """None of the scripts run on the current corpus names translatedWords, itself or in a local module it names,
@@ -593,8 +599,9 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
     def test_layer_counts(self):
         """The new layer and its change log are R710's build, as the manifest pins them; the manifest's G9 and H counts,
         its changed records and its variant counts are those of R710's change log and layer (recomputed); R738's layer
-        has 111 withheld marks and 11 edge marks, and the new layer's are counted from its change log."""
-        manifest = json.loads(self.mod.MANIFEST.read_text(encoding="utf-8"))
+        has 111 withheld marks and 11 edge marks, and the new layer's are counted from its change log. The manifest is
+        the one R740 left, before R741 regenerated it (before_r741.json)."""
+        manifest = self.prev741["layer"]                       # the manifest as R740 left it, before R741
         rows = self.after_log.rows
         self.assertEqual((manifest["corrections"]["G9"], manifest["corrections"]["H"]),
                          (sum(1 for r in rows if r[1] == "G9"), sum(1 for r in rows if r[1] == "H")))
@@ -610,16 +617,16 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual([len(self.before_log.held), sum(1 for r in self.before_log.rows
                                                          if r[1] == "H" and r[6] == self.r710.r732.EDGE_REF)], [111, 11])
         text = self.mod.layer_text(self.after).encode("utf-8")
-        self.assertEqual(hashlib.sha256(text).hexdigest(), manifest["outputs"]["linear_a_current.json"])
+        self.assertEqual(hashlib.sha256(text).hexdigest(), manifest["sha256"])
         log = self.mod.log_text(self.after_log.rows).encode("utf-8")
-        self.assertEqual(hashlib.sha256(log).hexdigest(), manifest["outputs"]["changelog.tsv"])
+        self.assertEqual(hashlib.sha256(log).hexdigest(), manifest["changelog_sha256"])
 
     def test_adoption_records(self):
         """The report's layer block: step G9's rows in its records and step H's on both layers, the withheld and edge
         marks, the open and resolved variant records and the flags, as the manifest and R710's change logs give them; the
         report pins the regenerated layer."""
         self.need_report()
-        manifest = json.loads(self.mod.MANIFEST.read_text(encoding="utf-8"))
+        manifest = self.prev741["layer"]                       # the manifest as R740 left it, before R741
         self.assertEqual(self.data["changed_records"], self.inv["changed_records"])
         self.assertEqual(self.data["annotated_records"], self.inv["annotated_records"])
         self.assertEqual((self.data["corrections_G9"], self.data["corrections_H"]),
@@ -635,8 +642,8 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual(self.data["kinds"], self.mod.kinds(self.r740))
         self.assertEqual(self.data["decisions"], self.r740.DECISIONS)
         self.assertEqual(self.data["adopted"], "r740_younger_later_text_errata")
-        self.assertEqual(self.data["layer_sha256"]["current"], self.mod.sha(self.mod.CURRENT))
-        self.assertEqual(manifest["outputs"]["linear_a_current.json"], self.mod.sha(self.mod.CURRENT))
+        self.assertEqual(self.data["layer_sha256"]["current"], self.mod.POST_R740_SHA)
+        self.assertEqual(manifest["sha256"], self.mod.POST_R740_SHA)
         self.assertEqual((self.data["open_variant_records"], self.data["resolved_variant_records"]),
                          (manifest["open_variant_records"], manifest["resolved_variant_records"]))
 
@@ -755,7 +762,7 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
                              rnd)
         self.assertEqual(self.data["kuro_kiro_corpora_sha256"],              # the files the sandbox runs were handed
                          {"baseline": self.mod.sha(self.mod.BASELINE), "pre_r740": self.mod.PRE_R740_SHA,
-                          "current": self.mod.sha(self.mod.CURRENT)})
+                          "current": self.mod.POST_R740_SHA})                 # R740's layer (R741 came later)
         self.assertEqual(len(set(self.data["kuro_kiro_corpora_sha256"].values())), 3)
         same = self.data["kuro_kiro_results_identical_pre_vs_current"]
         self.assertEqual(sorted(self.data["kuro_kiro_results_diff"]), sorted(r for r, v in same.items() if not v))
@@ -815,43 +822,41 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
                              "glyph lacuna": 56}] * 2)
 
     def test_r711_to_r714_values_are_the_committed_ones(self):
-        """R711-R714's values after the round are the committed reports' (regenerated on the new layer, R714 by
-        --refresh-corrections r740), and before it the snapshot's; the moved sets are recomputed from the committed
-        reports against the snapshot; R714 keeps its one mark, R525's, where R712's C22 row is the one R733 examined."""
+        """R711-R714's values after the round are those the reports held until R741 regenerated them on its own layer
+        (before_r741.json; regenerated on R740's layer, R714 by --refresh-corrections r740), and before it the
+        snapshot's; the moved sets are recomputed from those reports against the snapshot; R714 keeps its one mark,
+        R525's, where R712's C22 row is the one R733 examined."""
         self.need_report()
         d, prev = self.data, self.prev
-        r711 = json.loads((ROOT / "reports" / "r711" / "current_corpus_reruns.json").read_text(encoding="utf-8"))
-        r712 = json.loads((ROOT / "reports" / "r712" / "synopsis_recheck.json").read_text(encoding="utf-8"))
-        r713 = json.loads((ROOT / "reports" / "r713" / "inventory_corrections.json").read_text(encoding="utf-8"))
-        r714 = json.loads((ROOT / "reports" / "r714" / "inventory.json").read_text(encoding="utf-8"))
+        r711, r712, r713, r714 = (self.prev741[x] for x in ("r711", "r712", "r713", "r714"))   # R740's, before R741
         self.assertEqual(d["r711"]["verdict"], [prev["r711"]["verdict"], r711["verdict"]])
         self.assertEqual(d["r712"]["verdict"], [prev["r712"]["verdict"], r712["verdict"]])
         for rep in (r711, r712, r713):
             self.assertEqual(rep["input_hashes"]["current"], d["layer_sha256"]["current"])
-        lab_now = {r["round"]: r["labels_current"] for r in r711["rows"]}
+        self.assertEqual(self.prev741["layer"]["sha256"], d["layer_sha256"]["current"])
+        lab_now = r711["labels_current"]
         self.assertEqual(d["r711"]["labels_moved"],
                          sorted(x for x, v in lab_now.items() if prev["r711"]["labels_current"].get(x) != v))
         moved711 = d["r711"]["numbers_moved"]
-        for r in r711["rows"]:
-            old = {p: b for p, _, b in prev["r711"]["moved_p_or_power"].get(r["round"], [])}
-            new = {p: b for p, _, b in r["moved_p_or_power"]}
+        for rnd, now in r711["moved_p_or_power"].items():
+            old = {p: b for p, _, b in prev["r711"]["moved_p_or_power"].get(rnd, [])}
+            new = {p: b for p, _, b in now}
             vals = {p: [old.get(p), new.get(p)] for p in sorted(set(old) | set(new)) if old.get(p) != new.get(p)}
-            n = [prev["r711"]["n_moved"].get(r["round"]), r["n_moved"]]
-            self.assertEqual(moved711.get(r["round"]), {"n_moved": n, "values": vals} if vals or n[0] != n[1] else None,
-                             r["round"])
+            n = [prev["r711"]["n_moved"].get(rnd), r711["n_moved"][rnd]]
+            self.assertEqual(moved711.get(rnd), {"n_moved": n, "values": vals} if vals or n[0] != n[1] else None, rnd)
         self.assertNotEqual(r711["fingerprint"], prev["r711"]["fingerprint"])      # its fingerprint moves with the layer
         # the 58 values of R711's lists that move: 45 are p-values or powers, in ten rounds; thirteen are counts,
         # rates and percentiles, which the lists hold because their keys begin with p (a value that a list does
         # not hold equals the baseline's)
         steps711 = []
-        for r in r711["rows"]:
-            o = {p: (a, b) for p, a, b in prev["r711"]["moved_p_or_power"].get(r["round"], [])}
-            n = {p: (a, b) for p, a, b in r["moved_p_or_power"]}
+        for rnd, now in r711["moved_p_or_power"].items():
+            o = {p: (a, b) for p, a, b in prev["r711"]["moved_p_or_power"].get(rnd, [])}
+            n = {p: (a, b) for p, a, b in now}
             for p in sorted(set(o) | set(n)):
                 base = (o.get(p) or n.get(p))[0]
                 v0, v1 = (o[p][1] if p in o else base), (n[p][1] if p in n else base)
                 if v0 != v1:
-                    steps711.append((r["round"], p.rsplit(".", 1)[-1], abs(v1 - v0)))
+                    steps711.append((rnd, p.rsplit(".", 1)[-1], abs(v1 - v0)))
         no_p = ("predicted", "positional_initial", "P", "p_freq_null", "p95", "p99")
         pv = [m for m in steps711 if m[1] not in no_p]
         self.assertEqual((len(steps711), len(pv), len({m[0] for m in steps711}), len({m[0] for m in pv})),
@@ -860,7 +865,7 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual(collections.Counter(m[1] for m in steps711 if m[1] in no_p),
                          {"predicted": 1, "positional_initial": 2, "P": 2, "p_freq_null": 2, "p95": 3, "p99": 3})
         self.assertEqual((sum(m[2] >= 0.01 for m in pv), round(max(m[2] for m in pv), 4)), (12, 0.0333))
-        rows = {r["id"]: {"status": r["status"], "current": r["current"]} for r in r712["rows"]}
+        rows = r712["claims"]
         self.assertEqual(sorted(c for c in rows if rows[c] != prev["r712"]["claims"].get(c)),
                          sorted(d["r712"]["claims_moved"]))
         for cid, m in d["r712"]["claims_moved"].items():
@@ -891,15 +896,12 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
                                 if r711["post_hoc_r703"].get(x) != v))
         self.assertEqual(d["r711"]["r703_diagnostic_labels_equal"],
                          [prev["r711"]["post_hoc_r703"]["labels_equal"], r711["post_hoc_r703"]["labels_equal"]])
-        now713 = {"X1_w_findspot_0": r713["X1"]["w_findspot_0"], "X2_current": r713["X2"]["current"],
-                  "X3_current": r713["X3"]["current"]}
+        now713 = {x: r713[x] for x in ("X1_w_findspot_0", "X2_current", "X3_current")}
         self.assertEqual(d["r713"]["moved"], {x: [prev["r713"][x], v] for x, v in now713.items() if prev["r713"][x] != v})
         self.assertEqual(prev["r713"]["X1_w_findspot_0"], now713["X1_w_findspot_0"])      # X1 runs on the baseline
         self.assertTrue(r713["X1_retract_1_87x"])
         self.assertEqual(r714["corrections_refreshed_by"], "r740")
-        for rel in ("reports/r712/synopsis_recheck.json", "reports/r713/inventory_corrections.json"):
-            self.assertEqual(r714["input_hashes"][rel], self.mod.text_sha(ROOT / rel), rel)     # refreshed from these
-        column = _r714_column()
+        column = r714["corrected_by_r712_r713"]
         marks = r714["downgrades_marked"]
         col = self.mod.r714_column_moves(prev["r714"]["corrected_by_r712_r713"], column, marks)
         rec = d["r714"]
@@ -910,11 +912,10 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual(rec["important_results_that_hold"], [prev["r714"]["important_results_that_hold"],
                                                               r714["important_results_that_hold"]])
         self.assertEqual(rec["downgraded"], [prev["r714"]["downgraded"], r714["downgraded"]])
-        c22 = next(r for r in r712["rows"] if r["id"] == "C22")     # R714 wrote the mark: the row R733 examined
+        c22 = r712["claims"]["C22"]                  # R714 wrote the mark: the row R733 examined
         seen = json.loads(self.mod.R733_REPORT.read_text(encoding="utf-8"))["controls"]["expected_G6_G7"]["r732"]
         self.assertEqual((c22["status"], c22["current"]), (seen["r712_status"], seen["labels"]))
-        results = (ROOT / "analysis" / "r714_round_inventory_results.txt").read_text(encoding="utf-8")
-        self.assertEqual([x.split(" (")[0] for x in results.splitlines() if x.startswith("MARKED ")], ["MARKED   R525"])
+        self.assertEqual([x.split(" (")[0] for x in r714["marked_lines"]], ["MARKED   R525"])
         self.assertTrue(rec["marks_as_before"])
         # the run's values (pins)
         self.assertEqual(d["r711"]["labels_moved"], self.pin(PIN_R711_LABELS_MOVED, "PIN_R711_LABELS_MOVED"))
@@ -945,6 +946,19 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
             self.assertEqual(r572.count(a), n, a)
             r572 = r572.replace(a, b)
         self.assertEqual(column["R572"], r572)
+
+    def test_r714_was_refreshed_from_r712_and_r713_as_r740_left_them(self):
+        """R714's refresh by r740 read R712's and R713's reports as they were committed until R741 regenerated them:
+        the hashes that its snapshot records are those of the files at the commit before R741 (git history; skipped
+        where the history is not available)."""
+        r714 = self.prev741["r714"]
+        for rel in ("reports/r712/synopsis_recheck.json", "reports/r713/inventory_corrections.json"):
+            try:
+                blob = subprocess.run(["git", "-C", str(ROOT), "show", f"{R741_SNAPSHOT_REV}:{rel}"],
+                                      capture_output=True, check=True).stdout
+            except (OSError, subprocess.CalledProcessError):
+                self.skipTest("git history not available")
+            self.assertEqual(r714["input_hashes"][rel], hashlib.sha256(blob.replace(b"\r\n", b"\n")).hexdigest(), rel)
 
     def test_sources_of_moves(self):
         """Each value that moves and is followed on the test layer moves there (step G9's tokens): no value moves at
@@ -1031,7 +1045,7 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
             self.assertIsNone(cmp["test_layer_vs_new_layer"])
         self.assertEqual(cmp["repo_pairs_vs_r738_layer"]["lost"] + cmp["repo_pairs_vs_r738_layer"]["gained"],
                          sorted(self.data["sources_of_moves"]["r727_pairs"]))
-        self.assertEqual(rep["local_inputs"]["repository_lf"][self.mod.LA_PIN], self.mod.text_sha(self.mod.CURRENT))
+        self.assertEqual(rep["local_inputs"]["repository_lf"][self.mod.LA_PIN], self.mod.POST_R740_SHA)  # R740's layer
         self.assertEqual(rep["local_inputs"]["registered_linear_a_pin"],
                          old["local_inputs"]["repository_lf"][self.mod.LA_PIN])
         text = (REPORT / "r727_on_corrected_layer.json").read_text(encoding="utf-8")   # R727's licensing boundary
@@ -1118,7 +1132,10 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         self.need_report()
         self.assertEqual(sorted(self.data["input_hashes"]), ["before_r740.json", "manifest", "r740_module"])
         for name, digest in self.data["input_hashes"].items():
-            path = {"before_r740.json": REPORT / "before_r740.json", "manifest": self.mod.MANIFEST,
+            if name == "manifest":                     # the manifest as R740 left it, before R741 regenerated it
+                self.assertEqual(self.prev741["layer"]["manifest_text_sha256"], digest)
+                continue
+            path = {"before_r740.json": REPORT / "before_r740.json",
                     "r740_module": ROOT / "analysis" / "r740_younger_later_text_errata.py"}[name]
             self.assertEqual(self.mod.text_sha(path), digest, name)
 

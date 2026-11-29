@@ -18,7 +18,7 @@ between the test layer and the new layer, and none of the scripts run on the cur
 sandbox, R699, R711-round, R727 and parser-L probe runs are not repeated here.
 Since R740 added step G9, R738's own layer is R710's build without R740 (it rebuilds byte for byte), its R711-R714
 values and manifest are those R740 found before regenerating them (reports/r740/before_r740.json), and the scripts that
-R739 and R740 added are classified by R740's adoption round."""
+R739 and R740 added are classified by R740's adoption round (R741's by R741's)."""
 import hashlib
 import importlib
 import importlib.util
@@ -306,10 +306,13 @@ class R738CurrentCorpusAdoption(unittest.TestCase):
         the scan here."""
         cons = self.mod.consumers()
         r740 = _load("r740_adoption_for_r738_test", "analysis/r740_current_corpus_adoption.py")
-        later = set(r740.CONSUMERS) - set(self.mod.CONSUMERS)
+        r741 = _load("r741_adoption_for_r738_test", "analysis/r741_current_corpus_adoption.py")
+        later = (set(r740.CONSUMERS) | set(r741.CONSUMERS)) - set(self.mod.CONSUMERS)
         self.assertEqual(sorted(later), ["analysis/r739_younger_later_pages_census.py",
                                          "analysis/r740_current_corpus_adoption.py",
-                                         "analysis/r740_younger_later_text_errata.py"])
+                                         "analysis/r740_younger_later_text_errata.py",
+                                         "analysis/r741_current_corpus_adoption.py",
+                                         "analysis/r741_first_editions_errata.py"])
         self.assertEqual(set(cons["unclassified"]) - later, set())
         cons = {"found": [f for f in cons["found"] if f not in later],
                 "unclassified": [f for f in cons["unclassified"] if f not in later],
@@ -348,7 +351,7 @@ class R738CurrentCorpusAdoption(unittest.TestCase):
         """R714's docstring names R738's refresh (--refresh-corrections r738), as it names R735's and R737's."""
         r714 = (ROOT / "analysis" / "r714_round_inventory.py").read_text(encoding="utf-8")
         self.assertIn("R738's: r738,\non the layer with step G8", r714)
-        self.assertIn("reports/r738/ and reports/r740/current_corpus_adoption.json", r714)    # R740's wording
+        self.assertIn("reports/r738/, reports/r740/ and reports/r741/current_corpus_adoption.json", r714)  # R741's
 
     def test_no_script_run_on_the_current_corpus_reads_translated_words(self):
         """None of the scripts run on the current corpus names translatedWords, itself or in a local module it names,
