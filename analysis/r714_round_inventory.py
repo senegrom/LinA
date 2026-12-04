@@ -61,12 +61,19 @@ MARKED line after it and on the round's line in the HIGH list; and in inventory.
 marking round, decision, source, values, note). inventory.json's downgraded list keeps the plain round ids.
 Every later adoption refreshes the column with its own name and keeps the mark where R712's regenerated row allows it
 (R735's: --refresh-corrections r735, on the layer with step G6; R737's: r737, on the layer with step G7; R738's: r738,
-on the layer with step G8; R740's: r740, on the layer with step G9; R741's: r741, on the layer with step G10). What
+on the layer with step G8; R740's: r740, on the layer with step G9; R741's: r741, on the layer with step G10; R742's:
+r742, on the layer with step G11). What
 parser L gives on that layer is the adoption's check, not R714's: R734's review checked R525's inputs under L on R734's
-layer and asked every later adoption that keeps the mark to repeat it, and R735's, R737's, R738's, R740's and R741's
-adoptions record it (reports/r735/, reports/r737/,
-reports/r738/, reports/r740/ and reports/r741/current_corpus_adoption.json, r525_parser_l). R714 runs before the
-adoption, so it neither runs nor reads that check.
+layer and asked every later adoption that keeps the mark to repeat it, and R735's, R737's, R738's, R740's, R741's and
+R742's adoptions record it (reports/r735/, reports/r737/,
+reports/r738/, reports/r740/, reports/r741/ and reports/r742/current_corpus_adoption.json, r525_parser_l). R714 runs
+before the adoption, so it neither runs nor reads that check.
+
+R742's diagnostics (post hoc). R712's D6 (R572's residue on the corpus's own core) is appended to C13's text and D8
+(C12's quantities as R572 computes them) to C12's, which HOLDS: a HOLDS row carries a text only for the claims in
+R712_DIAGNOSTICS_ON_HOLDS. D7 (R552's printed order of archive sizes, which no claim reads) is attached to R552 by
+round (R712_ROUND_DIAGNOSTICS). Like the marks, these texts change no class: their downgrade flag is the row's
+(False for HOLDS and HOLDS_MOVED). They appear once R712's report carries the three keys.
 
 Claim ceiling. Bookkeeping over the programme's own records. No reading, value, name or affiliation.
 Standard library only; deterministic.
@@ -295,7 +302,14 @@ R713_TARGETS = {"X1": {433: True}, "X2": {476: True}, "X3": {479: True}, "T1": {
                 "T6": {517: False}, "T7": {480: True}, "T8": {464: False}, "T9": {421: False}}
 # R712's post-hoc diagnostics that explain a claim which did not simply hold
 R712_DIAGNOSTICS = {"C10": "D1_coverage_actual_denominators", "C11": "D1_coverage_actual_denominators",
+                    "C12": "D8_c12_computed", "C13": "D6_residue_own_core",
                     "C14": "D2_ceiling", "C21": "D3_r520", "C28": "D4_r564"}
+# R742: a HOLDS row carries no correction text, except for the claims named here, whose diagnostic says what the
+# claim's printed value is (C12's patterns read a literal line of R572's header); the text changes no class
+R712_DIAGNOSTICS_ON_HOLDS = {"C12"}
+# R742: diagnostics attached to a round rather than to a claim (R552's printed order of archive sizes, which no claim
+# of R712 reads; C26 reads only the commodity ladder); round -> post_hoc key; the text changes no class
+R712_ROUND_DIAGNOSTICS = {552: "D7_r552_archive_order"}
 R712_DOWNGRADE = {"FAILS", "RUN_FAIL"}
 
 
@@ -313,6 +327,20 @@ def diagnostic(key: str, d: dict) -> str:
     if key.startswith("D4"):
         return (f"{d['entries_with_glyph_damage']} of {d['entries_on_TY2']} TY2 entries carry glyph damage; on the current "
                 f"corpus {d['current_verdict'] or 'R564 does not run'} (R712 D4)")
+    c = d.get("current") if isinstance(d, dict) else None
+    if key.startswith("D6") and c:
+        return (f"on the current corpus's own open-and-opaque core R572's recipe gives {c['core_tokens']} - "
+                f"{c['oo_moved']} = {c['residue']} tokens, {c['residue_pct']}% of everything written (the printed "
+                f"{c['printed_residue']}, {c['printed_pct']}%, starts from the baseline's core of 228) (R712 D6)")
+    if key.startswith("D7") and c:
+        return (f"R712 D7: under R552's survivorship correction the current corpus's archive-size order is "
+                f"{c['corrected_order']} [{c['label']}], REST - KH {c['REST_minus_KH']:+.1f} notational units "
+                f"(baseline {d['baseline']['corrected_order']} [{d['baseline']['label']}])")
+    if key.startswith("D8") and c:
+        return (f"C12's patterns read the literal v2 line of R572's header ({c['literal_share']}% / "
+                f"{c['literal_read_signs_pct']}%); R572 computes on the current corpus READ signs carrying "
+                f"{c['share']}% of sign occurrences and {c['read_signs']} of {c['signs']} signs READ "
+                f"({c['read_signs_pct']}%) (R712 D8)")
     return ""
 
 
@@ -412,13 +440,18 @@ def corrections() -> dict:
     r712 = json.loads(R712_JSON.read_text(encoding="utf-8"))
     marks = later_marks(r712)
     for row in r712["rows"]:
-        if row["status"] == "HOLDS":
+        if row["status"] == "HOLDS" and not (row["id"] in R712_DIAGNOSTICS_ON_HOLDS
+                                             and r712["post_hoc"].get(R712_DIAGNOSTICS[row["id"]])):
             continue
         moved = re.findall(r"'(\w+)'", row.get("why", ""))
         current = row["current"] or {}          # a RUN_FAIL row whose current-corpus run crashed has none (R732: C28)
-        vals = ", ".join(f"{k} {row['committed'].get(k)} -> {current.get(k)}"
-                         for k in (moved or row["committed"]) if k in row["committed"])
+        keys = list(moved or row["committed"])
+        if moved and row["status"] == "FAILS" and "criterion not met" in row.get("why", ""):
+            # a criterion over numbers fails beside a changed label (R742: C16): the numbers that moved are named too
+            keys += [k for k in row["committed"] if k not in keys and row["committed"][k] != current.get(k)]
+        vals = ", ".join(f"{k} {row['committed'].get(k)} -> {current.get(k)}" for k in keys if k in row["committed"])
         text = f"R712 {row['id']} " + {
+            "HOLDS": "holds",
             "HOLDS_MOVED": f"holds; on the current corpus {vals}",
             "FAILS": f"fails as registered on the current corpus ({vals})",
             "RUN_FAIL": "cannot run on the current corpus",
@@ -426,20 +459,46 @@ def corrections() -> dict:
         }.get(row["status"], row["status"])
         if row["id"] in R712_DIAGNOSTICS:
             key = R712_DIAGNOSTICS[row["id"]]
-            text += "; " + diagnostic(key, r712["post_hoc"][key])
+            if key in r712["post_hoc"] or not key.startswith(("D6", "D8")):   # R742's D6 and D8 once R712 has them
+                note = diagnostic(key, r712["post_hoc"][key])
+                if note:
+                    text += "; " + note
         if row["id"] in marks:
             text += "; " + marks[row["id"]]["note"]
         out[round_of(row["source"] + ".py")].append((text, row["status"] in R712_DOWNGRADE))
+    for rnd, key in R712_ROUND_DIAGNOSTICS.items():
+        note = diagnostic(key, r712["post_hoc"][key]) if key in r712["post_hoc"] else ""
+        if note:
+            out[rnd].append((note, False))
     r713 = json.loads(R713_JSON.read_text(encoding="utf-8"))
     x1, x2, x3 = r713["X1"], r713["X2"], r713["X3"]
     lifts = sorted({v["lift"] for v in x1["as_committed"].values()})
+
+    def lib(half: str) -> int | None:
+        """Zakros's LIBATION records in R713's row of that corpus. The row is R476's, which prints a site's six
+        largest classes: None where LIBATION is not among them."""
+        m = re.search(r"LIBATION=(\d+)", x2[half]["zakros"])
+        return int(m.group(1)) if m else None
+    fall = x2["baseline"]["libation_total"] - x2["current"]["libation_total"]
+    x2_head = (f"R713 X2: on the current corpus LIBATION is {x2['baseline']['libation_total']:.0f} -> "
+               f"{x2['current']['libation_total']:.0f}")
+    zakros_now = f"Zakros now {x2['current']['zakros'].split(None, 1)[1]}"
+    if lib("baseline") is None or lib("current") is None:
+        x2_text = (f"{x2_head} ({zakros_now}; on one of the two corpora or on both its row prints no count of "
+                   f"LIBATION, so the fall is not split by site here)")
+    else:
+        zakros_fall = lib("baseline") - lib("current")
+        rest = fall - zakros_fall               # the net change at the other sites
+        split = (f"{zakros_fall} of the net fall of {fall:.0f}; the other {rest:.0f} are at other sites" if rest > 0
+                 else f"the whole net fall of {fall:.0f}" if rest == 0
+                 else f"a fall of {zakros_fall}; at the other sites LIBATION rises by {-rest:.0f}")
+        x2_text = (f"{x2_head}: at Zakros {lib('baseline')} -> {lib('current')}, where the ledgers mistagged 'Stone "
+                   f"vessel' leave LIBATION ({zakros_now}), {split}")
     x_text = {
         "X1": (f"R713 X1: the find-spot validation is retracted: lift {x1['w_findspot_0']['0']['lift']:.2f}x without the "
                f"built-in same-find-spot weight (p = {x1['w_findspot_0']['0']['p']}), {lifts[0]}-{lifts[-1]}x as "
                f"committed by hash seed; the hub list stands"),
-        "X2": (f"R713 X2: on the current corpus the Zakros ledgers mistagged 'Stone vessel' leave LIBATION (corpus "
-               f"LIBATION {x2['baseline']['libation_total']:.0f} -> {x2['current']['libation_total']:.0f}; Zakros now "
-               f"{x2['current']['zakros'].split(None, 1)[1]})"),
+        "X2": x2_text,
         "X3": (f"R713 X3: livestock on 'cult supports' {x3['baseline']['cult_head']:.0f} head in "
                f"{x3['baseline']['cult_entries']:.0f} entries -> {x3['current']['cult_head']:.0f} (the Zakros mistag)"),
     }

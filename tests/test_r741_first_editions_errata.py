@@ -15,7 +15,12 @@ with 'Stone object', the three W records with 'Tablet', the records that end wit
 sources are the pinned files (where LINA_R741_INPUTS holds them), the two visits' logs among them, which give the
 counts of OUTWARD; OUTWARD divides step G10's changes between what the pull request's commit 27 holds and what was not
 sent; the readers of support or context are counted among the scripts of R740's adoption; the report records the module
-it was made from, with FIRST_CHAIN and OUTWARD."""
+it was made from, with FIRST_CHAIN and OUTWARD.
+
+Since R742 the layer has moved on: the tests rebuild R741's layer with build(with_r742=False) and read the manifest's
+values as R741 left them from R741_MANIFEST (the manifest committed with R741 at 8202301; its flags are those of
+R741's layer)."""
+import collections
 import copy
 import hashlib
 import importlib.util
@@ -33,6 +38,14 @@ NL, DIV, LAC, RULE = "\n", "\U00010101", "\U0001076B", "—"
 R740_LAYER = "48ddd0cb1e95c6ab01281137d58d7b84521dcad5812358c1643b2d7b7de90f0e"
 R740_LOG = "77b8aa796f5002fb979aa039084bf37d54843857bd0eeeac082cce014ebf0846"
 G10_RECORDS = ["DRAZg1", "LACHZa1", "PEWy5", "PEZb7", "PEZg5", "PEZg6", "THEZb15", "THEZb5"]
+R741_LAYER = "c0fa041d9d6bfea04749e26cd6385b00ca1ae1f4bf97a1332ae0d9b07241efd1"
+R741_LOG = "193313f3682ae4d4248ec36b635ba93f1725c8df856487bc0d35f14672dc66d8"
+R741_MANIFEST = {                       # the manifest's values as R741 left them (R742 moved the layer on)
+    "outputs": {"linear_a_current.json": R741_LAYER, "changelog.tsv": R741_LOG},
+    "changed_records": 465,
+    "corrections": {"A": 69, "B": 6, "B2": 4, "C": 10, "D": 1, "E": 13, "F": 17, "G": 21, "G10": 14, "G2": 95, "G3": 46,
+                    "G4": 200, "G5": 24, "G6": 18, "G7": 2, "G8": 4, "G9": 9, "H": 607, "M": 53, "T": 72},
+    "open_variant_records": 157, "open_variants": 208, "resolved_variant_records": 17}
 
 
 def _load(name, rel):
@@ -66,11 +79,13 @@ class R741FirstEditionsErrata(unittest.TestCase):
         cls.r710 = _load("r710_for_r741_test", "analysis/r710_current_corpus.py")
         cls.mod = cls.r710.r741
         cls.r740 = cls.r710.r740
-        cls.base, cls.layer, cls.log, *_ = cls.r710.build()
+        cls.base, cls.layer, cls.log, *_ = cls.r710.build(with_r742=False)        # R741's layer (R742 came later)
         cls.pre, cls.pre_log = cls.r710.build(with_r741=False)[1:3]                # R740's layer
         cls.data = json.loads(REPORT.read_text(encoding="utf-8"))
         cls.r740_data = json.loads(R740_REPORT.read_text(encoding="utf-8"))
-        cls.manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        cls.manifest = {**R741_MANIFEST, "flags": {rid: rec["r710"]["flags"] for rid, rec in cls.layer.items()
+                                                 if rec.get("r710", {}).get("flags")}}    # as R741 left it
+        cls.manifest_now = json.loads(MANIFEST.read_text(encoding="utf-8"))
         cls.kw = dict(r729=cls.r710.r729, r730=cls.r710.r730, r731=cls.r710.r731, r732=cls.r710.r732,
                       r734=cls.r710.r734, r735=cls.r710.r735, r737=cls.r710.r737, r738=cls.r710.r738,
                       r740=cls.r710.r740)
@@ -183,7 +198,9 @@ class R741FirstEditionsErrata(unittest.TestCase):
                           "PEZb7": ["G10", "H"], "PEZg5": ["G10"], "PEZg6": ["A", "T", "G10"], "THEZb15": ["G10"],
                           "THEZb5": ["G10"]})
         self.assertEqual((len(self.log.rows), len(self.log.by_rec)), (1285, 465))
-        self.assertEqual((sum(self.manifest["corrections"].values()), self.manifest["changed_records"]), (1285, 465))
+        self.assertEqual(dict(collections.Counter(r[1] for r in self.log.rows)), self.manifest["corrections"])
+        self.assertEqual((len(self.log.rows), len(self.log.by_rec)),          # R741's layer, rebuilt
+                         (sum(self.manifest["corrections"].values()), self.manifest["changed_records"]))
         self.assertEqual(self.data["corrections"], {"r740": [1272, 462], "r741": [1285, 465]})
         (sup,) = [r for r in rows if r[2] == "support_metadata"]
         self.assertEqual(list(sup[:6]), ["PEWy5", "G10", "support_metadata", "support", "Tablet", "Nodule"])
@@ -377,8 +394,10 @@ class R741FirstEditionsErrata(unittest.TestCase):
         self.assertEqual((lay["open_variants"], lay["open_variant_records"], lay["resolved_variants"],
                           lay["resolved_variant_records"], lay["flags"], lay["flag_records"]),
                          (208, 157, 17, 17, 70, 63))
-        self.assertEqual((self.manifest["open_variant_records"], self.manifest["open_variants"],
-                          self.manifest["resolved_variant_records"]), (157, 208, 17))
+        got = self.r710.r735.annotation_counts(self.layer)                     # R741's layer, rebuilt
+        self.assertEqual((got["open_variant_records"], got["open_variants"], got["resolved_variant_records"]),
+                         (self.manifest["open_variant_records"], self.manifest["open_variants"],
+                          self.manifest["resolved_variant_records"]))
         counts = self.r710.r735.annotation_counts
         self.assertEqual(counts(self.layer), self.data["annotations"]["r741"])
         self.assertEqual(counts(self.pre), self.data["annotations"]["r740"])
@@ -777,7 +796,12 @@ class R741FirstEditionsErrata(unittest.TestCase):
         self.assertEqual(self.data["input_hashes"]["baseline"], self.mod.text_sha(self.mod.BASELINE))
         self.assertEqual(self.data["input_hashes"]["r741_module"],          # the report is the module's current output
                          self.mod.text_sha(ROOT / "analysis" / "r741_first_editions_errata.py"))
-        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(CURRENT.read_bytes()).hexdigest())
+        text = json.dumps(self.layer, ensure_ascii=False, indent=0) + "\n"
+        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(text.encode("utf-8")).hexdigest())
+        self.assertEqual((self.data["layer"]["sha256"], self.manifest["outputs"]["linear_a_current.json"]),
+                         (R741_LAYER, R741_LAYER))
+        self.assertEqual(hashlib.sha256(log_text(self.log.rows).encode("utf-8")).hexdigest(), R741_LOG)
+        self.assertNotEqual(hashlib.sha256(CURRENT.read_bytes()).hexdigest(), R741_LAYER)     # R742 moved the layer on
         self.assertEqual(self.data["layer"]["changelog_sha256"], self.manifest["outputs"]["changelog.tsv"])
         self.assertTrue(self.data["layer"]["committed"])
         self.assertEqual(json.loads(json.dumps(self.mod.TEXT, ensure_ascii=False)), self.data["text"])
@@ -790,9 +814,9 @@ class R741FirstEditionsErrata(unittest.TestCase):
                              self.data[key], key)
         self.assertEqual(self.data["layer_strings"], json.loads(json.dumps(
             self.mod.layer_strings(self.layer, self.log.rows), ensure_ascii=False)))
-        self.assertEqual(self.manifest["inputs"]["r741_module"],
+        self.assertEqual(self.manifest_now["inputs"]["r741_module"],
                          self.r710.text_sha256(ROOT / "analysis" / "r741_first_editions_errata.py"))
-        self.assertEqual(self.manifest["inputs"]["r740_module"],      # R740's module stays as R740 left it
+        self.assertEqual(self.manifest_now["inputs"]["r740_module"],  # R740's module stays as R740 left it
                          self.r740_data["input_hashes"]["r740_module"])
         self.assertEqual(self.manifest["outputs"]["linear_a_current.json"], self.data["layer"]["sha256"])
 

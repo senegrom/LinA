@@ -41,6 +41,10 @@ POST-HOC DIAGNOSTICS (written after the verdict was scored, when C10 failed and 
 do not alter the verdict): D1 r572's coverage counts over the actual lexical universe (its ledger divides by
 hard-coded baseline denominators); D2 r572's ceiling against that universe; D3 r520's baseline rerun against its
 committed numbers; D4 r564's *309 entries and their glyph damage; D5 the size of the lexical universe on each corpus.
+Added later (R742, post hoc, read from the same cached runs): D6 r572's open-and-opaque residue on each corpus's own
+core (r572 prints 228 - oo_moved, 228 being the baseline's core, hard-coded); D7 r552's printed order of archive sizes
+under its survivorship correction (no claim carries it; C26 reads only the commodity ladder); D8 C12's two quantities
+as r572 computes them (its v3 sign tally), beside the literal line of r572's header that C12's patterns match first.
 
 Claim ceiling. Re-runs and re-reading of existing statistics; no reading, value, name or affiliation.
 Standard library only; deterministic (fixed seeds throughout).
@@ -77,6 +81,26 @@ PARALLEL = 3
 HASH_SEED = "0"
 
 N = r"(-?[0-9]+(?:\.[0-9]+)?(?:e-?[0-9]+)?)"   # a number
+
+# post-hoc D6 / D7 (R742): fixed patterns on r572's, r559's and r552's results files. r572's own reproduction gates
+# print the stream and the core of the corpus read ('[PASS] ...' on the baseline, '[FAIL] ... <<< got ...' elsewhere).
+D6_STREAM = (r"\[(?P<st>PASS|FAIL)\] r559 stream: lex (?P<lex>\d+) / num (?P<num>\d+); repeated n-grams \d+"
+             r"(?:\s+<<< got (?P<glex>\d+)/(?P<gnum>\d+)/\d+)?")
+D6_CORE = (r"\[(?P<st>PASS|FAIL)\] r559 OO = (?P<tok>\d+) tokens / (?P<typ>\d+) types;[^\n<]*"
+           r"(?:<<< got (?P<gtok>\d+)/(?P<gtyp>\d+))?")
+D6_MOVED = r"-> (\d+) of the 228 OO tokens are no longer opaque"
+D6_PRINTED = r"shrinks (\d+) -> (\d+) tokens \(([0-9.]+)% -> ([0-9.]+)% of"
+D6_R559 = r"(\d+) tokens \((\d+) types\) are simultaneously OPEN"
+D7_ROW = r"^\s*{a}\s+([0-9.]+)\s+([0-9.]+)\s+[0-9.]+x"
+D7_OBSERVED = r"observed order : (.*?)\s*$"
+D7_CORRECTED = r"corrected order: (.*?)\s+\[(.*?)\]"
+D7_CLOSING = r"The archive-size ORDER is (UNCHANGED|CHANGED)"
+D7_LEADER = r"^\s*(\S+)\s+.*\[LEADER MOVES: (.*?)\]"     # r552's Section 6(ii), the leading commodity per archive
+# D8: r572's computed sign tally. 6c prints the share of sign occurrences that READ signs carry; the v3 SIGNS line the
+# sign universe and its READ signs; the final V3 line divides the READ signs by a hard-coded 291 (script 2077-2078).
+D8_SHARE = r"6c\. PRONOUNCEABILITY: v3 READ signs carry ([0-9.]+)% of sign occurrences"
+D8_SIGNS = r"v3 SIGNS (\d+) = (\d+) READ \(([0-9.]+)%\)"
+D8_FINAL = r"^\s*SIGNS\s+(\d+) = (\d+) READ \(([0-9.]+)%\); READ signs carry ([0-9.]+)% of occurrences"
 
 # Each claim: id, the synopsis sentence it checks, the source round (analysis/<source>.py), quantities
 # {name: (regex with one group, kind 'num' | 'label', tolerance for numbers)}, the criterion (a Python expression over
@@ -495,7 +519,11 @@ def post_hoc(runs_meta: dict) -> dict:
     outputs: (D1) r572's coverage counts over the corpus's actual lexical universe (its ledger divides by hard-coded
     baseline denominators); (D2) r572's ceiling against that universe; (D3) r520's baseline rerun against its
     committed numbers (string-hash order) and its verdict in both runs; (D4) r564's *309 entries and their glyph
-    damage; (D5) the size of the lexical universe on each corpus (r559's reproduction gates)."""
+    damage; (D5) the size of the lexical universe on each corpus (r559's reproduction gates). Added in R742, post
+    hoc: (D6) r572's open-and-opaque residue on each corpus's own core, by r572's recipe (core - oo_moved over
+    everything written), next to the figure r572 prints from its hard-coded 228; (D7) r552's printed order of archive
+    sizes under its survivorship correction, its label and the margin between the pooled remainder REST and Khania;
+    (D8) C12's two quantities as r572 computes them, beside the literal line that C12's patterns read first."""
     def text(s, which):
         d = runs_meta.get(s, {}).get(f"{which}_dir")
         p = Path(d) / "files" / "analysis" / f"{s}_results.txt" if d else None
@@ -542,6 +570,60 @@ def post_hoc(runs_meta: dict) -> dict:
         current["damaged_lexical_dropped"] = int(m2.group(1))
     out["D5_lexical_universe"] = {"baseline": {"lexical_tokens": 3591, "types": 1237, "numerals": 1675,
                                                "damaged_lexical_dropped": 19}, "current": current or None}
+
+    def residue(which):
+        """r572's recipe on the corpus's own core: r572 prints 'shrinks 228 -> N' with N = 228 - oo_moved (228 is the
+        baseline's core, hard-coded); its gate 'r559 OO' prints the core of the corpus read, and its gate 'r559
+        stream' the lexical tokens and numerals whose sum is r572's 'everything written'."""
+        t572, t559 = text("r572_coverage_v3", which), text("r559_formulaicity_index", which)
+        st, oo = re.search(D6_STREAM, t572), re.search(D6_CORE, t572)
+        mv, pr, c559 = re.search(D6_MOVED, t572), re.search(D6_PRINTED, t572), re.search(D6_R559, t559)
+        if not (st and oo and mv and pr):
+            return None
+        lex, num = ((int(st["glex"]), int(st["gnum"])) if st["st"] == "FAIL" else (int(st["lex"]), int(st["num"])))
+        tok, typ = ((int(oo["gtok"]), int(oo["gtyp"])) if oo["st"] == "FAIL" else (int(oo["tok"]), int(oo["typ"])))
+        moved, allw = int(mv.group(1)), lex + num
+        res = tok - moved
+        return {"core_tokens": tok, "core_types": typ,
+                "core_tokens_r559": int(c559.group(1)) if c559 else None, "oo_moved": moved,
+                "everything_written": allw, "residue": res, "residue_pct": round(100.0 * res / allw, 2),
+                "criterion_met": 100.0 * res / allw < 5,
+                "printed_residue": int(pr.group(2)), "printed_pct": float(pr.group(4))}
+    out["D6_residue_own_core"] = {"baseline": residue("baseline"), "current": residue("current")}
+
+    def order552(which):
+        """r552's Section 6(i): the observed and corrected order of the six archive groups, the label printed after
+        the corrected order, the closing sentence of the bottom line, and the corrected masses of REST and KH."""
+        t = text("r552_survivorship_corrected_economy", which)
+        if "(i) ARCHIVE SIZE ORDER" not in t:
+            return None
+        sec = t.split("(i) ARCHIVE SIZE ORDER", 1)[1].split("(ii)", 1)[0]
+        obs, cor, close = re.search(D7_OBSERVED, sec, re.M), re.search(D7_CORRECTED, sec), re.search(D7_CLOSING, t)
+        rows = {a: re.search(D7_ROW.format(a=a), sec, re.M) for a in ("KH", "REST")}
+        if not (obs and cor and all(rows.values())):
+            return None
+        kh, rest = float(rows["KH"].group(2)), float(rows["REST"].group(2))
+        return {"observed_order": obs.group(1), "corrected_order": cor.group(1), "label": cor.group(2),
+                "closing": close.group(1) if close else None, "KH_corrected": kh, "REST_corrected": rest,
+                "REST_minus_KH": round(rest - kh, 1),
+                "leader_moves": [f"{a}: {m}" for a, m in re.findall(D7_LEADER, t, re.M)]}
+    out["D7_r552_archive_order"] = {"baseline": order552("baseline"), "current": order552("current")}
+
+    def c12(which):
+        """C12's quantities as C12's patterns read them (the first match: the literal v2 line of r572's header) and as
+        r572 computes them on the corpus read (6c and the v3 SIGNS line; the final line's form over 291), with C12's
+        criterion (share > 80) on the computed share."""
+        t = text("r572_coverage_v3", which)
+        sh, sg, fi = re.search(D8_SHARE, t), re.search(D8_SIGNS, t), re.search(D8_FINAL, t, re.M)
+        lit = values(next(c for c in CLAIMS if c["id"] == "C12"), t) if t else {}
+        if not (sh and sg and lit.get("share") is not None):
+            return None
+        return {"literal_share": lit["share"], "literal_read_signs_pct": lit["read_signs_pct"],
+                "share": float(sh.group(1)), "signs": int(sg.group(1)), "read_signs": int(sg.group(2)),
+                "read_signs_pct": float(sg.group(3)), "criterion_met": float(sh.group(1)) > 80,
+                "final_line_signs": int(fi.group(1)) if fi else None,
+                "final_line_read_signs_pct": float(fi.group(3)) if fi else None}
+    out["D8_c12_computed"] = {"baseline": c12("baseline"), "current": c12("current")}
     return out
 
 
@@ -684,6 +766,33 @@ def main() -> dict:
         w(f"  D5 lexical universe: baseline {b['lexical_tokens']} tokens / {b['types']} types ({b['damaged_lexical_dropped']} "
           f"damaged tokens dropped); current {c.get('lexical_tokens')} / {c.get('types')} "
           f"({c.get('damaged_lexical_dropped')} dropped: the glyph-only damage R710 writes into the transliteration)")
+    d6 = diag.get("D6_residue_own_core", {})
+    if d6 and d6.get("baseline") and d6.get("current"):
+        b, c = d6["baseline"], d6["current"]
+        w(f"  D6 open-and-opaque residue on each corpus's own core (r572's recipe, core - oo_moved over everything "
+          f"written): baseline {b['core_tokens']} - {b['oo_moved']} = {b['residue']} of {b['everything_written']} "
+          f"({b['residue_pct']}%); current {c['core_tokens']} - {c['oo_moved']} = {c['residue']} of "
+          f"{c['everything_written']} ({c['residue_pct']}%): C13's criterion (residue_pct < 5) is "
+          f"{'met' if c['criterion_met'] else 'NOT met'} on the corpus's own count "
+          f"(r572 prints {c['printed_residue']}, {c['printed_pct']}%, from the baseline's core of 228, hard-coded)")
+    d7 = diag.get("D7_r552_archive_order", {})
+    if d7 and d7.get("baseline") and d7.get("current"):
+        b, c = d7["baseline"], d7["current"]
+        w(f"  D7 r552's archive-size order under its survivorship correction: baseline {b['corrected_order']} "
+          f"[{b['label']}], REST - KH {b['REST_minus_KH']:+.1f}; current {c['corrected_order']} [{c['label']}], "
+          f"REST - KH {c['REST_minus_KH']:+.1f}; leading commodity moves: baseline {b['leader_moves'] or 'none'}, "
+          f"current {c['leader_moves'] or 'none'} (no claim carries them; C26 reads only the commodity ladder)")
+    d8 = diag.get("D8_c12_computed", {})
+    if d8 and d8.get("baseline") and d8.get("current"):
+        b, c = d8["baseline"], d8["current"]
+        w(f"  D8 C12 as r572 computes it: READ signs carry {b['share']}% of sign occurrences and {b['read_signs']} "
+          f"of {b['signs']} signs are READ ({b['read_signs_pct']}%) on the baseline; {c['share']}% and "
+          f"{c['read_signs']} of {c['signs']} ({c['read_signs_pct']}%) on the current corpus. C12's patterns match "
+          f"first the literal v2 line of r572's header ({c['literal_share']}% / {c['literal_read_signs_pct']}%). "
+          f"C12's criterion (share > 80) on the computed share: {'met' if b['criterion_met'] else 'NOT met'} on the "
+          f"baseline, {'met' if c['criterion_met'] else 'NOT met'} on the current corpus (post hoc; C12's status "
+          f"reads the literal). r572's final line prints a literal 291 for the number of signs and divides by it "
+          f"({c['final_line_read_signs_pct']}% READ on the current corpus, where r572 counts {c['signs']} signs)")
     w()
     if NULL_CONTROLS.exists():
         w("NULL CLAIMS AND POSITIVE CONTROLS (R688's rule; read, not rerun): " + NULL_CONTROLS.relative_to(ROOT).as_posix())

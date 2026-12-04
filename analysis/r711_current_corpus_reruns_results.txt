@@ -7,8 +7,8 @@ affiliation. A verdict that holds is one the corrections do not overturn; that d
 
 DATA
   baseline data/lineara.xyz/inscriptions.json  sha256 630abcd0b8aff0c1...
-  current  data/corpus_current/linear_a_current.json  sha256 c0fa041d9d6bfea0... (R710)
-  R710 changes: 1285 in 465 of 1721 records (A 69, B 6, B2 4, C 10, D 1, E 13, F 17, G 21, G10 14, G2 95, G3 46, G4 200, G5 24, G6 18, G7 2, G8 4, G9 9, H 607, M 53, T 72)
+  current  data/corpus_current/linear_a_current.json  sha256 dbfa13cdd7c0d322... (R710)
+  R710 changes: 1307 in 471 of 1721 records (A 69, B 6, B2 4, C 10, D 1, E 13, F 17, G 21, G10 14, G11 22, G2 95, G3 46, G4 200, G5 24, G6 18, G7 2, G8 4, G9 9, H 607, M 53, T 72)
 
 RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0, and 0-2 for r692 r693 r697 r701 r704 r705 r706)
   r687: seeds [0]; reproduced=yes; holds
@@ -131,7 +131,7 @@ POST-HOC DIAGNOSTIC (written after R703 failed to run on the current corpus; it 
       .L1_roster.pairs: 1.436e+04 -> 9045
       .L1_roster.p_corrected: 0.01323 -> 0.01216
       .L2_architecture.p_raw: 1.98e-07 -> 9.85e-08
-      .L2_architecture.p_corrected: 0.004762 -> 0.001653
+      .L2_architecture.p_corrected: 0.004762 -> 0.00174
       .L3_nasi_headings.p_raw: 0.001442 -> 0.008145
       .L3_nasi_headings.p_corrected: 0.7582 -> 1
   L4 (PK Za 11 / PK Za 12 aligned), as the current corpus writes the words:
@@ -144,7 +144,7 @@ POST-HOC DIAGNOSTIC (written after R703 failed to run on the current corpus; it 
 
 INPUT HASHES
   baseline: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
-  current: c0fa041d9d6bfea04749e26cd6385b00ca1ae1f4bf97a1332ae0d9b07241efd1
+  current: dbfa13cdd7c0d3227fe3c1e96cc01c22856b9a75ae1e04edcc76bb8255f3727e
 
 Outputs:
   reports/r711/current_corpus_reruns.json

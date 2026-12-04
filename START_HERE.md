@@ -11,7 +11,7 @@ entry point for maintained code and new analysis rounds.
   external-evidence and controlled follow-up work `r617`–`r686` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Reevaluation and follow-up rounds:** `r687`–`r691` are the September 2026
-  reevaluation, and `r692`–`r741` are its follow-up rounds (`r722` was never
+  reevaluation, and `r692`–`r742` are its follow-up rounds (`r722` was never
   used). Each round is documented in
   [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
@@ -19,10 +19,10 @@ entry point for maintained code and new analysis rounds.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current outcome: r617–r686 and the 2026 reevaluation r687–r741
+## Current outcome: r617–r686 and the 2026 reevaluation r687–r742
 
 The bullets below give the outcome of `r617`–`r686`. The 2026 reevaluation
-rounds `r687`–`r741` came after them; their outcomes are in
+rounds `r687`–`r742` came after them; their outcomes are in
 [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md), and
 [`STATE.md`](STATE.md) gives the current state.
 
@@ -336,7 +336,7 @@ rounds `r687`–`r741` came after them; their outcomes are in
   source-contested documents, 3 on damage-adjacent lines, 38 on
   damage-bearing records — the CLEAN hard core is 93 tokens ≈ 1.77% of
   everything written. Overlay annotation only; the registered line was
-  210 / 3.99% on the uncorrected baseline (220 / 4.73% on the current corpus by the same printed line, R712; R559's own count of the core there is 250 tokens, 5.4%, and the figure is under review: see `STATE.md`).
+  210 / 3.99% on the uncorrected baseline (220 / 4.73% on the current corpus by the same printed line, R712, which starts from the baseline's core; by R572's recipe on the current corpus's own core 242 / 5.2%, and 171 / 3.7% without the 71 words with a lost sign that the legacy reader counts as whole words: R742, R712's D6).
 - `r647`: the five SigLA extraction gaps close without a new conflict —
   KE 6 / KH 93 empty on both sides (KE 6a drawing visibly blank), KH 103's
   six-logogram sequence consistent with its commodity list, KN 49

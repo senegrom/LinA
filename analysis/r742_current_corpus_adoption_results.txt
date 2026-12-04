@@ -1,0 +1,85 @@
+==============================================================================
+R742 -- STEP G11 AND R742'S ANNOTATIONS ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES, BY KIND OF CHANGE
+==============================================================================
+
+LAYER    step G11 adopted (the lead's decisions on the user's answer 3 of 2026-11-30): G11 22 rows in 20 records; H 607 rows, as before; the fields that move are those the rows name: True
+         the W supports: PEWs support, PHWy42 support
+         the Zg supports: DRAZg1 support, KYZg1 support, PEZg6 support, THEZg5 support, TROZg1 support, TROZg2 support, TYZg1 support
+         the contexts: MAZb15 context, PEWy5 context, PEZg6 context
+         the sites: DRAZg1 site, LACHZa1 site, PETSWc site
+         the glosses: HT108 translatedWords, HT113ter translatedWords, HT56a translatedWords, IOZa3 translatedWords, KH1 translatedWords, KH50 translatedWords, KNZb4 translatedWords
+         annotations move in 28 records, those R742's tables name; current corpus sha256 c0fa041d9d6bfea0... -> dbfa13cdd7c0d322...
+BEFORE   R712's new diagnostics on R741's layer (R712's post_hoc on its cached runs; not in the snapshot): D6_residue_own_core, D7_r552_archive_order, D8_c12_computed
+
+PATH     pre_r742 c0fa041d9d6b... | w_supports f175a955a25f... | zg_supports 819b4bc25111... | contexts 990a7efd4882... | sites 12e90360dfcd... | glosses 59be0177fdd1... | current dbfa13cdd7c0...
+WORDS    standard damage filter: [591, 591] types, [848, 848] tokens; R705's lexicon [591, 591] / [848, 848]; tokens that move: none
+CARRIED  none of R711's, R712's and R713's reports and results texts says 'carried forward': each is written by its own run
+R711     verdict CURRENT_CORPUS_RUN_FAIL -> CURRENT_CORPUS_RUN_FAIL; labels that move: none; rounds whose seed-0 values move: none; parts of its post-hoc diagnostic on R703 that move: ['moved_p_or_power']
+R712     verdict SYNOPSIS_REVISED -> SYNOPSIS_REVISED; claims that move: ['C02', 'C09', 'C16', 'C25']; diagnostics that move (D1, D2, D5 and the new D6, D7, D8): ['D7_r552_archive_order']; its other diagnostics, which the path does not follow, equal the snapshot's: D3_r520 yes, D4_r564 yes
+R713     values that move: ['X2_current']
+R476     record by record (its own classifier, imported; LIBATION {'baseline': 238, 'pre_r742': 194, 'current': 187}, R713's totals): Zakros has 53 records, 44 of them 'Stone vessel' on the baseline and 'Tablet' now, of which 42 are LIBATION on the baseline (not: {'ZA17': 'UNCLASSIFIABLE', 'ZA25': 'UNCLASSIFIABLE'}); LIBATION at Zakros 45 -> 3 (ZAZb3, ZAZb34, ZAZg34); 42 left, every one such a ledger: True
+         other sites, baseline to the new layer: 10 leave LIBATION (DRAZg1 LABEL_TAG, FOZc1 UNCLASSIFIABLE, KYZg1 LABEL_TAG, MYZf1 UNCLASSIFIABLE, PEZg5 UNCLASSIFIABLE, PEZg6 LABEL_TAG, THEZg5 UNCLASSIFIABLE, TROZg1 LABEL_TAG, TROZg2 LABEL_TAG, TYZg1 LABEL_TAG), 1 enter (KNZg57b)
+         other sites, R741's layer to the new one: 7 leave LIBATION (DRAZg1 LABEL_TAG, KYZg1 LABEL_TAG, PEZg6 LABEL_TAG, THEZg5 UNCLASSIFIABLE, TROZg1 LABEL_TAG, TROZg2 LABEL_TAG, TYZg1 LABEL_TAG), 0 enter (none)
+R714     the column moves in ['R458', 'R476', 'R489', 'R547', 'R552', 'R572']: by R714's own change (its code as committed at R741 would not write the present text on the new reports) ['R458', 'R476', 'R552', 'R572'], of them a change that shows on the new reports alone ['R458']; with the layer (its present code would not write the present text on R741's reports) ['R458', 'R476', 'R489', 'R547', 'R552']; both ['R458', 'R476', 'R552']; by either alone none; the classification file is reworded (R714's own change): True; held / downgraded / corrected rounds important_results_that_hold 136 -> 136; downgraded 8 -> 9; corrected_rounds 23 -> 24
+
+  R711's diagnostic on R703 .L2_architecture.p_corrected: 0.00165259 | 0.00165259 | 0.00173957 | 0.00173957 | 0.00173957 | 0.00173957 | 0.00173957 -> the Zg supports
+  R712 C02 random: 47.4 | 47.1 | 47.1 | 47.1 | 47.1 | 47.1 | 47.1 -> the W supports; carried by {'the W supports': ['tablets']}
+  R712 C09 Q: 0.15 | 0.11 | 0.11 | 0.11 | 0.11 | 0.11 | 0.11 -> the W supports; carried by {'the W supports': ['tablets', 'administrative supports']}
+  R712 C16 label: FLAT/null | weak | weak | weak | weak | weak | weak -> the W supports; carried by {'the W supports': ['tablets', 'sealing class']}
+  R712 C16 time_chi2: 25.75 | 29.68 | 29.68 | 29.68 | 29.68 | 29.68 | 29.68 -> the W supports; carried by {'the W supports': ['tablets', 'sealing class']}
+  R712 C16 time_perm_p: 0.0718 | 0.0371 | 0.0371 | 0.0371 | 0.0371 | 0.0371 | 0.0371 -> the W supports; carried by {'the W supports': ['tablets', 'sealing class']}
+  R712 C25 expected: 20.3 | 20 | 20 | 20 | 20 | 20 | 20 -> the W supports; carried by {'the W supports': ['tablets', 'administrative supports', 'sealing class']}
+  R712 D7_r552_archive_order -> the W supports
+  R713 X2_current libation_total: 194 | 194 | 187 | 187 | 187 | 187 | 187 -> the Zg supports; carried by {'the Zg supports': ['cult supports']}
+KU-RO    results files identical on R741's layer and on the new one: R397 NO, R459 yes, R533 yes, R558 yes
+  R397: 2 lines removed and 2 added, in 2 places, at the W supports (aligned by difflib; before -> after):
+    'All GRA-bearing admin tablets (with or without KU-RO): 74' -> 'All GRA-bearing admin tablets (with or without KU-RO): 73'
+    'GRA admin tablets in corpus (total, includes those without KU-RO): 74' -> 'GRA admin tablets in corpus (total, includes those without KU-RO): 73'
+R525     R714's mark on the new layer: C22 under L {'pre_r742': 'HOLDS', 'current': 'HOLDS'}; the premise holds: True; inputs move: False
+R727     against R741's re-run: verdict A UNRELIABLE -> UNRELIABLE; verdict B DEGREE_NULL_UNPOWERED -> DEGREE_NULL_UNPOWERED; anything moves: False; attested sign pairs that enter or leave: none
+RESCORE  held-out documents whose gold moves with R742: none; the readers along the path: v1+v3 unchanged, v1+v2 unchanged, default unchanged
+EXAMINE  the core 250 -> 250 tokens; residue 5.2% -> 5.2%; READ share 82.7 -> 82.7; R552 ORDER MOVES -> ORDER MOVES; the committed examination names the new layer: True
+WORDS    results files compared once every number is masked: 37; that differ at all: 28, of them in the hashes of their inputs alone 15; with changed words: ['r712 r458_diachronic_axis', 'r712 r485_predictive_validation', 'r712 r528_vowel_harmony_ocp', 'r712 r538_orthographic_standardization', 'r712 r547_damage_survivorship_audit', 'r713 r476_document_genre_typology']
+  r712 r458_diachronic_axis: on R741's layer alone: 'A. commodity-mix (tablet)     | FLAT/null     | perm p=0.0718 (asymp chi2=25.7 p=2.48e-04 INVALID at N=17)'
+  r712 r458_diachronic_axis: on the new layer alone: 'A. commodity-mix (tablet)     | weak          | perm p=0.0371 (asymp chi2=29.7 p=4.52e-05 INVALID at N=15)'
+  r712 r458_diachronic_axis: on R741's layer alone: 'EARLY(PH+PE)   (n_comm=  17): VIR=24%, GRA=18%, HIDE=18%, FIC=12%, VIN=12%, CAP=12%'
+  r712 r458_diachronic_axis: on the new layer alone: 'EARLY(PH+PE)   (n_comm=  15): VIR=27%, HIDE=20%, GRA=13%, FIC=13%, CAP=13%, CYP=7%'
+  r712 r458_diachronic_axis: on the new layer alone: 'EARLY-tablet closers (n=41): NI(2), HIDE+[?](2), GRA+PA(1), TO-*49-RE(1), ≈ ¹⁄6(1), SE-SA-PA3(1), ]PA[(1), ]SI(1), I-DA-PA3-I-SA-RI(1), ]JA-SI-DA-RA[(1)'
+  r712 r458_diachronic_axis: on R741's layer alone: 'EARLY-tablet closers (n=43): NI(2), HIDE+[?](2), VIN(2), GRA+PA(1), TO-*49-RE(1), GRA+TI+E(1), ≈ ¹⁄6(1), SE-SA-PA3(1), ]PA[(1), ]SI(1)'
+  r712 r458_diachronic_axis: on the new layer alone: 'EARLY-tablet openers (n=41): U-KA-RE(1), RU-PI-[?]-*305-MI(1), ]DI-RA-DI-NA(1), [?]-NA(1), A-SE-TU-*21F(1), *556(1), ]MI+JA(1), I-NA-WA(1), ]DI-PA-JA[(1), ]TA(1)'
+  r712 r458_diachronic_axis: on R741's layer alone: 'EARLY-tablet openers (n=43): VIN(2), U-KA-RE(1), RU-PI-[?]-*305-MI(1), GRA+TI+E(1), ]DI-RA-DI-NA(1), [?]-NA(1), A-SE-TU-*21F(1), *556(1), ]MI+JA(1), I-NA-WA(1)'
+  r712 r458_diachronic_axis: on R741's layer alone: 'EARLY: ADMIN=59, CULT=10, SEAL=9'
+  r712 r458_diachronic_axis: on the new layer alone: 'EARLY: ADMIN=56, SEAL=11, CULT=9, OTHER=1'
+  r712 r458_diachronic_axis: on the new layer alone: 'EARLY: Tablet=33, Lames (short thin tablet)=14, Clay vessel=8, Roundel=8, Nodule=6, Sealing=5, Inked inscription=1, Stone object=1'
+  r712 r458_diachronic_axis: on R741's layer alone: 'EARLY: Tablet=35, Lames (short thin tablet)=14, Roundel=9, Clay vessel=8, Sealing=5, Nodule=4, Stone object=2, Inked inscription=1'
+  r712 r485_predictive_validation: '['CLF', 'COM', 'NUM']        {('CLF', 'COM', 'NUM'): 2}   train-majority=('CLF', 'COM', 'NUM')' -> '['CLF', 'COM', 'NUM']        {('CLF', 'COM', 'NUM'): 1}   train-majority=('CLF', 'COM', 'NUM')'
+  r712 r485_predictive_validation: on the new layer alone: '['CLF', 'COM', 'NUM']        {('CLF', 'COM', 'NUM'): 3}   train-majority=None'
+  r712 r485_predictive_validation: on R741's layer alone: '['CLF', 'COM']               {('CLF', 'COM'): 1}   train-majority=('CLF', 'COM')'
+  r712 r485_predictive_validation: '['CLF', 'NUM', 'PN']         {('PN', 'CLF', 'NUM'): 1}   train-majority=('PN', 'CLF', 'NUM')' -> '['CLF', 'NUM', 'PN']         {('PN', 'CLF', 'NUM'): 2}   train-majority=('PN', 'CLF', 'NUM')'
+  r712 r485_predictive_validation: on R741's layer alone: '['CLF', 'PN']                {('CLF', 'PN', 'CLF'): 1, ('PN', 'CLF'): 4}   train-majority=('PN', 'CLF')'
+  r712 r485_predictive_validation: '['CLF', 'PN']                {('PN', 'CLF'): 2}   train-majority=('PN', 'CLF')' -> '['CLF', 'PN']                {('PN', 'CLF'): 4}   train-majority=('PN', 'CLF')'
+  r712 r528_vowel_harmony_ocp: on the new layer alone: '[OTHER] only 3 words -- skipped'
+  r712 r528_vowel_harmony_ocp: on R741's layer alone: 'register census of analysed word tokens: ADMIN:586  CULT:117'
+  r712 r528_vowel_harmony_ocp: on the new layer alone: 'register census of analysed word tokens: ADMIN:586  CULT:114  OTHER:3'
+  r712 r538_orthographic_standardization: on the new layer alone: 'raw support tags (records): Nodule:893, Tablet:432, Roundel:151, Clay vessel:77, Stone vessel:60, Metal object:23, Lames (short thin tablet):18, Sealing:12, Stone object:12, Inked inscription:9, Clay object:7, Architecture:6'
+  r712 r538_orthographic_standardization: on R741's layer alone: 'raw support tags (records): Nodule:891, Tablet:434, Roundel:151, Clay vessel:77, Stone vessel:60, Metal object:23, Stone object:19, Lames (short thin tablet):18, Sealing:12, Inked inscription:9, Architecture:6, 3-sided bar:5'
+  r712 r547_damage_survivorship_audit: on the new layer alone: 'Clay object                     7   0.381  0.000  57.1%     42.9%    22.2%'
+  r713 r476_document_genre_typology: on the new layer alone: '(41 small sites)     N=69    LIBATION=49, UNCLASSIFIABLE=11, LABEL_TAG=4, SEAL_TAG=3, LEDGER=1, SEAL_WHAT=1'
+  r713 r476_document_genre_typology: on R741's layer alone: '(38 small sites)     N=68    LIBATION=53, UNCLASSIFIABLE=10, SEAL_TAG=3, LEDGER=1, SEAL_WHAT=1'
+  r713 r476_document_genre_typology: on the new layer alone: 'Clay object                  N=7     LABEL_TAG=6, UNCLASSIFIABLE=1'
+  r713 r476_document_genre_typology: on the new layer alone: 'LABEL_TAG       (N=7): DRAZg1, KYZg1, PEZg6, TROZg1, TROZg2, TYZg1, ZAZg35'
+  r713 r476_document_genre_typology: on R741's layer alone: 'LABEL_TAG       (N=1): ZAZg35'
+  r713 r476_document_genre_typology: on the new layer alone: 'Petras                    0        2'
+  r713 r476_document_genre_typology: on the new layer alone: 'Petras               N=11    LIBATION=5, SEAL_WHAT=2, NAMED_ALLOC=1, LEDGER=1, UNCLASSIFIABLE=1, LABEL_TAG=1'
+  r713 r476_document_genre_typology: on R741's layer alone: 'Petras               N=12    LIBATION=6, UNCLASSIFIABLE=3, NAMED_ALLOC=1, LEDGER=1, SEAL_WHAT=1'
+  r713 r476_document_genre_typology: on R741's layer alone: 'Pyrgos                    0        1'
+  r713 r476_document_genre_typology: on the new layer alone: 'Tylissos             N=6     NAMED_ALLOC=2, LEDGER=1, SEAL_WHAT=1, LIBATION=1, LABEL_TAG=1'
+  r713 r476_document_genre_typology: on R741's layer alone: 'Tylissos             N=6     NAMED_ALLOC=2, LIBATION=2, LEDGER=1, SEAL_WHAT=1'
+PVALUES  p-values on opposite sides of 0.05 or of 0.01 on the two layers in lines whose words are the same (by pattern; a p in a table column is not seen): 4 in 2 files, of 177 p-values compared in 4 files; pairs skipped: 0
+  r712 r458_diachronic_axis: 0.0718 -> 0.0371 [the W supports: 0.0718 | 0.0371 | 0.0371 | 0.0371 | 0.0371 | 0.0371 | 0.0371] 'obs chi2=29.68  perm-mean=12.09  perm-sd=8.16  p_perm=0.0371'
+  r712 r528_vowel_harmony_ocp: 0.07 -> 0.0285 [the Zg supports: 0.07 | 0.07 | 0.0285 | 0.0285 | 0.0285 | 0.0285 | 0.0285] 'C identical, redup-words excl.     obs=0.0419  null=0.0752+-0.0189  z= -1.76  p_hi=0.9720  p_lo=0.02'
+  r712 r528_vowel_harmony_ocp: 0.0665 -> 0.0235 [the Zg supports: 0.0665 | 0.0665 | 0.0235 | 0.0235 | 0.0235 | 0.0235 | 0.0235] 'C identical, redup-words excl.     obs=0.0419  null=0.0753+-0.0183  z= -1.82  p_hi=0.9770  p_lo=0.02'
+  r712 r528_vowel_harmony_ocp: 0.013 -> 0.007 [the Zg supports: 0.013 | 0.013 | 0.007 | 0.007 | 0.007 | 0.007 | 0.007] 'identical SIGN adjacency           ADMIN-CULT diff=-0.0271  null=+0.0003+-0.0105  two-sided p=0.0070'
+
+CONSUMERS of the current corpus: 36; unclassified: none
+TRANSLATEDWORDS scripts that name translatedWords: none; that name the annotations: none

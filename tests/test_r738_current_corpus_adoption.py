@@ -31,6 +31,10 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# R742's scripts (its errata module, its claims script and its adoption), which read the layer and are classified
+# by R742's adoption round: taken out of the scan here
+R742_SCRIPTS = {"analysis/r742_metadata_errata.py", "analysis/r742_claims_examined.py",
+                "analysis/r742_current_corpus_adoption.py"}
 REPORT = ROOT / "reports" / "r738"
 ADOPTION = REPORT / "current_corpus_adoption.json"
 TOOL = ROOT / "tools" / "signreader"
@@ -313,6 +317,7 @@ class R738CurrentCorpusAdoption(unittest.TestCase):
                                          "analysis/r740_younger_later_text_errata.py",
                                          "analysis/r741_current_corpus_adoption.py",
                                          "analysis/r741_first_editions_errata.py"])
+        later |= R742_SCRIPTS
         self.assertEqual(set(cons["unclassified"]) - later, set())
         cons = {"found": [f for f in cons["found"] if f not in later],
                 "unclassified": [f for f in cons["unclassified"] if f not in later],
@@ -351,7 +356,8 @@ class R738CurrentCorpusAdoption(unittest.TestCase):
         """R714's docstring names R738's refresh (--refresh-corrections r738), as it names R735's and R737's."""
         r714 = (ROOT / "analysis" / "r714_round_inventory.py").read_text(encoding="utf-8")
         self.assertIn("R738's: r738,\non the layer with step G8", r714)
-        self.assertIn("reports/r738/, reports/r740/ and reports/r741/current_corpus_adoption.json", r714)  # R741's
+        self.assertIn("reports/r738/, reports/r740/, reports/r741/ and reports/r742/current_corpus_adoption.json",
+                      r714)                                                  # R742's wording
 
     def test_no_script_run_on_the_current_corpus_reads_translated_words(self):
         """None of the scripts run on the current corpus names translatedWords, itself or in a local module it names,

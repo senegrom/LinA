@@ -15,7 +15,7 @@ HAZARDS  scripts that write a hand-maintained document: update_findings.py -> FI
 MENTIONS 2 of 837 DISCARD paths are named in a current document or an analysis note (to be edited if the discard runs)
          (nothing is removed by this round)
 
-CORRECTED 23 classified rounds carry R712 / R713 corrections; CURRENT -> QUALIFIED: R433, R450, R476, R479, R480, R525 (marked as a notation artefact, citing R733), R564, R572
+CORRECTED 24 classified rounds carry R712 / R713 corrections; CURRENT -> QUALIFIED: R433, R450, R458, R476, R479, R480, R525 (marked as a notation artefact, citing R733), R564, R572
 MARKED   R525 (R712 C22 FAILS): the downgrade is marked as a notation artefact (the user's decision of 2026-10-26): R525's committed parser does not read R732's notation, and R712's FAILS row stays a true record of what that code reads; citing R733's registered verdict NOTATION_ARTEFACT: parser L ([?] read as damage, QI read as OVIS; label NOTATION_ARTEFACT) C22 HOLDS on R731's and R732's layers; sensitivity LB (no weight in the verdict; label FAILS_UNDER_NOTATION) C22 FAILS on R731's and R732's layers; for H2 and H4 the two layers are one computation under L and LB (G9), so their agreement is not a replication; C22 fragile (A2 under L: 23 of H2's 47 and 9 of H4's 13 single-tablet removals give another decided label) (reports/r733/notation_retest.json)
 
 THE IMPORTANT PRE-R687 RESULTS THAT HOLD: 136 rounds (CURRENT / QUALIFIED, HIGH / MEDIUM) in reports/r714/current_results.tsv; HIGH ones ('*' = corrected by R712 / R713):
@@ -27,7 +27,7 @@ THE IMPORTANT PRE-R687 RESULTS THAT HOLD: 136 rounds (CURRENT / QUALIFIED, HIGH 
   R448  CURRENT   Oil is the secondary staple: OLE 735 units in 108 entries and OLIV 331 units in 27 entries, about 10x below grain at HT (447 vs ~4,598 units), with no recorded olive-to-o
   R450* QUALIFIED Linear A has two opposed sealing systems: the Khania Wc roundels (101) are single-sign commodity/object labels (81% logograms, no PNs, no written numerals = WHAT), the HT
   R457  CURRENT   Cyperus (CYP) is a small high-value aromatic register: 153.5 units in 63 entries in small fractional amounts, Khania-enriched by incidence (4.64x), heading its own aromat
-  R458* CURRENT   No diachronic drift survives rarefaction/permutation: the commodity mix is flat (perm p=0.16) and resolves to place (HT-vs-KH chi2≈148 vs early-vs-late ≈20); openers, clo
+  R458* QUALIFIED No diachronic drift survives rarefaction/permutation: the commodity mix is flat (perm p=0.16) and resolves to place (HT-vs-KH chi2≈148 vs early-vs-late ≈20); openers, clo
   R459  CURRENT   KU-RO = Σ(entries) closes on 16/26 = 61.5% of undamaged testable sections (structural read; 12/24 = 50.0% strict-local), robust to fraction policy; PO-TO-KU-RO nests subt
   R462  CURRENT   The libation formula follows one canonical slot order (A-TA-I-*301-WA-JA < toponym < deity < U-NA-KA-NA-SI < I-PI-NA-MA < SI-RU-TE) with order-consistency C = 1.0 (77/77 
   R463  CURRENT   Within-word adjacent mutual information sits +0.60 bits above a frequency-matched positional-shuffle null (z=+37, Miller-Madow corrected): a genuine sequential/phonotacti

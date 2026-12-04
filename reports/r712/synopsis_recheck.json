@@ -1,6 +1,6 @@
 {
   "round": "r712",
-  "fingerprint": "3db71341b64e6c98b0d6684c54725aee667d889b415254eb842c3cc45aec38eb",
+  "fingerprint": "33e543d65d00947f447227d374db71f09258e37cd922796057be67e4628e4728",
   "claims": 30,
   "sources": [
     "r458_diachronic_axis",
@@ -67,7 +67,7 @@
       },
       "current": {
         "acc": 99.2,
-        "random": 47.4
+        "random": 47.1
       },
       "run_errors": [],
       "stale_text": {},
@@ -233,7 +233,7 @@
         "label": "FRAGILE / WIDE"
       },
       "current": {
-        "Q": 0.15,
+        "Q": 0.11,
         "label": "FRAGILE / WIDE"
       },
       "run_errors": [],
@@ -394,14 +394,14 @@
       },
       "current": {
         "place_chi2": 144.4,
-        "time_chi2": 25.75,
-        "time_perm_p": 0.0718,
-        "label": "FLAT/null"
+        "time_chi2": 29.68,
+        "time_perm_p": 0.0371,
+        "label": "weak"
       },
       "run_errors": [],
       "stale_text": {},
-      "status": "HOLDS_MOVED",
-      "why": "moved beyond tolerance: ['time_chi2', 'time_perm_p']"
+      "status": "FAILS",
+      "why": "criterion not met; labels changed: ['label']"
     },
     {
       "id": "C17",
@@ -587,7 +587,7 @@
         "observed": 2.0
       },
       "current": {
-        "expected": 20.3,
+        "expected": 20.0,
         "observed": 2.0
       },
       "run_errors": [],
@@ -803,7 +803,7 @@
     },
     "r564_target_309family": {
       "baseline_error": "",
-      "current_error": "Traceback (most recent call last):\n  File \"analysis/r712_synopsis_recheck.py\", line 328, in _sandbox_cli\n    runpy.run_path(script, run_name=\"__main__\")\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 294, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"analysis/r564_target_309family.py\", line 664, in <module>\n    mx_final_sign, mx_final = finals.most_common(1)[0]\n                              ~~~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n",
+      "current_error": "Traceback (most recent call last):\n  File \"analysis/r712_synopsis_recheck.py\", line 352, in _sandbox_cli\n    runpy.run_path(script, run_name=\"__main__\")\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 294, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"analysis/r564_target_309family.py\", line 664, in <module>\n    mx_final_sign, mx_final = finals.most_common(1)[0]\n                              ~~~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n",
       "reads_source_rounds": [],
       "reads_other_committed_outputs": []
     },
@@ -828,6 +828,7 @@
   },
   "fails": [
     "C10",
+    "C16",
     "C22"
   ],
   "unverified": [
@@ -840,7 +841,6 @@
     "C13",
     "C14",
     "C15",
-    "C16",
     "C17",
     "C25"
   ],
@@ -903,10 +903,84 @@
         "numerals": 1665,
         "damaged_lexical_dropped": 626
       }
+    },
+    "D6_residue_own_core": {
+      "baseline": {
+        "core_tokens": 228,
+        "core_types": 204,
+        "core_tokens_r559": 228,
+        "oo_moved": 18,
+        "everything_written": 5266,
+        "residue": 210,
+        "residue_pct": 3.99,
+        "criterion_met": true,
+        "printed_residue": 210,
+        "printed_pct": 3.99
+      },
+      "current": {
+        "core_tokens": 250,
+        "core_types": 222,
+        "core_tokens_r559": 250,
+        "oo_moved": 8,
+        "everything_written": 4654,
+        "residue": 242,
+        "residue_pct": 5.2,
+        "criterion_met": false,
+        "printed_residue": 220,
+        "printed_pct": 4.73
+      }
+    },
+    "D7_r552_archive_order": {
+      "baseline": {
+        "observed_order": "HT > MA > REST > KH > ZA > PH",
+        "corrected_order": "HT > MA > REST > KH > ZA > PH",
+        "label": "UNCHANGED",
+        "closing": "UNCHANGED",
+        "KH_corrected": 3936.5,
+        "REST_corrected": 4044.1,
+        "REST_minus_KH": 107.6,
+        "leader_moves": []
+      },
+      "current": {
+        "observed_order": "HT > MA > REST > KH > ZA > PH",
+        "corrected_order": "HT > MA > KH > REST > ZA > PH",
+        "label": "ORDER MOVES",
+        "closing": "CHANGED",
+        "KH_corrected": 4688.1,
+        "REST_corrected": 4627.3,
+        "REST_minus_KH": -60.8,
+        "leader_moves": [
+          "REST: *309B obj -> (untagged)"
+        ]
+      }
+    },
+    "D8_c12_computed": {
+      "baseline": {
+        "literal_share": 85.8,
+        "literal_read_signs_pct": 41.2,
+        "share": 85.8,
+        "signs": 291,
+        "read_signs": 120,
+        "read_signs_pct": 41.2,
+        "criterion_met": true,
+        "final_line_signs": 291,
+        "final_line_read_signs_pct": 41.2
+      },
+      "current": {
+        "literal_share": 85.8,
+        "literal_read_signs_pct": 41.2,
+        "share": 82.7,
+        "signs": 306,
+        "read_signs": 126,
+        "read_signs_pct": 41.2,
+        "criterion_met": true,
+        "final_line_signs": 291,
+        "final_line_read_signs_pct": 43.3
+      }
     }
   },
   "input_hashes": {
     "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
-    "current": "c0fa041d9d6bfea04749e26cd6385b00ca1ae1f4bf97a1332ae0d9b07241efd1"
+    "current": "dbfa13cdd7c0d3227fe3c1e96cc01c22856b9a75ae1e04edcc76bb8255f3727e"
   }
 }

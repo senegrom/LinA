@@ -16,6 +16,7 @@ import csv
 import importlib.util
 import io
 import json
+import re
 import shutil
 import sys
 import tempfile
@@ -73,6 +74,24 @@ class R714RoundInventory(unittest.TestCase):
         cls.rows = _tsv(REPORT / "discard_list.tsv")
         cls.current = {r["round"]: r for r in _tsv(REPORT / "current_results.tsv")}
         cls.keep, cls.legacy, cls.discard = (set(cls.data[k]) for k in ("keep", "legacy", "discard"))
+
+    def test_class_counts_of_the_two_tables(self):
+        """The reading pass's classes do not move with a correction (the classification: 130 CURRENT and 26
+        QUALIFIED of 209 rows, as at R741); the table of the important results does: 103 CURRENT and 33 QUALIFIED of
+        136 since R742 (104 and 32 before: R458 joins the QUALIFIED), and each downgrade is a row whose class the
+        classification has as CURRENT."""
+        cls_ = self.mod.load_classification()
+        counts = {}
+        for c in cls_.values():
+            counts[c["class"]] = counts.get(c["class"], 0) + 1
+        self.assertEqual((len(cls_), counts["CURRENT"], counts["QUALIFIED"]), (209, 130, 26))
+        cur = [r["class"] for r in self.current.values()]
+        self.assertEqual((len(cur), cur.count("CURRENT"), cur.count("QUALIFIED")), (136, 103, 33))
+        moved = sorted(r for r, row in self.current.items()
+                       if row["class"] != cls_[int(r[1:])]["class"])
+        self.assertEqual(moved, ["R433", "R450", "R458", "R476", "R479", "R480", "R525", "R564", "R572"])
+        for r in moved:
+            self.assertEqual((cls_[int(r[1:])]["class"], self.current[r]["class"]), ("CURRENT", "QUALIFIED"), r)
 
     def test_input_hashes_match(self):
         for rel, digest in self.data["input_hashes"].items():
@@ -150,6 +169,14 @@ class R714RoundInventory(unittest.TestCase):
         x2 = r713["X2"]
         self.assertIn(f"{x2['baseline']['libation_total']:.0f} -> {x2['current']['libation_total']:.0f}",
                       self.current["R476"]["corrected_by_r712_r713"])
+        # the fall is not given to the Zakros ledgers whole: the fall at Zakros by its own row, where both rows
+        # print the class (the sentences themselves are held, written out, by test_x2_text_on_planted_values)
+        zak = [re.search(r"LIBATION=(\d+)", x2[h]["zakros"]) for h in ("baseline", "current")]
+        if all(zak):
+            self.assertIn(f"at Zakros {zak[0].group(1)} -> {zak[1].group(1)}, where the ledgers mistagged 'Stone "
+                          "vessel' leave LIBATION", self.current["R476"]["corrected_by_r712_r713"])
+        else:
+            self.assertIn("so the fall is not split by site here", self.current["R476"]["corrected_by_r712_r713"])
         self.assertIn("R713 X1", self.current["R433"]["corrected_by_r712_r713"])
         self.assertEqual(self.current["R433"]["class"], "QUALIFIED")
         for cid in [t["id"] for t in r713["text_corrections"]] + ["X1", "X2", "X3"]:
@@ -184,6 +211,109 @@ class R714RoundInventory(unittest.TestCase):
         d = {"entries_with_glyph_damage": 7, "entries_on_TY2": 9, "current_verdict": None}
         self.assertEqual(self.mod.diagnostic("D4_r564", d),
                          "7 of 9 TY2 entries carry glyph damage; on the current corpus R564 does not run (R712 D4)")
+
+    # ------------------------------------------------------------- R742's diagnostics (D6 on C13, D8 on C12, D7 by round)
+
+    R742_POST_HOC = {
+        "D6_residue_own_core": {"baseline": {"core_tokens": 228, "oo_moved": 18, "residue": 210, "residue_pct": 3.99,
+                                             "printed_residue": 210, "printed_pct": 3.99},
+                                "current": {"core_tokens": 250, "oo_moved": 8, "residue": 242, "residue_pct": 5.2,
+                                            "printed_residue": 220, "printed_pct": 4.73}},
+        "D7_r552_archive_order": {"baseline": {"corrected_order": "HT > MA > REST > KH > ZA > PH", "label": "UNCHANGED",
+                                               "REST_minus_KH": 107.6},
+                                  "current": {"corrected_order": "HT > MA > KH > REST > ZA > PH",
+                                              "label": "ORDER MOVES", "REST_minus_KH": -79.1}},
+        "D8_c12_computed": {"baseline": None, "current": {"literal_share": 85.8, "literal_read_signs_pct": 41.2,
+                                                          "share": 82.7, "read_signs": 126, "signs": 306,
+                                                          "read_signs_pct": 41.2}}}
+
+    def _r712_with(self, td: Path, post_hoc: dict) -> Path:
+        r712 = json.loads(self.mod.R712_JSON.read_text(encoding="utf-8"))
+        r712["post_hoc"] = {k: v for k, v in r712["post_hoc"].items() if k not in self.R742_POST_HOC}
+        r712["post_hoc"].update(post_hoc)
+        path = td / "synopsis_recheck.json"
+        path.write_text(json.dumps(r712), encoding="utf-8")
+        return path
+
+    def test_r742_diagnostic_texts(self):
+        """D6, D7 and D8 as R714 writes them (synthetic values); a diagnostic without a current entry writes nothing."""
+        ph = self.R742_POST_HOC
+        self.assertEqual(self.mod.diagnostic("D6_residue_own_core", ph["D6_residue_own_core"]),
+                         "on the current corpus's own open-and-opaque core R572's recipe gives 250 - 8 = 242 tokens, "
+                         "5.2% of everything written (the printed 220, 4.73%, starts from the baseline's core of 228) "
+                         "(R712 D6)")
+        self.assertEqual(self.mod.diagnostic("D7_r552_archive_order", ph["D7_r552_archive_order"]),
+                         "R712 D7: under R552's survivorship correction the current corpus's archive-size order is "
+                         "HT > MA > KH > REST > ZA > PH [ORDER MOVES], REST - KH -79.1 notational units (baseline "
+                         "HT > MA > REST > KH > ZA > PH [UNCHANGED])")
+        self.assertEqual(self.mod.diagnostic("D8_c12_computed", ph["D8_c12_computed"]),
+                         "C12's patterns read the literal v2 line of R572's header (85.8% / 41.2%); R572 computes on "
+                         "the current corpus READ signs carrying 82.7% of sign occurrences and 126 of 306 signs READ "
+                         "(41.2%) (R712 D8)")
+        self.assertEqual(self.mod.diagnostic("D6_residue_own_core", {"baseline": None, "current": None}), "")
+
+    def test_r742_diagnostics_attach_and_change_no_class(self):
+        """With D6-D8 in R712's report: C13's text carries D6, C12 (HOLDS) gets a text that carries D8, R552 gets D7
+        by round; none of the three is a downgrade, and no class, downgrade or count moves. Without them (R712's
+        report before R742's chain) the texts are as before."""
+        cls_ = self.mod.load_classification()
+        with tempfile.TemporaryDirectory() as td:
+            td = Path(td)
+            with_ = self._r712_with(td, self.R742_POST_HOC)
+            with _patched(self.mod, R712_JSON=with_):
+                fixes = self.mod.corrections()
+                with _patched(self.mod, OUT_CUR=td / "with.tsv"):
+                    _, eff, cur, down, _m = self.mod.important_results(cls_)
+            path0 = td / "without.json"
+            r0 = json.loads(with_.read_text(encoding="utf-8"))
+            for k in self.R742_POST_HOC:
+                r0["post_hoc"].pop(k)
+            path0.write_text(json.dumps(r0), encoding="utf-8")
+            with _patched(self.mod, R712_JSON=path0):
+                plain = self.mod.corrections()
+                with _patched(self.mod, OUT_CUR=td / "plain.tsv"):
+                    _, eff0, cur0, down0, _m0 = self.mod.important_results(cls_)
+        c13 =[x for x in fixes[572] if x[0].startswith("R712 C13 ")]
+        self.assertEqual(len(c13), 1)
+        self.assertTrue(c13[0][0].endswith("(R712 D6)") and not c13[0][1], c13)
+        ph = self.R742_POST_HOC
+        c12 = [x for x in fixes[572] if x[0].startswith("R712 C12 ")]
+        self.assertEqual(c12, [("R712 C12 holds; " + self.mod.diagnostic("D8_c12_computed", ph["D8_c12_computed"]),
+                                False)])
+        self.assertIn((self.mod.diagnostic("D7_r552_archive_order", ph["D7_r552_archive_order"]), False), fixes[552])
+        self.assertFalse(any(t.startswith("R712 C12 ") for t, _ in plain.get(572, [])))
+        self.assertFalse(any(t.startswith("R712 D7: ") for t, _ in plain.get(552, [])))
+        self.assertFalse(any("(R712 D6)" in t for t, _ in plain.get(572, [])))
+        self.assertEqual((eff, down, [r for r, _ in cur]), (eff0, down0, [r for r, _ in cur0]))
+        self.assertEqual((cls_[552]["class"], eff[552]), ("CURRENT", "CURRENT"))
+
+    def test_r552_row_is_true_on_every_layer(self):
+        """R742: R552's row says what holds on every layer and gives the baseline's numbers as the baseline's; R475's
+        row names the ~23,750 units as the baseline's."""
+        rows = {r["round"]: r for r in _tsv(self.mod.CLASSIFICATION)}
+        r552 = rows["R552"]
+        self.assertEqual((r552["class"], r552["importance"]), ("CURRENT", "MEDIUM"))
+        text = r552["result_as_it_stands"]
+        for part in ("1.24× to ~23,750 notational units on the baseline", "HT and Malia stay first and second",
+                     "Zakros and Phaistos last", "the corrected order of Khania and the pooled remainder changes with "
+                     "the corpus layer, so no rank between them is claimed"):
+            self.assertIn(part, text)
+        self.assertNotIn("no comparative ranking flipped", text)
+        self.assertIn("~23,750 units on the baseline", rows["R475"]["notes"])
+
+    def test_every_row_of_the_classification_has_seven_columns(self):
+        """A row with a lost tab still loads (csv fills its last column with None), so the count is taken on the raw
+        lines: every row has the header's seven columns (R742: a reworded row had lost a tab)."""
+        lines = self.mod.CLASSIFICATION.read_text(encoding="utf-8").replace("\r\n", "\n").split("\n")
+        self.assertEqual(lines[0].split("\t"), ["round", "class", "importance", "result_as_it_stands",
+                                                "qualifier_or_successor", "evidence", "notes"])
+        self.assertEqual([i for i, x in enumerate(lines[1:], 2) if x and x.count("\t") != 6], [])
+        self.assertGreater(len(lines), 200)
+        evidence = {r["round"]: r["evidence"] for r in _tsv(self.mod.CLASSIFICATION)}["R552"]
+        self.assertIn("the order of Khania and the pooled small sites between them is not stable", evidence)
+        paper = (ROOT / "PAPER_admin_system.md").read_text(encoding="utf-8")
+        self.assertIn("the order of Khania and the pooled small sites between them is not stable", paper)
+        self.assertNotIn("no comparative conclusion flipping", paper)
 
     # ------------------------------------------------------------- the marks (the user's decision of 2026-10-26)
 
@@ -227,6 +357,77 @@ class R714RoundInventory(unittest.TestCase):
         self.assertTrue(c22[0][1])                                   # the downgrade stays
         self.assertEqual(fixes[525], [(t + "; " + m["note"], down) if t.startswith("R712 C22 ") else (t, down)
                                       for t, down in plain[525]])
+
+    def test_x2_text_on_planted_values(self):
+        """R714's text for R713's X2 on planted values of R713's report, against sentences written out: the values of
+        R742's layer (LIBATION 238 -> 187; Zakros 45 -> 3: 42 of the net fall of 51, the other 9 at other sites: ten
+        records leave LIBATION there and one enters, by R742's count of R476's classes record by record); the
+        values of R713's first run (238 -> 196: the fall is Zakros's alone); a planted rise at the other sites; and
+        a row of Zakros that does not print LIBATION (R476 prints a site's six largest classes), on the new corpus,
+        on the baseline and on both in turn, where the fall is not split by site and no 'at Zakros 45 -> 0' is
+        written."""
+        real = json.loads(self.mod.R713_JSON.read_text(encoding="utf-8"))
+        zak_b = "53    LIBATION=45, UNCLASSIFIABLE=3, SEAL_TAG=2, SEAL_OTHER=1, SEAL_WHO=1, LABEL_TAG=1"
+        zak_c = "53    LEDGER=22, UNCLASSIFIABLE=19, NAMED_ALLOC=4, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1"
+        zak_cut = "53    LEDGER=22, UNCLASSIFIABLE=19, NAMED_ALLOC=4, SEAL_TAG=3, SEAL_OTHER=3, SEAL_WHAT=2"
+        head = ("R713 X2: on the current corpus LIBATION is 238 -> {c}: at Zakros 45 -> 3, where the ledgers mistagged "
+                "'Stone vessel' leave LIBATION (Zakros now LEDGER=22, UNCLASSIFIABLE=19, NAMED_ALLOC=4, LIBATION=3, "
+                "SEAL_TAG=2, SEAL_OTHER=1), ")
+        no_split = ("; on one of the two corpora or on both its row prints no count of LIBATION, so the fall is not "
+                    "split by site here)")
+        cases = ((187.0, zak_b, zak_c,
+                  head.format(c=187) + "42 of the net fall of 51; the other 9 are at other sites"),
+                 (196.0, zak_b, zak_c, head.format(c=196) + "the whole net fall of 42"),
+                 (199.0, zak_b, zak_c, head.format(c=199) + "a fall of 42; at the other sites LIBATION rises by 3"),
+                 (187.0, zak_b, zak_cut, "R713 X2: on the current corpus LIBATION is 238 -> 187 (Zakros now LEDGER=22, "
+                                         "UNCLASSIFIABLE=19, NAMED_ALLOC=4, SEAL_TAG=3, SEAL_OTHER=3, SEAL_WHAT=2"
+                                         + no_split),
+                 (187.0, zak_cut, zak_c, "R713 X2: on the current corpus LIBATION is 238 -> 187 (Zakros now LEDGER=22, "
+                                         "UNCLASSIFIABLE=19, NAMED_ALLOC=4, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1"
+                                         + no_split),
+                 (187.0, zak_cut, zak_cut, "R713 X2: on the current corpus LIBATION is 238 -> 187 (Zakros now "
+                                           "LEDGER=22, UNCLASSIFIABLE=19, NAMED_ALLOC=4, SEAL_TAG=3, SEAL_OTHER=3, "
+                                           "SEAL_WHAT=2" + no_split))
+        for total, zak_base, zak_now, want in cases:
+            x2 = {"baseline": {"zakros": zak_base, "libation_total": 238.0, "ledger_total": 191.0},
+                  "current": {"zakros": zak_now, "libation_total": total, "ledger_total": 200.0}}
+            with tempfile.TemporaryDirectory() as tmp:
+                planted = Path(tmp) / "r713.json"
+                planted.write_text(json.dumps({**real, "X2": x2}), encoding="utf-8")
+                with _patched(self.mod, R713_JSON=planted):
+                    fixes = self.mod.corrections()
+            self.assertEqual([t for t, _ in fixes[476] if t.startswith("R713 X2")], [want],
+                             (total, zak_base, zak_now))
+
+    def test_a_failing_criterion_names_the_numbers_that_moved(self):
+        """A claim that FAILS on a criterion over numbers beside a changed label names the label first and then
+        every other quantity that moved (C16 since R742); a claim that fails by labels alone names the labels (C22),
+        one whose 'why' quotes nothing names every quantity (C10). On a planted report."""
+        rows = [
+            {"id": "C16", "source": "r458_diachronic_axis", "status": "FAILS",
+             "why": "criterion not met; labels changed: ['label']",
+             "committed": {"place_chi2": 147.9, "time_chi2": 19.78, "time_perm_p": 0.1587, "label": "FLAT/null"},
+             "current": {"place_chi2": 147.9, "time_chi2": 29.68, "time_perm_p": 0.0371, "label": "weak"}},
+            {"id": "C22", "source": "r525_entry_ordering_conventions", "status": "FAILS",
+             "why": "; labels changed: ['H2']", "committed": {"H1": "REJECTED", "H2": "SUPPORTED", "n": 5},
+             "current": {"H1": "REJECTED", "H2": "UNDETERMINED", "n": 6}},
+            {"id": "C10", "source": "r572_coverage_v3", "status": "FAILS", "why": "criterion not met",
+             "committed": {"read": 6.5, "func": 74.8}, "current": {"read": 6.8, "func": 50.5}},
+        ]
+        real = json.loads(self.mod.R712_JSON.read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as tmp:
+            planted = Path(tmp) / "r712.json"
+            planted.write_text(json.dumps({**real, "rows": rows, "post_hoc": {}}), encoding="utf-8")
+            with _patched(self.mod, R712_JSON=planted, LATER_MARKS={}, R712_DIAGNOSTICS={},
+                          R712_ROUND_DIAGNOSTICS={}):
+                fixes = self.mod.corrections()
+        self.assertEqual(fixes[458][0], (
+            "R712 C16 fails as registered on the current corpus (label FLAT/null -> weak, time_chi2 19.78 -> 29.68, "
+            "time_perm_p 0.1587 -> 0.0371)", True))
+        self.assertEqual(fixes[525][0][0], "R712 C22 fails as registered on the current corpus (H2 SUPPORTED -> "
+                                           "UNDETERMINED)")
+        self.assertEqual(fixes[572][0][0], "R712 C10 fails as registered on the current corpus (read 6.5 -> 6.8, func "
+                                           "74.8 -> 50.5)")
 
     def test_mark_values_are_r733s_report(self):
         """Every value of the mark is R733's report's: the registered verdict, parser L's and the sensitivity LB's labels

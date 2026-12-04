@@ -134,6 +134,10 @@ cached under LINA_R741_RUNS (default data/intake/local/r741_runs, gitignored). R
 current default reader's work folder in LINA_SIGNREADER_DEFAULT, where given). Where a local input is missing, the
 committed values are carried forward and the transcript says so. The parser-L check reads R525's code from the git
 object database (R733's pinned blob). Run every job at the lowest CPU priority.
+Since R742 (step G11) the current corpus is no longer the layer this round produced. Both of its layers still rebuild
+byte for byte (R710 with with_r742=False, with and without R741), and its committed outputs stand; the round does not
+run again, because R711-R714 now describe the later layer. R741's errata module, like R729's to R740's, reads R710's
+default build() and must not be re-run after R742.
 """
 from __future__ import annotations
 
@@ -169,6 +173,7 @@ RUNS = Path(os.environ.get("LINA_R741_RUNS", ROOT / "data" / "intake" / "local" 
 TEST_LAYERS = ROOT / "data" / "intake" / "local" / "r741_layers"       # inside the repository: see write_layer()
 PRE_R741_SHA = "48ddd0cb1e95c6ab01281137d58d7b84521dcad5812358c1643b2d7b7de90f0e"      # R740's layer (8effb49)
 PRE_R741_LOG_SHA = "77b8aa796f5002fb979aa039084bf37d54843857bd0eeeac082cce014ebf0846"  # its changelog
+POST_R741_SHA = "c0fa041d9d6bfea04749e26cd6385b00ca1ae1f4bf97a1332ae0d9b07241efd1"     # R741's layer (8202301)
 SNAPSHOT_REV = "8effb491c4bcd3f711f43e7770e7fabf8dd370ee"       # 8effb49
 LA_PIN = "data/corpus_current/linear_a_current.json"
 LACUNA = "\U0001076B"
@@ -1199,6 +1204,9 @@ def r714_column_moves(before: dict, after: dict, marks: list) -> dict:
 # ---------------------------------------------------------------------------- main
 
 def main() -> dict:
+    if sha(CURRENT) != POST_R741_SHA:               # before anything is written or built
+        raise SystemExit("the current corpus has moved on since R741 (R742 added step G11): R741's layers rebuild "
+                         "with R710's build(with_r742=False), and its committed outputs stand")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     RUNS.mkdir(parents=True, exist_ok=True)
     r710 = _load("r710_for_r741_adoption", "analysis/r710_current_corpus.py")
@@ -1208,7 +1216,7 @@ def main() -> dict:
     w("R741 -- STEP G10 AND R741'S ANNOTATIONS ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES")
     w("=" * 78)
     w()
-    _, after, log_after, *_ = r710.build()
+    _, after, log_after, *_ = r710.build(with_r742=False)
     _, before, log_before, *_ = r710.build(with_r741=False)
     assert layer_text(after) == CURRENT.read_text(encoding="utf-8"), "the committed layer is not R710's build"
     pre = RUNS / "linear_a_current_pre_r741.json"

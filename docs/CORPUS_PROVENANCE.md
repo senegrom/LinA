@@ -21,13 +21,13 @@ The current corpus,
 is the baseline with every adopted correction applied. It is derived:
 `analysis/r710_current_corpus.py` (R710) regenerates it byte for byte from the
 frozen baseline and the committed overlays. R716, R728, R729, R730, R731, R732,
-R734, R735, R737, R738, R740 and R741 added the correction classes E, F, G, G2,
-T, G3, G4, G5, G6, G7, G8, G9 and G10, and R731 and R732 revised class H. Each
-of them regenerated R711 (the verdict rounds), R712 (the synopsis claims) and
-R713 on the new layer. New work should read the current corpus, but some rounds
-since R710 read the frozen baseline. R715 lists errata of the baseline itself.
-R718 and R723–R726 read it through the earlier instruments they re-run, and R720
-and R721 take scribe and site from it.
+R734, R735, R737, R738, R740, R741 and R742 added the correction classes E, F,
+G, G2, T, G3, G4, G5, G6, G7, G8, G9, G10 and G11, and R731 and R732 revised
+class H. Each of them regenerated R711 (the verdict rounds), R712 (the synopsis
+claims) and R713 on the new layer. New work should read the current corpus, but
+some rounds since R710 read the frozen baseline. R715 lists errata of the
+baseline itself. R718 and R723–R726 read it through the earlier instruments they
+re-run, and R720 and R721 take scribe and site from it.
 [`data/corpus_current/README.md`](../data/corpus_current/README.md) lists the
 correction classes and the scripts run on the current corpus.
 
@@ -213,7 +213,8 @@ Michailidou, "Indications of literacy in Bronze Age Thera" (Minos 35-36,
 `https://revistas.usal.es/dos/index.php/0544-3733/article/download/16423/17036/56785`),
 each with one GET (redirects followed). The pages were read by eye, by the lead
 and independently by the round's reviewer, who wrote a recount before opening
-the lead's notes. Of the editions that R741 cites, these are still not held:
+the lead's notes. Of the editions that R741 cites, these were not held at R741
+(the first is held since R742, below; the others are still not held):
 Tsipopoulou and Hallager 1996 (the first edition of PE Wy 5), Perna 2003, CTLA
 and Raison-Pope 1994, Thera IV, Hallager 2008, Boulotis 2008, Karnava 2008b and
 Tzachili 2006, and Pelon's pages 575-582 (no page image; of pp. 575-576 the kept
@@ -241,6 +242,47 @@ committed output. Without the local files the committed report stands, and the
 test that needs them skips. R741's adoption writes its test layer into
 `data/intake/local/r741_layers`, as R740's does, and its run caches are under
 `LINA_R741_RUNS`.
+
+R742, which follows the user's answers of 2026-11-30, reads its sources from
+local files, all but one held before the round: GORILA I to V and three papers
+that the site serves (Fol and Schmitt 2000 for DRA Zg 1; Finkelberg, Uchitel and
+Ussishkin 1996 for LACH Za 1; and, for its note on the class Wy, Schoep 1998 in
+MacGillivray et al., BSA 93, which R740 had read), as the upstream intake holds
+them, through `LINA_R742_INPUTS` (default `data/intake/local/r742`), each pinned
+by sha256 in the errata module (INPUT_PINS); and inputs of earlier rounds, which
+those rounds' modules pin: the PDF of the Petras volume (Hallager 2012, Mavroudi
+2012 and Tsipopoulou's words in the discussion, p. 67), Michailidou 2000-2001,
+Pelon 1995's page images (R741's), Del Freo and Zurbach 2011's page images
+(R740's) and Younger's archived pages (R736's). None is committed. The one new
+file is the first edition of the Petras inscriptions, M. Tsipopoulou and E.
+Hallager, "Inscriptions with Hieroglyphs and Linear A from Petras, Siteia", SMEA
+37 (1996), 7-46. The publisher never put volume 37 online: the archived index
+pages of the journal's sites list the articles of its volumes 31-38 with no
+file, and its archive page says that volumes 1-27 and 39-54 are included. The
+excavation project posted a scan on its own site in 2010 (its bibliography:
+"Download: M.Tsipopoulou-E.Hallager1996.pdf (36.98 MB)"); that site is gone, the
+domain having changed hands, and the Wayback Machine holds the file. It was
+found by a search of open routes on 2026-11-30 and 2026-12-01, and the lead
+downloaded it on 2026-12-01 at 14:23 UTC with curl over https, with certificate
+verification on, from
+`https://web.archive.org/web/20131205124646id_/http://www.petras-excavations.gr/sites/petras-excavations.gr/files/M.Tsipopoulou-E.Hallager1996.pdf`
+(the capture of 2013-12-05; HTTP 200, application/pdf; 38,773,890 bytes; sha256
+`6679d54ee9b526e1a5ed0ebb8a8ad3bc5b4cf59d10cc5623fe6ac31a42bb05d0`). It is a PDF
+of 41 scanned pages with no text layer (the fascicle's title page and the
+printed pp. 7-46), read through `LINA_R742_ARTICLE`, pinned by the module as
+ARTICLE_PINS and never committed; the lead read on the page images pp. 7, 18,
+38, 39, 42, 43 and 46 whole, p. 40's figure, the caption of fig. 8 (p. 21) and
+fig. 17 (pp. 44-45). It is used for PE Wy 5, for the question what PE Ws is,
+for its count of the Petras documents and for its dating of them, and for no
+reading of another text. A file of the same site,
+"Tsipopoulou-Hallager 1996a.pdf", is the note in Kadmos 35, 164-167, not this
+article. What was not done: no certificate check was switched off, no plain http
+request went to the publisher's host, no login was used and no human check was
+met; the search read public pages and the Wayback Machine's index, and no other
+file of a source was downloaded for the round. Without the local files the
+committed reports stand, and the tests that need them skip. R742's adoption
+writes its test layers into `data/intake/local/r742_layers`, as R741's does, and
+its run caches, with the examination's, are under `LINA_R742_RUNS`.
 
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
@@ -604,7 +646,7 @@ evidence presently held by the repository.
 7. adjudicate changed readings against edition pages; and
 8. only then adopt the accepted corrections into the current corpus
    (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732, R734, R735,
-   R737, R738, R740 and R741 did); the frozen baseline is not edited.
+   R737, R738, R740, R741 and R742 did); the frozen baseline is not edited.
 
 The source field `translatedWords` is excluded from evidentiary analysis because
 it contains legacy glosses. It may remain for provenance, but it cannot validate

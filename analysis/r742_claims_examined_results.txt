@@ -1,0 +1,181 @@
+==============================================================================
+R742 -- R712'S CLAIMS EXAMINED (POST HOC)
+==============================================================================
+CLAIM CEILING: re-runs and re-reading of the programme's own code; no reading, value, name or affiliation.
+
+INPUTS
+  baseline data/lineara.xyz/inscriptions.json sha256 630abcd0b8aff0c1...
+  current  data/corpus_current/linear_a_current.json sha256 dbfa13cdd7c0d322...
+
+(a) CONTROLS (hard checks; None = no cached R712 run of that key to compare with)
+  baseline: {'gate_sizes': True, 'r572_core_equals_r559_core': True, 'r572_identical_to_r712_run': True, 'r559_identical_to_r712_run': True}
+  current: {'gate_sizes': True, 'r572_core_equals_r559_core': True, 'r572_identical_to_r712_run': True, 'r559_identical_to_r712_run': True}
+  difference_balances: True
+  d6_equals_capture: True
+  d7_equals_r552_runs: True
+  d8_equals_capture: True
+  constants_lines_match: True
+  oo_moved_balances: True
+
+(b) THE OPEN-AND-OPAQUE CORE, BASELINE -> CURRENT LAYER (R572's own `oo`; R559's is the same)
+  baseline 228 tokens / 204 types; by register {'ADMIN': 160, 'LIBATION': 8, 'OTHER': 28, 'SEALING': 32}
+  current  250 tokens / 222 types; by register {'ADMIN': 165, 'LIBATION': 15, 'OTHER': 40, 'SEALING': 30}
+  kept 138, out 90, in 112
+    + new_token                      3
+    + notation_word                  71
+    + reread_or_resegmented          15
+    + type_no_longer_repeats         23
+    - left_universe_damage_mark      43
+    - now_in_repeated_ngram          1
+    - now_not_lexical                1
+    - record_emptied                 1
+    - record_emptied_as_duplicate    1
+    - reread_or_resegmented          14
+    - reread_replacement_in_core     21
+    - token_removed                  5
+    - type_now_repeats               3
+  words in the core only by the lost-sign notation [?] (the notation rule): 71
+    HT6b MA-RI-[?]-I; HT9b WA-JA-PI-[?]; HT11a A-RU-RA-[?]; HT29 [?]-KI-TA; HT31 [?]-TI-SA; HT37 [?]-QE; HT45b PA-[?]-A; HT49a SU-[?]; HT62+73 [?]-[?]-SA-RA; HT62+73 [?]-NA; HT62+73 *28B-TI-[?]; HT68 [?]-JU; HT87 A-RA-[?]-A-TU; HT93a O-TI-[?]; HT94b RA-[?]-DE-ME-TE; HT94b *21F-TU-[?]; HT97a DE-[?]; HT106 DA-[?]; HT108 [?]-RA₂-TI; HT115b A-I-[?]-[?]; HT122a PA-[?]-[?]; HT126a A-NA-[?]; HT128b RU-[?]-[?]; HTZb158a [?]-TU-SE-SU-KI; IOZa2 I-DA-[?]; IOZa11 I-NA-I-DA-[?]; IOZa12 [?]-[?]; KAMZb1 [?]-[?]-[?]; KANZa1 A-[?]-I; KH7a KU-[?]-KO-E; KH11 A-DU-[?]-ZA; KH50 QE-[?]; KNZa10 DA-WA-[?]-DU-WA-TO; KNZa18 [?]-[?]-JA; KNZa18 [?]-[?]-[?]-JA; KNZc6 JU-KU-NA-PA-KU-NU-U-[?]-I-ZU; KNZc7 WI-PI-[?]; KNZe44 I-[?]-WA-JA; MI2 [?]-[?]; PE2 RU-PI-[?]-*305-MI; PEZg6 I-NA-[?]-TE; PH1b [?]-NA; PHZb48 QA-*305-[?]; PK1 SI-[?]-NE-TI; PKZa11 A-DI-KI-TE-TE-[?]-[?]-RE; PKZa11 SI-RU-[?]; PKZa12 U-NA-RU-KA-[?]-JA-SI; PLZf1 [?]-I-[?]; PRZa1 TA-NA-SU-TE-[?]-KE; PYRWc4 TI-[?]-I-SI; SIZg1 A-[?]-DA-*118; SYZa1 JA-[?]; SYZa8 JA-JA-[?]-[?]-[?]; SYZa12 A-[?]; THEZb13 KA-A-SI-[?]-[?]-TE; TY2 [?]-*34-PU-PI; TY2 [?]-KI-PU; TY2 DA-[?]-JU; TY2 [?]-RU-KA; TY2 RI-[?]-WA-JU; TY3a A-DU-[?]-[?]; ZA4a [?]-TU-ME-SE; ZA6a I-SE-[?]; ZA9 A-TA-NA-[?]; ZA9 [?]-MA-JU; ZA22 RA-[?]; ZAWc2 A-TI-KA-A-DU-KO-[?]; ARKH4a A-[?]-[?]-JU; ARKH4a DE-SU-[?]-*47-TE; ARKH4a PI-TI-NE-A-[?]; DRAZg1 DA-DU-*301-[?]-[?]
+
+(c) R572'S RECIPE ON EACH CORPUS'S OWN CORE (residue = core - oo_moved, over everything written)
+  The first figure is the legacy reader's own count on the corpus read; the figures without the notation words
+  are a post-hoc reading of this round. Which is 'the' residue is not decided here.
+  corpus    core moved residue written    pct  C13  | printed | without notation words: numerator only / numerator and denominator
+  baseline   228    18     210    5266   3.99  met  | 210 3.99% | 0 words: 210 = 3.99% (met) / 210 of 5266 = 3.99% (met)
+  current    250     8     242    4654    5.2  NOT  | 220 4.73% | 71 words: 171 = 3.67% (met) / 171 of 4583 = 3.73% (met)
+
+(d) oo_moved: 18 on the baseline, 8 on the current layer; 11 baseline tokens are not moved there, and 1 moved there was none of the baseline's moved tokens (HT96a *317):
+    TY2 *309B-*34-PU-PI (FAM309) -> [?]-*34-PU-PI *309B; in the current core: ['[?]-*34-PU-PI']
+    TY2 *309B-KI-PU (FAM309) -> [?]-KI-PU *309B; in the current core: ['[?]-KI-PU']
+    TY2 *309-DA-PU (FAM309) -> DA-PU[ *309; in the current core: no
+    TY2 *309-JU-KI (FAM309) -> PA-DA-RU-JU-KI *309; in the current core: no
+    TY2 *309-RI-JU (FAM309) -> RI-JU *309; in the current core: no
+    TY2 *309C-DA-JU (FAM309) -> DA-[?]-JU *309C; in the current core: ['DA-[?]-JU', '*309C']
+    TY2 *309C-RU-KA (FAM309) -> [?]-RU-KA *309C; in the current core: ['[?]-RU-KA', '*309C']
+    TY2 *309-RI-WA-JU (FAM309) -> RI-[?]-WA-JU *309; in the current core: ['RI-[?]-WA-JU']
+    TY2 *309B-RI-JU (FAM309) -> ]RI-JU *309B; in the current core: no
+    TY2 *309B (FAM309) -> *309B; in the current core: no
+    ARKH3a *317 (other move) -> (nothing); in the current core: no
+
+(e) R712 CLAIM QUANTITIES NOT COMPUTED ON THE CORPUS READ (source lines checked against the scripts)
+  C13 residue,residue_pct [baseline constant] analysis/r572_coverage_v3.py 1957: oo_remaining = 228 - oo_moved; 1976: (oo_remaining, 100.0 * 228 / allN, 100.0 * oo_remaining / allN))
+  C10 types,read,func,opaque [baseline constant] analysis/r572_coverage_v3.py 1726: n = 1237; 1736: ("TYPE", n, tcv3["READ"], pct(tcv3["READ"], n),
+  C11 tokens,read,func,opaque [baseline constant] analysis/r572_coverage_v3.py 1727: k = 3591; 1742: ("TOKEN(lex)", k, kcv3["READ"], pct(kcv3["READ"], k),
+  C14 ceiling_types_pct,ceiling_tokens_pct [baseline constant] analysis/r572_coverage_v3.py 2016: (1237 - f1_3 - f2_3, pct(1237 - f1_3 - f2_3, 1237),; 2017: pct(3591 - floor_tok3, 3591)))
+  C12 share,read_signs_pct [literal line] analysis/r572_coverage_v3.py 1076: w("    SIGNS  291 = 120 READ (41.2%) / 86 FUNC / 85 OPAQUE; READ signs carry 85.8% of occ")
+  C05 label [literal label] analysis/r489_robustness_audit.py 1685: "FRAGILE / SMALL-N"))
+  C06 C,label [literal value and label] analysis/r489_robustness_audit.py 1687: % ("Libation order C", "1.000 [no inversions]", "ROBUST-VALUE / SMALL-N"))
+  C07 label [literal label] analysis/r489_robustness_audit.py 1690: "ROBUST"))
+  C08 label [literal label] analysis/r489_robustness_audit.py 1700: "ROBUST"))
+  C09 label [literal label] analysis/r489_robustness_audit.py 1703: "FRAGILE / WIDE"))
+  C20 label [literal label] analysis/r522_calendar_temporal_test.py 567: emit("VERDICT: NULL.  No calendar, no month-list, no year/dating formula, no")
+  C24 label [literal label] analysis/r558_kiro_debtor_prosopography.py 1635: wpar("VERDICT (e): NO cross-document individual tracking.  The strict "
+  computed on the corpus read (printing line and its arguments read): C01, C02, C03, C04, C15, C16, C18, C22, C23, C25, C26, C28, C29, C30
+  printing line read, computation not read: C17, C19, C21, C27
+
+(f) R552'S ORDER OF ARCHIVE SIZES UNDER ITS SURVIVORSHIP CORRECTION
+  baseline observed HT > MA > REST > KH > ZA > PH; corrected HT > MA > REST > KH > ZA > PH [UNCHANGED]; KH 3936.5 REST 4044.1, REST - KH +107.6; leader moves none
+  current  observed HT > MA > REST > KH > ZA > PH; corrected HT > MA > KH > REST > ZA > PH [ORDER MOVES]; KH 4688.1 REST 4627.3, REST - KH -60.8; leader moves ['REST: *309B obj -> (untagged)']
+  history across the committed layers (recorded; recomputed where a cache holds the run):
+    baseline          UNCHANGED    KH  3936.5 REST  4044.1  +107.6  recomputed, agrees
+    R710     9e5748d  ORDER MOVES  KH  4847.4 REST  4270.6  -576.8  recomputed, agrees
+    R716     c2917e3  ORDER MOVES  KH  4853.3 REST  4270.6  -582.7  recomputed, agrees
+    R717     9e5e1dd  ORDER MOVES  KH  4853.3 REST  4272.9  -580.4  recomputed, agrees
+    R728     d403e43  ORDER MOVES  KH  4853.3 REST  4301.9  -551.4  recomputed, agrees
+    R729     0cfb0d2  ORDER MOVES  KH  4866.1 REST  4301.9  -564.2  recomputed, agrees
+    R730     b5a7447  ORDER MOVES  KH  4847.5 REST  4301.2  -546.3  recomputed, agrees
+    R731     6503f70  UNCHANGED    KH  4682.1 REST  5021.3  +339.2  recomputed, agrees
+    R732     394ce85  ORDER MOVES  KH  4695.1 REST  4622.4   -72.7  recomputed, agrees
+    R734     fc75ce4  UNCHANGED    KH  4672.0 REST  4743.3   +71.3  recomputed, agrees
+    R735     ed63cae  UNCHANGED    KH  4672.0 REST  4712.6   +40.6  recomputed, agrees
+    R737     c34e41e  UNCHANGED    KH  4672.0 REST  4712.6   +40.6  recomputed, agrees
+    R738     9f71f1f  UNCHANGED    KH  4688.1 REST  4712.6   +24.5  recomputed, agrees
+    R740     8effb49  UNCHANGED    KH  4688.1 REST  4712.6   +24.5  recomputed, agrees
+    R741     8202301  ORDER MOVES  KH  4688.1 REST  4609.0   -79.1  recomputed, agrees
+  the corrected order on the 15 of 15 layers of the history that a cached run recomputes: HT > MA > KH > REST > ZA > PH on 8; HT > MA > REST > KH > ZA > PH on 7. HT and MA first and ZA and PH last on each: True
+  the observed order on those layers: HT > MA > REST > KH > ZA > PH on 15. R552 prints a leading commodity as moved on: R732 (REST: *309B obj -> (untagged)); R734 (REST: *309B obj -> (untagged)); R735 (REST: *309B obj -> (untagged)); R737 (REST: *309B obj -> (untagged)); R738 (REST: *309B obj -> (untagged)); R740 (REST: *309B obj -> (untagged)); R741 (REST: *309B obj -> (untagged))
+  R552's closing statement 3 is a literal of its script and is printed on every corpus, whatever its own Section 6(ii) finds:
+    1763: w("  3. COMPARATIVE STATEMENTS.  Leading commodity per archive, the KH")
+    1764: w("     VIR+CYP signature, the ZA wine-over-grain lead, and the r529")
+    1765: w("     ladder ends are all correction-stable; the only ladder movements")
+    baseline -> R710: Khania's records as a group (74 records); no single record -- group split (Khania's changed records onto the baseline: margin -803.3) and 74 single-record splits (largest -29.9 each: KH 47, KH 79+89, KH 85, KH 99; sum of singles -661.3 against the group's -910.9)
+    R730 -> R731: TY 2 alone: R731's revised step H withholds three edge marks -- group split (REST's 44 records, +720.1) and single-record splits (TY 2 +690.3, it alone moves the label)
+    R731 -> R732: TY 2 alone: R732's step G4 sets the *309-family logograms apart -- group split (REST's 31 records, -398.9) and single-record splits (TY 2 -400.1)
+    R732 -> R734: PE Wy 5 alone: R734's step G5 empties it as PE Zg 5's duplicate -- group split (REST's 9 records, +120.9) and single-record splits (PE Wy 5 +120.9)
+    R740 -> R741: the Petras pair PE Wy 5 / PE Zg 5 (R741's step G10) -- R741's split of step G10 (the Petras pair alone: REST 4609.0, ORDER MOVES; the six other records: 4712.6, UNCHANGED)
+    method: test layers that take the named records from the later layer onto the earlier one (every field but 'r710'), R552 run on each through R712's sandbox; R742's work runs, not committed
+
+(g) R572'S SIGN TALLY (v3), THE TALLY BEHIND C12
+  baseline 291 signs {'FUNCTION': 91, 'OPAQUE': 80, 'READ': 120}; 6239 occurrences {'FUNCTION': 739, 'OPAQUE': 150, 'READ': 5350}; READ signs carry 85.8%
+  current  306 signs {'FUNCTION': 108, 'OPAQUE': 72, 'READ': 126}; 4919 occurrences {'FUNCTION': 719, 'OPAQUE': 132, 'READ': 4068}; READ signs carry 82.7%
+  new sign names 37, gone 22; new names written with '+' or '[?]': 33; of these, complex signs read anew where the baseline had another name written with '+': 9 (*307+*307 for *307+*387; *317+KI for *316+KI; *401+RA for *401+RO; *404+A for *402+A; *407+A for *414+A; *417+L2 for *416+L2; GRA+*22M for GRA+BOSm; GRA+K+L2 for GRA+K+L; GRA+L3+L3 for GRA+L4+L4); set aside as new by notation: 24 (whether a part of one of them is read anew as well is not looked for)
+    *304+CYP (complex sign written with '+', FUNCTION, 2); *304+PA+CYP+D (complex sign written with '+', FUNCTION, 3); *306+CYP+E (complex sign written with '+', FUNCTION, 1); *306+VIR+*307 (complex sign written with '+', FUNCTION, 1); *307+*307 (complex sign written with '+', FUNCTION, 3); *317+KI (complex sign written with '+', FUNCTION, 2); *348+CYP (complex sign written with '+', FUNCTION, 1); *401+RA (complex sign written with '+', FUNCTION, 3); *404+A (complex sign written with '+', FUNCTION, 1); *407+A (complex sign written with '+', FUNCTION, 1); *417+L2 (complex sign written with '+', FUNCTION, 1); *559+ME (complex sign written with '+', FUNCTION, 3); *559+RE (complex sign written with '+', FUNCTION, 1); *805+*351 (complex sign written with '+', FUNCTION, 1); *805+MI (complex sign written with '+', FUNCTION, 3); *806+VIN (complex sign written with '+', FUNCTION, 1); CYP+D+*304+PA (complex sign written with '+', READ, 1); GRA+*22M (complex sign written with '+', READ, 1); GRA+K+L2 (complex sign written with '+', READ, 2); GRA+L3+L3 (complex sign written with '+', READ, 1); GRA+PA3 (complex sign written with '+', READ, 1); GRA+TI+E (complex sign written with '+', READ, 1); I+GRA+PA (complex sign written with '+', FUNCTION, 3); I+OLIV (complex sign written with '+', FUNCTION, 1); KI+*559 (complex sign written with '+', FUNCTION, 1); ME+VIN (complex sign written with '+', FUNCTION, 1); OLE+JA (complex sign written with '+', READ, 1); QA+[?]+PU (sign name with [?], FUNCTION, 1); SA+VIN (complex sign written with '+', FUNCTION, 2); SI+CYP (complex sign written with '+', FUNCTION, 1); SI+ME+KI (complex sign written with '+', FUNCTION, 1); TA2+CYP (complex sign written with '+', FUNCTION, 1); VIN+SU (complex sign written with '+', READ, 1)
+  other new names: *319 (OPAQUE, 5); *559 (OPAQUE, 3); *829 (OPAQUE, 1); AI (READ, 1)
+  gone names: *307+*387 (FUNCTION, 3); *316+KI (FUNCTION, 2); *348 (OPAQUE, 1); *351 (OPAQUE, 1); *357 (OPAQUE, 1); *358 (OPAQUE, 1); *359 (OPAQUE, 1); *361 (OPAQUE, 1); *401+RO (FUNCTION, 3); *402+A (FUNCTION, 1); *414+A (FUNCTION, 1); *416+L2 (FUNCTION, 1); *560 (FUNCTION, 4); *802 (OPAQUE, 1); *805 (OPAQUE, 4); *806 (OPAQUE, 1); *810 (OPAQUE, 1); *811 (OPAQUE, 1); *904 (FUNCTION, 6); GRA+BOSm (READ, 1); GRA+K+L (READ, 3); GRA+L4+L4 (READ, 1)
+  current, the set-aside names out of universe and stream: 282 signs, 4885 occurrences, READ signs carry 83.2% (a post-hoc reading of this round; the computed share is R572's)
+  The legacy walk (sign_tally) splits each kept token on '-' only: a token joined with '+' is one LOGOGRAM sign
+  name ('+[?]' included); the piece '[?]' is classed OTHER, so it is neither a sign nor an occurrence of a
+  tier; a token with a break mark, '[ ]' or the lacuna sign is dropped whole by R547's rule (keep).
+  the walk on the baseline: pieces by class {'SYLLABOGRAM': 4777, 'SEP': 2724, 'NUMERAL': 1297, 'LOGOGRAM': 715, 'STAR': 747, 'FRACTION': 379, 'OTHER': 18}; the piece '[?]': {'occ': 0, 'class': None}; tokens dropped by damage {'LACUNA': 583, 'LIG-LOST': 12, 'EDGE-BRACKET': 6}
+  the walk on the current: pieces by class {'SYLLABOGRAM': 3520, 'SEP': 2644, 'NUMERAL': 1288, 'LOGOGRAM': 711, 'STAR': 688, 'FRACTION': 378, 'OTHER': 118}; the piece '[?]': {'occ': 104, 'class': 'OTHER'}; tokens dropped by damage {'EDGE-BRACKET': 609, 'LACUNA': 572, 'LIG-LOST': 17}
+
+(h) R712'S C16: ON HOW MANY SINGLE DOCUMENTS R458'S LABEL TURNS (R458 through R712's sandbox, test layers)
+  runs of R458: 162 (159 on test layers, 3 on the corpora themselves), and 10 repetitions of its commodity test (below)
+  C16 is HOLDS_MOVED as registered on R741's layer (R712's rule, from these runs)
+  C16 is FAILS as registered on the current corpus (R712's rule, from these runs)
+  The label is R458's permutation p across 0.05 (its line 1019) on the early commodity signs of R458's early
+  tablets; R458 takes its strata by site (lines 413-414: EARLY Phaistos and Petras; LATE Haghia Triada, Zakros
+  and Khania; line 418: its LATE context is LM IB).
+  Beside that design, a statement of the sources (r742_metadata_errata.PETRAS_DATES; nothing is concluded from
+  it here): Tsipopoulou and Hallager 1996, p. 7: 'The two tablets were found in a surface layer, while the remaining inscriptions were found in sealed LM IB deposits - a period to which the two tablets most likely also belong.'; Tsipopoulou and Hallager 1996, p. 42: 'The tablets most probably belong to the (early) LM IB destruction, while this is certainly the case with the inscribed pithos, although the pithos and its inscription may have been earlier.'
+  baseline label FLAT/null, p 0.1587, chi2 19.78, place chi2 147.9; 49 early / 311 late tablets; 16 early commodity signs
+           each early tablet left out in turn (49): the label changes without 0 (none); p moves and the label stays without 12 (PE1, PEWs, PEWy5, PH(?)31a, PH12a, PH13a, PH14a, PH15b, PH1a, PH1b, PH8a, PHWy42); nothing moves without 37
+           without site Petras: label FLAT/null, p 0.2424, 45 early tablets, 10 early commodity signs
+           without site Phaistos: label FLAT/null, p 0.529, 4 early tablets, 6 early commodity signs
+           the other rows of R458's table: openers FLAT/null (p 0.2041); closers FLAT/null (p 0.2639); KU-RO presence FLAT/null (1 of 49 early tablets, 32 of 311 late, p 0.0629); divider density DRIFT (KS D 0.808; HT against Khania KS D 0.393, p 6.29e-07)
+           controls: early tablets by R458's predicates = R458's count: True; base run identical to R712's: True; without IOZa<1> (CULT, no stratum) nothing moves: True; without every early tablet: {'early_tablets': 0, 'early_commodity_signs': 0, 'time_perm_p': 1.0, 'label': 'FLAT/null', 'error': None}
+  r741     label FLAT/null, p 0.0718, chi2 25.75, place chi2 144.4; 49 early / 353 late tablets; 17 early commodity signs
+           each early tablet left out in turn (49): the label changes without 5 (PE1, PEWs, PH14a, PH1a, PH1b); p moves and the label stays without 8 (PH(?)31a, PH10, PH12a, PH13a, PH15b, PH25, PH8a, PHWy42); nothing moves without 36
+           without site Petras: label weak, p 0.023, 46 early tablets, 12 early commodity signs
+           without site Phaistos: label FLAT/null, p 0.2896, 3 early tablets, 5 early commodity signs
+           only PEWs support Nodule: label weak, p 0.0491, 48 early tablets, 16 early commodity signs
+           only PHWy42 support Nodule: label FLAT/null, p 0.0516, 48 early tablets, 16 early commodity signs
+           the other rows of R458's table: openers FLAT/null (p 0.2457); closers FLAT/null (p 0.4471); KU-RO presence FLAT/null (1 of 49 early tablets, 26 of 353 late, p 0.1629); divider density DRIFT (KS D 0.769; HT against Khania KS D 0.377, p 0.0022)
+           controls: early tablets by R458's predicates = R458's count: True; base run identical to R712's: True; without IOZa<1> (CULT, no stratum) nothing moves: True; without every early tablet: {'early_tablets': 0, 'early_commodity_signs': 0, 'time_perm_p': 1.0, 'label': 'FLAT/null', 'error': None}
+  current  label weak, p 0.0371, chi2 29.68, place chi2 144.4; 47 early / 353 late tablets; 15 early commodity signs
+           each early tablet left out in turn (47): the label changes without 5 (PE1, PH(?)31a, PH10, PH13a, PH15b); p moves and the label stays without 6 (PH12a, PH14a, PH1a, PH1b, PH25, PH8a); nothing moves without 36
+           without site Petras: label FLAT/null, p 0.0789, 45 early tablets, 11 early commodity signs
+           without site Phaistos: label FLAT/null, p 1.0, 2 early tablets, 4 early commodity signs
+           the other rows of R458's table: openers FLAT/null (p 0.2622); closers FLAT/null (p 0.4911); KU-RO presence FLAT/null (1 of 47 early tablets, 26 of 353 late, p 0.1788); divider density DRIFT (KS D 0.769; HT against Khania KS D 0.377, p 0.0022)
+           controls: early tablets by R458's predicates = R458's count: True; base run identical to R712's: True; without IOZa<1> (CULT, no stratum) nothing moves: True; without every early tablet: {'early_tablets': 0, 'early_commodity_signs': 0, 'time_perm_p': 1.0, 'label': 'FLAT/null', 'error': None}
+  R458's p is an estimate from 10000 random permutations at one seed (458; its lines 88-89): at the line 0.05 its standard
+  error is 0.0022, so a row whose p lies within two of them of the line could take either label at another seed.
+  The same test with 400000 permutations (this round's seed 742; R458's own pool, statistic and loop, taken at the return of
+  its perm_test through R712's sandbox; standard error 0.0003 at the line), for each corpus's own row, the two
+  supports alone and every row within two standard errors of the line at R458's seed (post hoc; no status reads it):
+    baseline base: 0.1587 at R458's seed -> 0.1587 (FLAT/null)
+    r741     base: 0.0718 at R458's seed -> 0.0645 (FLAT/null)
+    r741     without PEWs: 0.0491 at R458's seed -> 0.0478 (weak)
+    r741     without PH1b: 0.0471 at R458's seed -> 0.0466 (weak)
+    r741     without PH14a: 0.048 at R458's seed -> 0.0461 (weak)
+    r741     without PH25: 0.0527 at R458's seed -> 0.0500 (on the line: within two standard errors of it)
+    r741     without PHWy42: 0.0516 at R458's seed -> 0.0501 (on the line: within two standard errors of it)
+    r741     only PEWs support Nodule: 0.0491 at R458's seed -> 0.0478 (weak)
+    r741     only PHWy42 support Nodule: 0.0516 at R458's seed -> 0.0501 (on the line: within two standard errors of it)
+    current  base: 0.0371 at R458's seed -> 0.0360 (weak)
+  R458's reading under the table is literal and is printed under any label (checked against the script):
+    1035: A("   * COMMODITY mix:  the asymptotic chi2 'DRIFT' is a STATISTICAL ARTIFACT")
+    1037: A("     The honest permutation null is NON-significant; and two contemporary")
+    1038: A("     late sites differ MORE than early-vs-late. Commodity 'drift' = PLACE +")
+    1039: A("     small-sample noise, NOT a diachronic trend.  ==> NULL (corpus too thin).")
+  Three more literals stand in the table itself (the labels and the numbers beside them are computed): the
+  words NO and PARTLY of its two rows 'survives place test?', and the detail of its row on the KU-RO presence
+  rate, which gives the baseline's rates on every corpus:
+    1027: A(f"     -> survives place test?    | NO            | HT-vs-KH chi2={chi_htkh:.0f} >> EARLY-vs-LATE chi2={chi_el:.0f}")
+    1030: A(f"  B. KU-RO presence rate (tab)  | {verdict(kp):<13} | rate 2.0% E vs 10.3% L, perm p~0.10 (NS)")
+    1032: A(f"     -> survives place test?    | PARTLY        | HT-vs-KH KS D={dd:.3f} p={fmt_p(pp_)} (late sites also differ)")
+  POST HOC: nothing here was registered, nothing here changes a status, and this part decides neither for a
+  flat corpus nor for a drift.
+
+Outputs:
+  reports/r742/claims_examined.json

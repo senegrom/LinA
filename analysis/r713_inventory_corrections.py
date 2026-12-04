@@ -17,8 +17,9 @@ Re-runs:
       sharing a find-spot an extra +2.0 weight (W_FINDSPOT), so the "content-defined dossiers recover the physical
       deposits" lift is partly built in. R433 is re-run on the baseline, as committed and with W_FINDSPOT = 0, under
       hash seeds 0, 1 and 2.
-  X2  R476's genre map on the current corpus. Its LIBATION class is assigned by support, so the 44 Zakros ledgers
-      mistagged "Stone vessel" were counted as libation texts.
+  X2  R476's genre map on the current corpus. Its LIBATION class is assigned by support, so the Zakros ledgers
+      mistagged "Stone vessel" were counted as libation texts (42 of the 44: ZA 17 and ZA 25 hold lacunae alone and
+      were unclassifiable; recounted record by record for R742).
   X3  R479's livestock admin / cult split on the current corpus. Its "cult-support" head sit on the same Zakros
       ledgers.
 Text corrections (read; source quoted in the results):
