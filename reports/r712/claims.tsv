@@ -8,7 +8,7 @@ C06	HOLDS	r489_robustness_audit	Libation pericope order-consistency C = 1.0 (rob
 C07	HOLDS	r489_robustness_audit	Entry-template C is resampling-stable: 0.992 [0.984, 0.998] (ROBUST)	{"C": 0.992, "lo": 0.984, "label": "ROBUST"}	{"C": 0.993, "lo": 0.987, "label": "ROBUST"}	{}
 C08	HOLDS	r489_robustness_audit	Isolating-leaning typology: within-word MI gap 0.60 bits [0.51, 0.68] (ROBUST)	{"gap": 0.6, "lo": 0.51, "label": "ROBUST"}	{"gap": 0.62, "lo": 0.51, "label": "ROBUST"}	{}
 C09	HOLDS_MOVED	r489_robustness_audit	Commodity-basket modularity Q = 0.21 [0.04, 0.47] is soft (FRAGILE / WIDE)	{"Q": 0.21, "label": "FRAGILE / WIDE"}	{"Q": 0.11, "label": "FRAGILE / WIDE"}	{}
-C10	FAILS	r572_coverage_v3	Coverage v3, word types: 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE	{"types": 1237.0, "read": 6.5, "func": 74.8, "opaque": 18.7}	{"types": 1237.0, "read": 6.8, "func": 50.5, "opaque": 19.6}	{}
+C10	FAILS	r572_coverage_v3	Coverage v3, word types: 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE	{"types": 1237.0, "read": 6.5, "func": 74.8, "opaque": 18.7}	{"types": 1237.0, "read": 6.9, "func": 50.6, "opaque": 19.6}	{}
 C11	HOLDS_MOVED	r572_coverage_v3	Coverage v3, lexical tokens: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE	{"tokens": 3591.0, "read": 15.9, "func": 68.1, "opaque": 16.0}	{"tokens": 3591.0, "read": 15.7, "func": 56.4, "opaque": 11.2}	{}
 C12	HOLDS	r572_coverage_v3	Read signs carry 85.8% of sign occurrences (41.2% of signs read)	{"share": 85.8, "read_signs_pct": 41.2}	{"share": 85.8, "read_signs_pct": 41.2}	{}
 C13	HOLDS_MOVED	r572_coverage_v3	The open-and-opaque residue is 210 tokens, 3.99% of the corpus	{"residue": 210.0, "residue_pct": 3.99}	{"residue": 220.0, "residue_pct": 4.73}	{}

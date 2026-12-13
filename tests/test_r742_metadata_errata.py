@@ -7,23 +7,36 @@ content back; step H writes the same rows; the inherited annotations are R741's 
 place, and R742's variant and flags are where the tables put them; the annotation pass reproduces the layer and its
 guards raise; the new values' counts and the headline numbers of the layer are pinned; the recount of the scripts that
 read the field support holds against their code; the round's papers are the pinned files (where LINA_R742_INPUTS holds
-them); the report records the module it was made from."""
+them); the report records the module it was made from.
+
+Since R743 the layer has moved on: the tests rebuild R742's layer with build(with_r743=False) and read the manifest's
+values as R742 left them from R742_MANIFEST (the manifest committed with R742 at f6ee3ad)."""
+import collections
 import copy
 import hashlib
 import importlib.util
 import json
+import subprocess
 import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r742" / "metadata_errata.json"
+R742_COMMIT = "f6ee3add6721b6699a8dbae1671356ccb1e90d0b"         # R742's commit: the manifest as R742 left it
 CURRENT = ROOT / "data" / "corpus_current" / "linear_a_current.json"
 MANIFEST = ROOT / "data" / "corpus_current" / "manifest.json"
 R741_LAYER = "c0fa041d9d6bfea04749e26cd6385b00ca1ae1f4bf97a1332ae0d9b07241efd1"
 R741_LOG = "193313f3682ae4d4248ec36b635ba93f1725c8df856487bc0d35f14672dc66d8"
 R742_LAYER = "dbfa13cdd7c0d3227fe3c1e96cc01c22856b9a75ae1e04edcc76bb8255f3727e"
 R742_LOG = "a6db861b3d6d64389dbdfd48a3d08accd03ef89fdc6436c0c3e0ea0ba8883ae7"
+R742_MANIFEST = {                       # the manifest's values as R742 left them (R743 moved the layer on)
+    "outputs": {"linear_a_current.json": R742_LAYER, "changelog.tsv": R742_LOG},
+    "changed_records": 471,
+    "corrections": {"A": 69, "B": 6, "B2": 4, "C": 10, "D": 1, "E": 13, "F": 17, "G": 21, "G10": 14, "G11": 22,
+                    "G2": 95, "G3": 46, "G4": 200, "G5": 24, "G6": 18, "G7": 2, "G8": 4, "G9": 9, "H": 607, "M": 53,
+                    "T": 72},
+    "open_variant_records": 158, "open_variants": 209, "resolved_variant_records": 17}
 META = {"DRAZg1": {"support": ("Stone object", "Clay object"), "site": ("", "Drama")},
         "LACHZa1": {"site": ("Larani", "Tel Lachish")}, "MAZb15": {"context": ("", "MMIII")},
         "PEWs": {"support": ("Tablet", "Nodule")}, "PEWy5": {"context": ("", "LMIB")},
@@ -97,10 +110,11 @@ class R742MetadataErrata(unittest.TestCase):
     def setUpClass(cls):
         cls.r710 = _load("r710_for_r742_test", "analysis/r710_current_corpus.py")
         cls.mod = cls.r710.r742
-        cls.base, cls.layer, cls.log, *_ = cls.r710.build()
+        cls.base, cls.layer, cls.log, *_ = cls.r710.build(with_r743=False)        # R742's layer (R743 came later)
         cls.pre, cls.pre_log = cls.r710.build(with_r742=False)[1:3]                # R741's layer
         cls.data = json.loads(REPORT.read_text(encoding="utf-8"))
-        cls.manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        cls.manifest = dict(R742_MANIFEST)                                         # as R742 left it
+        cls.manifest_now = json.loads(MANIFEST.read_text(encoding="utf-8"))
 
     def test_r741_layer_rebuilds_byte_for_byte(self):
         self.assertEqual(layer_sha(self.pre), R741_LAYER)
@@ -113,17 +127,36 @@ class R742MetadataErrata(unittest.TestCase):
         with self.assertRaises(ValueError):                     # R742 is defined on top of R741
             self.r710.build(with_r741=False, with_r742=True)
 
+    def test_the_manifest_values_are_those_committed_with_r742(self):
+        """R742_MANIFEST, from which these tests read the manifest's values as R742 left them, is the manifest that
+        was committed with R742 (read from git; skipped where the history is not available)."""
+        try:
+            raw = subprocess.run(["git", "-C", str(ROOT), "show", f"{R742_COMMIT}:data/corpus_current/manifest.json"],
+                                 capture_output=True, check=True).stdout
+        except (OSError, subprocess.CalledProcessError):
+            self.skipTest("git history not available")
+        committed = json.loads(raw.decode("utf-8"))
+        for key, want in R742_MANIFEST.items():
+            self.assertEqual(committed[key], want, key)
+        self.assertEqual((committed["outputs"]["linear_a_current.json"], committed["outputs"]["changelog.tsv"]),
+                         (R742_LAYER, R742_LOG))
+
     def test_the_layer_and_its_headline_numbers(self):
         """The new layer and change log (pinned), the manifest's G11 and totals, the annotation counts."""
         self.assertEqual(layer_sha(self.layer), R742_LAYER)
         self.assertEqual(hashlib.sha256(log_text(self.log.rows).encode("utf-8")).hexdigest(), R742_LOG)
-        self.assertEqual((self.manifest["outputs"]["linear_a_current.json"], self.manifest["outputs"]["changelog.tsv"]),
-                         (R742_LAYER, R742_LOG))
-        self.assertEqual(hashlib.sha256(CURRENT.read_bytes()).hexdigest(), R742_LAYER)
+        self.assertNotEqual(hashlib.sha256(CURRENT.read_bytes()).hexdigest(), R742_LAYER)     # R743 moved the layer on
         self.assertEqual((len(self.log.rows), len(self.log.by_rec)), (1307, 471))
-        self.assertEqual((sum(self.manifest["corrections"].values()), self.manifest["changed_records"]), (1307, 471))
-        self.assertEqual((self.manifest["corrections"]["G11"], self.manifest["corrections"]["H"]), (22, 607))
+        # R742_MANIFEST is held to R742's layer, rebuilt (and to the manifest committed with R742 in the test below)
+        by_class = dict(collections.Counter(r[1] for r in self.log.rows))
+        self.assertEqual(by_class, self.manifest["corrections"])
+        self.assertEqual((by_class["G11"], by_class["H"], "G12" in by_class), (22, 607, False))
+        self.assertEqual((len(self.log.rows), len(self.log.by_rec)),          # R742's layer, rebuilt
+                         (sum(self.manifest["corrections"].values()), self.manifest["changed_records"]))
         counts = self.r710.r735.annotation_counts(self.layer)
+        self.assertEqual((counts["open_variant_records"], counts["open_variants"], counts["resolved_variant_records"]),
+                         (self.manifest["open_variant_records"], self.manifest["open_variants"],
+                          self.manifest["resolved_variant_records"]))
         self.assertEqual(counts, {"open_variants": 209, "open_variant_records": 158, "resolved_variants": 17,
                                   "resolved_variant_records": 17, "flags": 91, "flag_records": 78})
         self.assertEqual(counts, self.data["annotations"]["r742"])
@@ -523,7 +556,9 @@ class R742MetadataErrata(unittest.TestCase):
         self.assertEqual(self.data["input_hashes"]["r742_module"],
                          self.mod.text_sha(ROOT / "analysis" / "r742_metadata_errata.py"))
         self.assertEqual(self.data["input_hashes"]["baseline"], self.mod.text_sha(self.mod.BASELINE))
-        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(CURRENT.read_bytes()).hexdigest())
+        self.assertEqual(self.data["layer"]["sha256"], layer_sha(self.layer))            # R742's layer, rebuilt
+        self.assertEqual(self.data["layer"]["sha256"], R742_LAYER)     # (the manifest's: held to f6ee3ad's, above)
+        self.assertEqual(hashlib.sha256(log_text(self.log.rows).encode("utf-8")).hexdigest(), R742_LOG)
         self.assertEqual(self.data["layer"]["changelog_sha256"], self.manifest["outputs"]["changelog.tsv"])
         self.assertTrue(self.data["layer"]["committed"])
         for key in ("decisions", "rules", "text", "glosses", "lone_signs", "open_variants", "flags_replaced", "flags",
@@ -533,7 +568,7 @@ class R742MetadataErrata(unittest.TestCase):
                              self.data[key], key)
         self.assertEqual(self.data["layer_strings"], json.loads(json.dumps(
             self.mod.layer_strings(self.layer, self.log.rows), ensure_ascii=False)))
-        self.assertEqual(self.manifest["inputs"]["r742_module"],
+        self.assertEqual(self.manifest_now["inputs"]["r742_module"],
                          self.r710.text_sha256(ROOT / "analysis" / "r742_metadata_errata.py"))
 
 

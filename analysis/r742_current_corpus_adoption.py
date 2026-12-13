@@ -85,6 +85,11 @@ as found on disk are kept, if that report was made on the same layer (it may be 
 not a committed one): kept_from_disk(). The transcript says for each what is kept, or why nothing is, and the
 report's key kept_from_the_report_on_disk names them.
 Run every job at the lowest CPU priority.
+Since R743 (step G12) the current corpus is no longer the layer this round produced. Both of its layers still rebuild
+byte for byte (R710 with with_r743=False, with and without R742), and its committed outputs stand; the round does not
+run again, because R711-R714 now describe the later layer. R742's errata module, like R729's to R741's, reads R710's
+default build() and must not be re-run after R743, and the examination (analysis/r742_claims_examined.py) describes
+R742's layer and stops with a message as this script does.
 """
 from __future__ import annotations
 
@@ -120,6 +125,7 @@ RUNS = RUNS_ROOT / "adoption"
 TEST_LAYERS = ROOT / "data" / "intake" / "local" / "r742_layers"       # inside the repository: R741's write_layer()
 PRE_R742_SHA = "c0fa041d9d6bfea04749e26cd6385b00ca1ae1f4bf97a1332ae0d9b07241efd1"      # R741's layer (8202301)
 PRE_R742_LOG_SHA = "193313f3682ae4d4248ec36b635ba93f1725c8df856487bc0d35f14672dc66d8"  # its changelog
+POST_R742_SHA = "dbfa13cdd7c0d3227fe3c1e96cc01c22856b9a75ae1e04edcc76bb8255f3727e"     # R742's layer (f6ee3ad)
 SNAPSHOT_REV = "820230160d042826d09e0790de5b91c79c04409f"       # 8202301
 LA_PIN = "data/corpus_current/linear_a_current.json"
 R711 = "analysis/r711_current_corpus_reruns.py"
@@ -314,7 +320,8 @@ def flat(node, path: str = "") -> list:
 def changed_words(texts: dict) -> dict:
     """{file: (text before, text after)} -> the files that differ at all, and for each the lines that differ once
     every number and every hexadecimal string of 32 characters or more (a hash of an input) is masked (a label, a
-    verdict word, an order, a name)."""
+    verdict word, an order within a line, a name). The table counts lines: two lines that change places are
+    not found (R743's lines_in_another_order() lists those)."""
     differ = sorted(f for f, (a, b) in texts.items() if a != b)
     words = {f: v for f in differ if (v := changed_lines(*texts[f]))}
     hashes = sorted(f for f in differ if HEX_RX.sub("#", texts[f][0]) == HEX_RX.sub("#", texts[f][1]))
@@ -669,21 +676,24 @@ def r714_column_on_r741s_layer(rev: str, d_pre: dict, r712_now: dict) -> dict:
     return {f"R{r:03d}": " | ".join(x for x, _ in fx).replace("\t", " ").replace("\n", " ") for r, fx in fixes.items()}
 
 
-def r714_column_of_committed_code(rev: str, on_committed_reports: bool = False) -> dict:
+def r714_column_of_committed_code(rev: str, on_committed_reports: bool = False,
+                                  reports_rev: str | None = None) -> dict:
     """R714's corrections column as R714's code committed at `rev` writes it ({round: text}): the committed script,
     executed under the present file's name, so that it reads the reports of R712 and R713 in the working tree (it
     knows nothing of R712's D6 to D8); or, as a control, on the two reports committed at `rev`, where it must give
-    the column that was committed."""
+    the column that was committed; or on the two reports committed at `reports_rev` (since R743 regenerated them,
+    the reports of R742's layer are those committed with R742, and the working tree's are a later layer's)."""
     mod = types.ModuleType("r714_as_committed_for_r742")
     mod.__file__ = str(ROOT / R714)
     sys.modules[mod.__name__] = mod
     exec(compile(_A._show(rev, R714).decode("utf-8"), mod.__file__, "exec"), mod.__dict__)
+    reports_at = rev if on_committed_reports else reports_rev
     with tempfile.TemporaryDirectory() as tmp:
-        if on_committed_reports:
+        if reports_at:
             for name, rel in (("R712_JSON", "reports/r712/synopsis_recheck.json"),
                               ("R713_JSON", "reports/r713/inventory_corrections.json")):
                 p = Path(tmp) / Path(rel).name
-                p.write_bytes(_A._show(rev, rel))
+                p.write_bytes(_A._show(reports_at, rel))
                 setattr(mod, name, p)
         fixes = mod.corrections()
     return {f"R{r:03d}": " | ".join(x for x, _ in fx).replace("\t", " ").replace("\n", " ") for r, fx in fixes.items()}
@@ -867,6 +877,9 @@ def examination(pre: Path, ex=None) -> dict:
 # ---------------------------------------------------------------------------- main
 
 def main() -> dict:
+    if sha(CURRENT) != POST_R742_SHA:               # before anything is written or built
+        raise SystemExit("the current corpus has moved on since R742 (R743 added step G12): R742's layers rebuild "
+                         "with R710's build(with_r743=False), and its committed outputs stand")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     RUNS.mkdir(parents=True, exist_ok=True)
     r710 = _load("r710_for_r742_adoption", "analysis/r710_current_corpus.py")
@@ -877,7 +890,7 @@ def main() -> dict:
     w("R742 -- STEP G11 AND R742'S ANNOTATIONS ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES, BY KIND OF CHANGE")
     w("=" * 78)
     w()
-    _, after, log_after, *_ = r710.build()
+    _, after, log_after, *_ = r710.build(with_r743=False)
     _, before, log_before, *_ = r710.build(with_r742=False)
     assert layer_text(after) == CURRENT.read_text(encoding="utf-8"), "the committed layer is not R710's build"
     pre = RUNS / "linear_a_current_pre_r742.json"

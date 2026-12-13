@@ -8,9 +8,12 @@ anew, and R458's permutation loop against R458's own function on planted pools. 
 the chain yields are copied from the report into PINS_AFTER_CHAIN (such a pin holds the report still and cannot find
 an error of the run that wrote it); a few more stand in the tests' own lines (the rows of part (h), the new and gone
 sign names and the pieces '[?]', the names read anew and set aside, R552's observed order and its line on a leading
-commodity)."""
+commodity).
+Since R743 added step G12 the layer examined is no longer the current corpus: the report names R742's layer by its
+hash, and the script stops with a message before it writes or runs anything."""
 import ast
 import importlib.util
+import inspect
 import json
 import random
 import sys
@@ -311,8 +314,22 @@ class R742ClaimsExamined(unittest.TestCase):
     def test_report_describes_the_committed_inputs(self):
         hashes = self.data["input_hashes"]
         self.assertEqual(hashes["data/lineara.xyz/inscriptions.json"], self.mod.r712.sha256(self.mod.BASELINE))
-        self.assertEqual(hashes["data/corpus_current/linear_a_current.json"], self.mod.r712.sha256(self.mod.CURRENT))
+        self.assertEqual(hashes["data/corpus_current/linear_a_current.json"], self.mod.POST_R742_SHA)   # R742's layer
         self.assertIn("(c) R572'S RECIPE ON EACH CORPUS'S OWN CORE", RESULTS.read_text(encoding="utf-8"))
+
+    def test_the_script_stops_with_a_message_since_r743(self):
+        """The layer examined is R742's (f6ee3ad), by its hash; since R743 the current corpus is another layer, and
+        the script stops with a message before it writes or runs anything (its committed outputs stand)."""
+        self.assertEqual(self.mod.POST_R742_SHA, "dbfa13cdd7c0d3227fe3c1e96cc01c22856b9a75ae1e04edcc76bb8255f3727e")
+        self.assertNotEqual(self.mod.r712.sha256(self.mod.CURRENT), self.mod.POST_R742_SHA)
+        src = inspect.getsource(self.mod.main)
+        stop = src.index("if r712.sha256(CURRENT) != POST_R742_SHA:")
+        for later in ('w("=" * 78)', ".mkdir(", ".write_text("):
+            if later in src:
+                self.assertLess(stop, src.index(later), later)
+        with self.assertRaises(SystemExit) as cm:
+            self.mod.main()
+        self.assertIn("the current corpus has moved on since R742", str(cm.exception))
 
     def test_no_machine_path_in_the_script(self):
         """The repository audit's own patterns find no machine path in the script (a control: they find one in

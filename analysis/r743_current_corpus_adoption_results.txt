@@ -1,0 +1,91 @@
+==============================================================================
+R743 -- STEP G12 AND R743'S ANNOTATIONS ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES, BY KIND OF CHANGE
+==============================================================================
+
+LAYER    step G12 adopted (the lead's decisions on the user's answer 4 of 2026-12-06): G12 6 rows in 5 records; H 607 -> 606 rows; the fields that move are those the rows name: True
+         PE Zb 3's sign groups, the fields that the kind carries: PEZb3 (words, transliteratedWords, translatedWords, parsedInscription, transcription)
+         PE Zc 4's one reading, the fields that the kind carries: PEZc4 (words, transliteratedWords, translatedWords, parsedInscription, transcription)
+         the sites, the fields that the kind carries: ANZb1 (site), INZb1 (site)
+         PK Zg 22's support, the fields that the kind carries: PKZg22 (support)
+         annotations move in 13 records, those R743's tables name; current corpus sha256 dbfa13cdd7c0d322... -> 2a2a7e7590348bfd...
+
+PATH     pre_r743 dbfa13cdd7c0... | pezb3_groups 06f6a78933f1... | pezc4_reading 110a25efea15... | sites 5e5fa350eef8... | pkzg22_support e95fb7ea97d0... | current 2a2a7e759034...
+WORDS    standard damage filter: [591, 593] types, [848, 850] tokens; R705's lexicon [591, 593] / [848, 850]; tokens that move: A-KA-RA PE Zb 3's sign groups, KI-TA-NA-SI-JA-SE PE Zb 3's sign groups, A-KA-RA PE Zb 3's sign groups, KI-TA-NA-SI-JA-SE PE Zb 3's sign groups
+CARRIED  none of R711's, R712's and R713's reports and results texts says 'carried forward': each is written by its own run
+R711     verdict CURRENT_CORPUS_RUN_FAIL -> CURRENT_CORPUS_RUN_FAIL; labels that move: none; rounds whose seed-0 values move: ['r687', 'r689', 'r690', 'r692', 'r694', 'r696', 'r698', 'r701', 'r704', 'r705', 'r706', 'r707']; parts of its post-hoc diagnostic on R703 that move: ['moved_p_or_power']
+R712     verdict SYNOPSIS_REVISED -> SYNOPSIS_REVISED; claims that move: ['C10']; diagnostics that move (D1, D2, D5 to D8): ['D1_coverage_actual_denominators', 'D2_ceiling', 'D5_lexical_universe', 'D6_residue_own_core', 'D8_c12_computed']; its other diagnostics, which the path does not follow, equal the snapshot's: D3_r520 yes, D4_r564 yes
+R713     values that move: ['X2_current']
+R714     the column moves in ['R476', 'R572'] (by the marks alone none; with the values ['R476', 'R572']); the classification file moves: False; held / downgraded / corrected rounds important_results_that_hold 136 -> 136; downgraded 9 -> 9; corrected_rounds 24 -> 24; marks as before: True
+
+  R711 r687: labels unchanged; values moved 18 | 18 | 18 | 18 | 18 | 18; by value: p_sv PE Zb 3's sign groups, p_sc PE Zb 3's sign groups, p_sv PE Zb 3's sign groups, p_sc PE Zb 3's sign groups
+  R711 r689: labels unchanged; values moved 13 | 13 | 13 | 13 | 13 | 13; by value: P PE Zb 3's sign groups, p_freq_null PE Zb 3's sign groups, P PE Zb 3's sign groups, p_freq_null PE Zb 3's sign groups
+  R711 r690: labels unchanged; values moved 7 | 7 | 7 | 7 | 7 | 7; by value: p1 PE Zb 3's sign groups, power_n_final PE Zb 3's sign groups, p_concentration PE Zb 3's sign groups, p_g PE Zb 3's sign groups
+  R711 r692: labels unchanged; values moved 20 | 20 | 20 | 20 | 20 | 20; by value: p PE Zb 3's sign groups, p_greater PE Zb 3's sign groups, p_less PE Zb 3's sign groups, p_greater PE Zb 3's sign groups
+  R711 r694: labels unchanged; values moved 4 | 4 | 4 | 4 | 4 | 4; by value: p_less PE Zb 3's sign groups, p_greater PE Zb 3's sign groups, p_less PE Zb 3's sign groups
+  R711 r696: labels unchanged; values moved 1 | 2 | 2 | 2 | 2 | 2; by value: p PE Zb 3's sign groups
+  R711 r698: labels unchanged; values moved 5 | 5 | 5 | 5 | 5 | 5; by value: p_same_document_greater PE Zb 3's sign groups, p_same_document_less PE Zb 3's sign groups, p_same_document_greater PE Zb 3's sign groups, p_same_document_less PE Zb 3's sign groups
+  R711 r701: labels unchanged; values moved 5 | 5 | 5 | 5 | 5 | 5; by value: p PE Zb 3's sign groups, p99 PE Zb 3's sign groups, p99 PE Zb 3's sign groups
+  R711 r704: labels unchanged; values moved 4 | 4 | 4 | 4 | 4 | 4; by value: positional_initial PE Zb 3's sign groups, positional_initial PE Zb 3's sign groups
+  R711 r705: labels unchanged; values moved 7 | 7 | 7 | 7 | 7 | 7; by value: power PE Zb 3's sign groups, p_left PE Zb 3's sign groups, p_right PE Zb 3's sign groups, p_left PE Zb 3's sign groups
+  R711 r706: labels unchanged; values moved 5 | 5 | 5 | 5 | 5 | 5; by value: p_greater PE Zb 3's sign groups, p_less PE Zb 3's sign groups
+  R711 r707: labels unchanged; values moved 6 | 6 | 6 | 6 | 6 | 6; by value: power_lb_all_r690 PE Zb 3's sign groups, power_lb_names PE Zb 3's sign groups, p_concentration PE Zb 3's sign groups, p_g PE Zb 3's sign groups
+  R711's diagnostic on R703 .L2_architecture.p_corrected: 0.00173957 | 0.00172778 | 0.00172778 | 0.00172778 | 0.00172778 | 0.00172778 -> PE Zb 3's sign groups
+  R711's diagnostic on R703 .L2_architecture.p_raw: 9.85031e-08 | 9.75044e-08 | 9.75044e-08 | 9.75044e-08 | 9.75044e-08 | 9.75044e-08 -> PE Zb 3's sign groups
+R699     its label and its entry-initial comparison on R742's layer and on the new one the same: True
+  R712 C10 func: 50.5 | 50.6 | 50.6 | 50.6 | 50.6 | 50.6 -> PE Zb 3's sign groups; carried by {"PE Zb 3's sign groups": ['the text']}
+  R712 C10 read: 6.8 | 6.9 | 6.9 | 6.9 | 6.9 | 6.9 -> PE Zb 3's sign groups; carried by {"PE Zb 3's sign groups": ['the text']}
+  R712 D1_coverage_actual_denominators -> PE Zb 3's sign groups
+  R712 D2_ceiling -> PE Zb 3's sign groups
+  R712 D5_lexical_universe -> PE Zb 3's sign groups + PE Zc 4's one reading
+  R712 D6_residue_own_core -> PE Zb 3's sign groups
+  R712 D8_c12_computed -> PE Zb 3's sign groups
+  R713 X2_current libation_total: 187 | 187 | 187 | 187 | 186 | 186 -> PK Zg 22's support; carried by {"PK Zg 22's support": ['cult supports']}
+KU-RO    results files identical on R742's layer and on the new one: R397 yes, R459 yes, R533 yes, R558 yes
+R525     R714's mark on the new layer: C22 under L {'pre_r743': 'HOLDS', 'current': 'HOLDS'}; the premise holds: True; inputs move: False
+R727     against R742's re-run: verdict A UNRELIABLE -> UNRELIABLE; verdict B DEGREE_NULL_UNPOWERED -> DEGREE_NULL_UNPOWERED; anything moves: True ({'summary': "PE Zc 4's one reading", 'rates': "PE Zc 4's one reading", 'stage_c': "PE Zc 4's one reading"}); attested sign pairs that enter or leave: none
+         R727's census of Linear A words along the path: 1335 | 1336 | 1335 | 1335 | 1335 | 1335 (PE Zb 3's sign groups + PE Zc 4's one reading (moves back))
+RESCORE  held-out documents whose gold moves with R743: none; the readers along the path: v1+v3 unchanged, v1+v2 unchanged, default unchanged
+WORDS    results files compared once every number is masked: 38; that differ at all: 28, of them in the hashes of their inputs alone 3; with changed words: ['r711 r687', 'r712 r572_coverage_v3', 'r713 r476_document_genre_typology']
+         not compared, having no result on either layer: r711 r703 (R703 does not run on the current corpus (R711's verdict CURRENT_CORPUS_RUN_FAIL is its)); r712 r564_target_309family (R564's run on the current corpus ends in an error (R712's C28 stands unverified))
+         with the same lines at another place (the table above counts lines and does not see their order): r711 r687 (1 lines), r712 r528_vowel_harmony_ocp (2 lines)
+  r711 r687: at another place: '.contributions.top_sign_pairs[2][2] = 2'
+  r712 r528_vowel_harmony_ocp: at another place: 'TA-NA       14'
+  r712 r528_vowel_harmony_ocp: at another place: 'd          18     42.4   5.11  -4.77'
+  r711 r687: '.contributions.top_sign_pairs[7][1] = I' -> '.contributions.top_sign_pairs[8][1] = I'
+  r711 r687: '.contributions.top_sign_pairs[1][0] = RA' -> '.contributions.top_sign_pairs[1][0] = RA'
+  r711 r687: '.contributions.top_sign_pairs[9][1] = RU' -> '.contributions.top_sign_pairs[3][1] = RU'
+  r711 r687: '.contributions.top_sign_pairs[2][1] = U' -> '.contributions.top_sign_pairs[2][1] = U'
+  r712 r572_coverage_v3: on R742's layer alone: 'off-bench row: ANZb1          Zb  (none)'
+  r712 r572_coverage_v3: on the new layer alone: 'off-bench row: ANZb1          Zb  Anemospilia'
+  r713 r476_document_genre_typology: on the new layer alone: 'LABEL_TAG       (N=8): DRAZg1, KYZg1, PEZg6, PKZg22, TROZg1, TROZg2, TYZg1, ZAZg35'
+  r713 r476_document_genre_typology: on R742's layer alone: 'LABEL_TAG       (N=7): DRAZg1, KYZg1, PEZg6, TROZg1, TROZg2, TYZg1, ZAZg35'
+  r713 r476_document_genre_typology: on R742's layer alone: 'Palaikastro          N=25    LIBATION=23, LEDGER=2'
+  r713 r476_document_genre_typology: on the new layer alone: 'Palaikastro          N=25    LIBATION=22, LEDGER=2, LABEL_TAG=1'
+PVALUES  p-values on opposite sides of 0.05 or of 0.01 on the two layers in lines whose words are the same (by pattern: a p is read where its name stands beside it; a p in a table column is not seen by this table, and the last lines of this block list such numbers): 4 in 1 files, of 484 values that the pattern reads as a p (a name with p, q or P), compared in 15 files; pairs skipped: 0
+  r712 r528_vowel_harmony_ocp: 0.0535 -> 0.046 [PE Zb 3's sign groups: 0.0535 | 0.046 | 0.046 | 0.046 | 0.046 | 0.046] 'C same place diff-C, redup excl.   obs=0.3586  null=0.3446+-0.0082  z= +1.70  p_hi=0.0460  p_lo=0.95'
+  r712 r528_vowel_harmony_ocp: 0.011 -> 0.006 [PE Zb 3's sign groups: 0.011 | 0.006 | 0.006 | 0.006 | 0.006 | 0.006] 'C same place, redup-words excl.    obs=0.4082  null=0.4478+-0.0163  z= -2.43  p_hi=0.9945  p_lo=0.00'
+  r712 r528_vowel_harmony_ocp: 0.01 -> 0.006 [PE Zb 3's sign groups: 0.01 | 0.006 | 0.006 | 0.006 | 0.006 | 0.006] 'V height match {i,u}|{e,o}|{a}     obs=0.3333  null=0.3694+-0.0142  z= -2.53  p_hi=0.9945  p_lo=0.00'
+  r712 r528_vowel_harmony_ocp: 0.0105 -> 0.009 [PE Zb 3's sign groups: 0.0105 | 0.009 | 0.009 | 0.009 | 0.009 | 0.009] 'identical SIGN adjacency           obs=0.0157  null=0.0278+-0.0050  z= -2.43  p_hi=0.9960  p_lo=0.00'
+         printed on a line on one of the two layers (the print does not say on which side such a value stands; the table above takes it as not below): 2 in 1 files
+  r712 r528_vowel_harmony_ocp: 0.0145 -> 0.01, across as printed: no 'C same place class                 obs=0.4115  null=0.4520+-0.0172  z= -2.36  p_hi=0.9905  p_lo=0.01'
+  r712 r528_vowel_harmony_ocp: 0.01 -> 0.006, across as printed: [0.01] 'V height match {i,u}|{e,o}|{a}     obs=0.3333  null=0.3694+-0.0142  z= -2.53  p_hi=0.9945  p_lo=0.00'
+         r712 r528_vowel_harmony_ocp: its p stands on the grid k/2001 (values off the grid: 0); across a line by the exact fractions: 4, of them not in the table as printed: 1; in the table as printed and not across by the fractions: 1
+  r712 r528_vowel_harmony_ocp: 29/2001 -> 20/2001 (printed 0.0145 -> 0.01) [PE Zb 3's sign groups] 'C same place class                 obs=0.4115  null=0.4520+-0.0172  z= -2.36  p_hi=0.9905 '
+  r712 r528_vowel_harmony_ocp: 107/2001 -> 92/2001 (printed 0.0535 -> 0.046) [PE Zb 3's sign groups] 'C same place diff-C, redup excl.   obs=0.3586  null=0.3446+-0.0082  z= +1.70  p_hi=0.0460 '
+  r712 r528_vowel_harmony_ocp: 22/2001 -> 12/2001 (printed 0.011 -> 0.006) [PE Zb 3's sign groups] 'C same place, redup-words excl.    obs=0.4082  null=0.4478+-0.0163  z= -2.43  p_hi=0.9945 '
+  r712 r528_vowel_harmony_ocp: 21/2001 -> 18/2001 (printed 0.0105 -> 0.009) [PE Zb 3's sign groups] 'identical SIGN adjacency           obs=0.0157  null=0.0278+-0.0050  z= -2.43  p_hi=0.9960 '
+  r712 r528_vowel_harmony_ocp: printed 0.01 -> 0.006 is 20/2001 -> 12/2001, on one side of every line: 'V height match {i,u}|{e,o}|{a}     obs=0.3333  null=0.3694+-0.0142  z= -2.53  p_hi=0.9945 '
+         numbers from 0 to 1 that the pattern does not read (another name before them, or none, as in a column of a table) and that stand on opposite sides of a line: 6 in 3 files, of 760 such numbers compared in 19 files; of them p-values: 2 (what each is, NAMED_NUMBERS and UNNAMED_NUMBERS say)
+  r711 r704: 0.02 -> 0.056666666666666664, named 'power', no p: the power of R704's control C1 at a planted fraction of its grid ('.c1.curve[0].power = 0.056666666666666664')
+  r711 r704: 0.009 -> 0.014, named 'fpr', no p: the false-positive rate of R704's control C1 on fresh null sets (its rule lets the control pass at 0.02 or less) ('.c1.fpr = 0.014')
+  r712 r528_vowel_harmony_ocp: 0.08 -> 0.01, named 'z', no p: the z-score of the row's observed value ('C identical onset (OCP test)       obs=0.0673  null=0.0673+-')
+  r712 r528_vowel_harmony_ocp: 0.01 -> 0.0, named 'z', no p: the z-score of the row's observed value ('C same place diff-C, redup excl.   obs=0.3807  null=0.3806+-')
+  r712 r528_vowel_harmony_ocp: 0.064 -> 0.041 = 128/2001 -> 82/2001, across by the fractions: [0.05] [PE Zb 3's sign groups: 0.064 | 0.041 | 0.041 | 0.041 | 0.041 | 0.041], without a name, a p: R528's table by site, Phaistos: the deficit of vowel identity under the second null (N2 p_lo); the row's words, pairs and observed value are the same on both layers, and that null draws from the site's own signs
+  r712 r559_formulaicity_index: 0.0505 -> 0.0485 = 101/2001 -> 97/2001, across by the fractions: [0.05] [PE Zb 3's sign groups: 0.0505 | 0.0485 | 0.0485 | 0.0485 | 0.0485 | 0.0485], without a name, a p: R559's null calibration of F1: the ADMIN register against the corpus-wide null, the column that R559's text sets aside for the within-register one
+         such numbers printed on a line on one of the two layers (the print does not say on which side such a value stands; the list above takes it as not below): 3 in 2 files; of them p-values: 0
+  r712 r489_robustness_audit: 0.06 -> 0.05, without a name, no p: the standard error of R489's gap in mutual information, in bits (gap_se: the delete-1 jackknife's and the null's, combined), in a sentence under its verdict; across as printed: no
+  r712 r528_vowel_harmony_ocp: 0.08 -> 0.01, named 'z', no p: the z-score of the row's observed value ('C identical onset (OCP test)       obs=0.0673  null=0.0673+-'); across as printed: [0.05]
+  r712 r528_vowel_harmony_ocp: 0.01 -> 0.0, named 'z', no p: the z-score of the row's observed value ('C same place diff-C, redup excl.   obs=0.3807  null=0.3806+-'); across as printed: [0.01]
+
+CONSUMERS of the current corpus: 38; unclassified: none
+TRANSLATEDWORDS scripts that name translatedWords: none; that name the annotations: none

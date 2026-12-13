@@ -21,9 +21,9 @@ The current corpus,
 is the baseline with every adopted correction applied. It is derived:
 `analysis/r710_current_corpus.py` (R710) regenerates it byte for byte from the
 frozen baseline and the committed overlays. R716, R728, R729, R730, R731, R732,
-R734, R735, R737, R738, R740, R741 and R742 added the correction classes E, F,
-G, G2, T, G3, G4, G5, G6, G7, G8, G9, G10 and G11, and R731 and R732 revised
-class H. Each of them regenerated R711 (the verdict rounds), R712 (the synopsis
+R734, R735, R737, R738, R740, R741, R742 and R743 added the correction classes
+E, F, G, G2, T, G3, G4, G5, G6, G7, G8, G9, G10, G11 and G12, and R731 and R732
+revised class H. Each of them regenerated R711 (the verdict rounds), R712 (the synopsis
 claims) and R713 on the new layer. New work should read the current corpus, but
 some rounds since R710 read the frozen baseline. R715 lists errata of the
 baseline itself. R718 and R723–R726 read it through the earlier instruments they
@@ -272,7 +272,7 @@ of 41 scanned pages with no text layer (the fascicle's title page and the
 printed pp. 7-46), read through `LINA_R742_ARTICLE`, pinned by the module as
 ARTICLE_PINS and never committed; the lead read on the page images pp. 7, 18,
 38, 39, 42, 43 and 46 whole, p. 40's figure, the caption of fig. 8 (p. 21) and
-fig. 17 (pp. 44-45). It is used for PE Wy 5, for the question what PE Ws is,
+fig. 17 (pp. 44-45). R742 uses it for PE Wy 5, for the question what PE Ws is,
 for its count of the Petras documents and for its dating of them, and for no
 reading of another text. A file of the same site,
 "Tsipopoulou-Hallager 1996a.pdf", is the note in Kadmos 35, 164-167, not this
@@ -283,6 +283,60 @@ file of a source was downloaded for the round. Without the local files the
 committed reports stand, and the tests that need them skip. R742's adoption
 writes its test layers into `data/intake/local/r742_layers`, as R741's does, and
 its run caches, with the examination's, are under `LINA_R742_RUNS`.
+
+R743, which follows the user's answer 4 of 2026-12-06, reads its sources from
+local files. Held before the round: the first edition of the Petras inscriptions
+(R742's file, pinned as ARTICLE_PINS), of which R743 read on the page images the
+pages that R742 had not, so that the article is read whole; the papers and
+pictures that the site serves, as the upstream intake holds them, through
+`LINA_R742_INPUTS`, each pinned by sha256 in the errata module (PAPER_PINS):
+`papers/ANZb1.pdf`, which is the whole of volume I of Y. Sakellarakis and E.
+Sapouna-Sakellaraki, *Archanes. Minoan Crete in a New Light* (1997), a scan of
+356 pages without a text layer, of which the title page, the contents, the
+chapter on Anemospilia (pp. 268-313) and the section on Linear A (pp. 330-337)
+were read; `papers/INZb1.pdf` (Perna 2011 and its volume's catalogue);
+`papers/PKZb24.pdf` (Schoep 1998, with fig. 21 and plate 50);
+`papers/TELZb1.pdf` (Karnava 2005); GORILA IV and V; and the pictures of the
+records ANZb1, PKZb24 and PKZg22. Also held before: Del Freo and Zurbach 2011's
+page images (R740's) and Younger's archived pages (R736's). New for the round,
+through `LINA_R743_SOURCES` (default `data/intake/local/r743/sources`), each
+pinned by sha256 (SOURCE_PINS) with its address (SOURCE_URLS): CMS XI (for CR Zg
+3, its no. 311) and CMS XII (for CR Zg 4, its no. 96), which Heidelberg's
+Propylaeum offers as free downloads, and N. Platon's report in Kretika Chronika
+11 (1957), 326-340 (for SI Zg 1's find place), which the University of
+Thessaly's repository holds as a free file. Of CMS XI the round read, besides
+the entry of no. 311 (p. 326), the passage of its introduction on forgeries,
+doubtful pieces and seals of other cultures or times (pp. XX-XXII), lines of its
+indexes of find places, materials, shapes, motifs and dates, its title page, its
+list of picture credits (p. XI), the entry of no. 331 (p. 344) and the entries
+of the other seals of the acquisition to which no. 311 belongs: most of it on
+the page images, the rest in the file's text layer. Each file was fetched once
+for the lead on 2026-12-06, between 23:00 and 23:18 UTC, over https with
+certificate verification on, with no login and no human check, from the Wayback
+Machine's captures of the free files (20260228105920, 20260115214312 and
+20231014101846; HTTP 200; 50,997,685, 47,573,730 and 1,224,568 bytes):
+Heidelberg's host had answered the fetch with an automated-access check and
+Thessaly's with a failed handshake, and there the route to each host stopped; no
+plain http request was made. The search kept four further files, which the round
+does not cite, each fetched over https with certificate verification on: two
+photographs from the Metropolitan Museum's open record of the seal that is CMS
+XII no. 96 (not looked at), E. Hallager, "Four inscribed hanging nodules in the
+Heraklion Museum", Proceedings of the Danish Institute at Athens 1 (1995), 9-20,
+from the journal's own platform, and CMS Beiheft 5 (1995), from a Wayback
+capture of Heidelberg's free file, fetched twice (once to search it in memory,
+once to keep it). Sought by open routes and not found: Hallager 1996 and his
+paper on the nomenclature of administrative documents, Olivier's Rapport
+1991-1995, Raison and Pope 1994, Oren et al. 1996, Protonotariou-Deilaki 1990,
+and the report of the 1979 season at Archanes that the Archanes volume cites for
+the pithos lid from Anemospilia (three web searches on 2026-12-08; nothing was
+fetched). None of these files is committed. One census of the module, the site's
+convention for a context that Younger gives across two periods, reads the site's
+copy of Younger's commentary (`LINA_YOUNGER_COMMENTARY`, R736's); where the copy
+is absent the census is skipped, and the committed report holds its result.
+Without the local files the committed reports stand, and the tests that need
+them skip. R743's adoption writes its test layers into
+`data/intake/local/r743_layers`, as R742's does, and its run caches are under
+`LINA_R743_RUNS`.
 
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
@@ -646,7 +700,7 @@ evidence presently held by the repository.
 7. adjudicate changed readings against edition pages; and
 8. only then adopt the accepted corrections into the current corpus
    (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732, R734, R735,
-   R737, R738, R740, R741 and R742 did); the frozen baseline is not edited.
+   R737, R738, R740, R741, R742 and R743 did); the frozen baseline is not edited.
 
 The source field `translatedWords` is excluded from evidentiary analysis because
 it contains legacy glosses. It may remain for provenance, but it cannot validate

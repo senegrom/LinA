@@ -47,6 +47,8 @@ ROOT = Path(__file__).resolve().parents[1]
 # by R742's adoption round: taken out of the scan here
 R742_SCRIPTS = {"analysis/r742_metadata_errata.py", "analysis/r742_claims_examined.py",
                 "analysis/r742_current_corpus_adoption.py"}
+# R743's scripts (its errata module and its adoption), classified by R743's adoption round: taken out too
+R743_SCRIPTS = {"analysis/r743_petras_first_edition_errata.py", "analysis/r743_current_corpus_adoption.py"}
 REPORT = ROOT / "reports" / "r734"
 ADOPTION = REPORT / "current_corpus_adoption.json"
 TOOL = ROOT / "tools" / "signreader"
@@ -172,7 +174,7 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         new = ((set(r735.CONSUMERS) | set(r737.CONSUMERS) | set(r738.CONSUMERS) | set(r740.CONSUMERS)
                 | set(r741.CONSUMERS))
                - set(self.mod.CONSUMERS))
-        new |= R742_SCRIPTS
+        new |= R742_SCRIPTS | R743_SCRIPTS
         self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(len(set(cons["found"]) - new), 21)      # 20, and R733's script (classified: not a reader)

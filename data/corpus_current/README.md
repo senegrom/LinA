@@ -1,4 +1,4 @@
-# Current corpus (R710; class E added by R716, class F by R728, class G by R729, class G2 by R730, classes T and G3 by R731, class G4 by R732, class G5 by R734, class G6 by R735, class G7 by R737, class G8 by R738, class G9 by R740, class G10 by R741, class G11 by R742)
+# Current corpus (R710; class E added by R716, class F by R728, class G by R729, class G2 by R730, classes T and G3 by R731, class G4 by R732, class G5 by R734, class G6 by R735, class G7 by R737, class G8 by R738, class G9 by R740, class G10 by R741, class G11 by R742, class G12 by R743)
 
 `linear_a_current.json` is the Linear A corpus with every adopted correction applied. It is **derived**:
 `analysis/r710_current_corpus.py` regenerates it byte for byte from the frozen baseline
@@ -26,9 +26,10 @@
 | G7 | what R736's census of Younger's bullets found, by the user's decisions of 2026-11-15: IO Za 2 .2's last word reads `I-DA-[?]`. DA is the second sign in GORILA V 19 (no dot) and, in the last state of his page, in Younger (underlined: doubtful); the page that the site copied had two unread signs after I. The token takes DA in its glyph and its transliteration, both glyph strings take it before the site's mark of the illegible sign, which now stands for the third sign, and the gloss stays the site's ("I"). It settles R731's open variant. R737's other five decisions change no text (see the annotations below). 2 corrections in 1 record, which names the classes applied before G7 and ends with its three token lists in step | R737 (`analysis/r737_younger_census_errata.py`: GORILA V 19, read again on the page, and V 188's index; Younger's page as the Wayback Machine holds its last state, a local input of R736's; the user's decisions of 2026-11-15) |
 | G8 | the element that both editions print as not read at four complex signs, written in the layer's notation for a lost element of a complex sign, `+[ ]`, as R730's step G2 wrote it at TY 3a (the lead's decision of 2026-11-23; the user's answer of 2026-11-22 left the token form to the lead): KH 8 .3 `VIR+[?]+[ ]` (GORILA III 33: A 100/102 with a bracketed dot in ligature, 'non identifiable'; GORILA V's A 567, 100/102+[·]; Younger `VIR+[•][`), MA 6 a.1 `HIDE+[?]+[ ]` (GORILA I 275: two short strokes on top of AB 180, traces with no bracket; GORILA V's A 599, 180+[·]; Younger `]*180+[•]`) and MA 6 c.1 and c.2 `HIDE+[?]+[ ]` (GORILA I 277: an empty bracket in ligature). The `[?]` is part of the site's name of the sign; the `+[ ]` is the element. Only transliteratedWords changes: the glyph, the gloss and both glyph strings stay, as at TY 3a. R737's three `lost_element_not_in_label` flags are withdrawn. 4 corrections in 3 records, each naming the classes applied before G8 | R738 (`analysis/r738_lost_elements_errata.py`: R737's flags, which were checked on the pages in R737; the review of R738 read GORILA III 33, I 275, I 277 and V p. XXV again; the user's answers of 2026-11-22 and the lead's decision) |
 | G9 | where the printed edition and the last state of Younger's page agree against the record, by the user's decisions of 2026-11-25 on R739's census: HT 154 .1 `*21F[` for TI (GORILA V 75's corrigendum, where GORILA I 243 had TI, underdotted; V 176's index; Younger `QIf-[`, underlined), which settles R734's open variant; PK Za 27 a lacuna and a divider before JA-SA-SA-RA-ME, a divider after it, and `U-NA-KA[` for the whole word U-NA-KA-NA-SI (Knappett, Del Freo and Zurbach 2017, 73-80, and Younger's `a-b:] • JA-SA-SA-RA-ME • U-NA-KA-[`: the edition's restoration of NA-SI, which neither prints in its text, is an open variant; the line break stays after the new divider, at the word boundary nearest the corner, as since class G2; the gloss of the fragment is the site's at PK Za 20); LACH Za 1 `]MI` (a lacuna before MI in the glyph) and `SE` and the fraction `³⁄₄` for the word SE-JE (Finkelberg, Uchitel and Ussishkin 1996, 197-198; Younger `]MI* RI-DA-U`, the logogram SE and the fractions J E); HT 97b `SA`, `*332` and `¹⁄₄` for SA-RA₂ (GORILA I 159 and V 73, 196, 301 and 317; Younger "the reading that GORILA draws"; the record's own transcription), which settles R732's open variant. Glyphs, transliterations and glosses follow, and both glyph strings (HT 97b: parsedInscription alone). The layer does not mark the editions' doubt (underdots, question marks). 9 corrections in 4 records (one of the nine rows, LACH Za 1's token 0, shows the label, MI before and after: the glyph token gains the lacuna, and the label changes in class H's row), none of which an earlier class touched; every G9 record ends with its three token lists in step | R740 (`analysis/r740_younger_later_text_errata.py`: GORILA I and V pages, the two first editions, Younger's pages as the Wayback Machine holds their last state (local inputs of R736's); the user's decisions of 2026-11-25; the round's data review, after which the restoration at PK Za 27 is not written) |
-| G10 | the user's answers of 2026-11-29 to R740's questions, and four editions newly read: LACH Za 1's `]MI` glossed `MI`, its label, for the site's "liquid?" (the first edition reads the sign as the last syllable of a word; the user's answer 5); DRA Zg 1 `DA-DU-*301-[?]-[?]` for `DA-DU-*301[` (Fol and Schmitt 2000, 60-61, the record's own source: five signs on a reel that "was completely preserved", the last two there and not read; a second lacuna in the glyph) and THE Zb 15 `SE-*332 | 2` for `RE-SA | 2` (Tzachili and Karnava 2016, 33, "tentatively"; Maffre 1972, the first edition, gives no reading), each the lead's decision on the user's answer 3; PE Zb 7 .b `JA-WA-VIR+[?] | [?]` for `JA-WA-PI | 1` (Hallager 2012, 270-271, `JA-WA-100/102 [•]`, and the last state of Younger's page; `VIR+[?]` is the layer's name of A 100/102) and PE Zg 6 a divider after each word and a lost line after the second ruling, eleven tokens for seven (Hallager 2012, 267-268, and Younger's later text print the two dividers and "inf. mut."; the layer writes a text broken below as a lone lacuna on a line of its own), the lead's application of R740's rule to an edition newly at hand; THE Zb 5's lone `JE` glossed `JE` for the site's "3/4" (Younger: "sign, not fraction"; the lead's addition after the round's data review); and, by the lead's decision on the user's answer 4, the four tokens `OLE | *307 | 1 | ¹⁄₂` move from PEZg5 to PEWy5, whose support becomes 'Nodule' (Hallager 2012, 267: "an inscribed nodulus(?) without seal impression"; the list's class W), and PEZg5's token lists are emptied (see the duplicate records below). The layer does not mark the editions' doubt. 14 corrections in 8 records: 13 change text, and one is PE Wy 5's support, the first field outside the five text fields that a round of the layer changed on its own reading of a source (step G11 changes fifteen more; step M's 53 supports are the site's later values); every G10 record ends with its three token lists in step | R741 (`analysis/r741_first_editions_errata.py`: Fol and Schmitt 2000, Tzachili and Karnava 2016, Maffre 1972, Hallager 2012, Michailidou 2000-2001 and Pelon 1995, local inputs; Younger's pages as the Wayback Machine holds their last state; the user's answers of 2026-11-29 and the lead's decisions on them, named in the module's table DECISIONS; the round's data review) |
+| G10 | the user's answers of 2026-11-29 to R740's questions, and four editions newly read: LACH Za 1's `]MI` glossed `MI`, its label, for the site's "liquid?" (the first edition reads the sign as the last syllable of a word; the user's answer 5); DRA Zg 1 `DA-DU-*301-[?]-[?]` for `DA-DU-*301[` (Fol and Schmitt 2000, 60-61, the record's own source: five signs on a reel that "was completely preserved", the last two there and not read; a second lacuna in the glyph) and THE Zb 15 `SE-*332 | 2` for `RE-SA | 2` (Tzachili and Karnava 2016, 33, "tentatively"; Maffre 1972, the first edition, gives no reading), each the lead's decision on the user's answer 3; PE Zb 7 .b `JA-WA-VIR+[?] | [?]` for `JA-WA-PI | 1` (Hallager 2012, 270-271, `JA-WA-100/102 [•]`, and the last state of Younger's page; `VIR+[?]` is the layer's name of A 100/102) and PE Zg 6 a divider after each word and a lost line after the second ruling, eleven tokens for seven (Hallager 2012, 267-268, and Younger's later text print the two dividers and "inf. mut."; the layer writes a text broken below as a lone lacuna on a line of its own), the lead's application of R740's rule to an edition newly at hand; THE Zb 5's lone `JE` glossed `JE` for the site's "3/4" (Younger: "sign, not fraction"; the lead's addition after the round's data review); and, by the lead's decision on the user's answer 4, the four tokens `OLE | *307 | 1 | ¹⁄₂` move from PEZg5 to PEWy5, whose support becomes 'Nodule' (Hallager 2012, 267: "an inscribed nodulus(?) without seal impression"; the list's class W), and PEZg5's token lists are emptied (see the duplicate records below). The layer does not mark the editions' doubt. 14 corrections in 8 records: 13 change text, and one is PE Wy 5's support, the first field outside the five text fields that a round of the layer changed on its own reading of a source (step G11 changes fifteen more and step G12 three; step M's 53 supports are the site's later values); every G10 record ends with its three token lists in step | R741 (`analysis/r741_first_editions_errata.py`: Fol and Schmitt 2000, Tzachili and Karnava 2016, Maffre 1972, Hallager 2012, Michailidou 2000-2001 and Pelon 1995, local inputs; Younger's pages as the Wayback Machine holds their last state; the user's answers of 2026-11-29 and the lead's decisions on them, named in the module's table DECISIONS; the round's data review) |
 | G11 | the user's answer 3 of 2026-11-30 to R741's questions: the metadata that sources read in the round correct, and the glosses of broken lone signs. Fifteen fields outside the text in thirteen records, the layer's first corrections of `site` and `context` on its own reading of a source and its second to tenth of `support`: PE Zg 6's support 'Clay object' for 'Stone object' and its context MMIII, which was empty (Hallager 2012, 267 and 269: "a terracotta rod", "the only pure MM III deposit from Petras"; Del Freo and Zurbach 2011, Younger and the excavator have a tablet, and the value takes the material and no side between rod and tablet); DRA Zg 1's support 'Clay object' and its site 'Drama', which was empty (Fol and Schmitt 2000, 56-57: "a pierced clay reel"); THE Zg 5's support 'Clay object' (Michailidou 2000-2001, 9-10: a sherd, "a genuine ostrakon"; the first edition, Michailidou 1992-1993, is not held); LACH Za 1's site 'Tel Lachish' for 'Larani' (Finkelberg, Uchitel and Ussishkin 1996, 195); PE Ws's and PH Wy 42's support 'Nodule' for 'Tablet' (Younger's page alone: "PE Ws, nodule unspecified"; "Wy = miscellaneous nodules (KN Wy 43; PE Wy 5; PH Wy 42; KAST Wy 1)"; no source has a tablet, and PE Ws's identity is not established; the first edition of the Petras inscriptions glosses the class Wy as "miscellaneous inscribed Linear A documents", which names no kind of object, Schoep 1998, 266 n. 92, names PH Wy 42 among "awkward documents, previously classified as roundels" that were given categories of their own, and GORILA II has it among the roundels: whichever kind each piece is, it is no tablet); MA Zb 15's context MMIII, which was empty (Pelon 1995, 585); PE Wy 5's context LMIB, which was empty (Hallager 2012, 267; Mavroudi 2012, 227; the first edition, Tsipopoulou and Hallager 1996, 18, found and read in this round); and five fields that the round's data review found: TRO Zg 1's, TRO Zg 2's, KY Zg 1's and TY Zg 1's support 'Clay object' (Fol and Schmitt 2000, 59: "two clay spindles"; GORILA IV 166: "Peson en argile"; GORILA IV 170: "Statuette en argile") and PETS Wc's site 'Petsophas' for 'Petras' (Younger's heading alone). The values 'Clay object', 'Drama', 'Tel Lachish' and 'Petsophas' are new to their fields; no `findspot` is filled. Seven glosses (translatedWords alone): the broken lone signs HT 56a `SA[`, HT 108 `JU[`, HT 113ter `]MI[`, IO Za 3 `AU[`, KH 1 `]JE`, KH 50 `]JE` and KN Zb 4 `]JU` take their label for the site's gloss of the lone sign ("flax", "flour", "liquid?", "pig", "3/4", "3/4", "flour"): GORILA and Younger print the sign in a broken sign-group, or as a syllabogram that no source takes for a fraction. Each is the lead's decision and can be struck. 22 corrections in 20 records; no token changes, and no earlier class's row moves | R742 (`analysis/r742_metadata_errata.py`: GORILA I to V and three papers that the site serves, the first editions of DRA Zg 1 and LACH Za 1 and Schoep 1998 (BSA 93), Hallager 2012 and Mavroudi 2012, Michailidou 2000-2001, Pelon 1995, Del Freo and Zurbach 2011, the first edition of the Petras inscriptions and Younger's pages as the Wayback Machine holds their last state, local inputs; the user's answer 3 of 2026-11-30 and the lead's decisions on it, named in the module's table DECISIONS; the round's data review, which found five of the fields) |
-| H | damage recorded only in the glyph field made explicit in the transliteration of 607 syllabic tokens (608 on R740's layer, 607 on R735's to R738's layers, 613 on R734's, 615 on R732's, 607 on R731's; 716 on R730's layer, where step H also bracketed logograms); since R731 restored signs at a restoration edge are written with edge brackets; since R732 a token whose only damage mark is a lost sign's `[?]` takes the edge marks its glyph's lacunae call for (11 tokens; 10 before R735); R734 keeps R732's rule (step G5 removes the rows on KH 79 and HT 9b, and moves HT 128a's MA-RI[ three tokens on), and so does R735 (after step G6 six tokens that now end with `[?]` lose their row, at ZA 6a, SY Za 1, ARKH 4a, IO Za 11, SY Za 12 and SY Za 8; GO 2r's `]SE[` becomes the edge mark `[?]-SE[`; and HT 97a's `]A` moves from token 41 to 40); R737 keeps it too, and step G7 moves no row (IO Za 2's last token ends with `[?]` before and after); so does R738, and step G8 moves none (the four tokens are logograms, which the rule does not mark); R740 keeps it as well, and step G9 moves three rows (HT 154 .1's row goes, since G9 writes `*21F[` itself; LACH Za 1's `]MI` and PK Za 27's `U-NA-KA[` come); so does R741, and step G10 moves one row (DRA Zg 1's `DA-DU-*301[` goes: the token now ends with its unread signs' `[?]`); and so does R742, whose step G11 changes no token and moves no row | R709 part D census; R731 (the rule and the notation, by the user's decisions of 2026-10-18); R732 (R732-04, with the sceptic's correction) |
+| G12 | the user's answer 4 of 2026-12-06 to R742's questions: the first edition of the Petras inscriptions read whole, and the remaining doubts about fields outside the text. Two texts: PE Zb 3's one token of eleven signs becomes the two sign groups and the ligature that the first edition (Tsipopoulou and Hallager 1996, 34) and Younger have, `A-KA-RA`, `KI-TA-NA-SI-JA-SE` and `VIR+[?]+ZA` (the glosses are the labels; no glyph string changes); PE Zc 4, which held two readings of the same two painted signs as text, `]A-JA[ ≈ ]JA-SI[`, takes the one that the edition holds most likely, `JA-SI`, in its three token lists and in both glyph strings. Three fields outside the text: AN Zb 1's site 'Anemospilia' and IN Zb 1's 'Inatos', both empty before and new values of the field, each from the paper that the record's own link opens; PK Zg 22's support 'Clay object' for 'Stone object' (the record's own pictures are the first edition's pierced clay disc). Five records, six rows; PE 1's and PE 2's tokens are not changed, since the first edition and Younger differ there, and no earlier class's row moves | R743 (`analysis/r743_petras_first_edition_errata.py`: the first edition of the Petras inscriptions, the papers that the site serves for AN Zb 1, IN Zb 1 and PK Zb 24, GORILA IV and V, CMS XI and XII and Platon 1957, Del Freo and Zurbach 2011 and Younger's pages as the Wayback Machine holds them, local inputs; the user's answer 4 of 2026-12-06 and the lead's decisions on it, named in the module's table DECISIONS; the round's data review, six rounds before the layer was first written and three before it was built again) |
+| H | damage recorded only in the glyph field made explicit in the transliteration of 606 syllabic tokens (607 on R741's and R742's layers, where PE Zc 4 had two broken words for one; 608 on R740's layer, 607 on R735's to R738's layers, 613 on R734's, 615 on R732's, 607 on R731's; 716 on R730's layer, where step H also bracketed logograms); since R731 restored signs at a restoration edge are written with edge brackets; since R732 a token whose only damage mark is a lost sign's `[?]` takes the edge marks its glyph's lacunae call for (11 tokens; 10 before R735); R734 keeps R732's rule (step G5 removes the rows on KH 79 and HT 9b, and moves HT 128a's MA-RI[ three tokens on), and so does R735 (after step G6 six tokens that now end with `[?]` lose their row, at ZA 6a, SY Za 1, ARKH 4a, IO Za 11, SY Za 12 and SY Za 8; GO 2r's `]SE[` becomes the edge mark `[?]-SE[`; and HT 97a's `]A` moves from token 41 to 40); R737 keeps it too, and step G7 moves no row (IO Za 2's last token ends with `[?]` before and after); so does R738, and step G8 moves none (the four tokens are logograms, which the rule does not mark); R740 keeps it as well, and step G9 moves three rows (HT 154 .1's row goes, since G9 writes `*21F[` itself; LACH Za 1's `]MI` and PK Za 27's `U-NA-KA[` come); so does R741, and step G10 moves one row (DRA Zg 1's `DA-DU-*301[` goes: the token now ends with its unread signs' `[?]`); and so does R742, whose step G11 changes no token and moves no row | R709 part D census; R731 (the rule and the notation, by the user's decisions of 2026-10-18); R732 (R732-04, with the sceptic's correction) |
 
 For class A:
 - Two adjoining word fragments become one damaged word, e.g. `A-DU-[?]-ZA` for the old `A-DU | ZA`.
@@ -58,11 +59,14 @@ For class A:
   R737 (step G7) IO Za 2's word is `I-DA-[?]`: its second sign is the DA that GORILA V 19 prints and that Younger
   reads in the last state of his page, and its `[?]` is the third sign position of the answer Q1 B. Since R741 (step
   G10) DRA Zg 1's `DA-DU-*301-[?]-[?]` writes the two signs that its first edition sees on the reel and does not read.
-- **Uncounted gaps** (since R734, decision Q4 A): the five gaps of unknown length inside a word that neither edition
-  counts keep their `[?]` (PR Za 1 token 0, PK Za 12 tokens 7 and 9, KH 94 token 6, PE 2 token 5), and their records
-  carry an `uncounted_gap` flag that names the tokens and the editions' notation. A reader cannot tell such a `[?]`
-  from one lost sign: the distinction lives in the flags only, and no reader moves. Two of the five have a published
-  one-sign reading (Davis 2011 at PR Za 1, GORILA IV 38's apparatus and Younger's commentary at PK Za 12 token 9).
+- **Uncounted gaps** (since R734, decision Q4 A): the five gaps inside a word whose length the edition that the record
+  follows does not give keep one `[?]` each (PR Za 1 token 0, PK Za 12 tokens 7 and 9, KH 94 token 6, PE 2 token 5), and
+  their records carry an `uncounted_gap` flag that names the tokens and the editions' notation. A reader cannot tell
+  such a `[?]` from one lost sign: the distinction lives in the flags only, and no reader moves. Two of the five have a
+  published one-sign reading (Davis 2011 at PR Za 1, GORILA IV 38's apparatus and Younger's commentary at PK Za 12
+  token 9). At PE 2 the first edition, read for R743, does count: four signs in the gap, in two sign groups. The
+  record keeps Younger's one group and its one `[?]`, the flag says what the edition counts, and the difference is an
+  open variant.
 - Since R732 a lacuna token that is only a bracket of a lost sign is no token (its glyph joins the `[?]` token; 11 in 10
   records); a bare lacuna token that also stands for a break the editions print stays (KH 91's token 2, and HT 72's,
   token 1 since R735 joins its lost sign to the word), as does KN Wc 43's token 0 (flagged: side a's vestigia or the
@@ -88,7 +92,9 @@ For class A:
   plain signs A 100/102 and AB 180, and their `[?]` is no lost sign. Where the editions have those signs with an
   element in ligature that is not read (KH 8 .3; MA 6 a.1, c.1 and c.2) the layer writes it after the name, as at TY
   3a: `VIR+[?]+[ ]` and `HIDE+[?]+[ ]` (step G8, R738; on R737's layer the token was the plain name and a
-  `lost_element_not_in_label` flag said so). `+[ ]` stands for an element that GORILA V's list of complex signs
+  `lost_element_not_in_label` flag said so). Since step G12 (R743) the name also stands in ligature with a read sign,
+  at PE Zb 3: `VIR+[?]+ZA` (the first edition's AB 100/102+17), where `+[?]+` is no unread element either. `+[ ]`
+  stands for an element that GORILA V's list of complex signs
   prints as lost, `[ ]`, and for one that it prints as not identified, `[·]`: 17 tokens (13 before R738). The
   analysis scripts do not all read the two brackets as the layer names them: under R547's damage rule, which R559
   and R572 share, `+[ ]` is damage and `+[?]` an unidentified member of a ligature; R555's line tables count a
@@ -101,15 +107,16 @@ For class A:
   and three signs written by number that GORILA prints inside a broken sign group (PH 15b `*357`, PH 17a `*359`, PH 26
   `*314`). On R730's layer step H also bracketed single logograms whose labels passed R710's sign test (GRA, OLE, NI read
   as FIC, signs written by number); R731 withholds those marks (107 on its build, 110 on R732's, 111 on R734's,
-  R735's, R737's, R738's, R740's, R741's and R742's: HT 128a's new GRA) and no longer writes
+  R735's, R737's, R738's, R740's, R741's, R742's and R743's: HT 128a's new GRA) and no longer writes
   `[?]` at a restoration edge: of R730's 24 rows with a `[?]` inside a word, 11 were restoration edges and 1 ZA 11a's
   damaged space (now written as above), 3 joined fragments the editions print apart (now separate tokens) and 9 are
   lost signs, which keep `[?]` (KH 94, KN Zc 6, KN Ze 44, PE 2, PK Za 12 twice, PR Za 1, THE Zb 13, TY 2). Since R732
   step G4 writes THE Zb 13's and TY 2's `[?]`, and step H's lost signs inside a word are the other seven (KN Zc 6's at
-  token 7, once R732-05 sets its first group apart); R735, R737, R738, R740, R741 and R742 move none of them.
+  token 7, once R732-05 sets its first group apart); R735, R737, R738, R740, R741, R742 and R743 move none of
+  them.
   build(with_r731=False) rebuilds R730's layer, build(with_r732=False) R731's, build(with_r734=False) R732's,
   build(with_r735=False) R734's, build(with_r737=False) R735's, build(with_r738=False) R737's, build(with_r740=False)
-  R738's, build(with_r741=False) R740's and build(with_r742=False) R741's.
+  R738's, build(with_r741=False) R740's, build(with_r742=False) R741's and build(with_r743=False) R742's.
 - Numerals, logograms and fractions keep their damage in the glyph field (`words`) only, as CYP, VIN and OLIV always
   did. The glyph field cannot tell a restoration edge from a lost sign (both store one lacuna), and its lacunae do not
   count signs (a double lacuna stands for one lost sign in step A's merge at KN Za 10, for two at PK Za 11): the labels
@@ -166,8 +173,9 @@ and keeps a restoration form's signs as gold signs (`tools/signreader/scoring.py
     10's word order, it equals the baseline).
   - Where step A, F or H rewrote a variant's locus without settling it (AP Za 2, PK 1, PE 1, PE 2), a `layer` entry
     gives the layer's reading and what the editions print; since R730, AP Za 2's entry is R730's (step H, the two
-    fragments read apart). PE 1's variant stays open: the strokes after RE and after NA may be dividers, and the first
-    edition has not been consulted.
+    fragments read apart). PE 1's variant stayed open until R743, for the first edition had not been consulted; read
+    for R743, it settles the segmentation (`resolved_variants`, below), and the strokes after RE and after NA, which it
+    prints and draws as dividers, are a new open variant.
   - R730 adds 20 in 19 records, readings the printed pages do not settle: GORILA against Younger (or SigLA) at HT 33,
     HT 45b, KN 2, KH Wc 2117, KH 14, KH 7a (GORILA V 78's corrigendum), TY 3b, and PH Wc 37, 39 and 40 (one sign group
     across the two faces in GORILA V's index; at PH Wc 40 GORILA and SigLA also read *320-*320-MA where the layer has
@@ -266,9 +274,21 @@ and keeps a restoration form's signs as gold signs (`tools/signreader/scoring.py
   - R742 adds one, in the same form, the lead's, with no change of text: KH 50 .2, where GORILA III 74-75 prints the
     numeral 1 after `]-JE` in both copies and in the drawing, and Younger and the record have 2. PE Wy 5's variant
     (R731-09's one-token `OLE+*307`) gains a note: the first edition prints the two signs apart, as the record does; the
-    variant stays open, since the layer has no precedent for settling a variant while the record's text stands. The
-    layer has 209 open variants in 158 records.
-- `resolved_variants` (R729, R730, R732, R734, R737, R740, R741): variants that a later step settled: HT 107, HT 127b, HT 131b, HT
+    variant stays open, since the layer has no precedent for settling a variant while the record's text stands. On
+    R742's layer there were 209 open variants in 158 records.
+  - R743 adds five and resolves one. The first edition of the Petras inscriptions against Younger, the text unchanged:
+    PE 1's two word dividers (a comma at each place in the edition's transliteration and a stroke in both facsimiles;
+    Younger has none) and PE 2's gap (four signs that the edition sees and does not read and, by its count, two sign
+    groups, where Younger and the record have one group with an uncounted gap). The divider that the edition's two
+    drawings of PE Zb 3 have, and its printed text and Younger have not. PE Zc 4's other reading, `]A-JA[`, which was
+    text until step G12. And at PK Zg 22 the first edition's signs (a hapax, an erased sign and a unique one) against
+    Younger's `VIN`, which the record follows. R654's variant on PE 2 gains a note (the edition has the record's signs
+    and no SA), and so does R737's on CR Zg 3 (its source says that CMS XI is not held; the volume is held since R743
+    and was read for the record, and the variant stays open). The note on PE Wy 5's variant gains R743's sentences:
+    R742's ground above was too broad, since R729 settled six variants with the record's text standing and R743
+    settles PE 1's; what the layer lacks is a form that settles a variant for its baseline. The layer has 213 open
+    variants in 161 records.
+- `resolved_variants` (R729, R730, R732, R734, R737, R740, R741, R743): variants that a later step settled: HT 107, HT 127b, HT 131b, HT
   67 and TY 2 by step E, HT 94b by step A (R729); KN Za 10 by steps A and G2 (R730: step A reads DA-WA-[?]-DU-WA-TO, G2
   joins JA-SA-SA-RA-MA-NA across the corner, and the alternative's word order is R635's sort artefact); HT 17 and HT 10a
   by step G4 (R732: HT 17 reads 38, R654's alternative; HT 10a reads 10 with the 4 erased, neither 14 nor 104); MA 6a's
@@ -288,7 +308,10 @@ and keeps a restoration form's signs as gold signs (`tools/signreader/scoring.py
   is matched by its locus and its source's round): 13 resolved. Step G10 settles four (R741: R740's on DRA Zg 1, THE Zb
   15 and PE Zg 6, the last but for its second ruling, which is R741's own variant, and R737's on PE Zb 7 .b, whose
   condition, the edition, R741 takes as met by the first edition, Hallager 2012, while Hallager 2008, which R737 named,
-  is still not held; the fields are unchanged): 17 resolved;
+  is still not held; the fields are unchanged): 17 resolved. R743 settles one with no row of its own step: R654's
+  variant on the segmentation of PE 1's first line, by the reading that step F wrote (the first edition, the page that
+  R654's table names as what would settle it, has the two words; its `reads` is `alternative_without_its_divider`, since
+  the alternative's divider is not written): 18 resolved;
 - `flags`: e.g. MI Zb 3, whose attribution to Cypro-Minoan (Donnelly 2026) is recorded, not applied; ZA Wc 2's undecided
   word division and contested last sign; KN Zg 57b's face B reading, the site's own, which no edition prints sign by
   sign; and since R731 KN Zg 57a's face A reading, also the site's own (Kanta, Nakassis, Palaima and Perna 2024 describe
@@ -350,8 +373,27 @@ and keeps a restoration form's signs as gold signs (`tools/signreader/scoring.py
   named four, and twelve admit a nodule in their test of an administrative support); PE Zg 5's `duplicate_record` (the
   first edition's name, and the supports that step G11 changes); PK Zg 22's `concordance_uncertain` (its support,
   'Stone object', fits neither object that the record may be, and is left until that is settled); and PE 2's
-  `uncounted_gap` (the first edition is held since R742 and has not been read for this text). The layer has 91 flags
-  on 78 records (`attribution_disputed` 19, `concordance_uncertain` 7, `support_changed` 10).
+  `uncounted_gap` (the first edition is held since R742 and has not been read for this text): 91 flags on 78 records
+  on R742's layer (`attribution_disputed` 19, `concordance_uncertain` 7, `support_changed` 10). R743 adds eleven. One
+  for each field that step G12 changes: `site_changed` on AN Zb 1 and IN Zb 1 and `support_changed` on PK Zg 22.
+  `concordance_uncertain_resolved`, a new kind in R735's form, on PK Zg 22 and PK Zb 24: the older flag stands and the
+  new one follows it, since the records' own pictures settle that they are two objects, the first edition's disc and
+  its handle. `context_kept_empty`, a new kind, on the six records whose empty context was examined and left empty,
+  each with the source's words: PE 1 and PE 2 (a surface level; the editors' LM IB is an inference with a reserve),
+  PK Zg 22 (a surface find), AN Zb 1 (the book's "MM IIB-IIIA phase" for the sanctuary's vases; where the piece was
+  found is not said), IN Zb 1 (the Neopalatial period, for the vase) and PK Zb 24 ("LM II–III A1 levels"); the last
+  three name the site's convention for a context across two periods, the later one, and leave it to the user whether
+  the layer follows it. R743 also replaces five flag texts in place: PE 2's `uncounted_gap` (the first edition, read
+  now, counts four signs in the gap), PE Zg 5's `duplicate_record` (11 of the 26 records named Zg keep 'Stone object'),
+  PH Wy 42's `support_changed` (PK Wy 22, the record PKZg22, has 'Clay object') and, after the round's second review,
+  two flags whose words on what is held the round had overtaken: CR Zg 3's `attribution_disputed`, which said that CMS
+  XI is not held (its no. 311, read for R743, has an ornament and line motifs on a seal of white limestone of unknown
+  provenance, and names no script; the volume's introduction finds the lines of a limestone amygdaloid that it prints
+  as no. 331, read here as a misprint for 311, uncharacteristic of the date that it assumes), and SAM We 4's
+  `younger_later_text`, which said "CMS is not held" (two volumes of CMS are held since R743; the one that the flag
+  means, CMS V Suppl. 3,2, is not). The layer has 102 flags on 80
+  records (`attribution_disputed` 19, `concordance_uncertain` 7, `support_changed` 11, `site_changed` 5,
+  `context_kept_empty` 6).
 
 **translatedWords** keeps the site's glosses (for a numeral, the numeral). Since R731's step T every record has its
 three token lists in step: the same length, with dividers and line breaks at the same indices (R710 checks this when it
@@ -404,7 +446,8 @@ bracket), and KH 1's `]JE` ("3/4"), the syllabogram AB 46 before a divider in bo
 fraction. Four keep the site's gloss, each with a `site_gloss_kept` flag: HT 135a's `]MI`, KH 9's `MI[` and HT 23b's
 `]MU[`, which Younger sets in his column of logograms and GORILA prints with no hyphen, and ZA 20's `]MI[`, printed
 apart in both sources, both of which name the alternative `]DU-RE-ZA-SE-MI[`. The label at all eleven was not taken:
-the lead's choice.
+the lead's choice. Step G12 (R743) glosses PE Zb 3's three tokens with their labels, as the site glossed its one word,
+and PE Zc 4's one word with `JA-SI`.
 
 Before R731 (R730's layer, which build(with_r731=False) rebuilds), F, G and G2 records aside, 48 records had
 translatedWords of a different length from the other two lists (re-indexed by step A 40, B 5, E 3), and 17 more kept, at
@@ -415,7 +458,7 @@ KN Za 10, PK Za 11, TY 3a) and 3 kept a divider's gloss at step A's `[?]` (IO Za
 of the 46 scripts run on the current corpus (R711's 17 rounds, R712's 21 sources, R713's two re-runs on it, the KU-RO
 and KI-RO rounds R397, R459 and R533 (R558 is one of R712's), R717, R727 and the sign reader's rescoring) read
 translatedWords: none names the field, in its own code or in a local module it refers to (R729's and R730's adoption
-rounds check this, and R731's, R732's, R734's, R735's, R737's, R738's, R740's, R741's and R742's repeat the check; on R742's layer the 46
+rounds check this, and R731's, R732's, R734's, R735's, R737's, R738's, R740's, R741's, R742's and R743's repeat the check; on R743's layer the 46
 scripts are those of R734's check, and none names the field).
 
 R736's census of Younger's bullets (`analysis/r736_younger_bullets_census.py`) describes the layer as R735 left it,
@@ -459,7 +502,7 @@ entry PE Zg 5, the record PE Wy 5, where the text moved; no candidate is left.*
 - `manifest.json`: the hashes of the inputs and outputs. Since R729 the data modules are hashed as text with LF line
   ends, so a checkout that gives them CRLF line ends yields the same pins; R730 adds `r730_module`, R731
   `r731_module`, R732 `r732_module`, R734 `r734_module`, R735 `r735_module`, R737 `r737_module`, R738
-  `r738_module`, R740 `r740_module`, R741 `r741_module`, R742 `r742_module`.
+  `r738_module`, R740 `r740_module`, R741 `r741_module`, R742 `r742_module`, R743 `r743_module`.
 
 **Not included:**
 - RILA-S1, for lack of a lawfully obtained copy;

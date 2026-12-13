@@ -26,6 +26,8 @@ ROOT = Path(__file__).resolve().parents[1]
 # by R742's adoption round: taken out of the scan here
 R742_SCRIPTS = {"analysis/r742_metadata_errata.py", "analysis/r742_claims_examined.py",
                 "analysis/r742_current_corpus_adoption.py"}
+# R743's scripts (its errata module and its adoption), classified by R743's adoption round: taken out too
+R743_SCRIPTS = {"analysis/r743_petras_first_edition_errata.py", "analysis/r743_current_corpus_adoption.py"}
 REPORT = ROOT / "reports" / "r731"
 # R733 (a registered round) names the current corpus's path only to read R731's and R732's layers from git blobs
 # at pinned revisions: it reads no current corpus and has no adoption round of its own to classify it.
@@ -241,7 +243,7 @@ class R731CurrentCorpusAdoption(unittest.TestCase):
         r741 = _load("r741_adoption_for_r731_test", "analysis/r741_current_corpus_adoption.py")
         new = ((set(r732.CONSUMERS) | set(r734.CONSUMERS) | set(r735.CONSUMERS) | set(r737.CONSUMERS)
                 | set(r738.CONSUMERS) | set(r740.CONSUMERS) | set(r741.CONSUMERS)) - set(self.mod.CONSUMERS))
-        new |= NOT_CONSUMERS | R742_SCRIPTS
+        new |= NOT_CONSUMERS | R742_SCRIPTS | R743_SCRIPTS
         self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
         if self.data is not None:

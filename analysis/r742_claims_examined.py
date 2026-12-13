@@ -67,6 +67,9 @@ Outputs: reports/r742/claims_examined.json, analysis/r742_claims_examined_result
 (default data/intake/local/r742_runs, gitignored).
 Claim ceiling. Re-runs and re-reading of the programme's own code and outputs; no reading, value, name or affiliation.
 Standard library only; deterministic.
+Since R743 (step G12) the current corpus is no longer the layer examined here. The examination describes R742's layer,
+which rebuilds byte for byte (R710 with with_r743=False); its committed outputs stand, and main() stops with a message.
+R712's post-hoc D6, D7 and D8 follow the same quantities on every later layer.
 """
 from __future__ import annotations
 
@@ -91,6 +94,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE = ROOT / "data" / "lineara.xyz" / "inscriptions.json"
 CURRENT = ROOT / "data" / "corpus_current" / "linear_a_current.json"
+# R742's layer (f6ee3ad): the layer examined
+POST_R742_SHA = "dbfa13cdd7c0d3227fe3c1e96cc01c22856b9a75ae1e04edcc76bb8255f3727e"
 CHANGELOG = ROOT / "data" / "corpus_current" / "changelog.tsv"
 OUT_DIR = ROOT / "reports" / "r742"
 OUT_JSON = OUT_DIR / "claims_examined.json"
@@ -1126,6 +1131,10 @@ def w(line: str = "") -> None:
 
 
 def main() -> dict:
+    if r712.sha256(CURRENT) != POST_R742_SHA:        # before anything is written or run
+        raise SystemExit("the current corpus has moved on since R742 (R743 added step G12): the examination describes "
+                         "R742's layer, which rebuilds with R710's build(with_r743=False), and its committed outputs "
+                         "stand")
     w("=" * 78)
     w("R742 -- R712'S CLAIMS EXAMINED (POST HOC)")
     w("=" * 78)

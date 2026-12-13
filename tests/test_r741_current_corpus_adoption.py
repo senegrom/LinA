@@ -25,7 +25,7 @@ the site's 'Tablet') is the errata module's FIRST_CHAIN: its outer columns are c
 committed reports here, its middle column with the kept files where they are present.
 Since R742 added step G11, R741's own layer is R710's build without R742 (it rebuilds byte for byte), its R711-R714
 values and manifest are those R742 found before regenerating them (reports/r742/before_r742.json), and the scripts that
-R742 added are classified by R742's adoption round."""
+R742 added are classified by R742's adoption round (as those that R743 added are by R743's)."""
 import ast
 import collections
 import hashlib
@@ -44,6 +44,8 @@ ROOT = Path(__file__).resolve().parents[1]
 # by R742's adoption round: taken out of the scan here
 R742_SCRIPTS = {"analysis/r742_metadata_errata.py", "analysis/r742_claims_examined.py",
                 "analysis/r742_current_corpus_adoption.py"}
+# R743's scripts (its errata module and its adoption), classified by R743's adoption round: taken out too
+R743_SCRIPTS = {"analysis/r743_petras_first_edition_errata.py", "analysis/r743_current_corpus_adoption.py"}
 REPORT = ROOT / "reports" / "r741"
 ADOPTION = REPORT / "current_corpus_adoption.json"
 R714_CURRENT = ROOT / "reports" / "r714" / "current_results.tsv"
@@ -593,9 +595,10 @@ class R741CurrentCorpusAdoption(unittest.TestCase):
         """33 tracked scripts name the current corpus (R740's 31 and R741's two), every one of them classified (R733's
         script among them, which reads no current corpus); R740's two are reclassified (its errata module is not re-run
         after R741, its adoption stops with a message), R739's census still rebuilds R738's layer and runs, and the
-        report records the same. R742's scripts are classified by R742's adoption round and taken out of the scan
-        here."""
-        cons = {k: [f for f in v if f not in R742_SCRIPTS] for k, v in self.mod.consumers().items()}
+        report records the same. R742's and R743's scripts are classified by their own adoption rounds and taken out
+        of the scan here."""
+        later = R742_SCRIPTS | R743_SCRIPTS
+        cons = {k: [f for f in v if f not in later] for k, v in self.mod.consumers().items()}
         self.assertEqual(cons["unclassified"], [])
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(len(cons["found"]), 33)
@@ -640,7 +643,7 @@ class R741CurrentCorpusAdoption(unittest.TestCase):
         """R714's docstring names R741's refresh (--refresh-corrections r741), as it names R735's to R740's."""
         r714 = (ROOT / "analysis" / "r714_round_inventory.py").read_text(encoding="utf-8")
         self.assertIn("R741's: r741, on the layer with step G10", r714)
-        self.assertIn("reports/r741/ and reports/r742/current_corpus_adoption.json", r714)    # R742's wording
+        self.assertIn("reports/r741/, reports/r742/ and reports/r743/current_corpus_adoption.json", r714)  # R743's
 
     def test_no_script_run_on_the_current_corpus_reads_translated_words(self):
         """None of the scripts run on the current corpus names translatedWords, itself or in a local module it names,

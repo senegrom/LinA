@@ -62,12 +62,12 @@ marking round, decision, source, values, note). inventory.json's downgraded list
 Every later adoption refreshes the column with its own name and keeps the mark where R712's regenerated row allows it
 (R735's: --refresh-corrections r735, on the layer with step G6; R737's: r737, on the layer with step G7; R738's: r738,
 on the layer with step G8; R740's: r740, on the layer with step G9; R741's: r741, on the layer with step G10; R742's:
-r742, on the layer with step G11). What
+r742, on the layer with step G11; R743's: r743, on the layer with step G12). What
 parser L gives on that layer is the adoption's check, not R714's: R734's review checked R525's inputs under L on R734's
-layer and asked every later adoption that keeps the mark to repeat it, and R735's, R737's, R738's, R740's, R741's and
-R742's adoptions record it (reports/r735/, reports/r737/,
-reports/r738/, reports/r740/, reports/r741/ and reports/r742/current_corpus_adoption.json, r525_parser_l). R714 runs
-before the adoption, so it neither runs nor reads that check.
+layer and asked every later adoption that keeps the mark to repeat it, and R735's, R737's, R738's, R740's, R741's,
+R742's and R743's adoptions record it (reports/r735/, reports/r737/,
+reports/r738/, reports/r740/, reports/r741/, reports/r742/ and reports/r743/current_corpus_adoption.json,
+r525_parser_l). R714 runs before the adoption, so it neither runs nor reads that check.
 
 R742's diagnostics (post hoc). R712's D6 (R572's residue on the corpus's own core) is appended to C13's text and D8
 (C12's quantities as R572 computes them) to C12's, which HOLDS: a HOLDS row carries a text only for the claims in

@@ -52,7 +52,8 @@ class R710CurrentCorpus(unittest.TestCase):
                    "r734_module": "r734_corrigenda_duplicates_errata.py", "r735_module": "r735_pr14_final_errata.py",
                    "r737_module": "r737_younger_census_errata.py", "r738_module": "r738_lost_elements_errata.py",
                    "r740_module": "r740_younger_later_text_errata.py", "r741_module": "r741_first_editions_errata.py",
-                   "r742_module": "r742_metadata_errata.py"}
+                   "r742_module": "r742_metadata_errata.py",
+                   "r743_module": "r743_petras_first_edition_errata.py"}
         for key, rel in modules.items():                    # pinned as LF text: the same on any checkout
             self.assertEqual(self.manifest["inputs"][key], self.mod.text_sha256(ROOT / "analysis" / rel), key)
 
@@ -595,9 +596,13 @@ class R710CurrentCorpus(unittest.TestCase):
         """R742: the layer without it is R741's (c0fa041d..., change log 193313f3...); the content moves in exactly step
         G11's twenty records: fifteen metadata fields in thirteen records (support, site, context) and seven
         glosses (translatedWords alone); step H writes the same 607 rows and withholds the same 111 marks; G11's and H's
-        rows are the manifest's; the annotations move in the records that R742's tables name (four flags' texts
-        replaced, one note appended to an open variant, one variant and twenty-one flags added); R742 needs R741."""
+        rows are R742's report's; the annotations move in the records that R742's tables name (four flags' texts
+        replaced, one note appended to an open variant, one variant and twenty-one flags added); R742 needs R741. Since
+        R743 the checks run on R742's layer, build(with_r743=False), and R742's report (the manifest moved with
+        R743)."""
         _, before, before_log, *_ = self.mod.build(with_r742=False)
+        _, r742_layer, r742_log, *_ = self.mod.build(with_r743=False)              # R742's layer (R743 came later)
+        prev = json.loads((ROOT / "reports" / "r742" / "metadata_errata.json").read_text(encoding="utf-8"))
         text = json.dumps(before, ensure_ascii=False, indent=0) + "\n"
         self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(),
                          "c0fa041d9d6bfea04749e26cd6385b00ca1ae1f4bf97a1332ae0d9b07241efd1")
@@ -605,9 +610,12 @@ class R710CurrentCorpus(unittest.TestCase):
             "\t".join(str(x).replace("\t", " ").replace("\n", "\\n") for x in row) + "\n" for row in before_log.rows)
         self.assertEqual(hashlib.sha256(log.encode("utf-8")).hexdigest(),
                          "193313f3682ae4d4248ec36b635ba93f1725c8df856487bc0d35f14672dc66d8")
+        text = json.dumps(r742_layer, ensure_ascii=False, indent=0) + "\n"
+        self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(), prev["layer"]["sha256"])
+        self.assertEqual(prev["layer"]["sha256"], "dbfa13cdd7c0d3227fe3c1e96cc01c22856b9a75ae1e04edcc76bb8255f3727e")
         r742 = self.mod.r742
-        moved = {r: sorted(k for k in set(self.built[r]) | set(before[r]) if k != "r710"
-                           and self.built[r].get(k) != before[r].get(k)) for r in self.built}
+        moved = {r: sorted(k for k in set(r742_layer[r]) | set(before[r]) if k != "r710"
+                           and r742_layer[r].get(k) != before[r].get(k)) for r in r742_layer}
         moved = {r: v for r, v in moved.items() if v}
         self.assertEqual(set(moved), set(r742.TEXT))
         self.assertEqual({r: v for r, v in moved.items() if v != ["translatedWords"]},
@@ -615,7 +623,7 @@ class R710CurrentCorpus(unittest.TestCase):
                           "PEWs": ["support"], "PEWy5": ["context"], "PEZg6": ["context", "support"],
                           "PHWy42": ["support"], "THEZg5": ["support"], "TROZg1": ["support"],
                           "TROZg2": ["support"], "KYZg1": ["support"], "PETSWc": ["site"], "TYZg1": ["support"]})
-        meta = {r: (self.committed[r]["support"], self.committed[r]["site"], self.committed[r]["context"])
+        meta = {r: (r742_layer[r]["support"], r742_layer[r]["site"], r742_layer[r]["context"])
                 for r in ("DRAZg1", "LACHZa1", "MAZb15", "PEWs", "PEWy5", "PEZg6", "PHWy42", "THEZg5", "PEZg5",
                           "TROZg1", "TROZg2", "KYZg1", "PETSWc", "TYZg1")}
         self.assertEqual(meta, {"DRAZg1": ("Clay object", "Drama", ""), "LACHZa1": ("Stone vessel", "Tel Lachish", ""),
@@ -625,9 +633,9 @@ class R710CurrentCorpus(unittest.TestCase):
                                 "PEZg5": ("Stone object", "Petras", "LMIB"), "TROZg1": ("Clay object", "Troy", ""),
                                 "TROZg2": ("Clay object", "Troy", ""), "KYZg1": ("Clay object", "Kythera", "LMIA"),
                                 "PETSWc": ("Roundel", "Petsophas", ""), "TYZg1": ("Clay object", "Tylissos", "LMI")})
-        self.assertEqual(self.committed["LAZb1(bis)"]["site"], "Larani")
-        gl = {r: (self.committed[r]["transliteratedWords"][i], before[r]["translatedWords"][i],
-                  self.committed[r]["translatedWords"][i])
+        self.assertEqual(r742_layer["LAZb1(bis)"]["site"], "Larani")
+        gl = {r: (r742_layer[r]["transliteratedWords"][i], before[r]["translatedWords"][i],
+                  r742_layer[r]["translatedWords"][i])
               for r, i in (("HT56a", 3), ("HT108", 18), ("HT113ter", 0), ("IOZa3", 3), ("KH1", 0), ("KH50", 5),
                            ("KNZb4", 0), ("HT135a", 14), ("KH9", 9), ("ZA20", 3), ("HT23b", 10))}
         self.assertEqual(gl, {"HT56a": ("SA[", "flax", "SA"), "HT108": ("JU[", "flour", "JU"),
@@ -636,26 +644,29 @@ class R710CurrentCorpus(unittest.TestCase):
                               "KNZb4": ("]JU", "flour", "JU"),
                               "HT135a": ("]MI", "liquid?", "liquid?"), "KH9": ("MI[", "liquid?", "liquid?"),
                               "ZA20": ("]MI[", "liquid?", "liquid?"), "HT23b": ("]MU[", "bovine", "bovine")})
-        self.assertEqual([r for r in before_log.rows if r[1] == "H"], [r for r in self.log.rows if r[1] == "H"])
-        for step in ("G11", "H"):
-            self.assertEqual(len([r for r in self.log.rows if r[1] == step]), self.manifest["corrections"][step], step)
-        self.assertEqual((self.manifest["corrections"]["G11"], self.manifest["corrections"]["H"]), (22, 607))
+        self.assertEqual([r for r in before_log.rows if r[1] == "H"], [r for r in r742_log.rows if r[1] == "H"])
+        self.assertEqual([list(r) for r in r742_log.rows if r[1] == "G11"], prev["g11_rows"])
+        self.assertEqual(len([r for r in r742_log.rows if r[1] == "H"]), prev["step_h"]["r742_rows"])
+        self.assertEqual((len(prev["g11_rows"]), prev["step_h"]["r742_rows"]), (22, 607))
+        self.assertEqual(len([r for r in r742_log.rows if r[1] == "G11"]), self.manifest["corrections"]["G11"])
         self.assertEqual((len(before_log.rows), len(before_log.by_rec)), (1285, 465))
-        self.assertEqual((sum(self.manifest["corrections"].values()), self.manifest["changed_records"]), (1307, 471))
+        self.assertEqual((len(r742_log.rows), len(r742_log.by_rec)), (1307, 471))
+        self.assertEqual(prev["corrections"]["r742"], [1307, 471])
         self.assertIn("r742_module", self.manifest["inputs"])
-        self.assertEqual({r[2] for r in self.log.rows if r[1] == "G11"},
+        self.assertEqual({r[2] for r in r742_log.rows if r[1] == "G11"},
                          {"support_metadata", "site_metadata", "context_metadata", "gloss_as_the_reading"})
-        self.assertEqual({rid: self.committed[rid]["r710"]["corrections"][-2:] for rid in ("HT56a", "PEZg6", "THEZg5")},
+        self.assertEqual({rid: r742_layer[rid]["r710"]["corrections"][-2:] for rid in ("HT56a", "PEZg6", "THEZg5")},
                          {"HT56a": ["G11", "H"], "PEZg6": ["G10", "G11"], "THEZg5": ["G11"]})
-        annotated = {r for r in self.built if self.built[r].get("r710") != before[r].get("r710")}
+        annotated = {r for r in r742_layer if r742_layer[r].get("r710") != before[r].get("r710")}
         self.assertEqual(annotated, set(r742.TEXT) | set(r742.OPEN_VARIANTS) | set(r742.FLAGS_REPLACED)
                          | set(r742.FLAGS))
         self.assertEqual(len(annotated), 28)
-        self.assertEqual((self.manifest["open_variant_records"], self.manifest["open_variants"],
-                          self.manifest["resolved_variant_records"]), (158, 209, 17))
-        self.assertEqual(sum(len(v) for v in self.manifest["flags"].values()), 91)
-        self.assertEqual(self.log.held, before_log.held)
-        self.assertEqual(len(self.log.held), 111)
+        counts = self.mod.r735.annotation_counts(r742_layer)
+        self.assertEqual(counts, prev["annotations"]["r742"])
+        self.assertEqual((counts["open_variant_records"], counts["open_variants"], counts["resolved_variant_records"],
+                          counts["flags"]), (158, 209, 17, 91))
+        self.assertEqual(r742_log.held, before_log.held)
+        self.assertEqual(len(r742_log.held), 111)
         with self.assertRaises(ValueError):                            # R742 is defined on top of R741
             self.mod.build(with_r741=False, with_r742=True)
 
