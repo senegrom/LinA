@@ -46,6 +46,9 @@ R742_SCRIPTS = {"analysis/r742_metadata_errata.py", "analysis/r742_claims_examin
                 "analysis/r742_current_corpus_adoption.py"}
 # R743's scripts (its errata module and its adoption), classified by R743's adoption round: taken out too
 R743_SCRIPTS = {"analysis/r743_petras_first_edition_errata.py", "analysis/r743_current_corpus_adoption.py"}
+# R744's two scripts (its dating table and its test of the commodity mix by date) read the layer as R743 left it;
+# no adoption round has classified them yet: taken out of the scan here
+R744_SCRIPTS = {"analysis/r744_dating_table.py", "analysis/r744_commodity_mix_by_date.py"}
 REPORT = ROOT / "reports" / "r741"
 ADOPTION = REPORT / "current_corpus_adoption.json"
 R714_CURRENT = ROOT / "reports" / "r714" / "current_results.tsv"
@@ -597,7 +600,7 @@ class R741CurrentCorpusAdoption(unittest.TestCase):
         after R741, its adoption stops with a message), R739's census still rebuilds R738's layer and runs, and the
         report records the same. R742's and R743's scripts are classified by their own adoption rounds and taken out
         of the scan here."""
-        later = R742_SCRIPTS | R743_SCRIPTS
+        later = R742_SCRIPTS | R743_SCRIPTS | R744_SCRIPTS
         cons = {k: [f for f in v if f not in later] for k, v in self.mod.consumers().items()}
         self.assertEqual(cons["unclassified"], [])
         self.assertEqual(cons["classified_not_found"], [])
