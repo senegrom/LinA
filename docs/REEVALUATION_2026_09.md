@@ -4577,6 +4577,251 @@ lingots)", have not been held against the layer's records. Not at hand: Hallager
 Rapport 1991-1995, Raison and Pope 1994, Oren et al. 1996, Protonotariou-Deilaki 1990, Sakellarakis and Sakellaraki
 1979, volume II of the Archanes book. As before: SY Za 3's signs, until ArchEph 2008 is at hand.
 
+## 40. The commodity mix by date, registered (R744)
+
+R712's C16 is the synopsis sentence "the corpus is diachronically flat: commodity differences are place (HT vs Khania
+chi2 ~148), not time (early vs late chi2 ~20, permutation p ~0.16)". It rests on R458, and since R742 it fails as
+registered on the current corpus (§38). R742's examination showed why the instrument behind it cannot carry the
+sentence either way: R458's strata are sites (early is Phaistos and Petras; late is Haghia Triada, Zakros and Khania),
+its label turns on single documents, it prints FLAT with no early data at all, and it has no positive control. The
+user's answer 3 of 2026-12-06 ("2-6: yes each", to the question "A registered successor to the claims check that reads
+computed quantities only, and a separate design for the diachronic question (strata by date rather than by site, with
+a positive control)? I recommend yes, as the next analysis round.") is taken as two rounds. R744 is the design for the
+diachronic question; the successor to the claims check follows as a round of its own. R743's commit was pushed first,
+on the user's word of 2026-12-13 ("push. Push a268e57 (R743) to LinA's origin/master."; f6ee3ad..a268e57, the run on
+GitHub is green).
+
+R744 was registered in 73dad6c (`docs/R744_COMMODITY_MIX_BY_DATE_REGISTRATION.md`), together with its script, its
+dating table and its tests, before any commodity token of a stratum taken by date had been tabulated by class. The
+registered run used the script unchanged, and neither the registration nor the script has been edited since (the
+round's test pins both texts).
+
+**The design.**
+- *Dates.* The layer's field `context` dates too few early records: the site filled it from the heads of the entries
+  in Younger's pages only where a record's name is the entry's name, so the two sides of one tablet have no context.
+  By the field alone the early stratum would be eleven records with two commodity tokens.
+  `analysis/r744_dating_table.py` reads the heads again, and the statements of find context that stand over three
+  sections of the pages (Haghia Triada, Zakros, Khania). `reports/r744/dating.tsv` holds the 460 records on a
+  support of account (tablets, lames and bars; 351 documents, the records of one entry being one document), each
+  with the period and the find spot that the pages name for it, if any: 429 have a period (192 from the head of
+  their entry, 237 from a statement over a section) and 96 a find spot. Of the documents, 31 of the 33 early ones
+  have a find spot, and 9 of the 154 late ones with a commodity token. The table dates 119 records that the field
+  leaves empty; where the pages and the field both name a period they agree (310 records). It is a reading of one
+  source's statements of find context, and nothing is written into the layer.
+- *Strata.* EARLY is Middle Minoan (MM IA to MM IIIB), LATE is LM I. There are 33 early documents, ten of them with a
+  commodity token, 19 tokens in all (Phaistos 7 documents with 7 tokens, Malia 2 with 11, Knossos 1 with 1), and 289
+  late ones, 154 with a token, 471 tokens (Haghia Triada 92 with 317, Khania 50 with 116, Zakros 10 with 29, the ARKH
+  records 2 with 9). No site holds commodity tokens in both strata. A contrast of early against late within one place
+  does not exist in this corpus, so the design has no verdict that says "drift". The cut after MM III is R458's own;
+  the registration says that MM III is often counted with LM I as Neopalatial and that the other cut "is as
+  defensible", and that the lead kept R458's line "with the margins in view and the mix in mind", knowing that it
+  puts both large early documents (Malia's, MM III: 11 of the 19 tokens) on the early side. The other cut is a
+  reported arm.
+- *Reader and statistic.* R458's own reader, with R733's one addition (the token QI is the sheep), and R458's
+  chi-square on the pooled tokens of the two strata: the claim's own instrument, called from R458's file.
+- *The test.* The stratum labels are permuted over the documents within bins of document size (1; 2; 3-4; 5-7; 8 or
+  more commodity tokens, by a rule on the late stratum's sizes), 1,000,000 times; a p within three Monte Carlo
+  standard errors of 0.05 is no call. R458 permutes over all tablets, which fills the early stratum with large late
+  ledgers: on a synthetic corpus in which small documents differ from large ones and the strata do not differ, a test
+  of that kind rejects 92.5% of nulls and the stratified one 3% (the script's `--selftest`).
+- *Robustness.* The call must stand with each of the ten early documents left out in turn, and with each of the two
+  early find spots that hold more than one of them: Vano 25 of Phaistos (six documents) and room III 8 of the palace
+  of Malia (two documents, with 11 of the 19 tokens).
+- *Positive control.* Two places of one date, the claim's own yardstick: Khania's documents are planted into the
+  early stratum's profile of sizes (each with probability f) and tested against the rest of Haghia Triada's. Power is
+  the rejection rate at f = 1, and a flat verdict needs 0.80. Two checks of the instrument stand beside it.
+- *Verdicts,* each with its reading fixed: FLAT_WITHIN_POWER (no difference, robust, with power),
+  DIFFERENCE_CONFOUNDED (a robust difference, which cannot be given to time or to place), NOT_DECIDABLE (anything
+  else), INSTRUMENT_FAIL (a check fails).
+
+**Not blind, and reviewed.** R458's tables on nearly the same documents are committed. The registration lists what was
+known (that R458's late table holds no sign of the class HIDE, and that three early documents were known to hold it:
+PH 13, PH 15, and MA 6 in two of its seven tokens) and names the verdict that the lead expected: NOT_DECIDABLE, a call
+DIFFERENT that MA 6 or the room of Malia would turn. The design was reviewed in five rounds by two independent
+reviewers before the commit (24, 7, 5, 4 and 4 findings, of which 15, 4, 2, 1 and 1 were more than wording); every
+finding was taken, one in part, and the registration gives the account, with what no reviewer read. Among what the
+reviews changed: the dating rule had read one of the three statements that stand over a section; the bins were drawn
+by eye and are now made by a rule; the call must stand with each find spot left out as well; and the test leans at
+the real sizes (below), which the registration states with its consequences.
+
+**The verdict is DIFFERENCE_CONFOUNDED** (`reports/r744/commodity_mix_by_date.json`).
+- The test: chi-square 115.46 (null mean 10.71), p = 0.000002 (1 of 1,000,000 permutations), DIFFERENT.
+- Each of the twelve leave-outs calls DIFFERENT: the ten documents with p between 0.000001 and 0.00004; without Vano
+  25, p = 0.0013; without room III 8, the weakest, chi-square 11.75 and p = 0.0219 (the eight singletons alone). By
+  the rule the verdict hangs on that largest p of its thirteen tests.
+- Both checks of the instrument pass (planted nulls are rejected in 0.043 of 2,000 sets, at most 0.0646; Khania
+  against Haghia Triada at full size has chi-square 156.3 and p = 0.00001). The power at f = 1 is 0.971; it is the
+  condition of a flat verdict and plays no part in this one.
+
+The registered reading: dated by find context, the early and the late documents of account differ in the commodity
+signs that the reader names, by more than documents of one size bin differ when the labels are shuffled, and the call
+stands with any one early document or find spot left out. No site holds both strata, so the difference cannot be given
+to time or to place: 'diachronically flat' is not supported, and a drift is not shown.
+
+**The lead's expectation was wrong.** The registration said that a DIFFERENCE_CONFOUNDED "would need the eight
+singletons to carry a call by themselves". They do, at p = 0.0219. And MA 6 left out does not turn the call (p =
+0.00004): MA 4, of the same room, holds the sign in all four of its tokens, which the lead did not know.
+
+**An erratum of the registration.** Its margin says that ten of the 19 early tokens and 27 of the 471 late ones are
+"written with a lost element". What the script counts there is the tokens that hold a `[`. In most of them that is the
+`[?]` of the site's name of a plain sign (`HIDE+[?]` for \*180, `VIR+[?]` for A 100/102: §32, §34); a lost element,
+which the layer writes `+[ ]`, stands in three of the early tokens and in one of the late ones. The run's results
+text prints the margin in the same words. The registration is not edited. No rule reads that margin.
+
+**What the calls rest on** (post hoc: `analysis/r744_after_the_run.py` was written after the verdict was read and
+rewritten after the review below, and nothing in it has a weight). Its part A lists and counts. Its part B counts
+tests exactly, every arrangement of the early label within the registered bins: the thirteen registered tests
+again, and fifteen that nobody registered. The fifteen were first counted by the reviewer of the review after the
+run (below), who made the split by Khania after the late singletons had been listed by site, and who counted more
+tests than the script holds; they were chosen after the result was seen. Counted exactly, the thirteen registered
+tests keep the run's calls: the p on the whole stratum is 0.0000019 (the run's one permutation of 1,000,000), and
+the largest of the thirteen is the leave-out without room III 8, 0.0215.
+- *The whole stratum, and the leave-out without Vano 25: one sign in one room.* The early mix is HIDE 14, VIR 2,
+  FIC 1, GRA 1, VIN 1. The late mix is OLE 106, GRA 104, CYP 80, FIC 68, VIN 47, VIR 40, OLIV 23, TELA 2, OVIS 1, with
+  no HIDE in 471 tokens. HIDE is the site's name for the numbered sign \*180, alone or as the first element of a
+  complex sign. Eleven of the 14 tokens are on MA 4 and MA 6, two tablets of room III 8 of Malia (MM III): six are
+  four complex signs with glyphs of their own (HIDE+B three times, HIDE+L, HIDE+SA+L, HIDE+SA+B), three the sign with
+  a lost element, two the plain sign. Three are singletons of Vano 25 of Phaistos (MM II): on PH 10 and PH 15 the
+  plain sign, on PH 13 the first of a group of two signs; PH 12 holds the sign as the last of a group of three, which
+  counts for VIR by its first. With Vano 25 left out, the statistic's one pooled cell is the room's eleven tokens
+  against 26 late ones (0.99 expected), and the call holds against each of the three parts counted: counted exactly,
+  p = 0.0013 against the whole of it, 0.0046 against Haghia Triada alone, 0.0037 without Khania, 0.0031 against
+  Khania alone.
+- *Where the sign is written.* In the whole layer 16 tokens hold the sign's name, on those six documents and on one
+  roundel, MA Wc 7, which the layer's own fields place in the same room III 8 of Malia (MM IIIB). By glyph the answer
+  is the same: the five code points that the site's list names with HIDE or \*180 stand in 16 words, every one named
+  with HIDE, and once more in the transcription of MA 4b, the erased face that the layer took out of its word lists.
+  No LM I, later or undated record of the layer writes the sign (the two tokens '180' in late records are numerals).
+  Five of the ten early documents with a token count it, and none of the 154 late ones. With the sign set aside the
+  early stratum holds five commodity tokens (VIR 2, FIC, GRA, VIN), all of classes that are frequent in the late
+  stratum.
+- *The leave-out without room III 8: not the sign alone, and not against Haghia Triada.* With eight early tokens a
+  class stands by itself only from 60 tokens, so the sign is not a cell of that statistic. Every thinner class goes
+  into one cell, which holds six of the eight early singletons (the three of the sign, the two VIR, the VIN; 1.99
+  expected) and 113 of the 471 late tokens. Of the late singletons, 17 of Haghia Triada's 39 are in that cell and one
+  of Khania's 24 (Khania's are CYP 13, OLE 5, FIC 4, GRA 1, VIN 1). Counted exactly, the leave-out's p is 0.0215
+  against the whole late stratum (the run's estimate is 0.0219), 0.168 against Haghia Triada alone, 0.172 against the
+  late stratum without Khania, and 0.0019 against Khania alone. It also needs every singleton of Phaistos: with any
+  one of the seven left out as well the p is 0.060 to 0.077, and with the three singletons of the sign left out it
+  is 0.62 (with Knossos's left out, 0.0055). So the leave-out on which the robustness hangs is carried by seven
+  single tokens of Phaistos, set against a late pool of singletons a third of which is Khania's; the three with the
+  sign are needed for it and are not enough. One of the three, PH 10, is the document that Younger heads "label?".
+
+**What the verdict does not say.**
+- Not "drift". The sign stands in two rooms of two sites and in no LM I document of the layer, and that is all the
+  corpus shows: the early documents with a token come from Phaistos, Malia and Knossos, the late ones from Haghia
+  Triada, Khania, Zakros and the ARKH records, and no site holds both. MM III is the latest period that a find
+  context of the sign is given: by the other cut, which puts MM III with LM I, the early stratum is the seven
+  singletons of Phaistos with three tokens of the sign, the late stratum holds the sign eleven times, and with
+  Vano 25 left out one early token is left.
+- Not a difference that is free of place even within one stratum. The registration's condition on the leave-out
+  without room III 8 applies in full: six of its eight singletons, and all three that count the sign, are of one
+  room, and where the documents of a find spot resemble each other that test finds the room, "a difference by place,
+  which the verdict names". For rooms with a mix of their own and nothing else differing, the registration's
+  synthetic worlds end "different, robust" in 0.01 to 0.10. And the late pool against which that leave-out holds is
+  mostly two places, Haghia Triada and Khania, and it does not hold against the larger of them alone (above).
+- Nothing about commodities beyond the reader's list. The reader names 19 of the 62 logogram tokens of the early
+  documents and 471 of the 871 of the late ones, and counts a token by its first element. HIDE is the site's name
+  for a numbered sign; no reading or value is established here.
+- Nothing about documents that are lost, or about the nine undated documents with a token (37 tokens), which enter no
+  test.
+- No date is established: the periods are one source's statements of find context, which is the context of discard.
+
+**Reported, with no weight.**
+- An arm is the one test on other strata or other bins, without the leave-outs: a call, not a verdict. All eight
+  arms call DIFFERENT: without the doubted dates (p below 0.00001); MM II alone, seven singletons (p = 0.0056);
+  MM III alone (p = 0.0024); the other cut, MM II early and MM III with LM I late (p = 0.0130); Haghia Triada alone
+  as the late stratum (p = 0.0002); and the three other ways of cutting the bins (p 0.00002 or less). Under four
+  of them the rule's leave-outs would not all have stood (post hoc): against Haghia Triada alone the leave-out
+  without room III 8 has p = 0.168 (above); with MM II alone and by the other cut the leave-out without Vano 25
+  leaves one token; with MM III alone the leave-out without room III 8 leaves one. Under the other four they
+  stand, by the reviewer's count of the second round, which no committed output holds.
+- Two other nulls for the same statistic: donors cut down to the early sizes, p below 0.00001 (200,000 draws); the
+  labels permuted over all documents, R458's kind, p = 0.0018. The total variation distance between the two mixes is
+  0.757 (null mean 0.317); the distance that weighs each document once is 0.584 (null mean 0.315), p = 0.0024.
+- **At equal size.** The early stratum's chi-square against Haghia Triada alone is 55.40. None of the 2,000 planted
+  nulls reaches it (their median is 6.70), and 43.9% of the sets planted wholly from Khania lie at or below it (their
+  median is 57.58). By the claim's own yardstick the early stratum differs from Haghia Triada about as much as ten
+  documents of Khania do. R458's "144 against 30" compared chi-squares of strata of different sizes, which would hold
+  for one and the same difference of mix (the registration).
+- The control's curve: 0.0430, 0.1635, 0.4300, 0.7445 and 0.9710 of 2,000 planted sets are rejected at f = 0, 0.25,
+  0.5, 0.75 and 1 (by pair of large donors the rate at f = 1 is 52 of 83 at the lowest); against the whole late
+  stratum 0.4370; with the two largest documents alone from Khania 0.4215. R458's kind of test rejects 0.0015 of the
+  planted nulls, where it rejects 92.5% of the self-test's: it errs both ways. Its permuted early strata are ten
+  documents of any size (of Haghia Triada's, 34.5 tokens on average against the planted 17.4); in the self-test's
+  world small documents have another mix than large ones.
+- The whole rule on planted sets, the first 300 of each kind: of planted nulls none end "different, robust", 256 end
+  "no difference, robust" and 44 with a turned call; of sets planted wholly from Khania 3, 4 and 293. So Khania's
+  difference from Haghia Triada, which the full-size check finds at once, ends "different, robust" in one planted
+  set of a hundred at this size: the rule's robustness is hard to reach. These planted sets draw their donors across
+  Haghia Triada and not by room, so they say nothing of what a room with a mix of its own does to the rule (the
+  registration's synthetic rate for that is the 0.01 to 0.10 above).
+- **The lean, measured.** The two large early documents are the largest of their bins, so a permutation gives the
+  early stratum 16 to 19 tokens where the observed one has 19; the design review found that the test then rejects
+  true nulls too often, and the registration says so. On planted nulls at the real sizes (each donor of exactly the
+  early document's number of tokens) the registered test rejects 250 of 2,000 = 0.125. The excess is one donor of the
+  document of seven tokens, HT 94: 234 of its 675 sets; HT 23+150 gives 16 of 622 and HT 50 none of 703, and without
+  HT 94 the rate is 16 of 1,325 = 0.012 (post hoc: HT 94 holds VIR 2, CYP 2, FIC 3 and neither of Haghia Triada's
+  two commonest classes, OLE and GRA). The whole rule ends "different, robust" in one of the first 300 of these
+  nulls, "no difference, robust" in 241 and with a turned call in 58. A p of this test near the line could not be
+  read at its face. The run's p on the whole stratum is two in a million, and the arm with one bin for each size,
+  which does not lean, gives 0.00002; the weakest leave-out is a test of singletons among singletons, which the
+  lean does not touch.
+
+**What follows for C16.** R712's C16 keeps the status that R712's rule gives it: it fails as registered since R742. By
+the mapping that the registration fixed, 'diachronically flat' may not be claimed, because the strata differ; "not
+time" is then without support, and so is "time". The successor to the claims check takes C16 from here.
+
+**After the run.** An independent reviewer read the registration and the run's two outputs, recounted from the layer
+and the dating table through the registered script before opening anything written after the run, then read the
+post hoc script, its test and the changed documents, and recomputed every block of the registered report with the
+registered seeds and found it the same (the block of the test, five leave-outs and the planted nulls at the real
+sizes before that reading, the rest after it): 16 findings, nine of them more than wording, all taken. The first
+form of this section said that the difference "is one sign" and that the leave-out without room III 8 "rests on
+three singletons of Vano 25". The reviewer showed that the sign is not a cell of that leave-out's statistic and that its
+call does not hold against Haghia Triada alone; the lead recounted both with code written for that check, and then
+rewrote the script, its test and this section. The first form also repeated the registration's "written with a lost
+element" (the erratum above), said that the dating table gives every record a period and a find spot, looked for the
+sign by its name alone, and gave the strongest p alone in the summaries.
+
+In a second round the reviewer checked the mends (fifteen mended, one in part), held the rewritten script's exact
+count against counts of the reviewer's own (every arrangement written out on 2,100 made-up cases, 1,510 of them
+with early documents in more than one bin; another enumerator on the seventeen tests that part B then held, two
+registered ones among them; the script's own count of the other eleven registered tests against the run's counts
+of permutations; the registered Monte Carlo test), recounted part A key by key, tried 23 changes of the script
+against its test, and read the rewritten prose whole: eight findings, four of them more than wording, all taken.
+Two corrected the reviewer's own round 1, which the lead had taken over without a count of its own: the rule's
+leave-outs would not all have stood under four of the eight arms, not two; and the registered report was recomputed
+in full after, not before, the reading of the post hoc script. One answered a question of the lead's: a reason that
+the rewrite gave for what R458's kind of test does on the planted nulls did not stand when the reviewer tested it,
+and is taken out. One asked that the glyphs be held against their names place by place, which the script now does.
+
+In a third, narrow round the reviewer found the eight findings of round 2 mended, counted the thirteen registered
+tests with the reviewer's own enumerator and found the script's counts the same, recounted the table of the arms'
+early strata and the place-by-place count of glyph against name, tried 16 changes of the new lines against the
+test with the outputs made again, and read the 20 changed sentences against the outputs: five findings, one of
+them more than wording, all taken. That one corrected the account of round 2 as it stood here, which was in the
+reviewer's own words (the paragraph above has the corrected ones). Of the 16 changes the test had caught seven:
+three of the nine others were behaviour that this layer never exercises (a glyph under another name, the name
+without a glyph, a record whose two lists do not align), five touched the results text alone, and one was no gap.
+
+**What no reviewer read.** The mends of round 3 were written after the last report, and the lead checked them
+alone: the sentence on round 2 as corrected; the count of glyph against name as a function of its own, which the
+test now runs on made-up records and on a record of the layer whose lists are made unequal; the lines of the
+results text that the test now holds word for word or builds from the report's own rows; one heading of that
+text, which named six of the fifteen tests under it; and wording. The script's report is byte for byte what it
+was before these mends. The lead changed the script in memory 23 times, one piece at a time (the reviewer's 16
+kinds as the notes describe them, and seven more), each time with the outputs made again outside the repository
+and the test pointed at them: the test catches all 23, among them the nine that it had not caught, and passes on
+the script as it is (the list and its output are with the design-phase files).
+
+Left open: whether the dating table's periods should fill the layer's field `context` (119 records; the user's call);
+the other rows of R458's table (opener and closer vocabulary, the KU-RO rate, the divider density), which keep R458's
+strata by site; a lead for a layer round, which the lead has not checked: by the reviewer's reading of Younger's
+page, PH 12 a has \*180 and \*339 joined and VIR apart from them, in another order than the layer's group, and
+PH 13 a has \*328 and \*180 apart, where the layer follows the site's joined groups; and what the corpus cannot
+answer, whether the sign's absence from the LM I documents is a matter of date or of place.
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

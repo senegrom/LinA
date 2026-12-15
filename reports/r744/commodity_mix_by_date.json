@@ -1,0 +1,1409 @@
+{
+ "round": "R744",
+ "registration": {
+  "file": "docs/R744_COMMODITY_MIX_BY_DATE_REGISTRATION.md",
+  "text_sha256": "bfd6355b3535eaff9f007b33e50f0925de72ef241965d12af2dc20a170f8fa2c"
+ },
+ "inputs": {
+  "layer_sha256": "2a2a7e7590348bfd26785b1a6743dab1b7b58b2b885f8559da6872065e8e5208",
+  "dating_text_sha256": "8963da64c1f853dcef9539c88201f9e048d6ce65e416877f448a4ce0c386c29f",
+  "dating_script_text_sha256": "f737fcdf315c297297da6b8e86a26c577729a5d29b1b59983fd5b96ded6dd947",
+  "r458_script_text_sha256": "8c797e1e99233a8a93e02e677aed381f93a3aff7640a6d066a5de2b72428b73a"
+ },
+ "constants": {
+  "alpha": 0.05,
+  "bins": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    8,
+    1000000000
+   ]
+  ],
+  "bin_min": 15,
+  "wide_bins": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    1000000000
+   ]
+  ],
+  "wide_min": 20,
+  "n_main": 1000000,
+  "n_loo": 1000000,
+  "n_arm": 200000,
+  "n_full": 100000,
+  "n_thin": 200000,
+  "n_label": 200000,
+  "f_grid": [
+   0.0,
+   0.25,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "b_pc": 2000,
+  "n_pc": 2000,
+  "rule_sets": 300,
+  "largest": 2,
+  "power_min": 0.8,
+  "size_gate": 0.06462019151721345,
+  "full_gate": 0.001,
+  "seeds": {
+   "main": 744001,
+   "loo": 744100,
+   "loo_spot": 744150,
+   "arm": 744200,
+   "full": 744300,
+   "thin": 744400,
+   "label": 744500,
+   "planted": 744600,
+   "planted_largest": 744650,
+   "planted_exact": 744660,
+   "selftest": 744900,
+   "planted_test": 10000000,
+   "unstratified_on_planted": 20000000,
+   "largest_test": 30000000,
+   "whole_late_test": 40000000,
+   "rule": 50000000,
+   "exact_test": 60000000,
+   "rule_exact": 70000000
+  }
+ },
+ "margins": {
+  "total": {
+   "EARLY": [
+    33,
+    10,
+    19
+   ],
+   "LATE": [
+    289,
+    154,
+    471
+   ],
+   "OTHER": [
+    5,
+    1,
+    1
+   ],
+   "UNDATED": [
+    24,
+    9,
+    37
+   ]
+  },
+  "by_site": {
+   "EARLY": {
+    "Kea": [
+     1,
+     0,
+     0
+    ],
+    "Knossos": [
+     4,
+     1,
+     1
+    ],
+    "Malia": [
+     6,
+     2,
+     11
+    ],
+    "Phaistos": [
+     22,
+     7,
+     7
+    ]
+   },
+   "LATE": {
+    "Arkhalkhori": [
+     7,
+     2,
+     9
+    ],
+    "Gournia": [
+     1,
+     0,
+     0
+    ],
+    "Haghia Triada": [
+     151,
+     92,
+     317
+    ],
+    "Khania": [
+     94,
+     50,
+     116
+    ],
+    "Palaikastro": [
+     1,
+     0,
+     0
+    ],
+    "Pyrgos": [
+     1,
+     0,
+     0
+    ],
+    "Thera": [
+     3,
+     0,
+     0
+    ],
+    "Zakros": [
+     31,
+     10,
+     29
+    ]
+   },
+   "OTHER": {
+    "Khania": [
+     4,
+     1,
+     1
+    ],
+    "Milos": [
+     1,
+     0,
+     0
+    ]
+   },
+   "UNDATED": {
+    "Kea": [
+     1,
+     0,
+     0
+    ],
+    "Khania": [
+     3,
+     2,
+     8
+    ],
+    "Knossos": [
+     4,
+     0,
+     0
+    ],
+    "Palaikastro": [
+     1,
+     0,
+     0
+    ],
+    "Papourou": [
+     1,
+     0,
+     0
+    ],
+    "Petras": [
+     2,
+     1,
+     4
+    ],
+    "Phaistos": [
+     5,
+     2,
+     4
+    ],
+    "Pyrgos": [
+     1,
+     0,
+     0
+    ],
+    "Thera": [
+     3,
+     2,
+     2
+    ],
+    "Tylissos": [
+     2,
+     2,
+     19
+    ],
+    "Zominthos": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  "by_period": {
+   "EARLY": {
+    "MMII": [
+     21,
+     7,
+     7
+    ],
+    "MMIIA": [
+     1,
+     0,
+     0
+    ],
+    "MMIII": [
+     8,
+     2,
+     11
+    ],
+    "MMIIIB": [
+     1,
+     0,
+     0
+    ],
+    "MMIIIB?": [
+     2,
+     1,
+     1
+    ]
+   },
+   "LATE": {
+    "LMI": [
+     1,
+     0,
+     0
+    ],
+    "LMIA": [
+     3,
+     0,
+     0
+    ],
+    "LMIB": [
+     275,
+     149,
+     465
+    ],
+    "LMIB?": [
+     10,
+     5,
+     6
+    ]
+   },
+   "OTHER": {
+    "LBI": [
+     1,
+     0,
+     0
+    ],
+    "LMII": [
+     1,
+     0,
+     0
+    ],
+    "LMIIIA": [
+     2,
+     1,
+     1
+    ],
+    "LMIIIC": [
+     1,
+     0,
+     0
+    ]
+   },
+   "UNDATED": {
+    "none": [
+     24,
+     9,
+     37
+    ]
+   }
+  },
+  "sizes": {
+   "EARLY": {
+    "1": 8,
+    "4": 1,
+    "7": 1
+   },
+   "LATE": {
+    "1": 69,
+    "2": 28,
+    "3": 12,
+    "4": 10,
+    "5": 8,
+    "6": 6,
+    "7": 5,
+    "8": 9,
+    "9": 1,
+    "10": 2,
+    "11": 1,
+    "12": 1,
+    "14": 1,
+    "21": 1
+   },
+   "OTHER": {
+    "1": 1
+   },
+   "UNDATED": {
+    "1": 3,
+    "2": 3,
+    "4": 1,
+    "6": 1,
+    "18": 1
+   }
+  },
+  "sizes_of_the_late_documents_by_site": {
+   "Arkhalkhori": {
+    "1": 1,
+    "8": 1
+   },
+   "Haghia Triada": {
+    "1": 39,
+    "2": 14,
+    "3": 5,
+    "4": 9,
+    "5": 6,
+    "6": 4,
+    "7": 3,
+    "8": 6,
+    "9": 1,
+    "10": 2,
+    "12": 1,
+    "14": 1,
+    "21": 1
+   },
+   "Khania": {
+    "1": 24,
+    "2": 13,
+    "3": 6,
+    "5": 2,
+    "6": 2,
+    "7": 1,
+    "8": 1,
+    "11": 1
+   },
+   "Zakros": {
+    "1": 5,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "7": 1,
+    "8": 1
+   }
+  },
+  "bins_by_the_rule": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    8,
+    1000000000
+   ]
+  ],
+  "reach": {
+   "EARLY": {
+    "logogram_tokens": 62,
+    "named_tokens": 19,
+    "documents_with_a_logogram": 20,
+    "of_them_with_none_named": 10,
+    "named_with_a_lost_element": 10
+   },
+   "LATE": {
+    "logogram_tokens": 871,
+    "named_tokens": 471,
+    "documents_with_a_logogram": 221,
+    "of_them_with_none_named": 67,
+    "named_with_a_lost_element": 27
+   },
+   "OTHER": {
+    "logogram_tokens": 5,
+    "named_tokens": 1,
+    "documents_with_a_logogram": 4,
+    "of_them_with_none_named": 3,
+    "named_with_a_lost_element": 0
+   },
+   "UNDATED": {
+    "logogram_tokens": 77,
+    "named_tokens": 37,
+    "documents_with_a_logogram": 15,
+    "of_them_with_none_named": 6,
+    "named_with_a_lost_element": 3
+   }
+  },
+  "early_find_spots": {
+   "Knossos, Corridor by SE Insula": [
+    1,
+    1
+   ],
+   "Malia, Palace room III 8": [
+    2,
+    11
+   ],
+   "Phaistos, Vano 25": [
+    6,
+    6
+   ],
+   "Phaistos, between Vani LIII & LV": [
+    1,
+    1
+   ]
+  },
+  "undated_with_tokens": {
+   "KH103": 6,
+   "KH104": 2,
+   "PE 1": 4,
+   "PH(?) 31": 2,
+   "PH 1": 2,
+   "THE small page? tablet fragment 2": 1,
+   "THE small page? tablet fragment 3": 1,
+   "TY 2": 1,
+   "TY 3": 18
+  },
+  "sites_with_tokens_in_both_strata": [],
+  "by_the_layers_field_alone": {
+   "records": 11,
+   "commodity_tokens": 2
+  }
+ },
+ "early": {
+  "documents": [
+   {
+    "id": "KN 28",
+    "site": "Knossos",
+    "period": "MMIIIB",
+    "doubted": true,
+    "spot": "Knossos, Corridor by SE Insula",
+    "tokens": [
+     "GRA"
+    ]
+   },
+   {
+    "id": "MA 4",
+    "site": "Malia",
+    "period": "MMIII",
+    "doubted": false,
+    "spot": "Malia, Palace room III 8",
+    "tokens": [
+     "HIDE",
+     "HIDE",
+     "HIDE",
+     "HIDE"
+    ]
+   },
+   {
+    "id": "MA 6",
+    "site": "Malia",
+    "period": "MMIII",
+    "doubted": false,
+    "spot": "Malia, Palace room III 8",
+    "tokens": [
+     "HIDE",
+     "HIDE",
+     "HIDE",
+     "HIDE",
+     "HIDE",
+     "HIDE",
+     "HIDE"
+    ]
+   },
+   {
+    "id": "PH 10",
+    "site": "Phaistos",
+    "period": "MMII",
+    "doubted": false,
+    "spot": "Phaistos, Vano 25",
+    "tokens": [
+     "HIDE"
+    ]
+   },
+   {
+    "id": "PH 12",
+    "site": "Phaistos",
+    "period": "MMII",
+    "doubted": false,
+    "spot": "Phaistos, Vano 25",
+    "tokens": [
+     "VIR"
+    ]
+   },
+   {
+    "id": "PH 13",
+    "site": "Phaistos",
+    "period": "MMII",
+    "doubted": false,
+    "spot": "Phaistos, Vano 25",
+    "tokens": [
+     "HIDE"
+    ]
+   },
+   {
+    "id": "PH 14",
+    "site": "Phaistos",
+    "period": "MMII",
+    "doubted": false,
+    "spot": "Phaistos, Vano 25",
+    "tokens": [
+     "FIC"
+    ]
+   },
+   {
+    "id": "PH 15",
+    "site": "Phaistos",
+    "period": "MMII",
+    "doubted": false,
+    "spot": "Phaistos, Vano 25",
+    "tokens": [
+     "HIDE"
+    ]
+   },
+   {
+    "id": "PH 25",
+    "site": "Phaistos",
+    "period": "MMII",
+    "doubted": false,
+    "spot": "Phaistos, between Vani LIII & LV",
+    "tokens": [
+     "VIN"
+    ]
+   },
+   {
+    "id": "PH 8",
+    "site": "Phaistos",
+    "period": "MMII",
+    "doubted": false,
+    "spot": "Phaistos, Vano 25",
+    "tokens": [
+     "VIR"
+    ]
+   }
+  ],
+  "mix": {
+   "HIDE": 14,
+   "VIR": 2,
+   "FIC": 1,
+   "GRA": 1,
+   "VIN": 1
+  }
+ },
+ "late": {
+  "documents": 154,
+  "mix": {
+   "OLE": 106,
+   "GRA": 104,
+   "CYP": 80,
+   "FIC": 68,
+   "VIN": 47,
+   "VIR": 40,
+   "OLIV": 23,
+   "TELA": 2,
+   "OVIS": 1
+  },
+  "mix_by_site": {
+   "Arkhalkhori": {
+    "GRA": 5,
+    "OLE": 2,
+    "OLIV": 1,
+    "VIN": 1
+   },
+   "Haghia Triada": {
+    "OLE": 96,
+    "GRA": 78,
+    "FIC": 43,
+    "VIN": 32,
+    "VIR": 31,
+    "CYP": 17,
+    "OLIV": 17,
+    "TELA": 2,
+    "OVIS": 1
+   },
+   "Khania": {
+    "CYP": 63,
+    "FIC": 23,
+    "GRA": 9,
+    "VIR": 9,
+    "OLE": 7,
+    "VIN": 5
+   },
+   "Zakros": {
+    "GRA": 12,
+    "VIN": 9,
+    "OLIV": 5,
+    "FIC": 2,
+    "OLE": 1
+   }
+  }
+ },
+ "test": {
+  "chi2": 115.45816591927527,
+  "tvd": 0.7571795731366633,
+  "p": 1.999998000002e-06,
+  "exceed": 1,
+  "n_perm": 1000000,
+  "seed": 744001,
+  "mc_se_at_p": 1.4142114410546961e-06,
+  "call": "DIFFERENT",
+  "null_mean_chi2": 10.7090587371447,
+  "early_documents": 10,
+  "late_documents": 154,
+  "early_tokens": 19,
+  "late_tokens": 471,
+  "classes": 10,
+  "bins_that_vary": 3,
+  "log10_arrangements": 12.985846354105114,
+  "null_q95_chi2": 27.021768105449553,
+  "null_mean_tvd": 0.3170000309289662,
+  "null_q95_tvd": 0.48949135679641836,
+  "by_document": {
+   "distance": 0.5838737561140158,
+   "p": 0.002375997624002376,
+   "exceed": 2375,
+   "null_mean": 0.31499693586036065
+  }
+ },
+ "leave_one_out": {
+  "rows": [
+   {
+    "left_out": "KN 28",
+    "kind": "document",
+    "spot": "Knossos, Corridor by SE Insula",
+    "documents": 1,
+    "tokens": 1,
+    "chi2": 123.19857723644245,
+    "p": 1.999998000002e-06,
+    "exceed": 1,
+    "n_perm": 1000000,
+    "seed": 744100,
+    "call": "DIFFERENT"
+   },
+   {
+    "left_out": "MA 4",
+    "kind": "document",
+    "spot": "Malia, Palace room III 8",
+    "documents": 1,
+    "tokens": 4,
+    "chi2": 82.07193535625272,
+    "p": 3.999996000004e-05,
+    "exceed": 39,
+    "n_perm": 1000000,
+    "seed": 744101,
+    "call": "DIFFERENT"
+   },
+   {
+    "left_out": "MA 6",
+    "kind": "document",
+    "spot": "Malia, Palace room III 8",
+    "documents": 1,
+    "tokens": 7,
+    "chi2": 54.764296829762586,
+    "p": 3.6999963000037e-05,
+    "exceed": 36,
+    "n_perm": 1000000,
+    "seed": 744102,
+    "call": "DIFFERENT"
+   },
+   {
+    "left_out": "PH 10",
+    "kind": "document",
+    "spot": "Phaistos, Vano 25",
+    "documents": 1,
+    "tokens": 1,
+    "chi2": 107.48442800987283,
+    "p": 1.4999985000015e-05,
+    "exceed": 14,
+    "n_perm": 1000000,
+    "seed": 744103,
+    "call": "DIFFERENT"
+   },
+   {
+    "left_out": "PH 12",
+    "kind": "document",
+    "spot": "Phaistos, Vano 25",
+    "documents": 1,
+    "tokens": 1,
+    "chi2": 121.46893979812083,
+    "p": 3.999996000004e-06,
+    "exceed": 3,
+    "n_perm": 1000000,
+    "seed": 744104,
+    "call": "DIFFERENT"
+   },
+   {
+    "left_out": "PH 13",
+    "kind": "document",
+    "spot": "Phaistos, Vano 25",
+    "documents": 1,
+    "tokens": 1,
+    "chi2": 107.48442800987283,
+    "p": 1.1999988000012e-05,
+    "exceed": 11,
+    "n_perm": 1000000,
+    "seed": 744105,
+    "call": "DIFFERENT"
+   },
+   {
+    "left_out": "PH 14",
+    "kind": "document",
+    "spot": "Phaistos, Vano 25",
+    "documents": 1,
+    "tokens": 1,
+    "chi2": 123.05842874835709,
+    "p": 1.999998000002e-06,
+    "exceed": 1,
+    "n_perm": 1000000,
+    "seed": 744106,
+    "call": "DIFFERENT"
+   },
+   {
+    "left_out": "PH 15",
+    "kind": "document",
+    "spot": "Phaistos, Vano 25",
+    "documents": 1,
+    "tokens": 1,
+    "chi2": 107.48442800987283,
+    "p": 1.7999982000018e-05,
+    "exceed": 17,
+    "n_perm": 1000000,
+    "seed": 744107,
+    "call": "DIFFERENT"
+   },
+   {
+    "left_out": "PH 25",
+    "kind": "document",
+    "spot": "Phaistos, between Vani LIII & LV",
+    "documents": 1,
+    "tokens": 1,
+    "chi2": 122.87959343803985,
+    "p": 9.99999000001e-07,
+    "exceed": 0,
+    "n_perm": 1000000,
+    "seed": 744108,
+    "call": "DIFFERENT"
+   },
+   {
+    "left_out": "PH 8",
+    "kind": "document",
+    "spot": "Phaistos, Vano 25",
+    "documents": 1,
+    "tokens": 1,
+    "chi2": 121.46893979812083,
+    "p": 2.999997000003e-06,
+    "exceed": 2,
+    "n_perm": 1000000,
+    "seed": 744109,
+    "call": "DIFFERENT"
+   },
+   {
+    "left_out": "Malia, Palace room III 8",
+    "kind": "find spot",
+    "spot": "Malia, Palace room III 8",
+    "documents": 2,
+    "tokens": 11,
+    "chi2": 11.747639849810504,
+    "p": 0.021875978124021877,
+    "exceed": 21875,
+    "n_perm": 1000000,
+    "seed": 744151,
+    "call": "DIFFERENT"
+   },
+   {
+    "left_out": "Phaistos, Vano 25",
+    "kind": "find spot",
+    "spot": "Phaistos, Vano 25",
+    "documents": 6,
+    "tokens": 6,
+    "chi2": 112.91781402736815,
+    "p": 0.001306998693001307,
+    "exceed": 1306,
+    "n_perm": 1000000,
+    "seed": 744152,
+    "call": "DIFFERENT"
+   }
+  ],
+  "turned_by": [],
+  "robust": true,
+  "find_spots": {
+   "Knossos, Corridor by SE Insula": [
+    "KN 28"
+   ],
+   "Malia, Palace room III 8": [
+    "MA 4",
+    "MA 6"
+   ],
+   "Phaistos, Vano 25": [
+    "PH 10",
+    "PH 12",
+    "PH 13",
+    "PH 14",
+    "PH 15",
+    "PH 8"
+   ],
+   "Phaistos, between Vani LIII & LV": [
+    "PH 25"
+   ]
+  }
+ },
+ "checks": {
+  "size": {
+   "rate_at_f0": 0.043,
+   "at_most": 0.06462019151721345,
+   "passes": true
+  },
+  "full": {
+   "p": 9.99990000099999e-06,
+   "exceed": 0,
+   "n_perm": 100000,
+   "seed": 744300,
+   "chi2": 156.32008748328715,
+   "at_most": 0.001,
+   "passes": true,
+   "documents": [
+    50,
+    92
+   ],
+   "tokens": [
+    116,
+    317
+   ]
+  }
+ },
+ "positive_control": {
+  "reference": "Haghia Triada",
+  "alternative": "Khania",
+  "profile": [
+   7,
+   4,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "profile_documents": [
+   "MA 6",
+   "MA 4",
+   "KN 28",
+   "PH 10",
+   "PH 12",
+   "PH 13",
+   "PH 14",
+   "PH 15",
+   "PH 25",
+   "PH 8"
+  ],
+  "places_of_the_find_spots": [
+   [
+    0,
+    1
+   ],
+   [
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ]
+  ],
+  "reference_documents": 92,
+  "alternative_documents": 50,
+  "rows": [
+   {
+    "f": 0.0,
+    "planted_sets": 2000,
+    "permutations_each": 2000,
+    "rejected": 86,
+    "rate": 0.043,
+    "mc_se": 0.004536022486716748,
+    "documents_from_the_alternative": 0,
+    "donors_cut_down": 0,
+    "donors_short": 2231,
+    "donors_from_the_other_place": 0,
+    "planted_tokens": {
+     "least": 16,
+     "mean": 17.433,
+     "most": 19
+    },
+    "unstratified_rejected": 3,
+    "unstratified_rate": 0.0015
+   },
+   {
+    "f": 0.25,
+    "planted_sets": 2000,
+    "permutations_each": 2000,
+    "rejected": 327,
+    "rate": 0.1635,
+    "mc_se": 0.008269454335081609,
+    "documents_from_the_alternative": 5037,
+    "donors_cut_down": 0,
+    "donors_short": 2592,
+    "donors_from_the_other_place": 0,
+    "planted_tokens": {
+     "least": 16,
+     "mean": 17.2775,
+     "most": 19
+    }
+   },
+   {
+    "f": 0.5,
+    "planted_sets": 2000,
+    "permutations_each": 2000,
+    "rejected": 860,
+    "rate": 0.43,
+    "mc_se": 0.011070230349906908,
+    "documents_from_the_alternative": 10037,
+    "donors_cut_down": 0,
+    "donors_short": 2891,
+    "donors_from_the_other_place": 0,
+    "planted_tokens": {
+     "least": 16,
+     "mean": 17.1185,
+     "most": 19
+    }
+   },
+   {
+    "f": 0.75,
+    "planted_sets": 2000,
+    "permutations_each": 2000,
+    "rejected": 1489,
+    "rate": 0.7445,
+    "mc_se": 0.009752429184567299,
+    "documents_from_the_alternative": 15073,
+    "donors_cut_down": 0,
+    "donors_short": 3280,
+    "donors_from_the_other_place": 0,
+    "planted_tokens": {
+     "least": 16,
+     "mean": 16.943,
+     "most": 19
+    }
+   },
+   {
+    "f": 1.0,
+    "planted_sets": 2000,
+    "permutations_each": 2000,
+    "rejected": 1942,
+    "rate": 0.971,
+    "mc_se": 0.0037522659820433853,
+    "documents_from_the_alternative": 20000,
+    "donors_cut_down": 0,
+    "donors_short": 3595,
+    "donors_from_the_other_place": 0,
+    "planted_tokens": {
+     "least": 16,
+     "mean": 16.792,
+     "most": 18
+    },
+    "against_the_whole_late_rejected": 874,
+    "against_the_whole_late_rate": 0.437,
+    "by_pair_of_large_donors": [
+     {
+      "largest": "KH 11",
+      "second": "KH 15",
+      "sets": 72,
+      "rejected": 72
+     },
+     {
+      "largest": "KH 11",
+      "second": "KH 20",
+      "sets": 67,
+      "rejected": 67
+     },
+     {
+      "largest": "KH 11",
+      "second": "KH 5",
+      "sets": 65,
+      "rejected": 65
+     },
+     {
+      "largest": "KH 11",
+      "second": "KH 61",
+      "sets": 74,
+      "rejected": 73
+     },
+     {
+      "largest": "KH 11",
+      "second": "KH 86",
+      "sets": 67,
+      "rejected": 67
+     },
+     {
+      "largest": "KH 11",
+      "second": "KH 91",
+      "sets": 60,
+      "rejected": 60
+     },
+     {
+      "largest": "KH 14",
+      "second": "KH 15",
+      "sets": 74,
+      "rejected": 74
+     },
+     {
+      "largest": "KH 14",
+      "second": "KH 20",
+      "sets": 55,
+      "rejected": 55
+     },
+     {
+      "largest": "KH 14",
+      "second": "KH 5",
+      "sets": 57,
+      "rejected": 57
+     },
+     {
+      "largest": "KH 14",
+      "second": "KH 61",
+      "sets": 57,
+      "rejected": 57
+     },
+     {
+      "largest": "KH 14",
+      "second": "KH 86",
+      "sets": 79,
+      "rejected": 79
+     },
+     {
+      "largest": "KH 14",
+      "second": "KH 91",
+      "sets": 59,
+      "rejected": 56
+     },
+     {
+      "largest": "KH 58",
+      "second": "KH 15",
+      "sets": 67,
+      "rejected": 67
+     },
+     {
+      "largest": "KH 58",
+      "second": "KH 20",
+      "sets": 71,
+      "rejected": 71
+     },
+     {
+      "largest": "KH 58",
+      "second": "KH 5",
+      "sets": 62,
+      "rejected": 62
+     },
+     {
+      "largest": "KH 58",
+      "second": "KH 61",
+      "sets": 57,
+      "rejected": 57
+     },
+     {
+      "largest": "KH 58",
+      "second": "KH 86",
+      "sets": 84,
+      "rejected": 84
+     },
+     {
+      "largest": "KH 58",
+      "second": "KH 91",
+      "sets": 55,
+      "rejected": 55
+     },
+     {
+      "largest": "KH 8",
+      "second": "KH 15",
+      "sets": 58,
+      "rejected": 58
+     },
+     {
+      "largest": "KH 8",
+      "second": "KH 20",
+      "sets": 78,
+      "rejected": 77
+     },
+     {
+      "largest": "KH 8",
+      "second": "KH 5",
+      "sets": 61,
+      "rejected": 60
+     },
+     {
+      "largest": "KH 8",
+      "second": "KH 61",
+      "sets": 76,
+      "rejected": 70
+     },
+     {
+      "largest": "KH 8",
+      "second": "KH 86",
+      "sets": 69,
+      "rejected": 69
+     },
+     {
+      "largest": "KH 8",
+      "second": "KH 91",
+      "sets": 83,
+      "rejected": 52
+     },
+     {
+      "largest": "KH 9",
+      "second": "KH 15",
+      "sets": 64,
+      "rejected": 63
+     },
+     {
+      "largest": "KH 9",
+      "second": "KH 20",
+      "sets": 66,
+      "rejected": 66
+     },
+     {
+      "largest": "KH 9",
+      "second": "KH 5",
+      "sets": 52,
+      "rejected": 52
+     },
+     {
+      "largest": "KH 9",
+      "second": "KH 61",
+      "sets": 67,
+      "rejected": 64
+     },
+     {
+      "largest": "KH 9",
+      "second": "KH 86",
+      "sets": 61,
+      "rejected": 61
+     },
+     {
+      "largest": "KH 9",
+      "second": "KH 91",
+      "sets": 83,
+      "rejected": 72
+     }
+    ]
+   }
+  ],
+  "power_at_f1": 0.971,
+  "largest_alone": {
+   "largest": 2,
+   "planted_sets": 2000,
+   "permutations_each": 2000,
+   "rejected": 843,
+   "rate": 0.4215,
+   "mc_se": 0.01104168805029376
+  },
+  "the_whole_rule": {
+   "0.0": {
+    "sets": 300,
+    "DIFFERENT and robust": 0,
+    "SAME and robust": 256,
+    "turned": 44
+   },
+   "1.0": {
+    "sets": 300,
+    "DIFFERENT and robust": 3,
+    "SAME and robust": 4,
+    "turned": 293
+   }
+  },
+  "nulls_at_the_real_sizes": {
+   "planted_sets": 2000,
+   "permutations_each": 2000,
+   "rejected": 250,
+   "rate": 0.125,
+   "mc_se": 0.00739509972887452,
+   "sets_with_the_whole_profile": 2000,
+   "by_donor_of_the_largest": [
+    {
+     "donor": "HT 23+150",
+     "sets": 622,
+     "rejected": 16
+    },
+    {
+     "donor": "HT 50",
+     "sets": 703,
+     "rejected": 0
+    },
+    {
+     "donor": "HT 94",
+     "sets": 675,
+     "rejected": 234
+    }
+   ],
+   "the_whole_rule": {
+    "sets": 300,
+    "DIFFERENT and robust": 1,
+    "SAME and robust": 241,
+    "turned": 58
+   }
+  }
+ },
+ "verdict": "DIFFERENCE_CONFOUNDED",
+ "reasons": [],
+ "reading": "Dated by find context, the early and the late documents of account differ in the commodity signs that the reader names, by more than documents of one size bin differ when the labels are shuffled, and the call stands with any one early document or find spot left out. No site holds both strata, so the difference cannot be given to time or to place: 'diachronically flat' is not supported, and a drift is not shown.",
+ "reported": {
+  "thinned_donor_null": {
+   "chi2": 115.45816591927527,
+   "p": 4.9999750001249995e-06,
+   "exceed": 0,
+   "n_draws": 200000,
+   "seed": 744400,
+   "call": "DIFFERENT"
+  },
+  "unstratified_label_permutation": {
+   "chi2": 115.45816591927527,
+   "p": 0.0017799911000444997,
+   "exceed": 355,
+   "n_perm": 200000,
+   "seed": 744500,
+   "call": "DIFFERENT"
+  },
+  "where_the_statistic_stands": {
+   "chi2_early_against_reference": 55.400823434803876,
+   "share_of_planted_nulls_at_or_above": 0.0,
+   "share_of_planted_f1_at_or_below": 0.439,
+   "planted_null_median": 6.699199445120928,
+   "planted_f1_median": 57.58329561227097
+  },
+  "arms": [
+   {
+    "arm": "no doubted dates",
+    "early_documents": 9,
+    "late_documents": 149,
+    "early_tokens": 18,
+    "late_tokens": 465,
+    "chi2": 121.5273850505537,
+    "tvd": 0.8028673835125448,
+    "p": 4.9999750001249995e-06,
+    "exceed": 0,
+    "n_perm": 200000,
+    "seed": 744200,
+    "call": "DIFFERENT"
+   },
+   {
+    "arm": "MM II alone",
+    "early_documents": 7,
+    "late_documents": 154,
+    "early_tokens": 7,
+    "late_tokens": 471,
+    "chi2": 14.865202427320046,
+    "tvd": 0.6724294813466788,
+    "p": 0.005559972200138999,
+    "exceed": 1111,
+    "n_perm": 200000,
+    "seed": 744201,
+    "call": "DIFFERENT"
+   },
+   {
+    "arm": "MM III alone",
+    "early_documents": 3,
+    "late_documents": 154,
+    "early_tokens": 12,
+    "late_tokens": 471,
+    "chi2": 52.9488322717622,
+    "tvd": 0.9166666666666666,
+    "p": 0.0023849880750596245,
+    "exceed": 476,
+    "n_perm": 200000,
+    "seed": 744202,
+    "call": "DIFFERENT"
+   },
+   {
+    "arm": "MM II early; MM III and LM I late",
+    "early_documents": 7,
+    "late_documents": 157,
+    "early_tokens": 7,
+    "late_tokens": 483,
+    "chi2": 10.384531352414243,
+    "tvd": 0.6563146997929606,
+    "p": 0.013024934875325623,
+    "exceed": 2604,
+    "n_perm": 200000,
+    "seed": 744203,
+    "call": "DIFFERENT"
+   },
+   {
+    "arm": "late = Haghia Triada alone",
+    "early_documents": 10,
+    "late_documents": 92,
+    "early_tokens": 19,
+    "late_tokens": 317,
+    "chi2": 55.400823434803876,
+    "tvd": 0.7443134650506392,
+    "p": 0.00020999895000524998,
+    "exceed": 41,
+    "n_perm": 200000,
+    "seed": 744204,
+    "call": "DIFFERENT"
+   },
+   {
+    "arm": "the first bins (1; 2; 3; 4-5; 6-8; 9 or more)",
+    "early_documents": 10,
+    "late_documents": 154,
+    "early_tokens": 19,
+    "late_tokens": 471,
+    "chi2": 115.45816591927527,
+    "tvd": 0.7571795731366633,
+    "p": 4.9999750001249995e-06,
+    "exceed": 0,
+    "n_perm": 200000,
+    "seed": 744205,
+    "call": "DIFFERENT"
+   },
+   {
+    "arm": "one size per bin",
+    "early_documents": 10,
+    "late_documents": 154,
+    "early_tokens": 19,
+    "late_tokens": 471,
+    "chi2": 115.45816591927527,
+    "tvd": 0.7571795731366633,
+    "p": 1.9999900000499998e-05,
+    "exceed": 3,
+    "n_perm": 200000,
+    "seed": 744206,
+    "call": "DIFFERENT"
+   },
+   {
+    "arm": "the rule of the bins at 20 (1; 2; 3-4; 5 or more)",
+    "early_documents": 10,
+    "late_documents": 154,
+    "early_tokens": 19,
+    "late_tokens": 471,
+    "chi2": 115.45816591927527,
+    "tvd": 0.7571795731366633,
+    "p": 9.999950000249999e-06,
+    "exceed": 1,
+    "n_perm": 200000,
+    "seed": 744207,
+    "call": "DIFFERENT"
+   }
+  ]
+ }
+}

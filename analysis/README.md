@@ -12,11 +12,12 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r743`
+- 2026 reevaluation programme: `r687`–`r744`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with `r722` unused and two
   scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741` and `r743` (the errata data and the adoption re-runs), and three under `r742` (the errata data, an
-  examination of R712's claims and the adoption re-runs).
+  examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered analysis
+  and the lists and exact counts made after its run).
 
 The filename gap is intentional. A substantive correction belongs in a new
 round that cites the old one; cosmetic rewrites of historical scripts destroy
@@ -1266,6 +1267,47 @@ no planted case. R742's tests rebuild R742's layer with build(with_r743=False), 
 values as R742 left them to the manifest committed at f6ee3ad, and its adoption test reads the values before R743 from
 `reports/r743/before_r743.json`; R728's to R742's tests of the readers leave R743's two scripts out of their scan by
 name.
+
+R744 is the registered design for the diachronic question, one of the two halves of the user's answer 3 of 2026-12-06
+(`r744_dating_table.py`, `r744_commodity_mix_by_date.py`; `r744_after_the_run.py` post hoc). The registration
+(`../docs/R744_COMMODITY_MIX_BY_DATE_REGISTRATION.md`) governs, and the test pins its text and the script's.
+`r744_dating_table.py` (features only) reads the heads of the entries in Younger's pages, and the statements of find
+context over three of their sections, and writes `reports/r744/dating.tsv`: the 460 records on a support of account
+with their documents (351), each with the period and the find spot that the pages name for it, if any (429 with a
+period, 96 with a find spot; 119 records dated that the layer's field leaves empty). It needs Younger's pages
+(`LINA_R736_INPUTS`) to rebuild the table; the registered script reads the committed table.
+`r744_commodity_mix_by_date.py` has three modes: `--selftest` (synthetic), `--margins` (features: documents, tokens,
+sizes, find spots) and the registered run, which stops unless the registration, the dating table, its script, R458's
+script and the layer are the pinned texts. It calls R458's reader and statistic from R458's file, permutes the
+stratum labels within bins of document size (1,000,000 permutations, seed 744001), repeats the test with each early
+document and each early find spot left out, runs the positive control (Khania planted into Haghia Triada; 2,000
+planted sets for each f) and writes `reports/r744/commodity_mix_by_date.json` and its results text. The verdict is
+DIFFERENCE_CONFOUNDED (chi-square 115.46, p = 0.000002; all twelve leave-outs DIFFERENT, the weakest, without room
+III 8 of Malia, at p = 0.0219). `r744_after_the_run.py` was written after the verdict was read and rewritten after
+the review of its first form; nothing in it has a weight. Its part A lists and counts: the sign that carries the call
+on the whole stratum (\*180, the site's HIDE), by name and by glyph in every record of the layer (16 tokens, on six
+early documents of two rooms and one roundel, on no LM I record); the early tokens as the layer writes them, with the
+erratum of the registered margin ("written with a lost element" counts the tokens that hold a `[`); the cells of the
+statistic in the two find-spot leave-outs; the donors of the planted nulls at the real sizes; the dating table's
+coverage. Its part B counts tests exactly, every arrangement within the registered bins: the thirteen registered
+tests again (the whole stratum: p = 0.0000019), and fifteen that nobody registered, chosen after the result was
+seen: the two find-spot leave-outs against three parts of the late stratum (without room III 8: 0.0215 against the
+whole, 0.168 against Haghia Triada alone), and the leave-out without room III 8 with one more singleton left out,
+and with the three singletons of the sign left out. It reads the layer through the registered script.
+
+R744's tests. `tests/test_r744_dating_table.py` holds the table's counts, the rule for a record's entry, seventeen
+records typed from the page and, with Younger's pages at hand, the table rebuilt.
+`tests/test_r744_commodity_mix_by_date.py` holds the pins, the constants and readings against the registration, the
+statistic against R458's function, the permutation test on tables small enough to count by hand, the leave-outs and
+the planted sets with their seeds, the script's `main()` run to its end on documents whose every token is one class,
+and the committed report against the rules. `tests/test_r744_after_the_run.py` rebuilds the post hoc report and its
+whole results text, holds the exact count on tables small enough to count by hand, the five glyphs against the
+site's list, the count of glyph against name on made-up records, every count of part A, and every exact p of
+part B by its count of arrangements with the run's Monte Carlo estimate beside it. Of the results text it holds
+word for word the two headings of part B, the labels of its blocks, the eight lines against a part of the late
+stratum and the lines that the documents cite; the thirteen lines of the registered tests, the eight with one more
+singleton left out and the eight of the arms' table it builds from the report's own rows. R728's to R743's tests
+of the readers leave R744's two registered scripts out of their scan by name.
 
 ## Cretan Hieroglyphic legacy guard
 

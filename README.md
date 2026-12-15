@@ -1,9 +1,9 @@
 # Linear A — A Source-Critical Computational Study
 
-> **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r686 external-evidence, source-alignment, and leakage-safe calibration tests and the r687–r743 reevaluation.**
+> **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r686 external-evidence, source-alignment, and leakage-safe calibration tests and the r687–r744 reevaluation.**
 
 ![status](https://img.shields.io/badge/status-source--aligned%2C%20lexical%20claims%20firewalled-blue)
-![rounds](https://img.shields.io/badge/programme-r743-blue)
+![rounds](https://img.shields.io/badge/programme-r744-blue)
 ![analyses](https://img.shields.io/badge/scientific%20scripts-230%2B-blue)
 ![paper](https://img.shields.io/badge/paper-PAPER__admin__system-informational)
 ![affiliation](https://img.shields.io/badge/affiliation-~16%25%20%5B0.05--0.30%5D%20prior--dominated-orange)
@@ -15,7 +15,7 @@
 
 ## TL;DR
 
-Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **numbered programme through r743**: a whole-corpus descriptive investigation through r573; controlled external-evidence, source-alignment, and robustness rounds r617–r686 over the committed 1,721-record snapshot; and the 2026 reevaluation rounds r687–r743 (`docs/REEVALUATION_2026_09.md`). Its inherited headline is **"function recovered, language mostly not,"** but r664–r686 now expose and calibrate the evidence behind that rendering instead of presenting it as undifferentiated English. The project does not claim word-for-word decipherment.
+Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **numbered programme through r744**: a whole-corpus descriptive investigation through r573; controlled external-evidence, source-alignment, and robustness rounds r617–r686 over the committed 1,721-record snapshot; and the 2026 reevaluation rounds r687–r744 (`docs/REEVALUATION_2026_09.md`). Its inherited headline is **"function recovered, language mostly not,"** but r664–r686 now expose and calibrate the evidence behind that rendering instead of presenting it as undifferentiated English. The project does not claim word-for-word decipherment.
 
 1. **The administrative *function* is substantially recovered.** KU-RO = "total" verifies arithmetically across the corpus (p ≈ 0.001). Commodity logograms, the `PN < CLASSIFIER < COMMODITY < NUMERAL` entry template (held-out accuracy 99.2% on the current corpus, R485/R712), decimal+fractional metrology, the rigid libation-formula slot order, place names, and personnel records are all parseable. About **65.6% of word types can be assigned a function or class**, 8.9% are securely *read*, and 25.5% remain opaque (coverage v3 on the current corpus, R712; **token-level opacity 13.4%**). On the uncorrected baseline, where most of the 625 tokens that the current corpus marks as damaged counted as clean words, the figures were 74.8 / 6.5 / 18.7. A full function-level rendering of every inscription is in **`CORPUS_TRANSLATION.md`**. At the *sign* level the script is overwhelmingly pronounceable — READ signs carry **85.8% of sign occurrences** on the baseline (82.7% as R572 computes it on the current corpus; R742). The deeper geography is a **partition** (r526–r553): the script, entry template, orthographic convention, and metrology are **pan-Cretan** — and Phaistos's MM II tablets already carry it without the chancery (r548), though with one early archive time and place cannot be separated (r554) — while the accounting regimes are **site-local**: the operator chancery is a late Hagia Triada house practice (damage-robust, r547), Khania runs a roundel-receipt regime with no confirmed satellite, and Zakros — with Arkhanes — represents the island-default configuration (shared format, no chancery). KU-RO closes on **60%** of testable sections (15/25; one-sided damage bound 79%). The capstone bound (r559/r572, current corpus): **94.3% of everything written is formula + names + numbers** — the open-and-opaque residue where new linguistic content could hide is **5.2%** (242 tokens) by R572's recipe on the current corpus's own core (R712's D6), of which 71 tokens are words with a lost sign that the legacy reader counts as whole words; without them 3.7% (171 tokens; R742, post hoc). R572's printed line, 4.73% (220 tokens), starts from the baseline's core of 228 tokens (baseline 3.99%).
 
@@ -213,7 +213,7 @@ This README leads with the current converged state. The round-by-round history i
 
 | What you want | Where to go |
 |---|---|
-| **Operational map and latest evidence rounds** | [`START_HERE.md`](START_HERE.md); the 2026 reevaluation rounds r687–r743 are in [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md) |
+| **Operational map and latest evidence rounds** | [`START_HERE.md`](START_HERE.md); the 2026 reevaluation rounds r687–r744 are in [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md) |
 | **Read the standalone paper** (the administrative system, review-ready) | [`PAPER_admin_system.md`](PAPER_admin_system.md) |
 | **Latest deployment-transport audit / current semantic interface** | Latest standalone deployment-transport audit: [`R686 artifact/site deployment transport`](docs/R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md), validated by its [`report schema`](docs/schemas/r686_artifact_site_deployment_transport.schema.json). Current semantic edition/interface: [`R684 typed opaque frontier`](docs/R684_TYPED_OPAQUE_FRONTIER.md), validated by the [`R684 schema`](docs/schemas/r684_semantic_frame_v3_frontier.schema.json). [`R683`](docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md) is the orthographic companion and [`R685`](docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md) the site-conditioned companion. |
 | **Legacy function-level rendering of every inscription** | [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) |
@@ -232,7 +232,7 @@ This README leads with the current converged state. The round-by-round history i
 | **Corpus** | 1,721 inscriptions (GORILA via lineara.xyz); ~1,237 word-types, ~3,591 lexical tokens, hapax-dominated |
 | **Sites** | 53 findspots — Hagia Triada (~64% of tokens), Khania, Zakros, Phaistos, and ~40 further Cretan sites, plus a small off-island tail |
 | **Scribes** | 102 hands identified (51 with 5+ tablets) |
-| **Rounds** | Numbered programme through r743: scientific work r1–r573 and r617–r743 (with gaps); r574–r616 were maintenance-only |
+| **Rounds** | Numbered programme through r744: scientific work r1–r573 and r617–r744 (with gaps); r574–r616 were maintenance-only |
 | **Analysis code** | standard-library Python 3 only; numbered self-contained scripts and sibling results in [`analysis/`](analysis/), with historical paths frozen |
 | **Method** | mandatory within-corpus null tests + held-out validation; no third-party numerics; no phonetic decipherment beyond standard readings |
 | **Coverage grading** | every word-type graded READ / FUNCTION-ASSIGNED / OPAQUE (coverage v3) |
@@ -289,7 +289,7 @@ cd LinA
 python analysis/<round-script>.py     # any analysis/rNNN_*.py — prints and writes *_results.txt
 ```
 
-The committed corpus snapshot is in `data/lineara.xyz/inscriptions.json` (1,721 database records, JSON) and `data/linear_a_corpus.tsv` (compact TSV). No API calls, no network dependencies — everything is local and deterministic. The test suite runs with `python -m unittest discover -s tests`. On 2026-12-13 it has 1,144 tests; the full run on Windows passes with 30 skips, or 3 with the local research inputs (five of the 30 and one of the 3 are subtests of a test that passes). The last recorded run on a fresh checkout was at 446 tests (1f3b10e, 2026-09-28). The pre-registered predictions ledger is `analysis/r563_predictions_ledger_results.txt`.
+The committed corpus snapshot is in `data/lineara.xyz/inscriptions.json` (1,721 database records, JSON) and `data/linear_a_corpus.tsv` (compact TSV). No API calls, no network dependencies — everything is local and deterministic. The test suite runs with `python -m unittest discover -s tests`. On 2026-12-15 it has 1,194 tests; the full run on Windows passes with 31 skips, or 3 with the local research inputs (five of the 31 and one of the 3 are subtests of a test that passes). The last recorded run on a fresh checkout was at 446 tests (1f3b10e, 2026-09-28). The pre-registered predictions ledger is `analysis/r563_predictions_ledger_results.txt`.
 
 ---
 
@@ -323,7 +323,7 @@ LinA/
 │   ├── rNNN_*.py                      ← one self-contained script per round, each with a sibling *_results.txt
 │   ├── r563_predictions_ledger_results.txt  ← 35 pre-registered predictions for future finds
 │   ├── r617_* … r686_*                ← external-evidence/follow-up programme and saved outputs (with gaps)
-│   ├── r687_* … r743_*                ← 2026 reevaluation rounds and saved outputs (r722 unused)
+│   ├── r687_* … r744_*                ← 2026 reevaluation rounds and saved outputs (r722 unused)
 │   └── *_results.txt                  ← machine-readable outputs
 │
 └── data/
@@ -340,7 +340,7 @@ LinA/
 
 ## How the rounds played out
 
-The programme ran through an early **affiliation-localization** era, the **R410–R417 critical self-audit**, and the post-audit **descriptive reconstruction** that is its actual result. R617–R663 froze that model and tested revised public data, named hypotheses, source robustness, and sign deployment without reopening unconstrained cognate search. R664–R686 add a source-critical apparatus, evidence-first semantic-frame editions, explicit scope tests, calibrated masked controls, a cross-material/cross-script robustness gate, dependent-source calibration, typed display/onomastic/frontier provenance, standalone orthographic and site-conditioned calibrations, and an artifact/site/support deployment-transport audit. Those rounds improve traceability and falsification while making zero new lexical, phonetic, grammatical, functional, or affiliation promotions. The 2026 reevaluation, R687–R743, then reassessed the programme from the ground up. It tested the syllabary scaffold against Linear A's own alternations (R687), found the negative reading batteries without power at two syllables (R688), calibrated the onomastic bridge to Linear B names (R704), built a current corpus with every adopted correction (R710), re-ran the verdicts and the synopsis on it (R711, R712), and positive-controlled earlier negatives (R718, R723, R724). Its rounds are documented in [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md). See [`STATE.md`](STATE.md).
+The programme ran through an early **affiliation-localization** era, the **R410–R417 critical self-audit**, and the post-audit **descriptive reconstruction** that is its actual result. R617–R663 froze that model and tested revised public data, named hypotheses, source robustness, and sign deployment without reopening unconstrained cognate search. R664–R686 add a source-critical apparatus, evidence-first semantic-frame editions, explicit scope tests, calibrated masked controls, a cross-material/cross-script robustness gate, dependent-source calibration, typed display/onomastic/frontier provenance, standalone orthographic and site-conditioned calibrations, and an artifact/site/support deployment-transport audit. Those rounds improve traceability and falsification while making zero new lexical, phonetic, grammatical, functional, or affiliation promotions. The 2026 reevaluation, R687–R744, then reassessed the programme from the ground up. It tested the syllabary scaffold against Linear A's own alternations (R687), found the negative reading batteries without power at two syllables (R688), calibrated the onomastic bridge to Linear B names (R704), built a current corpus with every adopted correction (R710), re-ran the verdicts and the synopsis on it (R711, R712), and positive-controlled earlier negatives (R718, R723, R724). Its rounds are documented in [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md). See [`STATE.md`](STATE.md).
 
 ---
 
