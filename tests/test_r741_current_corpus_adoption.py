@@ -49,6 +49,9 @@ R743_SCRIPTS = {"analysis/r743_petras_first_edition_errata.py", "analysis/r743_c
 # R744's two scripts (its dating table and its test of the commodity mix by date) read the layer as R743 left it;
 # no adoption round has classified them yet: taken out of the scan here
 R744_SCRIPTS = {"analysis/r744_dating_table.py", "analysis/r744_commodity_mix_by_date.py"}
+# R745's script (the synopsis on computed quantities) reads the layer as R743 left it, through R712's sandbox and,
+# for R525 under parser L, directly; no adoption round has classified it yet: taken out of the scan here
+R745_SCRIPTS = {"analysis/r745_synopsis_on_computed_quantities.py"}
 REPORT = ROOT / "reports" / "r741"
 ADOPTION = REPORT / "current_corpus_adoption.json"
 R714_CURRENT = ROOT / "reports" / "r714" / "current_results.tsv"
@@ -600,7 +603,7 @@ class R741CurrentCorpusAdoption(unittest.TestCase):
         after R741, its adoption stops with a message), R739's census still rebuilds R738's layer and runs, and the
         report records the same. R742's and R743's scripts are classified by their own adoption rounds and taken out
         of the scan here."""
-        later = R742_SCRIPTS | R743_SCRIPTS | R744_SCRIPTS
+        later = R742_SCRIPTS | R743_SCRIPTS | R744_SCRIPTS | R745_SCRIPTS
         cons = {k: [f for f in v if f not in later] for k, v in self.mod.consumers().items()}
         self.assertEqual(cons["unclassified"], [])
         self.assertEqual(cons["classified_not_found"], [])

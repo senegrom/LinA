@@ -910,9 +910,11 @@ class R743CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual(m.carriers("analysis/r458_diachronic_axis.py", "the rest", t), {})
 
     def test_every_reader_of_the_current_corpus_is_accounted_for(self):
-        # R744's two scripts came after this round, the last adoption round: they read the layer as R743 left it
-        # and pin its sha256, and the next adoption round has to classify them. Taken out of the scan here.
-        later = {"analysis/r744_dating_table.py", "analysis/r744_commodity_mix_by_date.py"}
+        # R744's two scripts and R745's came after this round, the last adoption round: they read the layer as
+        # R743 left it and pin its sha256, and the next adoption round has to classify them. Taken out of the
+        # scan here.
+        later = {"analysis/r744_dating_table.py", "analysis/r744_commodity_mix_by_date.py",
+                 "analysis/r745_synopsis_on_computed_quantities.py"}
         cons = {k: [f for f in v if f not in later] for k, v in self.mod.consumers().items()}
         self.assertEqual(cons["unclassified"], [])
         self.assertEqual(cons["classified_not_found"], [])

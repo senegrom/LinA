@@ -52,6 +52,9 @@ R743_SCRIPTS = {"analysis/r743_petras_first_edition_errata.py", "analysis/r743_c
 # R744's two scripts (its dating table and its test of the commodity mix by date) read the layer as R743 left it;
 # no adoption round has classified them yet: taken out of the scan here
 R744_SCRIPTS = {"analysis/r744_dating_table.py", "analysis/r744_commodity_mix_by_date.py"}
+# R745's script (the synopsis on computed quantities) reads the layer as R743 left it, through R712's sandbox and,
+# for R525 under parser L, directly; no adoption round has classified it yet: taken out of the scan here
+R745_SCRIPTS = {"analysis/r745_synopsis_on_computed_quantities.py"}
 REPORT = ROOT / "reports" / "r734"
 ADOPTION = REPORT / "current_corpus_adoption.json"
 TOOL = ROOT / "tools" / "signreader"
@@ -177,7 +180,7 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         new = ((set(r735.CONSUMERS) | set(r737.CONSUMERS) | set(r738.CONSUMERS) | set(r740.CONSUMERS)
                 | set(r741.CONSUMERS))
                - set(self.mod.CONSUMERS))
-        new |= R742_SCRIPTS | R743_SCRIPTS | R744_SCRIPTS
+        new |= R742_SCRIPTS | R743_SCRIPTS | R744_SCRIPTS | R745_SCRIPTS
         self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(len(set(cons["found"]) - new), 21)      # 20, and R733's script (classified: not a reader)
