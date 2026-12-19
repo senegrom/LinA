@@ -3703,13 +3703,14 @@ R572's core equals R559's token for token; each captured results file is byte fo
   the type name, so a broken word counts as a whole word of a type of its own. Set aside as the damaged words they are,
   the residue is 171 tokens, 3.67% (171 of 4,583, 3.73%, with the denominator reduced too): the line is met. The first
   figure is the legacy reader's count on the layer's notation, the second a post-hoc reading of this round (as R733's
-  was for R525); which is "the" residue is not decided. R712's C13 stays HOLDS_MOVED on the printed line, and D6 gives
-  the own-core figure beside it. Baseline to current, by cause: 90 tokens leave the core (43 now carry a damage mark; 21
-  re-read with the new form in the core; 14 re-read with the new form outside it; 5 removed; 3 types now repeat; 2
-  records emptied; 1 in a repeated sequence; 1 no longer lexical), 112 enter it (71 notation words; 23 types that no
-  longer repeat; 15 re-read or re-segmented; 3 new tokens), and 138 stay. R572's subtraction falls from 18 to 8 because
-  it names the families that it moves by their word forms: eleven baseline tokens are no longer moved (ten of TY 2's
-  *309 words, which step G4 rewrote, and ARKH 3a's erased *317), and HT 96a's new *317 is.
+  was for R525); which is "the" residue is not decided (*2026-12-19: the user decided for the reading with them set
+  aside; §41*). R712's C13 stays HOLDS_MOVED on the printed line, and D6 gives the own-core figure beside it. Baseline
+  to current, by cause: 90 tokens leave the core (43 now carry a damage mark; 21 re-read with the new form in the
+  core; 14 re-read with the new form outside it; 5 removed; 3 types now repeat; 2 records emptied; 1 in a repeated
+  sequence; 1 no longer lexical), 112 enter it (71 notation words; 23 types that no longer repeat; 15 re-read or
+  re-segmented; 3 new tokens), and 138 stay. R572's subtraction falls from 18 to 8 because it names the families that
+  it moves by their word forms: eleven baseline tokens are no longer moved (ten of TY 2's *309 words, which step G4
+  rewrote, and ARKH 3a's erased *317), and HT 96a's new *317 is.
 - **C12 and the sign tally.** C12's patterns match a literal line of R572's header first ("SIGNS 291 = 120 READ (41.2%)
   ...; READ signs carry 85.8% of occ"), so R712 has read 85.8 / 41.2 on every corpus. R572 computes on the current layer
   126 of 306 signs read (41.2%), carrying 82.7% of 4,919 sign occurrences (baseline: 120 of 291, 85.8% of 6,239). Of the
@@ -4821,6 +4822,414 @@ strata by site; a lead for a layer round, which the lead has not checked: by the
 page, PH 12 a has \*180 and \*339 joined and VIR apart from them, in another order than the layer's group, and
 PH 13 a has \*328 and \*180 apart, where the layer follows the site's joined groups; and what the corpus cannot
 answer, whether the sign's absence from the LM I documents is a matter of date or of place.
+
+## 41. The synopsis on computed quantities, registered (R745)
+
+R712 rechecks thirty claims of the whole-corpus synopsis by running each claim's source round again and reading fixed
+patterns in its results text (§12). R742's examination (§38) showed that some of what those patterns read is not
+computed on the corpus read: literal lines (C06's C, C12), counts that rest on a constant of the baseline (the
+denominators of C10, C11 and C14, the core of C13), and labels that a script prints whatever it finds (the summary
+labels of C05 to C09, the verdicts of C20 and C24). R745 is the other half of the user's answer 3 of 2026-12-06 ("2-6:
+yes each", §40): the lead's question had asked for "A registered successor to the claims check that reads computed
+quantities only", beside the design that became R744. R744's two commits were pushed first, on the user's word of
+2026-12-15 ("yes, push. Push the two R744 commits 73dad6c and 3e4c88f to LinA's origin/master."; a268e57..3e4c88f, the
+run on GitHub is green).
+
+R745 was registered in 9d6bc06 (`docs/R745_SYNOPSIS_ON_COMPUTED_QUANTITIES_REGISTRATION.md`), together with its
+script and its test, before the script had run a source on the current corpus or opened a cached run of one. The
+registered run used the script unchanged, and neither the registration nor the script has been edited since (the
+round's test pins both texts). The script was started once (the lead's record of the run; no committed file holds
+it). By the registration's rule on starts, the first start that writes its three outputs is the registered run
+unless its report holds one of three things: a run's error that no committed report records for this layer, a row
+whose run left no results text, or a row that is not reproduced because the baseline's run failed. The report
+lists one error of a run, r564's, which R712's committed report records, and it holds neither of the other two.
+
+**The design.**
+- *What is kept, and what is read.* The thirty claims and R712's criteria are kept. Where R712's quantity is
+  computed, it stays (C01 to C04, C15, C17, C18, C23, C25, C26, and the numbers of C05, C07, C08 and C09). Where it
+  is a literal or rests on a baseline constant, the computed line of the same results file takes its place: for C05
+  to C09 the verdict that R489 computes for its target (and for C06 the computed C); for C10 and C11 R572's three
+  counts over their own sum; for C12 the computed share; for C13 the corpus's own core less the tokens that R572
+  moves, over everything written; for C14 the ceiling over the corpus's own universe. C20 and C24, whose verdicts are
+  printed whatever the run finds, are read on the computed tests that those verdicts cite: for C20 the result of
+  T1 and the tokens that T3's rule flags, for C24 two statistics against their rewiring null (both p values above
+  0.05, a line that this round sets).
+- *Labels by rule.* A label that a source derives by a rule on printed numbers (the verdicts of C05 to C09, the
+  labels of C19, C21, C28, C29 and C30) is read by a pattern that sees every branch, with the numbers that the rule
+  reads, and the rule is applied again; if it does not give the printed label, the claim is NOT_COMPUTABLE. The
+  computed verdicts bring the lines of their own rules, which are stricter than R712's criteria or cut elsewhere,
+  and a label that changes fails its claim, also when it changes for the better.
+- *Monte Carlo p values at their lines.* Every Monte Carlo p of a criterion or of a rule has a Wilson interval at
+  three standard errors. The p values of a claim are tried together, each at the lower end of its interval, as
+  printed and at the upper end, in every combination; a claim that is met in one combination and not in another is
+  ON_THE_LINE.
+- *Three claims from elsewhere.* C16 takes its status from R744's registered verdict (FLAT_WITHIN_POWER would hold
+  it, DIFFERENCE_CONFOUNDED fails it, the other two leave it NOT_DECIDED). C22 is decided under R733's parser L (the
+  user's decisions of 2026-10-23 and 2026-10-26, §29), on R733's registered streams of 1,000,000 shuffles for each
+  of R525's four tests; a test's calls are the labels that R525's rule gives over its p, and for three of the tests
+  over its effect as well, plus and minus three standard errors, and R525's own parser stands beside. C13 has a
+  second reading, in which the words that the layer writes with a lost sign are set aside by R742's rule: where one
+  reading fails and the other does not, the status is TURNS_ON_NOTATION. For C10 and C11 the part of those words is
+  bounded by two corners.
+- *Statuses and verdict.* HOLDS, HOLDS_MOVED, ON_THE_LINE, TURNS_ON_NOTATION, FAILS, NOT_COMPUTABLE, NOT_REPRODUCED
+  and NOT_DECIDED. The verdict is SYNOPSIS_REVISED if a claim fails, SYNOPSIS_UNVERIFIED_IN_PART if none fails and a
+  claim has another status than the first two, and SYNOPSIS_HOLDS otherwise.
+- *What the round does not do.* It re-reads the programme's own statistics. No source's instrument is validated, no
+  positive control is run and no source is edited. Beside each null claim stands the control status of its source
+  round from R712's table, read and not rerun.
+
+**Not blind, with a known verdict, and reviewed.** R712's committed report holds a value on the current corpus for
+nearly every quantity that R712 reads, and R744's verdict decides C16: the verdict SYNOPSIS_REVISED was known before
+the run, and the registration, the report and the results text say so. What the run could decide was the status of
+each other claim. The registration lists, claim by claim, what committed files already said and what the lead
+expected: C16 failing, C13 turning on the notation, C28 not computable, C09, C10, C11, C12, C14, C15, C17 and C25
+held with a value moved, and the other nineteen held. The design was reviewed in seven rounds by one independent
+reviewer before the commit (8, 6, 1, 6, 4 and 6 findings and, in the last round, three points of wording; four of
+the rounds began with a recount that the reviewer made before the design's files were opened). Every finding was
+taken, and the registration gives the account, with what no reviewer read. Among what the reviews changed: the p
+values of a claim are tried together, where one at a time had erred toward FAILS; R489's five computed verdicts are
+held to their own rules; an unmet criterion of C20 is NOT_DECIDED, because its test was computed and cannot decide;
+the notation words are bounded for C10 and C11; three files that the sources import or read beside the corpus are
+pinned; an error on the current corpus gives NOT_COMPUTABLE and does not stop the run; and the registration fixes in
+words when the script may be started again. One change of design after the mends of the first round was the lead's
+own. C22 is decided on R733's registered streams and not at R525's own 20,000 shuffles, because R743's committed
+report shows that at 20,000 the status turns on the width of the band: H4's p is 0.0458 against a line at 0.05,
+which is one call at two standard errors and two at three. The registration says that the choice was made with
+those numbers in view, and that HOLDS was the expected status under either procedure.
+
+**The verdict is SYNOPSIS_REVISED, as known** (`reports/r745/synopsis_on_computed_quantities.json`,
+`reports/r745/claims.tsv`, `analysis/r745_synopsis_on_computed_quantities_results.txt`).
+- FAILS: C16, by R744's verdict DIFFERENCE_CONFOUNDED (§40).
+- HOLDS, nineteen claims: C01 to C08, C18 to C24, C26, C27, C29 and C30.
+- HOLDS_MOVED, eight: C09, C10, C11, C12, C14, C15, C17 and C25.
+- TURNS_ON_NOTATION: C13. NOT_COMPUTABLE: C28.
+- The other 29 claims alone would give SYNOPSIS_UNVERIFIED_IN_PART, by C13 and C28.
+- No claim is on the line. Nine claims have Monte Carlo p values of a criterion or a rule (C01, C17, C19, C20, C21,
+  C23, C24, C29 and C30). Seven of them are met in every combination of the ends of their intervals (3 of 3, 9 of 9
+  or 81 of 81), and in C19 and C20 no p changes a quantity at either end of its interval.
+
+**The lead's expectation was met in all thirty statuses.** The registration had called five of them not known
+or a guess (C05, C06 and C09; C20 and C24). R712's rows already held much (C05's lower bound, C09's Q, the row of
+C27, the four tags of C30). What no committed file held before the run, and what the run gave:
+- C05: the bootstrap interval of the closure rate is 40.0 to 79.2, and R489's rule gives FRAGILE / SMALL-N, as
+  committed.
+- C06: the computed C of the libation pericope is 1 (no inversion): ROBUST-IN-VALUE but SMALL-N, as committed. It
+  rests on 23 pairs, where the committed run has 77: one discordant pair would give 0.957, below the 0.999 of
+  R489's rule, and the claim would fail.
+- C09: Q is 0.11 (committed 0.21) and its interval 0.04 to 0.40: FRAGILE/WIDE by R489's rule, as committed.
+- C19: the eighteen p values of the nine type-level tests lie between 0.24 and 0.77, far from the rule's 0.01.
+- C20: T1 has no hit, and T3's rule flags the two openers of the committed run, A-DU and A-TA-I-\*301-WA-JA, and no
+  other token.
+- C21: the two p values of r520's rule are 0.104 and 0.959: LARGELY NULL, as committed.
+- C24: both statistics of section 3d are as committed (2 and 3), with p 0.64 and 0.37 against the rewiring null.
+- C29: the inputs of r565's rule give the committed head. (C27 and C30 are as R712's rows had them: U+10744 PINNED
+  at 1/8, the four tags passing at p = 0.0005 each.)
+- The notation words: 83 tokens of 71 types among all lexical slots, 71 of the tokens in the core; the registration
+  had bounded them at 71 to 85 tokens of 69 to 83 types.
+- C22 under parser L: REJECTED, SUPPORTED, UNDETERMINED and UNDETERMINED for H1, H2, H4 and H3, R525's committed
+  labels, each with one call at three standard errors and at two. H4 (p = 0.043968, 13 tablets) and H3 (0.517183,
+  7 pairs) repeat R733's registered numbers of R732's layer digit for digit, as the registration expected of pools
+  that have not changed; H1 is 0.000027 on 193 tablets and H2 0.006647 on 48. H3's label does not come from its
+  p: R525's rule asks for 8 pairs before it reads one, and there are 7.
+
+**Against R712**, whose committed report on this layer has three claims failing (C10, C16 and C22), C21 not
+reproduced and C28 without a run. Six rows differ:
+- *C10, FAILS → HOLDS_MOVED.* R572 prints the coverage of word types over the baseline's 1,237 types. Over the
+  three counts' own sum, 954 types, the shares are 8.9% READ, 65.6% FUNCTION and 25.5% OPAQUE, and the criterion
+  (READ below 10%, FUNCTION above 60%) is met. Seventy-one of the types are words with a lost sign written `[?]`.
+  R572's tier of such a word after its last moves is not captured, so they are set aside at two corners: all taken
+  out of FUNCTION (READ 9.6%, FUNCTION 62.9% of 883 types) or all taken out of READ (1.6% and 70.9%). The criterion
+  is met at both, at the first with READ 0.4 points below its line. Before those moves the capture has 70 of the
+  71 types as OPAQUE and one as FUNCTION.
+- *C22, FAILS → HOLDS.* Under R525's own parser the claim fails as before (H2 UNDETERMINED, H4 REJECTED), and R712's
+  row stays the record of what R525's committed code reads. Under parser L the four labels are the committed ones
+  (above).
+- *C21, NOT_REPRODUCED → HOLDS.* R712's pattern for the label breaks on a word-wrapped line, and one p of r520's
+  rule depends on the string-hash seed, which the committed file does not record. With a pattern that reads across
+  the line break and the registered allowance for that p, the baseline rerun reproduces, and the label on the
+  current corpus is the committed one.
+- *C12, HOLDS → HOLDS_MOVED.* R712 read a literal line, 85.8% on every corpus. The share that R572 computes is 82.7%
+  (127 of 307 signs read, 41.4%): above the criterion's 80%, and moved.
+- *C13, HOLDS_MOVED → TURNS_ON_NOTATION.* By the corpus's own core the residue is 250 tokens less the 8 that R572
+  moves, 242 of 4,656 = 5.2%, above the criterion's 5%: the legacy reading fails. With the 71 notation words of the
+  core set aside, in the numerator and in the denominator, it is 171 of 4,585 = 3.73%, which holds with a value
+  moved. Which of the two is the residue was the user's to decide; R742 had left it open, and its rule was written
+  post hoc, on this number. The user decided for the second reading on 2026-12-19 (below).
+- *C28, RUN_FAIL → NOT_COMPUTABLE.* The same fact under this round's name for it: r564, which is keyed to TY 2, does
+  not run on the layer since R732 (§28).
+
+C16 fails in both, for different reasons: in R712 on its criterion and on its label (R458's p, 0.037, is below the
+criterion's 0.05, and its label reads *weak*), here because R744's verdict is DIFFERENCE_CONFOUNDED. The eight claims
+that hold with a value moved: Q (C09: 0.11); the coverage of types and of lexical tokens over their own sums (C10,
+above; C11: 18.9 / 67.7 / 13.4% of 2,991 tokens, and with the 83 notation tokens set aside 16.5 to 19.4% READ and 66.8
+to 69.6% FUNCTION of 2,908); the read signs' share (C12); the ceiling over the corpus's own universe (C14: READ +
+FUNCTION at most 76.8% of types and 91.7% of tokens, against the baseline's 84.5 and 94.0; its criterion is `True`, so
+it cannot fail, and the words with a lost sign stand in its universe and in its floor, with no second reading: the
+next section but one sizes that); formula, names and numbers (C15: 94.3%); the site-localism p of the spelling test
+(C17: 0.29, against the committed 0.91, both far above 0.05, with identical spelling at 0.772); and the damage-matched
+expectation of operator documents outside Haghia Triada (C25: 20, with 2 found).
+
+**An erratum of the registration.** Under "What 'computed' means here, and what the round does not do" one sentence
+says that C22 is read "from R525's tests under another parser, with R733's seeds and band". The seeds are R733's;
+the band is this round's, three standard errors, as the registration's section on C22, its table of constants, the
+script and the results text have it, with the calls at R733's two reported beside. The sentence is left from the
+first design: the change of the fourth review round did not reach it, and the later rounds read only what had
+changed. Nothing turns on it in this run, since every test's calls are the same at two and at three standard
+errors on both corpora. The registration is not edited.
+
+**What the values rest on** (post hoc: `analysis/r745_after_the_run.py` was written after the first review of this
+section, rewritten after the second and mended after the third and the fourth, below; nothing in it has a weight or
+changes a status). Its part A reads the registered report alone. Its part B takes the lexical slots from R742's
+capture of R572's run, the one that the registered run read, and R572's own tiers after its last moves from a run of
+R572 that the script makes itself, in R712's sandbox and under a trace. The row of types and the floor that it counts
+from the two must be the registered report's and R572's own, or the script stops; it stops too if the sandbox recorded
+an error for the traced run or for the run behind the capture. The capture and the traced run each wrote, byte for
+byte, the results text of R712's cached run of R572, which is the text that the registered run read.
+- *C14's ceiling is mostly the notation.* R572's floor is the opaque types of one or two occurrences: 221 types
+  with 249 tokens. Of these, 69 types with 71 tokens are words with a lost sign written `[?]` (31% and 29% of the
+  floor). With the 83 notation tokens of 71 types set aside from the universe and from the floor, the ceiling is
+  82.8% of 883 types and 93.9% of 2,908 tokens, against the registered 76.8% and 91.7% and the baseline's 84.5%
+  and 94.0%. So most of the ceiling's fall from the baseline is the words on which C13 turns. The registration
+  says that these words are in C14's universe and in its floor and makes no second reading; this count is not
+  one. The tiers are R572's own: the capture holds a tier for each type from before R572's last moves, and in
+  the traced run the tier of every one of the 954 types after those moves is the capture's, the twelve types
+  that R572 moves being FUNCTION; none of the 71 notation types is among the twelve.
+- *C10 and C11 by R572's own tiers.* The types without the notation words read 9.6% READ, 70.8% FUNCTION and 19.6%
+  OPAQUE of 883 (70 of the 71 notation types are OPAQUE and one is FUNCTION: 70 of the 243 opaque types are such
+  words). The registered corners bound this: it has the READ of the first corner, and its FUNCTION lies one type of
+  the 883 below the second's. The lexical tokens without them read 19.4% READ, 69.6% FUNCTION and 11.0% OPAQUE of
+  2,908 (564 / 2,024 / 320), in the same place between C11's corners: the READ of the first, and a FUNCTION one token
+  below the second's. That row is had by subtraction and not by a count of tokens, since the trace holds R572's row of
+  tokens and no tier for each token. A token's tier is not always its type's: summed by their types' tiers the tokens
+  would read 564 / 2,047 / 380, where R572's row is 564 / 2,025 / 402. By its code R572 moves a WHO tag or a rider tag
+  in its row of tokens only on documents of class W, and in its row of types as a whole type. Those tags are among the
+  twelve moved types and no notation word is, so each of the 83 notation tokens has its type's tier (1 FUNCTION, 82
+  OPAQUE). Neither row is a second reading of its claim.
+- *Bases that moved without a change of status.* C06's 23 pairs for 77 (above). C20: T3's two openers occur 8
+  and 7 times, where the committed run has 11 and 10 (eight and five of them as openers, for eleven and seven),
+  and nine rows of its table are no artifact, for eight. C21: 19 bridging names for 31, and 4 exact matches for
+  5. C29: r565's test H4 reads PASS where it read UNDERPOWERED (raw p 0.045 for 0.085), and does not survive
+  the adjustment for five tests (0.075); it is no part of the head's rule.
+- *Nearest to a line.* C06 (one discordant pair among 23); C22's H3 (one pair more, and R525's rule would read
+  its p of 0.52 and call it REJECTED, which is not the committed label); C10's worst corner (READ 0.37 points
+  below 10%); C13's legacy reading (10 tokens of 242 over the 5% line).
+
+**What the statuses do not say.**
+- Not that a finding is right. A status says how one claim reads on the current corpus by its source's own
+  statistic (for C16 by R744's, for C22 by R525's tests under R733's parser); no instrument is validated here.
+- Not "absent" for a null claim that holds: it is "not detected, as before". Of the nine null claims only C23 and
+  C25 have a positive control in their source round (R712's table). C17, C21 and C24 rest on machinery checks, and
+  C18, C19, C20 and C22 on partial power; R725 and R726 later gave Linear B reference values for the statistics of
+  C19 and C17 (§22).
+- Nothing about C13 beyond that it turns on the notation: the run makes no choice between the two readings. The
+  user has made it since (below).
+- Nothing about simulation error beyond the Monte Carlo p values of a criterion or a rule. The bounds of R489's
+  bootstrap intervals (C05, C07, C09) and its shuffle null (C08), the one seeded split of C02, the simulated p
+  values inside R572 that decide which rider tags pass (C10, C11), the single p values behind C18's two counts and
+  the null fraction in the effect of C20's rule are taken as printed.
+- C20's criterion takes the two openers that T3 flags on the committed run as a constant of the design: a third
+  flagged token would be NOT_DECIDED, not a calendar. C22 holds under a parser that was chosen after R525's own had
+  failed (the user's decision of 2026-10-23 for the re-test with it; that of 2026-10-26 marks the downgrade as an
+  artefact of the notation), and R525's tests have no positive control.
+- Three notes of the registration on what a status covers: C27's is the row of the sign valued 1/8, and J = 1/2
+  is an anchor that r507 fixes beforehand and does not test; C29's source is keyed to one document, HT 31, and
+  one of its anchors and part of another have no input from the corpus; C12's share counts 24 sign names that
+  are new by notation alone (R742), which is not read again here.
+
+**After the run.** An independent reviewer who had not seen the round recounted before opening anything written after
+the run. Readers written from the registration, from R712's patterns and from the cited source lines, without the
+round's script, gave the report's thirty statuses with every quantity, every number of a rule, every p and every count
+of combinations. All eight streams under parser L, of both corpora, were computed anew and equal the report digit for
+digit; R742's capture, made anew, is the run's byte for byte, and r564's error came back. The registration, the
+script, the ten pins and both corpora are those of 9d6bc06; one start was the right number; the lead's expectation was
+met in 30 of 30; the erratum above is quoted rightly, and the script and the run contradict nothing else in the
+registration. Then the reviewer read the documents and the tests added after the run, and looked for what the
+documents left out: eight findings, four of them more than wording, all taken. The first form of this section gave
+C14's ceiling without the registration's note that the words with a lost sign stand in its universe and in its floor;
+the reviewer sized what that note names, the lead recounted it from the capture, and the post hoc script above now
+holds the count. It gave C06's C without saying that it rests on 23 pairs now. STATE.md still said that the ceiling
+"has not been recomputed" and that the successor to R712 was "not begun". The first form also set the lead's question
+in quotation marks as the user's answer, listed C27 and C30 among what no committed file had held, named one of the
+three things of the rule on starts, called every claim read on what its source computes (C16 and C22 are taken from
+elsewhere, and C13 has a second reading), and dated the choice of the parser to the second of the user's two
+decisions. Not told at all were the bases that moved without a change of status and the values nearest to a line,
+which stand above now. Not checked in that round: that the run on GitHub is green, the suite and its skips, the
+classes of the round's test other than the one that holds the report, and the sources' instruments. The reviewer's
+sizing of the ceiling, the lead's recount and the first form of the post hoc script were one method on one capture,
+with the capture's tiers and the assumption that R572's moves change nothing but the moved types.
+
+In a second round the reviewer wrote down, before opening the post hoc script or its outputs, what such an account
+should give, and found every number of it in the script's outputs (30 comparisons); built both outputs again through
+the script's own functions from a capture made anew, byte for byte; and checked the assumption directly, in a traced
+run of R572: the tier of every one of the 954 types after R572's moves is the capture's, with the twelve moved types
+in FUNCTION, and R572's row of tokens differs from the sum over types in 22 tokens, because R572 moves five of the
+twelve token by token, on documents of class W only. All eight findings of round 1 were found mended. Four findings,
+two of them more than wording, all taken. The paper still had the libation's 77 pairs and no line for the 23 (the
+reviewer's first round had missed it too). Three stops of the post hoc script, those of its `main()`, stood where no
+test ran, and the function that builds its report was run only by a test that needs the run caches, which the suite's
+two runs do not have: of 45 single changes of the script 13 passed with the caches and 18 without. Wording: "within a
+tenth of a point" for 0.113; "two" stale sentences of STATE.md for five; "two" claims taken from elsewhere beside this
+section's three; "from the registration alone"; and two places that gave the post hoc ceiling without its assumption.
+The account of round 1 left out what that round had not checked. Not checked in the second round: the suite itself
+(its logs were read), `main()` of the post hoc script (never called), and the classes of the round's test other than
+the one that holds the report.
+
+The lead then repeated the reviewer's direct check with a tracer written for it (no type differs) and rewrote the post
+hoc script: it makes the traced run itself and counts with R572's own tiers, so that the assumption is gone; the three
+stops moved to where a test reaches them; and its test now runs every function of it on made-up inputs without a run
+cache, the script's start to its two outputs and both halves of the traced run on stand-ins. The counts in the
+script's two outputs are what they were; its part B now begins with R572's own rows and floor from the traced run and
+says how the capture's tiers compare with them. The lead's check of the rewritten test: 94 single changes of the
+script, the test run against each without a run cache. 90 were caught at once; the four that passed were gaps of the
+made-up cases (a word told by its type; the report written before its text is made; the number of types that differ;
+the order of the moved types), each has its case now, and all 94 are caught.
+
+In a third round the reviewer wrote down, from its own traced run and before opening the rewritten script or its
+outputs, what they should hold, and found no difference (56 comparisons over all 118 values of the report); built both
+outputs again through the script's functions with caches of its own, byte for byte; found the four findings of round 2
+mended; and held the README's sentence on the suite against the two logs and against discovery. Four findings, one of
+them more than wording, all taken. First, a run of R572 that fails after its last traced name passed for a good one:
+the trace copies when `main()` is left, Python sends that event also where an error leaves it, and R572 has about 130
+lines after that name, the writing of its results text among them. The reviewer made the real R572 fail there, in a
+folder of its own: R712's sandbox recorded the error, the trace's dump held none, and the script gave both outputs
+byte for byte. No number could go wrong by it, since every traced name is final before that place and the counts are
+held to the capture, to the registered report and to R572's own rows; what was not true then is that the run had
+ended. And R712's sandbox makes a source fail in just this way wherever its own folder lies inside the repository,
+which is where every run cache lies by default: the `os.makedirs` that it keeps for its own folders makes the parent
+folders through the one that it has replaced, so the folder for a source's writes is never made there, and the
+source's first write into `analysis/` fails (shown by the reviewer, and again by the lead, with R712's code on a
+made-up repository; not tried in the real one). The lead's runs and the reviewers' had their caches outside the
+repository. Second, the lead's check of the test had left an empty folder in the repository's root: one of its changes
+pointed the folder of the traced run there. Third, the reviewer's 39 changes of round 2 that still apply are all
+caught without a run cache, and of 32 new ones 13 passed, seven of them real: the stop for C22 looking at the
+baseline's side; the first 600 characters of the child's words, and of the dump's error, given for the last; the dump
+written through the sandbox's `open()`; a looser rule for a notation word handed on; and two changes of the lines that
+start the script. Fourth, wording: "the script's stops" for three stops of `main()`; "the whole of it" for every
+function, which left out the lines that start the script; and the reason given for counting no row of tokens, which
+does not bind, since none of the 83 notation tokens is of a moved type. Not checked in that round: the suite itself
+(its logs were read), the default place of a run cache in the real repository, and the lead's 94 changes and tracer
+(read, not run).
+
+The mends. The error that the sandbox records for the traced run goes into the trace's dump, and the script stops on
+it; the function that makes the traced run stops, before it makes anything, if the round's run cache lies inside the
+repository; and it reports whether the traced run wrote the results text of R712's cached run of R572, byte for byte
+(it did). The empty folder was moved out of the repository, and the change that made it points elsewhere. Each of the
+seven changes has its case in the test; the lines that start the script are a function now, with its own test, and the
+file is run as a script in a test. The row of tokens with the notation words set aside is given, by subtraction, with
+what it rests on (above). The lead's check of the test was run again: 146 single changes of the script, the 94 of
+before fitted to the new text and 52 new ones, the test run against each without a run cache (three of them, of the
+two lines at the script's end, on a copy of the script and the test). Its first run was spoiled, and wrote into the
+repository a second time: where a change took the script's new stop away, the test's own case for a run cache inside
+the repository let the changed script make a folder under `tests/`, and every later change then failed on that folder,
+whatever else it did, so that the run counted all 146 as caught. The whole suite found the folder, with one test
+failing. It was moved out, and the test was mended for that one way of making a folder (the fourth round, below, found
+others). Run again, 144 of the 146 changes were caught. The two that passed, a path taken as it is written with `..`
+in it and one count in a line of the results text that was the same in every made-up case, have their cases now, and
+all 146 are caught.
+
+In a fourth round the reviewer again wrote its own counts down first (the thirteen new values of the report were what
+it had written, and both outputs came out byte for byte through the script's functions), found the first finding of
+round 3 mended for the traced run (its trial again: the script stops with the run's own error, and what an earlier run
+leaves in the folder is never read), the row of tokens and its condition right by R572's code and by a direct count of
+its own, and the account of the spoiled run right by the three outputs. Six findings, four of them more than wording,
+all taken. First, the decision on C13 rests on a line that has the form of a report of the user's words (below).
+Second, a failed run still passed: the capture's. R742's code, which is pinned, takes its capture when R572's `main()`
+is left and never reads what the sandbox recorded for the run, and the post hoc script asked for the capture before
+its own stop for a cache inside the repository. With every cache at its default place, which the reviewer tried as a
+whole in a copy of the repository with the real R572, the script made the capture inside the repository from a run
+that failed at R572's one write, kept it, and only then stopped; with this round's cache alone moved outside, as that
+stop asked, it wrote both outputs from that capture, and no word said that a run had failed. No number differs by it,
+since the capture is complete when R572 reaches its last step. Third, a test could still write into the repository
+where the script is wrong. The test's stand-ins wrote wherever a changed script sent them: in the reviewer's copy,
+single changes of a path left a dump, a manifest or a results text in the repository's root, one overwrote the post
+hoc report, and with the stop taken away and the folder made in another way the folder under `tests/` came again.
+Fourth, `ABSTRACT.md` had been missed: it still gave 242 tokens, 5.2%, as the residue (and, as the lead then found,
+the libation's order on 16 inscriptions and the rounds to R743). Fifth, of 30 new single changes 7 passed the test,
+five of them real: a link that leads into the repository taken as outside it; the two results texts compared by their
+length, or as text; a row of tokens with fewer tokens than the capture has slots; and the line that starts the script
+calling the script's `main()` alone, so that the child of the traced run could not start. Sixth, wording: "the test
+can no longer make one", where the test had been mended for one way of making a folder; three places of README.md that
+gave 3.7% without saying that the words are out of its denominator too; a sentence of section 34 without its dated
+note; two summary clauses that left the failing reading unsaid; the note on R712's sandbox without its evidence in
+three places. Not checked in that round: the repository itself with a cache at its default place (a copy only); the
+suite (its logs and discovery); the lead's 146 changes (read, not run); who wrote the line of the decision; another
+platform than this Windows.
+
+The mends of the fourth round. The script now stops at its start, before it asks for the capture or makes anything, if
+R742's cache or this round's lies inside the repository, and it reads what the sandbox recorded for the run behind the
+capture and stops on an error there, or where the capture's folder holds no such record. The manifest of the capture
+that the registered run read holds no error. The tests of the script's run now work in a made-up repository of their
+own: the script's root, its paths and the working folder are pointed there for the length of each call, the stand-ins
+refuse a path that leads out of the test's folder, and the file run as a script is a copy in that made-up repository.
+The five real changes have their cases. The lead's check runs every change on a copy now, in a folder of its own: it
+compares that copy before and after each change, and the repository's own state before and after the whole run. Its
+result on the mended script and test: 177 single changes, the 146 of before and 31 new ones (the reviewer's five and
+eight changes of a path among them); 176 were caught; the one that passed prints a number that is the same by
+construction; no change left anything in its copy; and the repository was the same after the run as before it.
+`ABSTRACT.md` has the residue as the other documents have it, the libation's 23 pairs and the rounds to R745. What no
+reviewer did after the run: run the suite (its logs were read each time), try a run cache at its default place in the
+repository itself, run the lead's tracer, or read the whole of the commit's message; the lead's check of the test was
+run by the reviewer in the fifth and the sixth rounds.
+
+In a fifth round the reviewer found nothing more than wording left. It repeated its trials of the capture's failed run
+and of the default places as a whole in a copy of the repository: the script stops at once and names the variables,
+nothing is made before the stop (but the interpreter's own bytecode, where that is not switched off), and a capture of
+a failed run that is read from the cache stops it too. Nothing lands in the repository any more for a path that a
+wrong script builds from its root, leaves relative or hands to a stand-in, and everything that the test replaces comes
+back, also where a test fails. The reviewer ran the lead's check of the test and got its 181 lines again, and read the
+draft of the commit's message for what it says of the decision. Its points, all taken. The sentence that the user "has
+been asked" to confirm the reading stood here before the question had gone out; it went out with the lead's next
+message, before the commit. Seventeen places in eight files give the reading as the user's decision and leave the
+reservation to this section, which all but one of them name; that one names it now. `ABSTRACT.md` still said
+"~730-round". A path that a wrong script counts from the place of its own file was not moved by the test; it is now.
+The test did not tell a stop of the script from an error of its code, and did not try the sandbox's other word for a
+failed run, a source that exits with a code; it does both now. Where R712's cache holds its run, a capture of a failed
+run ended in R742's own error and not in the script's stop, and a capture with the manifest of another run put beside
+it by hand passed where R712's cache holds no run: the script now makes R742's errors its own stop, and stops where
+the capture holds no results text of its run. The lead's check on the script and the test as they stood then: 189
+single changes, each on a copy; 188 were caught; the one that passes is the one of before; no change left anything in
+its copy, and the repository was the same after the run as before it. On the order of the commit and the user's answer
+the reviewer would have asked first, and did not think the lead's order wrong: nothing is pushed before the answer,
+and a line that records the answer follows in either case.
+
+A sixth, closing round, on what had changed since the fifth, again found nothing more than wording left, and the
+review stopped there. Every point of round 5 was found taken, and rightly: the reviewer's two trials now end in the
+script's own stops, its three changes of a path counted from the script's own file leave nothing behind, none of 57
+changes left anything in its copy, and the lead's check, run by the reviewer again, gave its lines exactly. Two last
+points, both taken. Of 11 new changes of the new lines 3 passed the test, each of them changing only the words of a
+stop; two cases hold them now (an error of another kind from R742's `capture()` stays an error of the code; a run that
+failed and left no results text is stopped by its own error). And the stop for a capture without its results text said
+that the run "did not end", which is an inference; it now says that R572 writes that text at its end. The lead's check
+on the script and the test as they stand: 193 single changes, each on a copy; 192 were caught, the one that passes
+being the one of before; no change left anything in its copy, and the repository was the same after the run as before
+it. Not checked in the closing round: the lead's message to the user itself (the record of it only), the suite (its
+two logs were read), and whether the user has answered.
+
+**The user's decision on C13 (2026-12-19, after the run).** The answer reached the lead as one line: a lead-in that
+gives a name, the date and a time to ten minutes, with the word "verbatim"; then "LinA C13: set aside."; then a
+sentence that spells this out: "So for C13 the open-and-opaque residue is read with the 71 words with a lost sign set
+aside (171 tokens, 3.7%), and the other reading (242 tokens, 5.2%) is reported beside it." The lead takes the first
+sentence for the user's own words and the second for the words of whoever passed the answer on: two later lines of the
+same day, on the lead's question about R712's sandbox, are built in the same way, and one of them says "in his own
+words" in its lead-in. The lead reads the user's words as the second sentence does: of the two readings that the lead
+had put to the user, the one with the words set aside. The reviewer of the fourth round held that the line has the
+form of a report of the user's words, and that the first sentence alone could also be read as leaving C13 aside; the
+user has been asked to confirm the reading. The reading that stands is thus the round's second registered reading: the
+71 notation words of the core set aside from the residue and from everything written, 171 of 4,585 = 3.73%, under the
+criterion's 5%. Read so, the claim holds with a value moved (the report's `notation_status`; the synopsis has 210
+tokens, 3.99%). Beside it stands the legacy reader's 242 of 4,656 = 5.2%, which fails. The registered status of C13
+stays TURNS_ON_NOTATION, which is what the run found, and the report is not edited. The verdict does not move: C16
+fails, and of the other 29 claims C28 is still not computable. Two things stay on record with the decision: the rule
+that sets these words aside was written post hoc, on this number (R742), and the registration left the choice to the
+user, not to the run. The documents' lines on the residue now lead with the reading that stands.
+
+Left open: C28, whose source no longer runs on the layer's TY 2; the seven null claims without a positive control of
+their own, which this round reads and does not test; and the user's confirmation of the lead's reading of the line of
+2026-12-19 on C13. R712's sandbox cannot take a source's writes with its run cache at the default place (shown on
+copies of the repository, not in the repository itself); its script is pinned by this round's registration and is not
+edited, and the caches must lie outside the repository. Asked whether a later round should mend the sandbox, the user
+answered on 2026-12-19: "LinA: leave it." (the line that brought the answer added: "So R712's sandbox stays as it is,
+with the documented note."). It stays as it is.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

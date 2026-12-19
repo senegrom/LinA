@@ -1,0 +1,38 @@
+R745 -- AFTER THE RUN (post hoc; nothing here has a weight or changes a status)
+====================================================================================================
+the registered report: verdict SYNOPSIS_REVISED; registration e3e7f0696ef40e89; script 82aa26ea53e5b1ed; current corpus 2a2a7e7590348bfd
+
+PART A -- bases that the statuses do not show (the registered report; committed run -> current corpus)
+  C06: 77 pairs -> 23 pairs; discordant 0 -> 0; with one more discordant pair C would be 0.9565, below the 0.999 of r489's rule
+  C20: rows of T3 that are no artifact: 8 -> 9
+       A-DU: 10 occurrences, 7 as openers -> 7 occurrences, 5 as openers (p 0.0003)
+       A-TA-I-*301-WA-JA: 11 occurrences, 11 as openers -> 8 occurrences, 8 as openers (p 0.0001)
+  C21: exact matches 5 -> 4; bridging names 31 -> 19
+  C22, H3 under parser L: 6 pairs on the baseline, 7 on the current corpus; the branch of R525's rule there: n 7 < 8
+  C29: per-test words H1 FAIL, H2 UNDERPOWERED, H3 PASS(BH-ok), H3c PASS(BH-ok), H4 UNDERPOWERED
+       -> H1 FAIL, H2 UNDERPOWERED, H3 PASS(BH-ok), H3c PASS(BH-ok), H4 PASS
+       H4: raw p 0.08502 -> 0.04503; BH-adjusted 0.07505; survives BH: False
+  C10: at the worst corner READ stands 0.37 points below its line (10%)
+  C13: the legacy residue, 242 of 4656, is 10 tokens over its line (5%)
+
+PART B -- the words with a lost sign in R572's row of types and in its floor
+  R742's capture of R572's run on the current corpus: 2991 lexical slots; its run ended without an error; it wrote the results text of R712's cached run of R572, byte for byte: yes
+  R572's own tiers after its last moves, from a traced run on the current corpus: 954 types; TYPE row 85 / 626 / 243; TOKEN row 564 / 2025 / 402
+    the traced run ended without an error; it wrote the results text of R712's cached run of R572, byte for byte: yes
+    summed by their types' tiers the tokens would read 564 / 2047 / 380, which is not R572's row of tokens: a token's tier is not always its type's
+    its floor: 193 hapax + 28 of two occurrences, 249 tokens
+    it moves 12 types: *309B, *317, *327, *815, *815-PA-TA-QE, *815-QA-PA3, *815-SU-PA3-RA, KA, KU, RO, SI, ZE
+    R742's capture holds the tiers from before those moves (READ 85, FUNCTION 614, OPAQUE 255); types whose tier after the moves is not the capture's, the moved types taken as FUNCTION: 0
+  counted here from the capture's 2991 lexical slots with R572's own tiers: TYPE row 85 / 626 / 243; floor 221 types = 193 hapax + 28 of two occurrences, 249 tokens
+    (the two rows, the floor's types and its tokens are the registered report's; the row of types and the floor's three counts are R572's own)
+  notation words: 83 tokens of 71 types (71 tokens of 69 types in the core); moved types among them: 0
+    types by tier: READ 0, FUNCTION 1, OPAQUE 70 (28.8% of the OPAQUE types)
+    not OPAQUE: SYZb7 [?]-RA-KI-[?]-NI-SE
+    of three or more occurrences: [?] (11)
+    in the floor: 69 types (67 hapax, 2 of two occurrences), 71 tokens: 31.2% of the floor's types, 28.5% of its tokens
+  C14's ceiling as registered: 76.83% of types, 91.68% of tokens
+  with the notation words set aside (universe 883 types, 2908 tokens; floor 152 types, 178 tokens): 82.79% of types, 93.88% of tokens
+  the TYPE row with them set aside: READ 9.63%, FUNCTION 70.78%, OPAQUE 19.59% of 883
+  the TOKEN row with them set aside: READ 19.39%, FUNCTION 69.60%, OPAQUE 11.00% of 2908 (564 / 2024 / 320; by subtraction, each notation token at its type's tier)
+  (a count after the fact: the registered design bounds C10 and C11 by two corners and makes no second reading for C14;
+   the TOKEN row with the words set aside is by subtraction, not by a count of tokens: the trace holds no tier for each token)

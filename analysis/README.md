@@ -12,12 +12,13 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r744`
+- 2026 reevaluation programme: `r687`–`r745`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with `r722` unused and two
   scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741` and `r743` (the errata data and the adoption re-runs), and three under `r742` (the errata data, an
   examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered analysis
-  and the lists and exact counts made after its run).
+  and the lists and exact counts made after its run), and two under `r745` (the registered analysis and the
+  counts made after its run).
 
 The filename gap is intentional. A substantive correction belongs in a new
 round that cites the old one; cosmetic rewrites of historical scripts destroy
@@ -1308,6 +1309,66 @@ word for word the two headings of part B, the labels of its blocks, the eight li
 stratum and the lines that the documents cite; the thirteen lines of the registered tests, the eight with one more
 singleton left out and the eight of the arms' table it builds from the report's own rows. R728's to R743's tests
 of the readers leave R744's two registered scripts out of their scan by name.
+
+R745 is the registered successor to R712's claims check, the other half of the user's answer 3 of 2026-12-06
+(`r745_synopsis_on_computed_quantities.py`; `r745_after_the_run.py` post hoc). The registration
+(`../docs/R745_SYNOPSIS_ON_COMPUTED_QUANTITIES_REGISTRATION.md`) governs, and the test pins its text and the script's.
+The script keeps R712's thirty claims and criteria and reads them on computed quantities, each claim on what its own
+source computes on the corpus read: R489's own verdicts and computed C (C05 to C09), R572's counts over their own
+sums, its own core and its own universe (C10 to C14), the computed tests behind two literal verdicts (C20, C24), and
+every label by rule with the numbers that its rule reads, the rule applied again. The Monte Carlo p values of a claim
+are tried together at the ends of their Wilson intervals; C16 comes from R744's verdict, C22 from R525's tests under
+R733's parser L. It has four modes: `--check` (the cited source lines and every registered quantity as the committed
+results files give it; no run), `--table` (the registration's table from the script's constants), `--baseline` (a
+rehearsal of the whole run with the baseline in the place of the current corpus, written into the round's run cache)
+and the registered run, which stops unless the registration, R712's, R733's and R742's scripts, the 21 sources, their
+committed results, the three files that the sources import or read beside the corpus, R712's report and its table of
+null controls, R744's report and the two corpora are the pinned texts. It runs the sources through R712's sandbox and
+run cache (`LINA_R712_RUNS`), R742's capture of R572 (`LINA_R742_RUNS`) and R525 under parser L on R733's registered
+streams of 1,000,000 shuffles (`LINA_R745_RUNS`; about eleven minutes on the lead's machine), and writes
+`reports/r745/synopsis_on_computed_quantities.json`, `reports/r745/claims.tsv` and its results text. The verdict is
+SYNOPSIS_REVISED, which was known before the run (C16 fails by R744's verdict); of the other 29 claims 19 hold, eight
+hold with a value moved (C09, C10, C11, C12, C14, C15, C17, C25), C13 turns on the notation and C28 is not computable
+(r564 does not run on the current corpus). By the user's answer of 2026-12-19, as the lead reads it (section 41 of
+`../docs/REEVALUATION_2026_09.md` has the answer as it was received and what is open about it), the residue of C13 is
+read with the words that hold a lost sign set aside (171 tokens, 3.7%), with the other reading (242 tokens, 5.2%)
+beside it; the registered status and the report stand as the run wrote them. Every run cache must lie outside the
+repository: where the folder of R712's sandbox lies inside it, as each cache does by default, the sandbox cannot make
+the folder for a source's writes, and the source fails at its first write (found in the review after the run; shown on
+a made-up repository and, with the real R572, in a copy of this one; not tried in the repository itself), and a
+capture that R742 makes there is kept though its run failed. By the user's answer of 2026-12-19 the sandbox stays as
+it is, with this note. `r745_after_the_run.py` was written after the first review of the round's documents, rewritten
+after the second and mended after the third and the fourth; nothing in it has a weight. Its part A lists, from the
+registered report, bases that moved without a change of status (C06's 23 pairs for 77; the two openers of C20; C21's
+bridging names; the pairs of C22's test H3; the per-test words of C29) and two distances to a line. Its part B takes
+the lexical slots from R742's capture of R572's run and R572's own tiers after its last moves from a run of R572 that
+it makes itself in R712's sandbox under a trace (about ten seconds on the lead's machine; the run's folder lies under
+`LINA_R745_RUNS`). The script stops at its start if that cache or R742's lies inside the repository. The traced run
+and the run behind the capture must each end without an error that the sandbox records, and the script reports for
+each whether it wrote the results text of R712's cached run of R572, byte for byte (each did). It reports how the two
+maps of tiers compare (no type differs, the twelve moved types taken as FUNCTION), holds its row of types and its
+floor to the registered report and to R572's own counts, and counts the words with a lost sign in them: 69 of the
+floor's 221 types and 71 of its 249 tokens, and with the 83 notation tokens of 71 types set aside a ceiling of 82.8%
+of types / 93.9% of tokens, where the registered C14 has 76.8% / 91.7%, a row of types of 9.6 / 70.8 / 19.6% of 883
+and, by subtraction, a row of tokens of 19.4 / 69.6 / 11.0% of 2,908. It writes `reports/r745/after_the_run.json` and
+its results text.
+
+R745's test. `tests/test_r745_synopsis_on_computed_quantities.py` holds the pins and the stops, the cited source
+lines, the registration's table, readings and notes against the script's constants, every registered quantity as the
+committed results files give it, each reader on texts of other outcomes, the rules on made-up values, the p values
+that are tried together, every status, the notation's readings and parser L on stand-ins, the registered branch of the
+script on stand-ins, the whole run from made-up runs of the sources to the three outputs, and the committed report,
+its results text and its table against the rules, with the hashes of the three outputs and the lines that the
+documents cite. With the three run caches it rehearses the run on the baseline, where the four tests under parser L
+are R733's committed streams. `tests/test_r745_after_the_run.py` runs the post hoc script on made-up inputs that need
+no run cache: its counting, the traced run beside the capture, both parts with their stops, its start from a made-up
+report to its two outputs, both halves of the traced run on stand-ins (a run cache inside the repository, a run that
+fails before or after its last traced name, a sandbox that leaves `open()` replaced) and the two ways to start the
+script, with the file itself run as a script for each (these tests run in a made-up repository of their own, and their
+stand-ins refuse a path that leads elsewhere); on the committed outputs it holds part A against the registered report,
+part B's counts and arithmetic and the results text with the lines that the documents cite; and with the run caches of
+R712, R742 and R745 it builds the report again from the capture and a fresh traced run. R728's to R743's tests of the
+readers leave the registered script out of their scan by name.
 
 ## Cretan Hieroglyphic legacy guard
 

@@ -2430,6 +2430,116 @@ class Report(ReportChecks, unittest.TestCase):
     def test_the_report_the_results_text_and_the_table(self):
         self.check_report(self.d, RESULTS.read_text(encoding="utf-8"), TSV.read_text(encoding="utf-8"))
 
+    # the three outputs as the registered run wrote them (2026-12-18; one start), by the hash of their text
+    OUTPUTS = {REPORT: "69b0aa630cea4e76cac55696547b42e880c0d35addc07cd5ecfd1f67ddcc6b88",
+               TSV: "a126196cb379fbcaf780e9e5c0a285389c6b8012820ba4db1c29c6385b119204",
+               RESULTS: "793094f5a13aae7ce6fa599a42c4e52dd86b4ab12b7da46aefde26fc2aa7de89"}
+    STATUSES = {"HOLDS": ["C01", "C02", "C03", "C04", "C05", "C06", "C07", "C08", "C18", "C19", "C20", "C21", "C22",
+                          "C23", "C24", "C26", "C27", "C29", "C30"],
+                "HOLDS_MOVED": ["C09", "C10", "C11", "C12", "C14", "C15", "C17", "C25"],
+                "ON_THE_LINE": [], "TURNS_ON_NOTATION": ["C13"], "FAILS": ["C16"], "NOT_COMPUTABLE": ["C28"],
+                "NOT_REPRODUCED": [], "NOT_DECIDED": []}
+    # lines of the results text whose numbers the documents cite (docs/REEVALUATION_2026_09.md, section 41; STATE.md;
+    # FINDINGS.md; PAPER_admin_system.md; analysis/README.md), word for word
+    CITED = (
+        "      the rule reads: ci_lo = 40; ci_hi = 79.1667",
+        "      C                                 1 -> 1",
+        "      Q                              0.21 -> 0.11",
+        "      the rule reads: ci_lo = 0.0417; ci_hi = 0.3993",
+        "      types                          1237 -> 954",
+        "      read                          6.548 -> 8.91",
+        "      func                          74.78 -> 65.62",
+        "      opaque                        18.67 -> 25.47",
+        "      notation words: 83 tokens of 71 types (the legacy reader: HOLDS_MOVED); R572's tier of those types "
+        "before its v3 moves, from R742's capture: {'FUNCTION': 1, 'OPAQUE': 70}",
+        "        set aside, worst corner: READ 9.63%, FUNCTION 62.85%, OPAQUE 27.52% of 883: the criterion is met",
+        "        set aside, best corner: READ 1.59%, FUNCTION 70.89%, OPAQUE 27.52% of 883: the criterion is met",
+        "      tokens                         3591 -> 2991",
+        "      read                          15.87 -> 18.86",
+        "      func                          68.11 -> 67.7",
+        "      opaque                        16.01 -> 13.44",
+        "        set aside, worst corner: READ 19.39%, FUNCTION 66.78%, OPAQUE 13.82% of 2908: the criterion is met",
+        "        set aside, best corner: READ 16.54%, FUNCTION 69.64%, OPAQUE 13.82% of 2908: the criterion is met",
+        "      share                          85.8 -> 82.7",
+        "      read_signs_pct                 41.2 -> 41.4",
+        "      residue                         210 -> 242",
+        "      residue_pct                   3.988 -> 5.198",
+        "      the notation rule: 71 words set aside; residue 171, 3.73% of 4585 (the legacy reader: FAILS)",
+        "      ceiling_types_pct             84.48 -> 76.83",
+        "      ceiling_tokens_pct            94.01 -> 91.68",
+        "      formula_pct                    95.5 -> 94.3",
+        "      m0                            0.751 -> 0.772",
+        "      cert_p                       0.9064 -> 0.2949",
+        "      Monte Carlo p values: 18; none changes a quantity at an end of its interval",
+        "      t1                             ZERO -> ZERO",
+        "      T3 flags: A-DU; A-TA-I-*301-WA-JA",
+        "      the rule reads: p_ex2 = 0.104; p_br = 0.959",
+        "      under L, H1: REJECTED (p = 0.000027, 193 units; calls ['REJECTED'])",
+        "      under L, H2: SUPPORTED (p = 0.006647, 48 units; calls ['SUPPORTED'])",
+        "      under L, H4: UNDETERMINED (p = 0.043968, 13 units; calls ['UNDETERMINED'])",
+        "      under L, H3: UNDETERMINED (p = 0.517183, 7 units; calls ['UNDETERMINED'])",
+        "      R525's own parser: FAILS",
+        "      s1_p                         0.6702 -> 0.6362",
+        "      s2_p                         0.4023 -> 0.3663",
+        "      expected                       32.4 -> 20",
+        "      why: the source's run failed: IndexError: list index out of range",
+        "  the other 29 claims alone would give: SYNOPSIS_UNVERIFIED_IN_PART",
+        "  r564_target_309family: IndexError: list index out of range",
+    )
+
+    def test_the_three_outputs_are_the_registered_runs(self):
+        for path, sha in self.OUTPUTS.items():
+            self.assertEqual(M.text_sha(path), sha, path.name)
+
+    def test_the_run_as_the_documents_cite_it(self):
+        d = self.d
+        self.assertEqual((d["verdict"], d["verdict_of_the_other_29"]),
+                         ("SYNOPSIS_REVISED", "SYNOPSIS_UNVERIFIED_IN_PART"))
+        self.assertEqual(d["by_status"], self.STATUSES)
+        self.assertEqual([(x["id"], x["r712"], x["r745"]) for x in d["changed_against_r712"]],
+                         [("C10", "FAILS", "HOLDS_MOVED"), ("C12", "HOLDS", "HOLDS_MOVED"),
+                          ("C13", "HOLDS_MOVED", "TURNS_ON_NOTATION"), ("C21", "NOT_REPRODUCED", "HOLDS"),
+                          ("C22", "FAILS", "HOLDS"), ("C28", "RUN_FAIL", "NOT_COMPUTABLE")])
+        self.assertEqual((sorted(d["run_errors"]), d["side_errors"]), (["r564_target_309family"], {}))
+        lines = RESULTS.read_text(encoding="utf-8").split("\n")
+        for line in self.CITED:
+            self.assertIn(line, lines, line)
+        rows = {r["id"]: r for r in d["rows"]}
+        # the seven claims whose Monte Carlo p values are tried together are met in every combination
+        met = {c: (r["joint"]["met"], r["joint"]["combinations"]) for c, r in rows.items()
+               if r.get("joint") and r["joint"]["tried"]}
+        self.assertEqual(met, {"C01": (3, 3), "C17": (3, 3), "C21": (9, 9), "C23": (3, 3), "C24": (9, 9),
+                               "C29": (81, 81), "C30": (81, 81)})
+        # bases that no line of the results text holds: C06's pairs (the committed run has 77), C21's names
+        self.assertEqual((rows["C06"]["info"], rows["C06"]["info_committed"]),
+                         ({"concordant": 23, "discordant": 0}, {"concordant": 77, "discordant": 0}))
+        self.assertEqual((rows["C21"]["info"], rows["C21"]["info_committed"]),
+                         ({"exact_observed": 4, "bridges_observed": 19}, {"exact_observed": 5, "bridges_observed": 31}))
+        self.assertEqual((rows["C12"]["info"], rows["C14"]["info"]),
+                         ({"signs": 307, "read_signs": 127},
+                          {"types": 954, "tokens": 2991, "floor_types": 221, "floor_tokens": 249}))
+        ps = rows["C19"]["ps"]["current"]                    # eighteen p values, between 0.24 and 0.77
+        self.assertEqual((len(ps), min(ps.values()), max(ps.values())), (18, 0.2434, 0.7716))
+        # the notation words: 83 tokens of 71 types among all lexical slots, 71 of the tokens in the core
+        self.assertEqual((rows["C10"]["notation"]["current"]["tokens"], rows["C10"]["notation"]["current"]["types"],
+                          rows["C13"]["notation"]["current"]["notation_words"]), (83, 71, 71))
+        self.assertEqual(rows["C13"]["notation"]["current"]["legacy_by_the_capture"],
+                         {"residue": 242, "everything_written": 4656, "core_tokens": 250, "oo_moved": 8})
+        # under parser L: H4 and H3 are R733's registered streams of R732's layer, number for number; every test
+        # has one call, the same at this round's width and at R733's
+        l732 = json.loads(R733_REPORT.read_text(encoding="utf-8"))["states"]["r732"]["L"]["fresh"]
+        under = rows["C22"]["under_L"]["current"]["tests"]
+        for t in ("H4", "H3"):
+            self.assertEqual({k: under[t][k] for k in l732[t]}, l732[t], t)
+        for side in ("baseline", "current"):
+            for t, x in rows["C22"]["under_L"][side]["tests"].items():
+                self.assertEqual((len(x["calls"]), x["calls"]), (1, x["calls_at_r733s_width"]), (side, t))
+        self.assertEqual({t: x["branch"] for t, x in under.items()},
+                         {"H1": "|effect| < 0.05", "H2": "p < 0.01 and effect >= 0.10", "H4": "0.01 <= p < 0.05",
+                          "H3": "n 7 < 8"})
+        self.assertEqual((rows["C22"]["legacy_status"], rows["C22"]["current"]["H2"], rows["C22"]["current"]["H4"]),
+                         ("FAILS", "UNDETERMINED", "REJECTED"))
+
 
 if __name__ == "__main__":
     unittest.main()

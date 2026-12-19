@@ -1,0 +1,263 @@
+{
+ "round": "R745",
+ "post_hoc": true,
+ "weight": "none",
+ "registered_report": {
+  "registration_text_sha256": "e3e7f0696ef40e89020aceeac5dcaa8eb633ca4c67fb9bcd43deb9079075becc",
+  "script_text_sha256": "82aa26ea53e5b1edbad355b41a1bc872f17de11952c7033ec4838224a19a9343",
+  "current_sha256": "2a2a7e7590348bfd26785b1a6743dab1b7b58b2b885f8559da6872065e8e5208",
+  "verdict": "SYNOPSIS_REVISED"
+ },
+ "capture": {
+  "stem": "r572_coverage_v3",
+  "slots": 2991,
+  "identical_to_r712_run": true
+ },
+ "traced_run": {
+  "identical_to_r712_run": true
+ },
+ "part_a": {
+  "C06": {
+   "pairs": {
+    "current": 23,
+    "committed": 77
+   },
+   "discordant": {
+    "current": 0,
+    "committed": 0
+   },
+   "C_with_one_more_discordant_pair": 0.9565217391304348,
+   "line_of_r489s_rule": 0.999
+  },
+  "C20": {
+   "rows_of_t3_that_are_no_artifact": {
+    "current": 9,
+    "committed": 8
+   },
+   "openers": {
+    "A-DU": {
+     "current": {
+      "occurrences": 7,
+      "as_openers": 5,
+      "p": 0.0003
+     },
+     "committed": {
+      "occurrences": 10,
+      "as_openers": 7,
+      "p": 0.0
+     }
+    },
+    "A-TA-I-*301-WA-JA": {
+     "current": {
+      "occurrences": 8,
+      "as_openers": 8,
+      "p": 0.0001
+     },
+     "committed": {
+      "occurrences": 11,
+      "as_openers": 11,
+      "p": 0.0
+     }
+    }
+   }
+  },
+  "C21": {
+   "current": {
+    "exact_matches": 4,
+    "bridging_names": 19
+   },
+   "committed": {
+    "exact_matches": 5,
+    "bridging_names": 31
+   }
+  },
+  "C22": {
+   "H3": {
+    "baseline": {
+     "pairs": 6,
+     "branch": "n 6 < 8"
+    },
+    "current": {
+     "pairs": 7,
+     "branch": "n 7 < 8"
+    }
+   }
+  },
+  "C29": {
+   "per_test": {
+    "current": {
+     "H1": "FAIL",
+     "H2": "UNDERPOWERED",
+     "H3": "PASS(BH-ok)",
+     "H3c": "PASS(BH-ok)",
+     "H4": "PASS"
+    },
+    "committed": {
+     "H1": "FAIL",
+     "H2": "UNDERPOWERED",
+     "H3": "PASS(BH-ok)",
+     "H3c": "PASS(BH-ok)",
+     "H4": "UNDERPOWERED"
+    }
+   },
+   "H4": {
+    "current": {
+     "raw_p": 0.04503,
+     "adjusted_p": 0.07505,
+     "survives_bh": false
+    },
+    "committed": {
+     "raw_p": 0.08502,
+     "adjusted_p": 0.1189,
+     "survives_bh": false
+    }
+   }
+  },
+  "distances": {
+   "C10_worst_corner_read_below_its_line": 0.3737259343148356,
+   "C13_legacy_residue": 242,
+   "C13_everything_written": 4656,
+   "C13_legacy_residue_tokens_over_its_line": 10
+  }
+ },
+ "part_b": {
+  "r572s_own": {
+   "types": 954,
+   "tiers_in_the_capture_before_the_moves": {
+    "READ": 85,
+    "FUNCTION": 614,
+    "OPAQUE": 255
+   },
+   "moved_types": [
+    "*309B",
+    "*317",
+    "*327",
+    "*815",
+    "*815-PA-TA-QE",
+    "*815-QA-PA3",
+    "*815-SU-PA3-RA",
+    "KA",
+    "KU",
+    "RO",
+    "SI",
+    "ZE"
+   ],
+   "moved_types_by_their_tier_in_the_capture": {
+    "READ": 0,
+    "FUNCTION": 0,
+    "OPAQUE": 12
+   },
+   "types_whose_tier_after_the_moves_is_not_the_captures_with_the_moved_types_in_function": [],
+   "type_row": {
+    "READ": 85,
+    "FUNCTION": 626,
+    "OPAQUE": 243
+   },
+   "token_row": {
+    "READ": 564,
+    "FUNCTION": 2025,
+    "OPAQUE": 402
+   },
+   "floor": {
+    "hapax": 193,
+    "of_two": 28,
+    "tokens": 249
+   },
+   "token_row_summed_by_the_types_tiers": {
+    "READ": 564,
+    "FUNCTION": 2047,
+    "OPAQUE": 380
+   }
+  },
+  "counts": {
+   "types": 954,
+   "tokens": 2991,
+   "type_row": {
+    "READ": 85,
+    "FUNCTION": 626,
+    "OPAQUE": 243
+   },
+   "floor": {
+    "types": 221,
+    "hapax": 193,
+    "of_two": 28,
+    "tokens": 249
+   },
+   "notation": {
+    "tokens": 83,
+    "types": 71,
+    "tokens_in_the_core": 71,
+    "types_in_the_core": 69,
+    "types_by_tier": {
+     "READ": 0,
+     "FUNCTION": 1,
+     "OPAQUE": 70
+    },
+    "tokens_by_the_tier_of_their_type": {
+     "READ": 0,
+     "FUNCTION": 1,
+     "OPAQUE": 82
+    },
+    "types_among_the_moved": [],
+    "types_of_three_or_more": {
+     "[?]": 11
+    },
+    "in_the_floor": {
+     "types": 69,
+     "hapax": 67,
+     "of_two": 2,
+     "tokens": 71
+    },
+    "not_opaque": [
+     [
+      "SYZb7",
+      "[?]-RA-KI-[?]-NI-SE"
+     ]
+    ]
+   }
+  },
+  "as_the_registered_report": true,
+  "as_r572s_own": true,
+  "set_aside": {
+   "as_registered": {
+    "ceiling_types_pct": 76.83438155136268,
+    "ceiling_tokens_pct": 91.67502507522568
+   },
+   "universe": {
+    "types": 883,
+    "tokens": 2908
+   },
+   "floor": {
+    "types": 152,
+    "tokens": 178
+   },
+   "ceiling_types_pct": 82.7859569648924,
+   "ceiling_tokens_pct": 93.87895460797799,
+   "share_of_the_floor_pct": {
+    "types": 31.221719457013574,
+    "tokens": 28.514056224899598
+   },
+   "share_of_the_opaque_types_pct": 28.80658436213992,
+   "type_row": {
+    "READ": 85,
+    "FUNCTION": 625,
+    "OPAQUE": 173
+   },
+   "type_row_pct": {
+    "READ": 9.626274065685164,
+    "FUNCTION": 70.78142695356739,
+    "OPAQUE": 19.59229898074745
+   },
+   "token_row": {
+    "READ": 564,
+    "FUNCTION": 2024,
+    "OPAQUE": 320
+   },
+   "token_row_pct": {
+    "READ": 19.39477303988996,
+    "FUNCTION": 69.60110041265474,
+    "OPAQUE": 11.004126547455297
+   }
+  }
+ }
+}

@@ -1,0 +1,251 @@
+R745 -- THE SYNOPSIS ON COMPUTED QUANTITIES
+====================================================================================================
+registration docs/R745_SYNOPSIS_ON_COMPUTED_QUANTITIES_REGISTRATION.md (text sha256 e3e7f0696ef40e89); baseline 630abcd0b8aff0c1; current corpus 2a2a7e7590348bfd
+
+CLAIMS (committed value -> current-corpus value; status; R712's status in brackets where it differs)
+  'tried together': each Monte Carlo p at the lower end of its interval, as printed and at the upper end, in
+  every combination; 'met in a of b combinations' is a count of these, no probability
+  C01 HOLDS             Admin entry template PN < CLASSIFIER < COMMODITY < NUMERAL is near-rigid (order-consistency C = 0.992) against a permutation null
+      read: as R712
+      C_hoisted                    0.9925 -> 0.9932
+      C_raw                        0.9919 -> 0.9927
+      entries                         915 -> 934
+      p                             5e-05 -> 5e-05
+      Monte Carlo p values: 1; tried together: 1; the claim is met in 3 of the 3 combinations
+  C02 HOLDS             The template predicts held-out entries at 99.3% (vs ~46% random)
+      read: as R712 (the first block: RAW slot sequences, by tablet)
+      note: the accuracy is that of one seeded split of the tablets, and the random baseline a mean of 200 shuffles per case; their sampling error is not tried
+      acc                            99.3 -> 99.2
+      random                         45.7 -> 47.1
+  C03 HOLDS             KU-RO = total: 16/26 = 61.5% of testable sections close, one-sided damage bound up to 80%
+      read: as R712
+      closed_pct                     61.5 -> 60
+      testable                         26 -> 25
+      upper_pct                        80 -> 78.9
+  C04 HOLDS             Exact closures: about 48% of testable KU-RO sections close exactly (residual 0)
+      read: as R712
+      testable                         26 -> 25
+      imperfect                        15 -> 15
+      exact_pct                     42.31 -> 40
+  C05 HOLDS             KU-RO closure rate is FRAGILE / SMALL-N: 61.5% [40.7, 80.8] (direction secure, rate wide)
+      read: R712's numbers; the label is target 1's own computed verdict, not the summary's literal, with the interval that its rule reads
+      note: the bounds of a bootstrap interval enter the criterion and the verdict's rule (its width too); their simulation error is not tried
+      point                          61.5 -> 60
+      lo                             40.7 -> 40
+      verdict              FRAGILE / SMALL-N (wide CI) -> FRAGILE / SMALL-N (wide CI)
+      the rule reads: ci_lo = 40; ci_hi = 79.1667
+  C06 HOLDS             Libation pericope order-consistency C = 1.0 (robust in value, small N)
+      read: the computed C of target 2 and its computed verdict, not the summary's literal 1.000 and label
+      note: the verdict's line, C at least 0.999, is stricter than the criterion: one inversion fails the claim
+      C                                 1 -> 1
+      verdict              ROBUST-IN-VALUE but SMALL-N -> ROBUST-IN-VALUE but SMALL-N
+  C07 HOLDS             Entry-template C is resampling-stable: 0.992 [0.984, 0.998] (ROBUST)
+      read: R712's numbers; the label is target 3's own computed verdict, with the interval that its rule reads
+      note: the bounds of a bootstrap interval enter the criterion and the verdict's rule (its width too); their simulation error is not tried
+      C                             0.992 -> 0.993
+      lo                            0.984 -> 0.987
+      verdict              ROBUST (tight CI, far above the C=0.5 random-order null) -> ROBUST (tight CI, far above the C=0.5 random-order null)
+      the rule reads: ci_lo = 0.9873; ci_hi = 0.9973
+  C08 HOLDS             Isolating-leaning typology: within-word MI gap 0.60 bits [0.51, 0.68] (ROBUST)
+      read: R712's numbers; the label is target 5's own computed verdict, with the bound that its rule reads
+      note: the gap and its bound rest on a shuffle null of 300 replicates; its simulation error is not tried
+      gap                             0.6 -> 0.62
+      lo                             0.51 -> 0.51
+      verdict              ROBUST (jackknife gap CI entirely positive and well clear of 0; the raw MI is large-N and tightly estimated) -> ROBUST (jackknife gap CI entirely positive and well clear of 0; the raw MI is large-N and tightly estimated)
+      the rule reads: gap_lo = 0.5133
+  C09 HOLDS_MOVED       Commodity-basket modularity Q = 0.21 [0.04, 0.47] is soft (FRAGILE / WIDE)
+      read: R712's number; the label is target 6's own computed verdict, with the interval that its rule reads
+      note: the verdict's rule reads a bootstrap interval of 2,000 resamples; its simulation error is not tried
+      Q                              0.21 -> 0.11
+      verdict                FRAGILE/WIDE -> FRAGILE/WIDE
+      the rule reads: ci_lo = 0.0417; ci_hi = 0.3993
+      why: moved beyond tolerance: ['Q']
+  C10 HOLDS_MOVED       Coverage v3, word types: 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE   [R712: FAILS]
+      read: the three counts of the TYPE row over their own sum, not over the baseline's 1237; the notation words' part is bounded
+      note: r572's counts follow its own simulated p values (which rider tags pass); those are not tried. R742's capture holds R572's tier of a notation word before its v3 moves, not after: the notation's part is bounded for the status
+      types                          1237 -> 954
+      read                          6.548 -> 8.91
+      func                          74.78 -> 65.62
+      opaque                        18.67 -> 25.47
+      notation words: 83 tokens of 71 types (the legacy reader: HOLDS_MOVED); R572's tier of those types before its v3 moves, from R742's capture: {'FUNCTION': 1, 'OPAQUE': 70}
+        set aside, worst corner: READ 9.63%, FUNCTION 62.85%, OPAQUE 27.52% of 883: the criterion is met
+        set aside, best corner: READ 1.59%, FUNCTION 70.89%, OPAQUE 27.52% of 883: the criterion is met
+      why: moved beyond tolerance: ['types', 'read', 'func', 'opaque']
+  C11 HOLDS_MOVED       Coverage v3, lexical tokens: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE
+      read: the three counts of the TOKEN(lex) row over their own sum, not over the baseline's 3591; the notation words' part is bounded
+      note: r572's counts follow its own simulated p values (which rider tags pass); those are not tried. R742's capture holds R572's tier of a notation word before its v3 moves, not after: the notation's part is bounded for the status
+      tokens                         3591 -> 2991
+      read                          15.87 -> 18.86
+      func                          68.11 -> 67.7
+      opaque                        16.01 -> 13.44
+      notation words: 83 tokens of 71 types (the legacy reader: HOLDS_MOVED); R572's tier of those types before its v3 moves, from R742's capture: {'FUNCTION': 1, 'OPAQUE': 70}
+        set aside, worst corner: READ 19.39%, FUNCTION 66.78%, OPAQUE 13.82% of 2908: the criterion is met
+        set aside, best corner: READ 16.54%, FUNCTION 69.64%, OPAQUE 13.82% of 2908: the criterion is met
+      why: moved beyond tolerance: ['tokens', 'read', 'opaque']
+  C12 HOLDS_MOVED       Read signs carry 85.8% of sign occurrences (41.2% of signs read)   [R712: HOLDS]
+      read: the computed share (6c) and the computed sign count (v3 SIGNS), not the header's literal line
+      note: R742 examined the notation's part in the sign tally (24 sign names new by notation; the criterion holds on each of its figures); it is not read again here
+      share                          85.8 -> 82.7
+      read_signs_pct                 41.2 -> 41.4
+      why: moved beyond tolerance: ['share']
+  C13 TURNS_ON_NOTATION The open-and-opaque residue is 210 tokens, 3.99% of the corpus   [R712: HOLDS_MOVED]
+      read: the corpus's own core minus the moved tokens over everything written, not 228 minus the moved tokens; a second reading sets the notation words aside
+      note: which of the two readings is the residue is the user's to decide (R742 left it open); R742's rule was written post hoc, on this number
+      residue                         210 -> 242
+      residue_pct                   3.988 -> 5.198
+      the notation rule: 71 words set aside; residue 171, 3.73% of 4585 (the legacy reader: FAILS)
+      why: the legacy reader gives FAILS, the notation rule HOLDS_MOVED
+  C14 HOLDS_MOVED       Reachable ceiling: READ + FUNCTION <= 84.5% of types / 94.0% of tokens
+      read: the ceiling over the corpus's own universe, not over the baseline's 1237 and 3591
+      note: the criterion is `True`: the claim can hold or hold with a value moved, and cannot fail. The notation words are in its universe and in its floor too; no second reading is made
+      ceiling_types_pct             84.48 -> 76.83
+      ceiling_tokens_pct            94.01 -> 91.68
+      why: moved beyond tolerance: ['ceiling_types_pct', 'ceiling_tokens_pct']
+  C15 HOLDS_MOVED       95.5% of everything written is formula, names and numbers
+      read: as R712
+      formula_pct                    95.5 -> 94.3
+      why: moved beyond tolerance: ['formula_pct']
+  C16 FAILS             The corpus is diachronically flat: commodity differences are place (HT vs Khania chi2 ~148), not time (early vs late chi2 ~20, permutation p ~0.16)
+      read: R744's registered verdict, not R458's site strata
+      note: R744's reading: the difference cannot be given to time or to place; a drift is not shown. Post hoc (R744): the call on the whole stratum is carried by one sign in one room, and the weakest leave-out holds only against a late stratum that includes Khania
+      r744_verdict         DIFFERENCE_CONFOUNDED
+      p                    2e-06
+      robust               True
+      power_at_f1          0.971
+      why: R744's registered verdict is DIFFERENCE_CONFOUNDED
+  C17 HOLDS_MOVED       Spelling is 75-90% standardized, with no certifiable site-localism
+      read: as R712; a certified block that is NON-TESTABLE gives no p (R712's pattern would read the next block's)
+      note: R726 ran R538's code on Linear B: its own localism test succeeds there in 14 of 20 samples of Linear A's size
+      positive control of the source round (R712's table; read, not rerun): MACHINERY_ONLY
+      m0                            0.751 -> 0.772
+      m1                            0.807 -> 0.82
+      cert_p                       0.9064 -> 0.2949
+      Monte Carlo p values: 1; tried together: 1; the claim is met in 3 of the 3 combinations
+      why: moved beyond tolerance: ['cert_p']
+  C18 HOLDS             No grammatical-number agreement: the isolating reading passed a falsifiable agreement test
+      read: as R712
+      note: the two counts are counts of tests past a BH line on simulated p values; the single p values are not read, so the line is not tried
+      positive control of the source round (R712's table; read, not rerun): POWER_PARTIAL
+      family_hits                       0 -> 0
+      marker_bh                         0 -> 0
+  C19 HOLDS             No vowel harmony
+      read: R712's three label strings, with the nine tests' p values and the rule applied again
+      note: R725 ran R528's code on Linear B at Linear A's size: its rule fires in 20 of 20 samples for the identity index, in 10 to 19 for the height class and in 0 to 5 for the back/front class
+      positive control of the source round (R712's table; read, not rerun): POWER_PARTIAL
+      identity             NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band) -> NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+      cls                  NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band) -> NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+      height               NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band) -> NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+      the rule reads: identity NULL-1 p_hi = 0.4663; identity NULL-1 p_lo = 0.5522;
+        identity NULL-2 p_hi = 0.7256; identity NULL-2 p_lo = 0.2779; identity NULL-3 p_hi = 0.7371;
+        identity NULL-3 p_lo = 0.2649; cls NULL-1 p_hi = 0.3388; cls NULL-1 p_lo = 0.6792;
+        cls NULL-2 p_hi = 0.6662; cls NULL-2 p_lo = 0.3348; cls NULL-3 p_hi = 0.6232; cls NULL-3 p_lo = 0.3808;
+        height NULL-1 p_hi = 0.2434; height NULL-1 p_lo = 0.7716; height NULL-2 p_hi = 0.6637;
+        height NULL-2 p_lo = 0.3393; height NULL-3 p_hi = 0.7546; height NULL-3 p_lo = 0.2489
+      Monte Carlo p values: 18; none changes a quantity at an end of its interval
+  C20 HOLDS             No calendar
+      read: the computed tests behind the literal verdict: T1's result, and whether T3's rule flags a token beyond the two openers that the verdict's prose reads
+      note: a temporal reading of the slot has no code: r522 decides it in prose, for the two flagged openers alone. The two openers are the committed run's: a constant of this design. The null fraction in the effect is a simulation mean; its error is not tried
+      positive control of the source round (R712's table; read, not rerun): POWER_PARTIAL
+      t1                             ZERO -> ZERO
+      new_flagged                  (none) -> (none)
+      flagged_count                     2 -> 2
+      the rule reads: T3 NI = 0.9431; T3 A-TA-I-*301-WA-JA = 0.0001; T3 CYP = 0.5879; T3 VIR+[?] = 0.7255;
+        T3 *188 = 0.1824; T3 A-DU = 0.0003; T3 *21F = 0.0958; T3 GRA = 0.9565; T3 WA = 0.1419
+      T3 flags: A-DU; A-TA-I-*301-WA-JA
+      T3's effects (observed fraction minus the null's): NI -0.046; A-TA-I-*301-WA-JA +0.743; CYP -0.001;
+        VIR+[?] -0.018; *188 +0.155; A-DU +0.607; *21F +0.144; GRA -0.047; WA +0.248
+      Monte Carlo p values: 9; none changes a quantity at an end of its interval
+  C21 HOLDS             No traceable cross-document transaction flow (the archive is independent snapshots)   [R712: NOT_REPRODUCED]
+      read: the label by a pattern that sees both branches and ignores line breaks, with the rule's two p values
+      positive control of the source round (R712's table; read, not rerun): MACHINERY_ONLY
+      label                  LARGELY NULL -> LARGELY NULL
+      the rule reads: p_ex2 = 0.104; p_br = 0.959
+      Monte Carlo p values: 2; tried together: 2; the claim is met in 9 of the 9 combinations
+  C22 HOLDS             No within-tablet entry-sort (quantity-sort rejected; commodity grouping supported)   [R712: FAILS]
+      read: R525's four tests under R733's parser L, on R733's registered stream of 1,000,000 shuffles for each; R525's own parser beside it
+      note: R525's tests have no positive control (R688, R733): REJECTED and UNDETERMINED are not evidence of absence. The tests are run at R733's registered 1,000,000 shuffles, not at R525's own 20,000, at which H4's p on the current corpus is known to lie within three standard errors of its line (R743's report: 0.0458 against 0.05)
+      positive control of the source round (R712's table; read, not rerun): POWER_PARTIAL
+      H1                         REJECTED -> REJECTED
+      H2                        SUPPORTED -> UNDETERMINED
+      H3                     UNDETERMINED -> UNDETERMINED
+      H4                     UNDETERMINED -> REJECTED
+      under parser L, 1000000 shuffles for each test (R733's registered stream); a test's calls are the labels that R525's rule gives over the p, and for H1, H2 and H4 over the effect as well, plus and minus 3 standard errors
+      under L, H1: REJECTED (p = 0.000027, 193 units; calls ['REJECTED'])
+      under L, H2: SUPPORTED (p = 0.006647, 48 units; calls ['SUPPORTED'])
+      under L, H4: UNDETERMINED (p = 0.043968, 13 units; calls ['UNDETERMINED'])
+      under L, H3: UNDETERMINED (p = 0.517183, 7 units; calls ['UNDETERMINED'])
+      R525's own parser: FAILS
+      why: under parser L: {'H1': 'REJECTED', 'H2': 'SUPPORTED', 'H4': 'UNDETERMINED', 'H3': 'UNDETERMINED'}; R525's own parser: FAILS
+  C23 HOLDS             Khania's tablets and roundels are parallel systems, not a receipt -> ledger pipeline
+      read: as R712
+      positive control of the source round (R712's table; read, not rerun): CONTROLLED
+      J                            0.0165 -> 0.0208
+      p                            0.0005 -> 0.0005
+      Monte Carlo p values: 1; tried together: 1; the claim is met in 3 of the 3 combinations
+  C24 HOLDS             The archive tracks documents, not individuals
+      read: section 3d's S1 and S2 against the rewiring null, which the literal verdict cites
+      note: r558 states no numeric rule for its verdict (e); the line 0.05 is this round's
+      positive control of the source round (R712's table; read, not rerun): MACHINERY_ONLY
+      s1_obs                            2 -> 2
+      s1_p                         0.6702 -> 0.6362
+      s2_obs                            3 -> 3
+      s2_p                         0.4023 -> 0.3663
+      Monte Carlo p values: 2; tried together: 2; the claim is met in 9 of the 9 combinations
+  C25 HOLDS_MOVED       The operator chancery is a Haghia Triada house practice, damage-robust (outside HT the operators are essentially absent even when damage is matched)
+      read: as R712
+      positive control of the source round (R712's table; read, not rerun): CONTROLLED
+      expected                       32.4 -> 20
+      observed                          2 -> 2
+      why: moved beyond tolerance: ['expected']
+  C26 HOLDS             Commodity ladder grain > oil > wine ~ figs ~ olives > aromatics > livestock survives survivorship correction
+      read: as R712 (the first match: the Haghia Triada side)
+      rho_claimed                   0.854 -> 0.854
+      p_claimed                   0.00536 -> 0.00536
+  C27 HOLDS             Fractions: J = 1/2 and 1/8 are pinned by undamaged relations
+      read: the status and the best value of U+10744's row, by a pattern that sees every status
+      note: J = 1/2 is an anchor that r507 fixes a priori (its lines 99, 580-581): the source does not test it
+      status                       PINNED -> PINNED
+      best_value                      1/8 -> 1/8
+  C28 NOT_COMPUTABLE    The *309 family is a muster-paradigm category head   [R712: RUN_FAIL]
+      read: the verdict by a pattern that sees both branches, with the rule's p values (the BH table, H1's line)
+      note: r564 is keyed to one document, TY 2; H2's verdict word is taken from the per-test line (its p is analytic and its gate is a measure rate: neither is tried)
+      label                MUSTER-PARADIGM CATEGORY HEAD -> ?
+      why: the source's run failed: IndexError: list index out of range
+  C29 HOLDS             The *815 family is a quantified vessel-class head group
+      read: the verdict by a pattern that sees the three branches, with the rule's inputs (the anchors, the BH table, H1's line, H3's direction, the fraction count)
+      note: r565 is keyed to one document, HT 31; anchor A2 and part of A1 have no corpus input
+      label                QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD -> QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD
+      the rule reads: H1 = 0.25869; H1_what = 0.2497; H2 = 0.12127; H3 = 0.00025; H3c = 0.005; H4 = 0.04503
+      Monte Carlo p values: 4; tried together: 4; the claim is met in 81 of the 81 combinations
+  C30 HOLDS             The sealing category tags KU / KA / RO / ZE are a non-person stratum
+      read: the four verdict words and their p values, read apart
+      KU                   PASS(non-person volume) -> PASS(non-person volume)
+      KA                   PASS(non-person volume) -> PASS(non-person volume)
+      RO                   PASS(non-person volume) -> PASS(non-person volume)
+      ZE                   PASS(non-person volume) -> PASS(non-person volume)
+      the rule reads: KU = 0.0005; KA = 0.0005; RO = 0.0005; ZE = 0.0005
+      Monte Carlo p values: 4; tried together: 4; the claim is met in 81 of the 81 combinations
+
+VERDICT: SYNOPSIS_REVISED
+  C16 is FAILS by R744's committed verdict DIFFERENCE_CONFOUNDED: the verdict SYNOPSIS_REVISED was known before the run
+  the other 29 claims alone would give: SYNOPSIS_UNVERIFIED_IN_PART
+  HOLDS: C01, C02, C03, C04, C05, C06, C07, C08, C18, C19, C20, C21, C22, C23, C24, C26, C27, C29, C30
+  HOLDS_MOVED: C09, C10, C11, C12, C14, C15, C17, C25
+  TURNS_ON_NOTATION: C13
+  FAILS: C16
+  NOT_COMPUTABLE: C28
+  rule: REVISED iff a claim FAILS; UNVERIFIED_IN_PART iff otherwise a claim is ON_THE_LINE, TURNS_ON_NOTATION,
+        NOT_COMPUTABLE, NOT_REPRODUCED or NOT_DECIDED; HOLDS otherwise.
+  a status says how one claim reads on the current corpus by its source's statistic; a null claim that HOLDS is
+  'not detected, as before', not 'absent' (the control status of its source round stands in its row)
+
+AGAINST R712 (its verdict on the current corpus: SYNOPSIS_REVISED)
+  C10: FAILS -> HOLDS_MOVED
+  C12: HOLDS -> HOLDS_MOVED
+  C13: HOLDS_MOVED -> TURNS_ON_NOTATION
+  C21: NOT_REPRODUCED -> HOLDS
+  C22: FAILS -> HOLDS
+  C28: RUN_FAIL -> NOT_COMPUTABLE
+
+ERRORS on the current corpus
+  r564_target_309family: IndexError: list index out of range

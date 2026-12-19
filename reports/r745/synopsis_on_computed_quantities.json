@@ -1,0 +1,3814 @@
+{
+ "round": "R745",
+ "rehearsal": null,
+ "registration": {
+  "file": "docs/R745_SYNOPSIS_ON_COMPUTED_QUANTITIES_REGISTRATION.md",
+  "text_sha256": "e3e7f0696ef40e89020aceeac5dcaa8eb633ca4c67fb9bcd43deb9079075becc"
+ },
+ "script_text_sha256": "82aa26ea53e5b1edbad355b41a1bc872f17de11952c7033ec4838224a19a9343",
+ "python": "3.14.5",
+ "inputs": {
+  "baseline_sha256": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+  "current_sha256": "2a2a7e7590348bfd26785b1a6743dab1b7b58b2b885f8559da6872065e8e5208",
+  "r712_script": "1c14b530815c213a6bf8d98d83aa0f589b5a01c39b805b6dc3a25eba41ee1851",
+  "r733_script": "f664699563acafafdfa65358f0900f5ad75774d38f2b8e48140e06f8e727342d",
+  "r742_script": "e14245116dddf1c78b805f8f30557bbf4950cd4ff0d5c82de0084d33ca25e48c",
+  "sources": "38d3c4caa476cba89ace051194667bee2a7f56057be2c2f2cf228fd82608a7cb",
+  "committed_results": "a6b1534a97096b6dbaa83ccedfa81b8d5d1f822ef3b077c37bb1575dd445cc41",
+  "support": "94246e1689e92d35d6eeb679e5e19a8b5189371083e3c66c43e96e84f2d0e916",
+  "r712_report": "b9f7a021124a636af350e91f176ef8d85165c3bc84b4d9967a5bc98c69caa951",
+  "r712_null_controls": "8a97fe6f08ed85f4d200f0273900dd99863b1effed2119bdd4bd2aaf3d5635f2",
+  "r744_report": "005e6aa591189926a8bb0f0dec26528259d0e5d2c63000924462c857abf3c3d8"
+ },
+ "constants": {
+  "band_z": 3.0,
+  "joint_all": 6,
+  "joint_cap": 10,
+  "mc_criterion": {
+   "C01": {
+    "p": 20000
+   },
+   "C17": {
+    "cert_p": 3000
+   },
+   "C23": {
+    "p": 2000
+   },
+   "C24": {
+    "s1_p": 2000,
+    "s2_p": 2000
+   }
+  },
+  "r712_matches": {
+   "C02.acc": 3,
+   "C02.random": 3,
+   "C26.rho_claimed": 2,
+   "C26.p_claimed": 2
+  },
+  "mc_reproduction": {
+   "C21.p_br": 2000
+  },
+  "r744_to_c16": {
+   "FLAT_WITHIN_POWER": "HOLDS",
+   "DIFFERENCE_CONFOUNDED": "FAILS",
+   "NOT_DECIDABLE": "NOT_DECIDED",
+   "INSTRUMENT_FAIL": "NOT_DECIDED"
+  },
+  "tolerance": {
+   "C06": {
+    "C": 0.02
+   },
+   "C10": {
+    "types": 30,
+    "read": 1.0,
+    "func": 1.0,
+    "opaque": 1.0
+   },
+   "C11": {
+    "tokens": 60,
+    "read": 1.0,
+    "func": 1.0,
+    "opaque": 1.0
+   },
+   "C12": {
+    "share": 1.0,
+    "read_signs_pct": 1.0
+   },
+   "C13": {
+    "residue": 10,
+    "residue_pct": 0.2
+   },
+   "C14": {
+    "ceiling_types_pct": 1.0,
+    "ceiling_tokens_pct": 1.0
+   },
+   "C20": {
+    "flagged_count": 0
+   },
+   "C24": {
+    "s1_obs": 1,
+    "s2_obs": 1,
+    "s1_p": 0.1,
+    "s2_p": 0.1
+   }
+  },
+  "criterion": {
+   "C05": "lo > 13.5",
+   "C06": "C >= 0.95",
+   "C07": "lo >= 0.95",
+   "C08": "lo > 0",
+   "C09": "Q < 0.30",
+   "C10": "read < 10 and func > 60",
+   "C11": "func > 50",
+   "C12": "share > 80",
+   "C13": "residue_pct < 5",
+   "C14": "True",
+   "C17": "m0 >= 0.70 and cert_p > 0.05",
+   "C19": "True",
+   "C20": "t1 == 'ZERO' and new_flagged == '(none)'",
+   "C21": "True",
+   "C24": "s1_p > 0.05 and s2_p > 0.05",
+   "C27": "True",
+   "C28": "True",
+   "C29": "True",
+   "C30": "True"
+  },
+  "unmet_is": {
+   "C20": "NOT_DECIDED"
+  },
+  "c20_flagged": [
+   "A-DU",
+   "A-TA-I-*301-WA-JA"
+  ],
+  "c22_parser": "L"
+ },
+ "rows": [
+  {
+   "id": "C01",
+   "claim": "Admin entry template PN < CLASSIFIER < COMMODITY < NUMERAL is near-rigid (order-consistency C = 0.992) against a permutation null",
+   "source": "r478_admin_entry_template",
+   "reading": "as R712",
+   "note": "",
+   "criterion": "C_hoisted >= 0.95 and p <= 0.01",
+   "committed": {
+    "C_hoisted": 0.9925,
+    "C_raw": 0.9919,
+    "entries": 915.0,
+    "p": 5e-05
+   },
+   "baseline_rerun": {
+    "C_hoisted": 0.9925,
+    "C_raw": 0.9919,
+    "entries": 915.0,
+    "p": 5e-05
+   },
+   "current": {
+    "C_hoisted": 0.9932,
+    "C_raw": 0.9927,
+    "entries": 934.0,
+    "p": 5e-05
+   },
+   "ps": {
+    "committed": {
+     "p": 5e-05
+    },
+    "baseline_rerun": {
+     "p": 5e-05
+    },
+    "current": {
+     "p": 5e-05
+    }
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "the criterion with the p changed",
+   "checks": [],
+   "problems": [],
+   "lines": [
+    {
+     "name": "p",
+     "p": 5e-05,
+     "replicates": 20000,
+     "interval": [
+      4.5836718216174955e-06,
+      0.0005451689395032863
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    }
+   ],
+   "joint": {
+    "tried": [
+     "p"
+    ],
+    "combinations": 3,
+    "met": 3,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "C_hoisted": true,
+    "C_raw": true,
+    "entries": true,
+    "p": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C02",
+   "claim": "The template predicts held-out entries at 99.3% (vs ~46% random)",
+   "source": "r485_predictive_validation",
+   "reading": "as R712 (the first block: RAW slot sequences, by tablet)",
+   "note": "the accuracy is that of one seeded split of the tablets, and the random baseline a mean of 200 shuffles per case; their sampling error is not tried",
+   "criterion": "acc >= 95 and acc - random >= 40",
+   "committed": {
+    "acc": 99.3,
+    "random": 45.7
+   },
+   "baseline_rerun": {
+    "acc": 99.3,
+    "random": 45.7
+   },
+   "current": {
+    "acc": 99.2,
+    "random": 47.1
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "acc": true,
+    "random": true
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C03",
+   "claim": "KU-RO = total: 16/26 = 61.5% of testable sections close, one-sided damage bound up to 80%",
+   "source": "r547_damage_survivorship_audit",
+   "reading": "as R712",
+   "note": "",
+   "criterion": "closed_pct >= 50",
+   "committed": {
+    "closed_pct": 61.5,
+    "testable": 26.0,
+    "upper_pct": 80.0
+   },
+   "baseline_rerun": {
+    "closed_pct": 61.5,
+    "testable": 26.0,
+    "upper_pct": 80.0
+   },
+   "current": {
+    "closed_pct": 60.0,
+    "testable": 25.0,
+    "upper_pct": 78.9
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "closed_pct": true,
+    "testable": true,
+    "upper_pct": true
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C04",
+   "claim": "Exact closures: about 48% of testable KU-RO sections close exactly (residual 0)",
+   "source": "r527_arithmetic_error_typology",
+   "reading": "as R712",
+   "note": "",
+   "criterion": "(testable - imperfect) / testable >= 0.35",
+   "committed": {
+    "testable": 26.0,
+    "imperfect": 15.0,
+    "exact_pct": 42.30769230769231
+   },
+   "baseline_rerun": {
+    "testable": 26.0,
+    "imperfect": 15.0,
+    "exact_pct": 42.30769230769231
+   },
+   "current": {
+    "testable": 25.0,
+    "imperfect": 15.0,
+    "exact_pct": 40.0
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "testable": true,
+    "imperfect": false,
+    "exact_pct": true
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C05",
+   "claim": "KU-RO closure rate is FRAGILE / SMALL-N: 61.5% [40.7, 80.8] (direction secure, rate wide)",
+   "source": "r489_robustness_audit",
+   "reading": "R712's numbers; the label is target 1's own computed verdict, not the summary's literal, with the interval that its rule reads",
+   "note": "the bounds of a bootstrap interval enter the criterion and the verdict's rule (its width too); their simulation error is not tried",
+   "criterion": "lo > 13.5",
+   "committed": {
+    "point": 61.5,
+    "lo": 40.7,
+    "verdict": "FRAGILE / SMALL-N (wide CI)"
+   },
+   "baseline_rerun": {
+    "point": 61.5,
+    "lo": 40.7,
+    "verdict": "FRAGILE / SMALL-N (wide CI)"
+   },
+   "current": {
+    "point": 60.0,
+    "lo": 40.0,
+    "verdict": "FRAGILE / SMALL-N (wide CI)"
+   },
+   "ps": {
+    "committed": {
+     "ci_lo": 40.7407,
+     "ci_hi": 80.7692
+    },
+    "baseline_rerun": {
+     "ci_lo": 40.7407,
+     "ci_hi": 80.7692
+    },
+    "current": {
+     "ci_lo": 40.0,
+     "ci_hi": 79.1667
+    }
+   },
+   "info": {
+    "degenerate_bootstrap": false
+   },
+   "info_committed": {
+    "degenerate_bootstrap": false
+   },
+   "rule": "r489's rule for the target's verdict, on the numbers that its section prints",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "point": true,
+    "lo": true,
+    "verdict": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C06",
+   "claim": "Libation pericope order-consistency C = 1.0 (robust in value, small N)",
+   "source": "r489_robustness_audit",
+   "reading": "the computed C of target 2 and its computed verdict, not the summary's literal 1.000 and label",
+   "note": "the verdict's line, C at least 0.999, is stricter than the criterion: one inversion fails the claim",
+   "criterion": "C >= 0.95",
+   "committed": {
+    "C": 1.0,
+    "verdict": "ROBUST-IN-VALUE but SMALL-N"
+   },
+   "baseline_rerun": {
+    "C": 1.0,
+    "verdict": "ROBUST-IN-VALUE but SMALL-N"
+   },
+   "current": {
+    "C": 1.0,
+    "verdict": "ROBUST-IN-VALUE but SMALL-N"
+   },
+   "ps": {
+    "committed": {
+     "C": 1.0
+    },
+    "baseline_rerun": {
+     "C": 1.0
+    },
+    "current": {
+     "C": 1.0
+    }
+   },
+   "info": {
+    "concordant": 23,
+    "discordant": 0
+   },
+   "info_committed": {
+    "concordant": 77,
+    "discordant": 0
+   },
+   "rule": "r489's rule for the target's verdict, on the numbers that its section prints",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "C": false,
+    "verdict": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C07",
+   "claim": "Entry-template C is resampling-stable: 0.992 [0.984, 0.998] (ROBUST)",
+   "source": "r489_robustness_audit",
+   "reading": "R712's numbers; the label is target 3's own computed verdict, with the interval that its rule reads",
+   "note": "the bounds of a bootstrap interval enter the criterion and the verdict's rule (its width too); their simulation error is not tried",
+   "criterion": "lo >= 0.95",
+   "committed": {
+    "C": 0.992,
+    "lo": 0.984,
+    "verdict": "ROBUST (tight CI, far above the C=0.5 random-order null)"
+   },
+   "baseline_rerun": {
+    "C": 0.992,
+    "lo": 0.984,
+    "verdict": "ROBUST (tight CI, far above the C=0.5 random-order null)"
+   },
+   "current": {
+    "C": 0.993,
+    "lo": 0.987,
+    "verdict": "ROBUST (tight CI, far above the C=0.5 random-order null)"
+   },
+   "ps": {
+    "committed": {
+     "ci_lo": 0.9842,
+     "ci_hi": 0.9975
+    },
+    "baseline_rerun": {
+     "ci_lo": 0.9842,
+     "ci_hi": 0.9975
+    },
+    "current": {
+     "ci_lo": 0.9873,
+     "ci_hi": 0.9973
+    }
+   },
+   "info": {
+    "degenerate_bootstrap": false
+   },
+   "info_committed": {
+    "degenerate_bootstrap": false
+   },
+   "rule": "r489's rule for the target's verdict, on the numbers that its section prints",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "C": true,
+    "lo": true,
+    "verdict": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C08",
+   "claim": "Isolating-leaning typology: within-word MI gap 0.60 bits [0.51, 0.68] (ROBUST)",
+   "source": "r489_robustness_audit",
+   "reading": "R712's numbers; the label is target 5's own computed verdict, with the bound that its rule reads",
+   "note": "the gap and its bound rest on a shuffle null of 300 replicates; its simulation error is not tried",
+   "criterion": "lo > 0",
+   "committed": {
+    "gap": 0.6,
+    "lo": 0.51,
+    "verdict": "ROBUST (jackknife gap CI entirely positive and well clear of 0; the raw MI is large-N and tightly estimated)"
+   },
+   "baseline_rerun": {
+    "gap": 0.6,
+    "lo": 0.51,
+    "verdict": "ROBUST (jackknife gap CI entirely positive and well clear of 0; the raw MI is large-N and tightly estimated)"
+   },
+   "current": {
+    "gap": 0.62,
+    "lo": 0.51,
+    "verdict": "ROBUST (jackknife gap CI entirely positive and well clear of 0; the raw MI is large-N and tightly estimated)"
+   },
+   "ps": {
+    "committed": {
+     "gap_lo": 0.5082
+    },
+    "baseline_rerun": {
+     "gap_lo": 0.5082
+    },
+    "current": {
+     "gap_lo": 0.5133
+    }
+   },
+   "info": {
+    "gap_hi": 0.7281
+   },
+   "info_committed": {
+    "gap_hi": 0.6835
+   },
+   "rule": "r489's rule for the target's verdict, on the numbers that its section prints",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "gap": true,
+    "lo": false,
+    "verdict": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C09",
+   "claim": "Commodity-basket modularity Q = 0.21 [0.04, 0.47] is soft (FRAGILE / WIDE)",
+   "source": "r489_robustness_audit",
+   "reading": "R712's number; the label is target 6's own computed verdict, with the interval that its rule reads",
+   "note": "the verdict's rule reads a bootstrap interval of 2,000 resamples; its simulation error is not tried",
+   "criterion": "Q < 0.30",
+   "committed": {
+    "Q": 0.21,
+    "verdict": "FRAGILE/WIDE"
+   },
+   "baseline_rerun": {
+    "Q": 0.21,
+    "verdict": "FRAGILE/WIDE"
+   },
+   "current": {
+    "Q": 0.11,
+    "verdict": "FRAGILE/WIDE"
+   },
+   "ps": {
+    "committed": {
+     "ci_lo": 0.039,
+     "ci_hi": 0.4669
+    },
+    "baseline_rerun": {
+     "ci_lo": 0.039,
+     "ci_hi": 0.4669
+    },
+    "current": {
+     "ci_lo": 0.0417,
+     "ci_hi": 0.3993
+    }
+   },
+   "info": {
+    "degenerate_bootstrap": false
+   },
+   "info_committed": {
+    "degenerate_bootstrap": false
+   },
+   "rule": "r489's rule for the target's verdict, on the numbers that its section prints",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [
+    "Q"
+   ],
+   "labels_changed": [],
+   "responded": {
+    "Q": true,
+    "verdict": false
+   },
+   "why": "moved beyond tolerance: ['Q']",
+   "status": "HOLDS_MOVED",
+   "r712_status": "HOLDS_MOVED"
+  },
+  {
+   "id": "C10",
+   "claim": "Coverage v3, word types: 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE",
+   "source": "r572_coverage_v3",
+   "reading": "the three counts of the TYPE row over their own sum, not over the baseline's 1237; the notation words' part is bounded",
+   "note": "r572's counts follow its own simulated p values (which rider tags pass); those are not tried. R742's capture holds R572's tier of a notation word before its v3 moves, not after: the notation's part is bounded for the status",
+   "criterion": "read < 10 and func > 60",
+   "committed": {
+    "types": 1237.0,
+    "read": 6.548100242522231,
+    "func": 74.77768795472919,
+    "opaque": 18.674211802748584
+   },
+   "baseline_rerun": {
+    "types": 1237.0,
+    "read": 6.548100242522231,
+    "func": 74.77768795472919,
+    "opaque": 18.674211802748584
+   },
+   "current": {
+    "types": 954.0,
+    "read": 8.90985324947589,
+    "func": 65.61844863731656,
+    "opaque": 25.471698113207548
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {
+    "counts": {
+     "read": 85,
+     "function": 626,
+     "opaque": 243
+    }
+   },
+   "info_committed": {
+    "counts": {
+     "read": 81,
+     "function": 925,
+     "opaque": 231
+    }
+   },
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [
+    "types",
+    "read",
+    "func",
+    "opaque"
+   ],
+   "labels_changed": [],
+   "responded": {
+    "types": true,
+    "read": true,
+    "func": true,
+    "opaque": true
+   },
+   "why": "moved beyond tolerance: ['types', 'read', 'func', 'opaque']",
+   "status": "HOLDS_MOVED",
+   "legacy_status": "HOLDS_MOVED",
+   "notation": {
+    "baseline": {
+     "tokens": 0,
+     "types": 0,
+     "universe_tokens": 3591,
+     "universe_types": 1237,
+     "tiers_of_the_types_in_the_capture": {}
+    },
+    "current": {
+     "tokens": 83,
+     "types": 71,
+     "universe_tokens": 2991,
+     "universe_types": 954,
+     "tiers_of_the_types_in_the_capture": {
+      "FUNCTION": 1,
+      "OPAQUE": 70
+     },
+     "corners": {
+      "set_aside": 71,
+      "worst": {
+       "types": 883.0,
+       "read": 9.626274065685164,
+       "func": 62.85390713476784,
+       "opaque": 27.519818799547
+      },
+      "best": {
+       "types": 883.0,
+       "read": 1.5855039637599093,
+       "func": 70.8946772366931,
+       "opaque": 27.519818799547
+      }
+     }
+    }
+   },
+   "met_at_the_worst_corner": true,
+   "met_at_the_best_corner": true,
+   "r712_status": "FAILS"
+  },
+  {
+   "id": "C11",
+   "claim": "Coverage v3, lexical tokens: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE",
+   "source": "r572_coverage_v3",
+   "reading": "the three counts of the TOKEN(lex) row over their own sum, not over the baseline's 3591; the notation words' part is bounded",
+   "note": "r572's counts follow its own simulated p values (which rider tags pass); those are not tried. R742's capture holds R572's tier of a notation word before its v3 moves, not after: the notation's part is bounded for the status",
+   "criterion": "func > 50",
+   "committed": {
+    "tokens": 3591.0,
+    "read": 15.873015873015873,
+    "func": 68.114731272626,
+    "opaque": 16.012252854358117
+   },
+   "baseline_rerun": {
+    "tokens": 3591.0,
+    "read": 15.873015873015873,
+    "func": 68.114731272626,
+    "opaque": 16.012252854358117
+   },
+   "current": {
+    "tokens": 2991.0,
+    "read": 18.85656970912738,
+    "func": 67.70310932798395,
+    "opaque": 13.440320962888666
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {
+    "counts": {
+     "read": 564,
+     "function": 2025,
+     "opaque": 402
+    }
+   },
+   "info_committed": {
+    "counts": {
+     "read": 570,
+     "function": 2446,
+     "opaque": 575
+    }
+   },
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [
+    "tokens",
+    "read",
+    "opaque"
+   ],
+   "labels_changed": [],
+   "responded": {
+    "tokens": true,
+    "read": true,
+    "func": true,
+    "opaque": true
+   },
+   "why": "moved beyond tolerance: ['tokens', 'read', 'opaque']",
+   "status": "HOLDS_MOVED",
+   "legacy_status": "HOLDS_MOVED",
+   "notation": {
+    "baseline": {
+     "tokens": 0,
+     "types": 0,
+     "universe_tokens": 3591,
+     "universe_types": 1237,
+     "tiers_of_the_types_in_the_capture": {}
+    },
+    "current": {
+     "tokens": 83,
+     "types": 71,
+     "universe_tokens": 2991,
+     "universe_types": 954,
+     "tiers_of_the_types_in_the_capture": {
+      "FUNCTION": 1,
+      "OPAQUE": 70
+     },
+     "corners": {
+      "set_aside": 83,
+      "worst": {
+       "tokens": 2908.0,
+       "read": 19.39477303988996,
+       "func": 66.78129298486932,
+       "opaque": 13.823933975240715
+      },
+      "best": {
+       "tokens": 2908.0,
+       "read": 16.540577716643742,
+       "func": 69.63548830811554,
+       "opaque": 13.823933975240715
+      }
+     }
+    }
+   },
+   "met_at_the_worst_corner": true,
+   "met_at_the_best_corner": true,
+   "r712_status": "HOLDS_MOVED"
+  },
+  {
+   "id": "C12",
+   "claim": "Read signs carry 85.8% of sign occurrences (41.2% of signs read)",
+   "source": "r572_coverage_v3",
+   "reading": "the computed share (6c) and the computed sign count (v3 SIGNS), not the header's literal line",
+   "note": "R742 examined the notation's part in the sign tally (24 sign names new by notation; the criterion holds on each of its figures); it is not read again here",
+   "criterion": "share > 80",
+   "committed": {
+    "share": 85.8,
+    "read_signs_pct": 41.2
+   },
+   "baseline_rerun": {
+    "share": 85.8,
+    "read_signs_pct": 41.2
+   },
+   "current": {
+    "share": 82.7,
+    "read_signs_pct": 41.4
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {
+    "signs": 307,
+    "read_signs": 127
+   },
+   "info_committed": {
+    "signs": 291,
+    "read_signs": 120
+   },
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [
+    "share"
+   ],
+   "labels_changed": [],
+   "responded": {
+    "share": true,
+    "read_signs_pct": true
+   },
+   "why": "moved beyond tolerance: ['share']",
+   "status": "HOLDS_MOVED",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C13",
+   "claim": "The open-and-opaque residue is 210 tokens, 3.99% of the corpus",
+   "source": "r572_coverage_v3",
+   "reading": "the corpus's own core minus the moved tokens over everything written, not 228 minus the moved tokens; a second reading sets the notation words aside",
+   "note": "which of the two readings is the residue is the user's to decide (R742 left it open); R742's rule was written post hoc, on this number",
+   "criterion": "residue_pct < 5",
+   "committed": {
+    "residue": 210.0,
+    "residue_pct": 3.9878465628560575
+   },
+   "baseline_rerun": {
+    "residue": 210.0,
+    "residue_pct": 3.9878465628560575
+   },
+   "current": {
+    "residue": 242.0,
+    "residue_pct": 5.197594501718213
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {
+    "core_tokens": 250,
+    "core_types": 222,
+    "oo_moved": 8,
+    "everything_written": 4656,
+    "printed_by_r572": {
+     "residue": 220,
+     "residue_pct": 4.73
+    }
+   },
+   "info_committed": {
+    "core_tokens": 228,
+    "core_types": 204,
+    "oo_moved": 18,
+    "everything_written": 5266,
+    "printed_by_r572": {
+     "residue": 210,
+     "residue_pct": 3.99
+    }
+   },
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 0,
+    "uncounted": false
+   },
+   "moved": [
+    "residue",
+    "residue_pct"
+   ],
+   "labels_changed": [],
+   "responded": {
+    "residue": true,
+    "residue_pct": true
+   },
+   "why": "the legacy reader gives FAILS, the notation rule HOLDS_MOVED",
+   "status": "TURNS_ON_NOTATION",
+   "legacy_status": "FAILS",
+   "notation": {
+    "baseline": {
+     "q": {
+      "residue": 210.0,
+      "residue_pct": 3.9878465628560575
+     },
+     "notation_words": 0,
+     "everything_written": 5266,
+     "numerator_only_pct": 3.9878465628560575,
+     "legacy_by_the_capture": {
+      "residue": 210,
+      "everything_written": 5266,
+      "core_tokens": 228,
+      "oo_moved": 18
+     }
+    },
+    "current": {
+     "q": {
+      "residue": 171.0,
+      "residue_pct": 3.7295528898582333
+     },
+     "notation_words": 71,
+     "everything_written": 4585,
+     "numerator_only_pct": 3.672680412371134,
+     "legacy_by_the_capture": {
+      "residue": 242,
+      "everything_written": 4656,
+      "core_tokens": 250,
+      "oo_moved": 8
+     }
+    }
+   },
+   "notation_status": "HOLDS_MOVED",
+   "r712_status": "HOLDS_MOVED"
+  },
+  {
+   "id": "C14",
+   "claim": "Reachable ceiling: READ + FUNCTION <= 84.5% of types / 94.0% of tokens",
+   "source": "r572_coverage_v3",
+   "reading": "the ceiling over the corpus's own universe, not over the baseline's 1237 and 3591",
+   "note": "the criterion is `True`: the claim can hold or hold with a value moved, and cannot fail. The notation words are in its universe and in its floor too; no second reading is made",
+   "criterion": "True",
+   "committed": {
+    "ceiling_types_pct": 84.47857720291027,
+    "ceiling_tokens_pct": 94.01280980228348
+   },
+   "baseline_rerun": {
+    "ceiling_types_pct": 84.47857720291027,
+    "ceiling_tokens_pct": 94.01280980228348
+   },
+   "current": {
+    "ceiling_types_pct": 76.83438155136268,
+    "ceiling_tokens_pct": 91.67502507522568
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {
+    "types": 954,
+    "tokens": 2991,
+    "floor_types": 221,
+    "floor_tokens": 249
+   },
+   "info_committed": {
+    "types": 1237,
+    "tokens": 3591,
+    "floor_types": 192,
+    "floor_tokens": 215
+   },
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [
+    "ceiling_types_pct",
+    "ceiling_tokens_pct"
+   ],
+   "labels_changed": [],
+   "responded": {
+    "ceiling_types_pct": true,
+    "ceiling_tokens_pct": true
+   },
+   "why": "moved beyond tolerance: ['ceiling_types_pct', 'ceiling_tokens_pct']",
+   "status": "HOLDS_MOVED",
+   "r712_status": "HOLDS_MOVED"
+  },
+  {
+   "id": "C15",
+   "claim": "95.5% of everything written is formula, names and numbers",
+   "source": "r559_formulaicity_index",
+   "reading": "as R712",
+   "note": "",
+   "criterion": "formula_pct >= 90",
+   "committed": {
+    "formula_pct": 95.5
+   },
+   "baseline_rerun": {
+    "formula_pct": 95.5
+   },
+   "current": {
+    "formula_pct": 94.3
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [
+    "formula_pct"
+   ],
+   "labels_changed": [],
+   "responded": {
+    "formula_pct": true
+   },
+   "why": "moved beyond tolerance: ['formula_pct']",
+   "status": "HOLDS_MOVED",
+   "r712_status": "HOLDS_MOVED"
+  },
+  {
+   "id": "C16",
+   "claim": "The corpus is diachronically flat: commodity differences are place (HT vs Khania chi2 ~148), not time (early vs late chi2 ~20, permutation p ~0.16)",
+   "source": "r744_commodity_mix_by_date (R458 is not read)",
+   "reading": "R744's registered verdict, not R458's site strata",
+   "note": "R744's reading: the difference cannot be given to time or to place; a drift is not shown. Post hoc (R744): the call on the whole stratum is carried by one sign in one room, and the weakest leave-out holds only against a late stratum that includes Khania",
+   "criterion": "R744's verdict is FLAT_WITHIN_POWER",
+   "committed": {},
+   "baseline_rerun": null,
+   "current": {
+    "r744_verdict": "DIFFERENCE_CONFOUNDED",
+    "p": 1.999998000002e-06,
+    "robust": true,
+    "power_at_f1": 0.971
+   },
+   "ps": {},
+   "info": {
+    "r744_reading": "Dated by find context, the early and the late documents of account differ in the commodity signs that the reader names, by more than documents of one size bin differ when the labels are shuffled, and the call stands with any one early document or find spot left out. No site holds both strata, so the difference cannot be given to time or to place: 'diachronically flat' is not supported, and a drift is not shown.",
+    "r744_layer_sha256": "2a2a7e7590348bfd26785b1a6743dab1b7b58b2b885f8559da6872065e8e5208"
+   },
+   "info_committed": {},
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": null,
+   "moved": [],
+   "labels_changed": [],
+   "responded": {},
+   "status": "FAILS",
+   "why": "R744's registered verdict is DIFFERENCE_CONFOUNDED",
+   "r712_status": "FAILS"
+  },
+  {
+   "id": "C17",
+   "claim": "Spelling is 75-90% standardized, with no certifiable site-localism",
+   "source": "r538_orthographic_standardization",
+   "reading": "as R712; a certified block that is NON-TESTABLE gives no p (R712's pattern would read the next block's)",
+   "note": "R726 ran R538's code on Linear B: its own localism test succeeds there in 14 of 20 samples of Linear A's size",
+   "criterion": "m0 >= 0.70 and cert_p > 0.05",
+   "committed": {
+    "m0": 0.751,
+    "m1": 0.807,
+    "cert_p": 0.9064
+   },
+   "baseline_rerun": {
+    "m0": 0.751,
+    "m1": 0.807,
+    "cert_p": 0.9064
+   },
+   "current": {
+    "m0": 0.772,
+    "m1": 0.82,
+    "cert_p": 0.2949
+   },
+   "ps": {
+    "committed": {
+     "cert_p": 0.9064
+    },
+    "baseline_rerun": {
+     "cert_p": 0.9064
+    },
+    "current": {
+     "cert_p": 0.2949
+    }
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "the criterion with the p changed",
+   "checks": [],
+   "problems": [],
+   "lines": [
+    {
+     "name": "cert_p",
+     "p": 0.2949,
+     "replicates": 3000,
+     "interval": [
+      0.27056726764275607,
+      0.32045965159951717
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    }
+   ],
+   "joint": {
+    "tried": [
+     "cert_p"
+    ],
+    "combinations": 3,
+    "met": 3,
+    "uncounted": false
+   },
+   "moved": [
+    "cert_p"
+   ],
+   "labels_changed": [],
+   "responded": {
+    "m0": true,
+    "m1": true,
+    "cert_p": true
+   },
+   "why": "moved beyond tolerance: ['cert_p']",
+   "status": "HOLDS_MOVED",
+   "control": {
+    "status": "MACHINERY_ONLY",
+    "claim_in_r712s_table": "No certifiable orthographic site-localism"
+   },
+   "r712_status": "HOLDS_MOVED"
+  },
+  {
+   "id": "C18",
+   "claim": "No grammatical-number agreement: the isolating reading passed a falsifiable agreement test",
+   "source": "r532_number_agreement_test",
+   "reading": "as R712",
+   "note": "the two counts are counts of tests past a BH line on simulated p values; the single p values are not read, so the line is not tried",
+   "criterion": "family_hits == 0 and marker_bh == 0",
+   "committed": {
+    "family_hits": 0.0,
+    "marker_bh": 0.0
+   },
+   "baseline_rerun": {
+    "family_hits": 0.0,
+    "marker_bh": 0.0
+   },
+   "current": {
+    "family_hits": 0.0,
+    "marker_bh": 0.0
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "family_hits": false,
+    "marker_bh": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "control": {
+    "status": "POWER_PARTIAL",
+    "claim_in_r712s_table": "No grammatical-number agreement (the isolating reading passed a falsifiable number-agreement test)"
+   },
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C19",
+   "claim": "No vowel harmony",
+   "source": "r528_vowel_harmony_ocp",
+   "reading": "R712's three label strings, with the nine tests' p values and the rule applied again",
+   "note": "R725 ran R528's code on Linear B at Linear A's size: its rule fires in 20 of 20 samples for the identity index, in 10 to 19 for the height class and in 0 to 5 for the back/front class",
+   "criterion": "True",
+   "committed": {
+    "identity": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+    "cls": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+    "height": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)"
+   },
+   "baseline_rerun": {
+    "identity": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+    "cls": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+    "height": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)"
+   },
+   "current": {
+    "identity": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+    "cls": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+    "height": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)"
+   },
+   "ps": {
+    "committed": {
+     "identity NULL-1 p_hi": 0.1769,
+     "identity NULL-1 p_lo": 0.8336,
+     "identity NULL-2 p_hi": 0.6107,
+     "identity NULL-2 p_lo": 0.3938,
+     "identity NULL-3 p_hi": 0.6397,
+     "identity NULL-3 p_lo": 0.3633,
+     "cls NULL-1 p_hi": 0.1749,
+     "cls NULL-1 p_lo": 0.8331,
+     "cls NULL-2 p_hi": 0.5537,
+     "cls NULL-2 p_lo": 0.4488,
+     "cls NULL-3 p_hi": 0.5267,
+     "cls NULL-3 p_lo": 0.4783,
+     "height NULL-1 p_hi": 0.1009,
+     "height NULL-1 p_lo": 0.9085,
+     "height NULL-2 p_hi": 0.7586,
+     "height NULL-2 p_lo": 0.2444,
+     "height NULL-3 p_hi": 0.8371,
+     "height NULL-3 p_lo": 0.1639
+    },
+    "baseline_rerun": {
+     "identity NULL-1 p_hi": 0.1769,
+     "identity NULL-1 p_lo": 0.8336,
+     "identity NULL-2 p_hi": 0.6107,
+     "identity NULL-2 p_lo": 0.3938,
+     "identity NULL-3 p_hi": 0.6397,
+     "identity NULL-3 p_lo": 0.3633,
+     "cls NULL-1 p_hi": 0.1749,
+     "cls NULL-1 p_lo": 0.8331,
+     "cls NULL-2 p_hi": 0.5537,
+     "cls NULL-2 p_lo": 0.4488,
+     "cls NULL-3 p_hi": 0.5267,
+     "cls NULL-3 p_lo": 0.4783,
+     "height NULL-1 p_hi": 0.1009,
+     "height NULL-1 p_lo": 0.9085,
+     "height NULL-2 p_hi": 0.7586,
+     "height NULL-2 p_lo": 0.2444,
+     "height NULL-3 p_hi": 0.8371,
+     "height NULL-3 p_lo": 0.1639
+    },
+    "current": {
+     "identity NULL-1 p_hi": 0.4663,
+     "identity NULL-1 p_lo": 0.5522,
+     "identity NULL-2 p_hi": 0.7256,
+     "identity NULL-2 p_lo": 0.2779,
+     "identity NULL-3 p_hi": 0.7371,
+     "identity NULL-3 p_lo": 0.2649,
+     "cls NULL-1 p_hi": 0.3388,
+     "cls NULL-1 p_lo": 0.6792,
+     "cls NULL-2 p_hi": 0.6662,
+     "cls NULL-2 p_lo": 0.3348,
+     "cls NULL-3 p_hi": 0.6232,
+     "cls NULL-3 p_lo": 0.3808,
+     "height NULL-1 p_hi": 0.2434,
+     "height NULL-1 p_lo": 0.7716,
+     "height NULL-2 p_hi": 0.6637,
+     "height NULL-2 p_lo": 0.3393,
+     "height NULL-3 p_hi": 0.7546,
+     "height NULL-3 p_lo": 0.2489
+    }
+   },
+   "info": {
+    "tests": [
+     {
+      "index": "identity",
+      "null": 1,
+      "obs": 0.2713,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "identity",
+      "null": 2,
+      "obs": 0.2713,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "identity",
+      "null": 3,
+      "obs": 0.2713,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "cls",
+      "null": 1,
+      "obs": 0.521,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "cls",
+      "null": 2,
+      "obs": 0.521,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "cls",
+      "null": 3,
+      "obs": 0.521,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "height",
+      "null": 1,
+      "obs": 0.3648,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "height",
+      "null": 2,
+      "obs": 0.3648,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "height",
+      "null": 3,
+      "obs": 0.3648,
+      "printed": "NULL (within chance band)"
+     }
+    ]
+   },
+   "info_committed": {
+    "tests": [
+     {
+      "index": "identity",
+      "null": 1,
+      "obs": 0.276,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "identity",
+      "null": 2,
+      "obs": 0.276,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "identity",
+      "null": 3,
+      "obs": 0.276,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "cls",
+      "null": 1,
+      "obs": 0.5225,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "cls",
+      "null": 2,
+      "obs": 0.5225,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "cls",
+      "null": 3,
+      "obs": 0.5225,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "height",
+      "null": 1,
+      "obs": 0.3626,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "height",
+      "null": 2,
+      "obs": 0.3626,
+      "printed": "NULL (within chance band)"
+     },
+     {
+      "index": "height",
+      "null": 3,
+      "obs": 0.3626,
+      "printed": "NULL (within chance band)"
+     }
+    ]
+   },
+   "rule": "r528's verdict_word on each test's two p values",
+   "checks": [
+    [
+     "the nine rows carry the labels of the three headline lines",
+     true
+    ]
+   ],
+   "problems": [],
+   "lines": [
+    {
+     "name": "identity NULL-1 p_hi",
+     "p": 0.4663,
+     "replicates": 2000,
+     "interval": [
+      0.4330609232973316,
+      0.499841017966979
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "identity NULL-1 p_lo",
+     "p": 0.5522,
+     "replicates": 2000,
+     "interval": [
+      0.5186824023041827,
+      0.585249902324986
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "identity NULL-2 p_hi",
+     "p": 0.7256,
+     "replicates": 2000,
+     "interval": [
+      0.6947066022309866,
+      0.7544720936376049
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "identity NULL-2 p_lo",
+     "p": 0.2779,
+     "replicates": 2000,
+     "interval": [
+      0.24889552712660695,
+      0.3088944181197842
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "identity NULL-3 p_hi",
+     "p": 0.7371,
+     "replicates": 2000,
+     "interval": [
+      0.7065548207213398,
+      0.7655208388107656
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "identity NULL-3 p_lo",
+     "p": 0.2649,
+     "replicates": 2000,
+     "interval": [
+      0.23639886009838282,
+      0.2955075610066446
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "cls NULL-1 p_hi",
+     "p": 0.3388,
+     "replicates": 2000,
+     "interval": [
+      0.3078350701783473,
+      0.37120923046874077
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "cls NULL-1 p_lo",
+     "p": 0.6792,
+     "replicates": 2000,
+     "interval": [
+      0.6471442905249853,
+      0.7096501345621227
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "cls NULL-2 p_hi",
+     "p": 0.6662,
+     "replicates": 2000,
+     "interval": [
+      0.6338837795987592,
+      0.6970271213469851
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "cls NULL-2 p_lo",
+     "p": 0.3348,
+     "replicates": 2000,
+     "interval": [
+      0.3039450009234024,
+      0.3671351384494199
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "cls NULL-3 p_hi",
+     "p": 0.6232,
+     "replicates": 2000,
+     "interval": [
+      0.5902093923227317,
+      0.6550867749246551
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "cls NULL-3 p_lo",
+     "p": 0.3808,
+     "replicates": 2000,
+     "interval": [
+      0.34882872224145833,
+      0.4138392717854208
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "height NULL-1 p_hi",
+     "p": 0.2434,
+     "replicates": 2000,
+     "interval": [
+      0.2158038677897551,
+      0.2732951864660936
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "height NULL-1 p_lo",
+     "p": 0.7716,
+     "replicates": 2000,
+     "interval": [
+      0.7422589413268298,
+      0.7985076091958182
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "height NULL-2 p_hi",
+     "p": 0.6637,
+     "replicates": 2000,
+     "interval": [
+      0.6313367813027402,
+      0.6945965188465877
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "height NULL-2 p_lo",
+     "p": 0.3393,
+     "replicates": 2000,
+     "interval": [
+      0.30832150589459395,
+      0.3717183149117773
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "height NULL-3 p_hi",
+     "p": 0.7546,
+     "replicates": 2000,
+     "interval": [
+      0.7246345717313463,
+      0.7822842933756722
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "height NULL-3 p_lo",
+     "p": 0.2489,
+     "replicates": 2000,
+     "interval": [
+      0.22106342784715935,
+      0.2789863481608048
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    }
+   ],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "identity": false,
+    "cls": false,
+    "height": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "control": {
+    "status": "POWER_PARTIAL",
+    "claim_in_r712s_table": "No vowel harmony"
+   },
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C20",
+   "claim": "No calendar",
+   "source": "r522_calendar_temporal_test",
+   "reading": "the computed tests behind the literal verdict: T1's result, and whether T3's rule flags a token beyond the two openers that the verdict's prose reads",
+   "note": "a temporal reading of the slot has no code: r522 decides it in prose, for the two flagged openers alone. The two openers are the committed run's: a constant of this design. The null fraction in the effect is a simulation mean; its error is not tried",
+   "criterion": "t1 == 'ZERO' and new_flagged == '(none)'",
+   "committed": {
+    "t1": "ZERO",
+    "new_flagged": "(none)",
+    "flagged_count": 2.0
+   },
+   "baseline_rerun": {
+    "t1": "ZERO",
+    "new_flagged": "(none)",
+    "flagged_count": 2.0
+   },
+   "current": {
+    "t1": "ZERO",
+    "new_flagged": "(none)",
+    "flagged_count": 2.0
+   },
+   "ps": {
+    "committed": {
+     "T3 A-TA-I-*301-WA-JA": 0.0,
+     "T3 NI": 0.9478,
+     "T3 CYP": 0.5942,
+     "T3 A-DU": 0.0,
+     "T3 VIR+[?]": 0.7323,
+     "T3 GRA": 0.8555,
+     "T3 *188": 0.1828,
+     "T3 *22F": 0.0478
+    },
+    "baseline_rerun": {
+     "T3 A-TA-I-*301-WA-JA": 0.0,
+     "T3 NI": 0.9478,
+     "T3 CYP": 0.5942,
+     "T3 A-DU": 0.0,
+     "T3 VIR+[?]": 0.7323,
+     "T3 GRA": 0.8555,
+     "T3 *188": 0.1828,
+     "T3 *22F": 0.0478
+    },
+    "current": {
+     "T3 NI": 0.9431,
+     "T3 A-TA-I-*301-WA-JA": 0.0001,
+     "T3 CYP": 0.5879,
+     "T3 VIR+[?]": 0.7255,
+     "T3 *188": 0.1824,
+     "T3 A-DU": 0.0003,
+     "T3 *21F": 0.0958,
+     "T3 GRA": 0.9565,
+     "T3 WA": 0.1419
+    }
+   },
+   "info": {
+    "flagged": [
+     "A-DU",
+     "A-TA-I-*301-WA-JA"
+    ],
+    "t3_rows": [
+     {
+      "token": "*301",
+      "n": 236,
+      "slot0": 230,
+      "obs_frac": 0.975,
+      "null_frac": 0.977,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "KU",
+      "n": 158,
+      "slot0": 153,
+      "obs_frac": 0.968,
+      "null_frac": 0.971,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "KA",
+      "n": 160,
+      "slot0": 151,
+      "obs_frac": 0.944,
+      "null_frac": 0.945,
+      "p": 0.775,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "SI",
+      "n": 100,
+      "slot0": 94,
+      "obs_frac": 0.94,
+      "null_frac": 0.935,
+      "p": 0.4121,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "RO",
+      "n": 92,
+      "slot0": 91,
+      "obs_frac": 0.989,
+      "null_frac": 0.995,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "ZE",
+      "n": 47,
+      "slot0": 46,
+      "obs_frac": 0.979,
+      "null_frac": 0.981,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "TE",
+      "n": 50,
+      "slot0": 30,
+      "obs_frac": 0.6,
+      "null_frac": 0.612,
+      "p": 0.7653,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "I",
+      "n": 30,
+      "slot0": 27,
+      "obs_frac": 0.9,
+      "null_frac": 0.881,
+      "p": 0.3699,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "*411-VS",
+      "n": 15,
+      "slot0": 15,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "O",
+      "n": 16,
+      "slot0": 14,
+      "obs_frac": 0.875,
+      "null_frac": 0.917,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "VIN",
+      "n": 55,
+      "slot0": 13,
+      "obs_frac": 0.236,
+      "null_frac": 0.24,
+      "p": 0.6227,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "TA",
+      "n": 17,
+      "slot0": 13,
+      "obs_frac": 0.765,
+      "null_frac": 0.727,
+      "p": 0.3172,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "*164",
+      "n": 12,
+      "slot0": 12,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "*301+*311",
+      "n": 10,
+      "slot0": 10,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "NI",
+      "n": 77,
+      "slot0": 8,
+      "obs_frac": 0.104,
+      "null_frac": 0.15,
+      "p": 0.9431,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "I-RA₂",
+      "n": 8,
+      "slot0": 8,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "A-TA-I-*301-WA-JA",
+      "n": 8,
+      "slot0": 8,
+      "obs_frac": 1.0,
+      "null_frac": 0.257,
+      "p": 0.0001,
+      "verdict": "CONCENTRATED (inspect interpretation)"
+     },
+     {
+      "token": "CYP",
+      "n": 52,
+      "slot0": 7,
+      "obs_frac": 0.135,
+      "null_frac": 0.136,
+      "p": 0.5879,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "VIR+KA",
+      "n": 9,
+      "slot0": 6,
+      "obs_frac": 0.667,
+      "null_frac": 0.572,
+      "p": 0.1404,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "SI-KA",
+      "n": 6,
+      "slot0": 6,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "*86+*188",
+      "n": 6,
+      "slot0": 6,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "VIR+[?]",
+      "n": 30,
+      "slot0": 5,
+      "obs_frac": 0.167,
+      "null_frac": 0.185,
+      "p": 0.7255,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "*188",
+      "n": 9,
+      "slot0": 5,
+      "obs_frac": 0.556,
+      "null_frac": 0.401,
+      "p": 0.1824,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "A-DU",
+      "n": 7,
+      "slot0": 5,
+      "obs_frac": 0.714,
+      "null_frac": 0.107,
+      "p": 0.0003,
+      "verdict": "CONCENTRATED (inspect interpretation)"
+     },
+     {
+      "token": "*21F",
+      "n": 16,
+      "slot0": 5,
+      "obs_frac": 0.312,
+      "null_frac": 0.168,
+      "p": 0.0958,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "DA-KA",
+      "n": 5,
+      "slot0": 5,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "*409-VS",
+      "n": 5,
+      "slot0": 5,
+      "obs_frac": 1.0,
+      "null_frac": 0.9,
+      "p": 0.5001,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "GRA",
+      "n": 65,
+      "slot0": 4,
+      "obs_frac": 0.062,
+      "null_frac": 0.109,
+      "p": 0.9565,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "WA",
+      "n": 6,
+      "slot0": 4,
+      "obs_frac": 0.667,
+      "null_frac": 0.419,
+      "p": 0.1419,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "OLE",
+      "n": 23,
+      "slot0": 4,
+      "obs_frac": 0.174,
+      "null_frac": 0.198,
+      "p": 0.7603,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     }
+    ]
+   },
+   "info_committed": {
+    "flagged": [
+     "A-DU",
+     "A-TA-I-*301-WA-JA"
+    ],
+    "t3_rows": [
+     {
+      "token": "*301",
+      "n": 238,
+      "slot0": 232,
+      "obs_frac": 0.975,
+      "null_frac": 0.977,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "KA",
+      "n": 169,
+      "slot0": 154,
+      "obs_frac": 0.911,
+      "null_frac": 0.905,
+      "p": 0.3196,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "KU",
+      "n": 170,
+      "slot0": 154,
+      "obs_frac": 0.906,
+      "null_frac": 0.912,
+      "p": 0.9047,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "SI",
+      "n": 118,
+      "slot0": 102,
+      "obs_frac": 0.864,
+      "null_frac": 0.824,
+      "p": 0.0131,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "RO",
+      "n": 95,
+      "slot0": 91,
+      "obs_frac": 0.958,
+      "null_frac": 0.968,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "ZE",
+      "n": 47,
+      "slot0": 46,
+      "obs_frac": 0.979,
+      "null_frac": 0.981,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "TE",
+      "n": 58,
+      "slot0": 35,
+      "obs_frac": 0.603,
+      "null_frac": 0.578,
+      "p": 0.2936,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "I",
+      "n": 39,
+      "slot0": 27,
+      "obs_frac": 0.692,
+      "null_frac": 0.72,
+      "p": 0.9104,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "TA",
+      "n": 29,
+      "slot0": 18,
+      "obs_frac": 0.621,
+      "null_frac": 0.54,
+      "p": 0.0738,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "O",
+      "n": 17,
+      "slot0": 15,
+      "obs_frac": 0.882,
+      "null_frac": 0.922,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "*411-VS",
+      "n": 15,
+      "slot0": 15,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "*164",
+      "n": 13,
+      "slot0": 13,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "VIN",
+      "n": 53,
+      "slot0": 12,
+      "obs_frac": 0.226,
+      "null_frac": 0.23,
+      "p": 0.614,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "A",
+      "n": 25,
+      "slot0": 11,
+      "obs_frac": 0.44,
+      "null_frac": 0.385,
+      "p": 0.2754,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "A-TA-I-*301-WA-JA",
+      "n": 11,
+      "slot0": 11,
+      "obs_frac": 1.0,
+      "null_frac": 0.296,
+      "p": 0.0,
+      "verdict": "CONCENTRATED (inspect interpretation)"
+     },
+     {
+      "token": "*301+*311",
+      "n": 10,
+      "slot0": 10,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "NI",
+      "n": 76,
+      "slot0": 8,
+      "obs_frac": 0.105,
+      "null_frac": 0.152,
+      "p": 0.9478,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "I-RA₂",
+      "n": 8,
+      "slot0": 8,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "*86+*188",
+      "n": 8,
+      "slot0": 8,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "CYP",
+      "n": 52,
+      "slot0": 7,
+      "obs_frac": 0.135,
+      "null_frac": 0.137,
+      "p": 0.5942,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "A-DU",
+      "n": 10,
+      "slot0": 7,
+      "obs_frac": 0.7,
+      "null_frac": 0.132,
+      "p": 0.0,
+      "verdict": "CONCENTRATED (inspect interpretation)"
+     },
+     {
+      "token": "JA",
+      "n": 11,
+      "slot0": 6,
+      "obs_frac": 0.545,
+      "null_frac": 0.45,
+      "p": 0.3021,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "VIR+KA",
+      "n": 8,
+      "slot0": 6,
+      "obs_frac": 0.75,
+      "null_frac": 0.639,
+      "p": 0.1102,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "SI-KA",
+      "n": 6,
+      "slot0": 6,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "VIR+[?]",
+      "n": 31,
+      "slot0": 5,
+      "obs_frac": 0.161,
+      "null_frac": 0.181,
+      "p": 0.7323,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "GRA",
+      "n": 62,
+      "slot0": 5,
+      "obs_frac": 0.081,
+      "null_frac": 0.11,
+      "p": 0.8555,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "*188",
+      "n": 9,
+      "slot0": 5,
+      "obs_frac": 0.556,
+      "null_frac": 0.402,
+      "p": 0.1828,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "*22F",
+      "n": 14,
+      "slot0": 5,
+      "obs_frac": 0.357,
+      "null_frac": 0.165,
+      "p": 0.0478,
+      "verdict": "at/near null"
+     },
+     {
+      "token": "DA-KA",
+      "n": 5,
+      "slot0": 5,
+      "obs_frac": 1.0,
+      "null_frac": 1.0,
+      "p": 1.0,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     },
+     {
+      "token": "*409-VS",
+      "n": 5,
+      "slot0": 5,
+      "obs_frac": 1.0,
+      "null_frac": 0.9,
+      "p": 0.4976,
+      "verdict": "[SEALING-TAG ARTIFACT]"
+     }
+    ]
+   },
+   "rule": "r522's T3 rule on each row of its table",
+   "checks": [
+    [
+     "the flagged list is the table's CONCENTRATED rows",
+     true
+    ]
+   ],
+   "problems": [],
+   "lines": [
+    {
+     "name": "T3 NI",
+     "p": 0.9431,
+     "replicates": 20000,
+     "interval": [
+      0.9379836898713014,
+      0.9478176995034799
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "T3 A-TA-I-*301-WA-JA",
+     "p": 0.0001,
+     "replicates": 20000,
+     "interval": [
+      1.576725896649449e-05,
+      0.0006339403725993009
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "T3 CYP",
+     "p": 0.5879,
+     "replicates": 20000,
+     "interval": [
+      0.5774213229633808,
+      0.5982996026201065
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "T3 VIR+[?]",
+     "p": 0.7255,
+     "replicates": 20000,
+     "interval": [
+      0.7159335103830008,
+      0.7348636309034203
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "T3 *188",
+     "p": 0.1824,
+     "replicates": 20000,
+     "interval": [
+      0.17435146813619243,
+      0.19073424329366415
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "T3 A-DU",
+     "p": 0.0003,
+     "replicates": 20000,
+     "interval": [
+      9.416243194634887e-05,
+      0.0009553652805830128
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "T3 *21F",
+     "p": 0.0958,
+     "replicates": 20000,
+     "interval": [
+      0.08973716383466379,
+      0.1022264525379685
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "T3 GRA",
+     "p": 0.9565,
+     "replicates": 20000,
+     "interval": [
+      0.9519637059363015,
+      0.9606256288630388
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "T3 WA",
+     "p": 0.1419,
+     "replicates": 20000,
+     "interval": [
+      0.1346586895458056,
+      0.14946345548892878
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    }
+   ],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "t1": false,
+    "new_flagged": false,
+    "flagged_count": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "control": {
+    "status": "POWER_PARTIAL",
+    "claim_in_r712s_table": "No calendar"
+   },
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C21",
+   "claim": "No traceable cross-document transaction flow (the archive is independent snapshots)",
+   "source": "r520_cross_document_linkage",
+   "reading": "the label by a pattern that sees both branches and ignores line breaks, with the rule's two p values",
+   "note": "",
+   "criterion": "True",
+   "committed": {
+    "label": "LARGELY NULL"
+   },
+   "baseline_rerun": {
+    "label": "LARGELY NULL"
+   },
+   "current": {
+    "label": "LARGELY NULL"
+   },
+   "ps": {
+    "committed": {
+     "p_ex2": 0.0906,
+     "p_br": 0.956
+    },
+    "baseline_rerun": {
+     "p_ex2": 0.0906,
+     "p_br": 0.953
+    },
+    "current": {
+     "p_ex2": 0.104,
+     "p_br": 0.959
+    }
+   },
+   "info": {
+    "exact_observed": 4,
+    "bridges_observed": 19
+   },
+   "info_committed": {
+    "exact_observed": 5,
+    "bridges_observed": 31
+   },
+   "rule": "r520's rule on p_ex2 and p_br",
+   "checks": [],
+   "problems": [],
+   "lines": [
+    {
+     "name": "p_ex2",
+     "p": 0.104,
+     "replicates": 5000,
+     "interval": [
+      0.09175250363999182,
+      0.11767053489065299
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "p_br",
+     "p": 0.959,
+     "replicates": 2000,
+     "interval": [
+      0.94351352569627,
+      0.9703739805257309
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    }
+   ],
+   "joint": {
+    "tried": [
+     "p_ex2",
+     "p_br"
+    ],
+    "combinations": 9,
+    "met": 9,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "label": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "control": {
+    "status": "MACHINERY_ONLY",
+    "claim_in_r712s_table": "No traceable cross-document transaction flow; the archive is independent snapshots"
+   },
+   "r712_status": "NOT_REPRODUCED"
+  },
+  {
+   "id": "C22",
+   "claim": "No within-tablet entry-sort (quantity-sort rejected; commodity grouping supported)",
+   "source": "r525_entry_ordering_conventions",
+   "reading": "R525's four tests under R733's parser L, on R733's registered stream of 1,000,000 shuffles for each; R525's own parser beside it",
+   "note": "R525's tests have no positive control (R688, R733): REJECTED and UNDETERMINED are not evidence of absence. The tests are run at R733's registered 1,000,000 shuffles, not at R525's own 20,000, at which H4's p on the current corpus is known to lie within three standard errors of its line (R743's report: 0.0458 against 0.05)",
+   "criterion": "True",
+   "committed": {
+    "H1": "REJECTED",
+    "H2": "SUPPORTED",
+    "H3": "UNDETERMINED",
+    "H4": "UNDETERMINED"
+   },
+   "baseline_rerun": {
+    "H1": "REJECTED",
+    "H2": "SUPPORTED",
+    "H3": "UNDETERMINED",
+    "H4": "UNDETERMINED"
+   },
+   "current": {
+    "H1": "REJECTED",
+    "H2": "UNDETERMINED",
+    "H3": "UNDETERMINED",
+    "H4": "REJECTED"
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 0,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [
+    "H2",
+    "H4"
+   ],
+   "responded": {
+    "H1": false,
+    "H2": true,
+    "H3": false,
+    "H4": true
+   },
+   "why": "under parser L: {'H1': 'REJECTED', 'H2': 'SUPPORTED', 'H4': 'UNDETERMINED', 'H3': 'UNDETERMINED'}; R525's own parser: FAILS",
+   "status": "HOLDS",
+   "legacy_status": "FAILS",
+   "under_L": {
+    "baseline": {
+     "parser": "L",
+     "corpus_sha256": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+     "shuffles": 1000000,
+     "band_se": 3.0,
+     "r733s_band_se": 2,
+     "tests": {
+      "H1": {
+       "obs_mean": 0.7348941944447562,
+       "null_mean": 0.6987203819370158,
+       "null_sd": 0.010814711223730107,
+       "p": 0.000501999498000502,
+       "n_units": 178,
+       "nperm": 1000000,
+       "seed": 7330001,
+       "label": "REJECTED",
+       "branch": "|effect| < 0.05",
+       "calls": [
+        "REJECTED"
+       ],
+       "calls_at_r733s_width": [
+        "REJECTED"
+       ]
+      },
+      "H2": {
+       "obs_mean": 0.6773413578291627,
+       "null_mean": 0.5350660825783973,
+       "null_sd": 0.054929461771843276,
+       "p": 0.004084995915004085,
+       "n_units": 41,
+       "nperm": 1000000,
+       "seed": 7330002,
+       "label": "SUPPORTED",
+       "branch": "p < 0.01 and effect >= 0.10",
+       "calls": [
+        "SUPPORTED"
+       ],
+       "calls_at_r733s_width": [
+        "SUPPORTED"
+       ]
+      },
+      "H4": {
+       "obs_mean": 0.8285714285714285,
+       "null_mean": 0.6888240142857143,
+       "null_sd": 0.07338076826097092,
+       "p": 0.023675976324023677,
+       "n_units": 14,
+       "nperm": 1000000,
+       "seed": 7330004,
+       "label": "UNDETERMINED",
+       "branch": "0.01 <= p < 0.05",
+       "calls": [
+        "UNDETERMINED"
+       ],
+       "calls_at_r733s_width": [
+        "UNDETERMINED"
+       ]
+      },
+      "H3": {
+       "obs_mean": -0.16666666666666666,
+       "null_mean": 9.938888888888889e-05,
+       "null_sd": 0.30243585076103735,
+       "p": 0.7306282693717306,
+       "n_units": 6,
+       "nperm": 1000000,
+       "seed": 7330005,
+       "label": "UNDETERMINED",
+       "branch": "n 6 < 8",
+       "calls": [
+        "UNDETERMINED"
+       ],
+       "calls_at_r733s_width": [
+        "UNDETERMINED"
+       ]
+      }
+     },
+     "status_by_r733s_rule": "HOLDS",
+     "units": {
+      "H1": 178,
+      "H2": 41,
+      "H4": 14,
+      "H3": 6
+     },
+     "committed_labels": {
+      "H1": "REJECTED",
+      "H2": "SUPPORTED",
+      "H3": "UNDETERMINED",
+      "H4": "UNDETERMINED"
+     }
+    },
+    "current": {
+     "parser": "L",
+     "corpus_sha256": "2a2a7e7590348bfd26785b1a6743dab1b7b58b2b885f8559da6872065e8e5208",
+     "shuffles": 1000000,
+     "band_se": 3.0,
+     "r733s_band_se": 2,
+     "tests": {
+      "H1": {
+       "obs_mean": 0.7388026337508203,
+       "null_mean": 0.6971757839280753,
+       "null_sd": 0.010053981231097122,
+       "p": 2.6999973000027e-05,
+       "n_units": 193,
+       "nperm": 1000000,
+       "seed": 7330001,
+       "label": "REJECTED",
+       "branch": "|effect| < 0.05",
+       "calls": [
+        "REJECTED"
+       ],
+       "calls_at_r733s_width": [
+        "REJECTED"
+       ]
+      },
+      "H2": {
+       "obs_mean": 0.6726596320346321,
+       "null_mean": 0.5437104535488817,
+       "null_sd": 0.053030472764355824,
+       "p": 0.006646993353006647,
+       "n_units": 48,
+       "nperm": 1000000,
+       "seed": 7330002,
+       "label": "SUPPORTED",
+       "branch": "p < 0.01 and effect >= 0.10",
+       "calls": [
+        "SUPPORTED"
+       ],
+       "calls_at_r733s_width": [
+        "SUPPORTED"
+       ]
+      },
+      "H4": {
+       "obs_mean": 0.8128205128205128,
+       "null_mean": 0.6933414282051282,
+       "null_sd": 0.07079527289020522,
+       "p": 0.04396795603204397,
+       "n_units": 13,
+       "nperm": 1000000,
+       "seed": 7330004,
+       "label": "UNDETERMINED",
+       "branch": "0.01 <= p < 0.05",
+       "calls": [
+        "UNDETERMINED"
+       ],
+       "calls_at_r733s_width": [
+        "UNDETERMINED"
+       ]
+      },
+      "H3": {
+       "obs_mean": 0.0,
+       "null_mean": 0.000503952380952381,
+       "null_sd": 0.29608373133958327,
+       "p": 0.5171834828165172,
+       "n_units": 7,
+       "nperm": 1000000,
+       "seed": 7330005,
+       "label": "UNDETERMINED",
+       "branch": "n 7 < 8",
+       "calls": [
+        "UNDETERMINED"
+       ],
+       "calls_at_r733s_width": [
+        "UNDETERMINED"
+       ]
+      }
+     },
+     "status_by_r733s_rule": "HOLDS",
+     "units": {
+      "H1": 193,
+      "H2": 48,
+      "H4": 13,
+      "H3": 7
+     },
+     "committed_labels": {
+      "H1": "REJECTED",
+      "H2": "SUPPORTED",
+      "H3": "UNDETERMINED",
+      "H4": "UNDETERMINED"
+     }
+    }
+   },
+   "control": {
+    "status": "POWER_PARTIAL",
+    "claim_in_r712s_table": "No within-tablet entry-sort"
+   },
+   "r712_status": "FAILS"
+  },
+  {
+   "id": "C23",
+   "claim": "Khania's tablets and roundels are parallel systems, not a receipt -> ledger pipeline",
+   "source": "r555_khania_tablet_archive",
+   "reading": "as R712",
+   "note": "",
+   "criterion": "J < 0.05 and p <= 0.01",
+   "committed": {
+    "J": 0.0165,
+    "p": 0.0005
+   },
+   "baseline_rerun": {
+    "J": 0.0165,
+    "p": 0.0005
+   },
+   "current": {
+    "J": 0.0208,
+    "p": 0.0005
+   },
+   "ps": {
+    "committed": {
+     "p": 0.0005
+    },
+    "baseline_rerun": {
+     "p": 0.0005
+    },
+    "current": {
+     "p": 0.0005
+    }
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "the criterion with the p changed",
+   "checks": [],
+   "problems": [],
+   "lines": [
+    {
+     "name": "p",
+     "p": 0.0005,
+     "replicates": 2000,
+     "interval": [
+      4.583829166420264e-05,
+      0.005429522584393538
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    }
+   ],
+   "joint": {
+    "tried": [
+     "p"
+    ],
+    "combinations": 3,
+    "met": 3,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "J": true,
+    "p": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "control": {
+    "status": "CONTROLLED",
+    "claim_in_r712s_table": "No receipt→ledger pipeline at Khania; its tablets and roundels are parallel systems"
+   },
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C24",
+   "claim": "The archive tracks documents, not individuals",
+   "source": "r558_kiro_debtor_prosopography",
+   "reading": "section 3d's S1 and S2 against the rewiring null, which the literal verdict cites",
+   "note": "r558 states no numeric rule for its verdict (e); the line 0.05 is this round's",
+   "criterion": "s1_p > 0.05 and s2_p > 0.05",
+   "committed": {
+    "s1_obs": 2.0,
+    "s1_p": 0.6702,
+    "s2_obs": 3.0,
+    "s2_p": 0.4023
+   },
+   "baseline_rerun": {
+    "s1_obs": 2.0,
+    "s1_p": 0.6702,
+    "s2_obs": 3.0,
+    "s2_p": 0.4023
+   },
+   "current": {
+    "s1_obs": 2.0,
+    "s1_p": 0.6362,
+    "s2_obs": 3.0,
+    "s2_p": 0.3663
+   },
+   "ps": {
+    "committed": {
+     "s1_p": 0.6702,
+     "s2_p": 0.4023
+    },
+    "baseline_rerun": {
+     "s1_p": 0.6702,
+     "s2_p": 0.4023
+    },
+    "current": {
+     "s1_p": 0.6362,
+     "s2_p": 0.3663
+    }
+   },
+   "info": {
+    "s1": {
+     "null_mean": 2.01,
+     "null_sd": 1.27,
+     "p_le": 0.6777
+    },
+    "s2": {
+     "null_mean": 2.13,
+     "null_sd": 1.38,
+     "p_le": 0.8496
+    }
+   },
+   "info_committed": {
+    "s1": {
+     "null_mean": 2.14,
+     "null_sd": 1.3,
+     "p_le": 0.6357
+    },
+    "s2": {
+     "null_mean": 2.27,
+     "null_sd": 1.42,
+     "p_le": 0.8046
+    }
+   },
+   "rule": "the criterion with the p changed",
+   "checks": [],
+   "problems": [],
+   "lines": [
+    {
+     "name": "s1_p",
+     "p": 0.6362,
+     "replicates": 2000,
+     "interval": [
+      0.6033837988856746,
+      0.6677958925030759
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "s2_p",
+     "p": 0.3663,
+     "replicates": 2000,
+     "interval": [
+      0.3346462233151824,
+      0.39915168609248314
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    }
+   ],
+   "joint": {
+    "tried": [
+     "s1_p",
+     "s2_p"
+    ],
+    "combinations": 9,
+    "met": 9,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "s1_obs": false,
+    "s1_p": true,
+    "s2_obs": false,
+    "s2_p": true
+   },
+   "why": "",
+   "status": "HOLDS",
+   "control": {
+    "status": "MACHINERY_ONLY",
+    "claim_in_r712s_table": "The archive tracks documents, not individuals"
+   },
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C25",
+   "claim": "The operator chancery is a Haghia Triada house practice, damage-robust (outside HT the operators are essentially absent even when damage is matched)",
+   "source": "r547_damage_survivorship_audit",
+   "reading": "as R712",
+   "note": "",
+   "criterion": "expected >= 10 and observed <= expected / 5",
+   "committed": {
+    "expected": 32.4,
+    "observed": 2.0
+   },
+   "baseline_rerun": {
+    "expected": 32.4,
+    "observed": 2.0
+   },
+   "current": {
+    "expected": 20.0,
+    "observed": 2.0
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [
+    "expected"
+   ],
+   "labels_changed": [],
+   "responded": {
+    "expected": true,
+    "observed": false
+   },
+   "why": "moved beyond tolerance: ['expected']",
+   "status": "HOLDS_MOVED",
+   "control": {
+    "status": "CONTROLLED",
+    "claim_in_r712s_table": "Outside Haghia Triada the operators (KU-RO etc.) are essentially absent, and this survives damage-matching"
+   },
+   "r712_status": "HOLDS_MOVED"
+  },
+  {
+   "id": "C26",
+   "claim": "Commodity ladder grain > oil > wine ~ figs ~ olives > aromatics > livestock survives survivorship correction",
+   "source": "r552_survivorship_corrected_economy",
+   "reading": "as R712 (the first match: the Haghia Triada side)",
+   "note": "",
+   "criterion": "rho_claimed >= 0.7 and p_claimed < 0.05",
+   "committed": {
+    "rho_claimed": 0.854,
+    "p_claimed": 0.00536
+   },
+   "baseline_rerun": {
+    "rho_claimed": 0.854,
+    "p_claimed": 0.00536
+   },
+   "current": {
+    "rho_claimed": 0.854,
+    "p_claimed": 0.00536
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "rho_claimed": false,
+    "p_claimed": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C27",
+   "claim": "Fractions: J = 1/2 and 1/8 are pinned by undamaged relations",
+   "source": "r507_fraction_value_tests",
+   "reading": "the status and the best value of U+10744's row, by a pattern that sees every status",
+   "note": "J = 1/2 is an anchor that r507 fixes a priori (its lines 99, 580-581): the source does not test it",
+   "criterion": "True",
+   "committed": {
+    "status": "PINNED",
+    "best_value": "1/8"
+   },
+   "baseline_rerun": {
+    "status": "PINNED",
+    "best_value": "1/8"
+   },
+   "current": {
+    "status": "PINNED",
+    "best_value": "1/8"
+   },
+   "ps": {
+    "committed": {},
+    "baseline_rerun": {},
+    "current": {}
+   },
+   "info": {
+    "relations": 3,
+    "undamaged": 2,
+    "margin": "2",
+    "editor_column_not_read": "1/8",
+    "J_is_the_sources_anchor": true
+   },
+   "info_committed": {
+    "relations": 3,
+    "undamaged": 2,
+    "margin": "2",
+    "editor_column_not_read": "1/8",
+    "J_is_the_sources_anchor": true
+   },
+   "rule": "",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": {
+    "tried": [],
+    "combinations": 1,
+    "met": 1,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "status": false,
+    "best_value": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C28",
+   "claim": "The *309 family is a muster-paradigm category head",
+   "source": "r564_target_309family",
+   "reading": "the verdict by a pattern that sees both branches, with the rule's p values (the BH table, H1's line)",
+   "note": "r564 is keyed to one document, TY 2; H2's verdict word is taken from the per-test line (its p is analytic and its gate is a measure rate: neither is tried)",
+   "criterion": "True",
+   "committed": {
+    "label": "MUSTER-PARADIGM CATEGORY HEAD"
+   },
+   "baseline_rerun": {
+    "label": "MUSTER-PARADIGM CATEGORY HEAD"
+   },
+   "current": null,
+   "ps": {
+    "committed": {
+     "H1": 0.01375,
+     "H1_what": 0.1002,
+     "H2": 0.00487,
+     "H3c": 0.007,
+     "H4": 0.0045,
+     "H5": 0.00025
+    },
+    "baseline_rerun": {
+     "H1": 0.01375,
+     "H1_what": 0.1002,
+     "H2": 0.00487,
+     "H3c": 0.007,
+     "H4": 0.0045,
+     "H5": 0.00025
+    },
+    "current": null
+   },
+   "info": {},
+   "info_committed": {
+    "per_test": {
+     "H1": "PASS(BH-ok)",
+     "H2": "PASS(BH-ok)",
+     "H3c": "PASS(BH-ok)",
+     "H4": "PASS(BH-ok)",
+     "H5": "PASS(BH-ok)"
+    },
+    "bh": {
+     "H1": {
+      "raw_p": 0.01375,
+      "adjusted_p": 0.01375,
+      "word": null,
+      "survives": true
+     },
+     "H2": {
+      "raw_p": 0.00487,
+      "adjusted_p": 0.00812,
+      "word": null,
+      "survives": true
+     },
+     "H3c": {
+      "raw_p": 0.007,
+      "adjusted_p": 0.00875,
+      "word": null,
+      "survives": true
+     },
+     "H4": {
+      "raw_p": 0.0045,
+      "adjusted_p": 0.00812,
+      "word": null,
+      "survives": true
+     },
+     "H5": {
+      "raw_p": 0.00025,
+      "adjusted_p": 0.00125,
+      "word": null,
+      "survives": true
+     }
+    },
+    "power_h1": 0.97
+   },
+   "rule": "r564's rule on the p values of its five tests",
+   "checks": [],
+   "problems": [],
+   "lines": [],
+   "joint": null,
+   "moved": [],
+   "labels_changed": [],
+   "responded": {},
+   "why": "the source's run failed: IndexError: list index out of range",
+   "status": "NOT_COMPUTABLE",
+   "r712_status": "RUN_FAIL"
+  },
+  {
+   "id": "C29",
+   "claim": "The *815 family is a quantified vessel-class head group",
+   "source": "r565_target_815family",
+   "reading": "the verdict by a pattern that sees the three branches, with the rule's inputs (the anchors, the BH table, H1's line, H3's direction, the fraction count)",
+   "note": "r565 is keyed to one document, HT 31; anchor A2 and part of A1 have no corpus input",
+   "criterion": "True",
+   "committed": {
+    "label": "QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD"
+   },
+   "baseline_rerun": {
+    "label": "QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD"
+   },
+   "current": {
+    "label": "QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD"
+   },
+   "ps": {
+    "committed": {
+     "H1": 0.10922,
+     "H1_what": 0.3284,
+     "H2": 0.1189,
+     "H3": 0.00025,
+     "H3c": 0.004,
+     "H4": 0.08502
+    },
+    "baseline_rerun": {
+     "H1": 0.10922,
+     "H1_what": 0.3284,
+     "H2": 0.1189,
+     "H3": 0.00025,
+     "H3c": 0.004,
+     "H4": 0.08502
+    },
+    "current": {
+     "H1": 0.25869,
+     "H1_what": 0.2497,
+     "H2": 0.12127,
+     "H3": 0.00025,
+     "H3c": 0.005,
+     "H4": 0.04503
+    }
+   },
+   "info": {
+    "anchors": {
+     "A1": "CONFIRMED",
+     "A2": "CONFIRMED",
+     "A3": "CONFIRMED"
+    },
+    "per_test": {
+     "H1": "FAIL",
+     "H2": "UNDERPOWERED",
+     "H3": "PASS(BH-ok)",
+     "H3c": "PASS(BH-ok)",
+     "H4": "PASS"
+    },
+    "bh": {
+     "H1": {
+      "raw_p": 0.25869,
+      "adjusted_p": 0.25869,
+      "word": "FAIL",
+      "survives": false
+     },
+     "H2": {
+      "raw_p": 0.12127,
+      "adjusted_p": 0.15159,
+      "word": "UNDERPOWERED",
+      "survives": false
+     },
+     "H3": {
+      "raw_p": 0.00025,
+      "adjusted_p": 0.00125,
+      "word": "PASS",
+      "survives": true
+     },
+     "H3c": {
+      "raw_p": 0.005,
+      "adjusted_p": 0.0125,
+      "word": "PASS",
+      "survives": true
+     },
+     "H4": {
+      "raw_p": 0.04503,
+      "adjusted_p": 0.07505,
+      "word": "PASS",
+      "survives": false
+     }
+    },
+    "h3_direction_high": true,
+    "fractions": 0,
+    "quantified_rows": 4
+   },
+   "info_committed": {
+    "anchors": {
+     "A1": "CONFIRMED",
+     "A2": "CONFIRMED",
+     "A3": "CONFIRMED"
+    },
+    "per_test": {
+     "H1": "FAIL",
+     "H2": "UNDERPOWERED",
+     "H3": "PASS(BH-ok)",
+     "H3c": "PASS(BH-ok)",
+     "H4": "UNDERPOWERED"
+    },
+    "bh": {
+     "H1": {
+      "raw_p": 0.10922,
+      "adjusted_p": 0.1189,
+      "word": "FAIL",
+      "survives": false
+     },
+     "H2": {
+      "raw_p": 0.1189,
+      "adjusted_p": 0.1189,
+      "word": "UNDERPOWERED",
+      "survives": false
+     },
+     "H3": {
+      "raw_p": 0.00025,
+      "adjusted_p": 0.00125,
+      "word": "PASS",
+      "survives": true
+     },
+     "H3c": {
+      "raw_p": 0.004,
+      "adjusted_p": 0.01,
+      "word": "PASS",
+      "survives": true
+     },
+     "H4": {
+      "raw_p": 0.08502,
+      "adjusted_p": 0.1189,
+      "word": "UNDERPOWERED",
+      "survives": false
+     }
+    },
+    "h3_direction_high": true,
+    "fractions": 0,
+    "quantified_rows": 4
+   },
+   "rule": "r565's rule on the p values of its tests, the anchors, H3's direction and the fraction count",
+   "checks": [
+    [
+     "the per-test line says of H3 what the rule gives",
+     true
+    ],
+    [
+     "the BH table's adjusted p values are those of its raw p values",
+     true
+    ],
+    [
+     "H1's raw p is p_rejWHO",
+     true
+    ],
+    [
+     "H3's raw p is the permutation p of its line",
+     true
+    ]
+   ],
+   "problems": [],
+   "lines": [
+    {
+     "name": "H1",
+     "p": 0.25869,
+     "replicates": 4000,
+     "interval": [
+      0.2384758582332895,
+      0.27998759898796255
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "H1_what",
+     "p": 0.2497,
+     "replicates": 4000,
+     "interval": [
+      0.2297458996008525,
+      0.2707779218009933
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "H3",
+     "p": 0.00025,
+     "replicates": 4000,
+     "interval": [
+      2.2918708749811905e-05,
+      0.00272090768187129
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "H3c",
+     "p": 0.005,
+     "replicates": 4000,
+     "interval": [
+      0.002589389885033646,
+      0.009633109491369446
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    }
+   ],
+   "joint": {
+    "tried": [
+     "H1",
+     "H1_what",
+     "H3",
+     "H3c"
+    ],
+    "combinations": 81,
+    "met": 81,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "label": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  },
+  {
+   "id": "C30",
+   "claim": "The sealing category tags KU / KA / RO / ZE are a non-person stratum",
+   "source": "r567_target_whotags",
+   "reading": "the four verdict words and their p values, read apart",
+   "note": "",
+   "criterion": "True",
+   "committed": {
+    "KU": "PASS(non-person volume)",
+    "KA": "PASS(non-person volume)",
+    "RO": "PASS(non-person volume)",
+    "ZE": "PASS(non-person volume)"
+   },
+   "baseline_rerun": {
+    "KU": "PASS(non-person volume)",
+    "KA": "PASS(non-person volume)",
+    "RO": "PASS(non-person volume)",
+    "ZE": "PASS(non-person volume)"
+   },
+   "current": {
+    "KU": "PASS(non-person volume)",
+    "KA": "PASS(non-person volume)",
+    "RO": "PASS(non-person volume)",
+    "ZE": "PASS(non-person volume)"
+   },
+   "ps": {
+    "committed": {
+     "KU": 0.0005,
+     "KA": 0.0005,
+     "RO": 0.0005,
+     "ZE": 0.0005
+    },
+    "baseline_rerun": {
+     "KU": 0.0005,
+     "KA": 0.0005,
+     "RO": 0.0005,
+     "ZE": 0.0005
+    },
+    "current": {
+     "KU": 0.0005,
+     "KA": 0.0005,
+     "RO": 0.0005,
+     "ZE": 0.0005
+    }
+   },
+   "info": {},
+   "info_committed": {},
+   "rule": "r567's rule on each tag's raw p at m = 1",
+   "checks": [],
+   "problems": [],
+   "lines": [
+    {
+     "name": "KU",
+     "p": 0.0005,
+     "replicates": 2000,
+     "interval": [
+      4.583829166420264e-05,
+      0.005429522584393538
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "KA",
+     "p": 0.0005,
+     "replicates": 2000,
+     "interval": [
+      4.583829166420264e-05,
+      0.005429522584393538
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "RO",
+     "p": 0.0005,
+     "replicates": 2000,
+     "interval": [
+      4.583829166420264e-05,
+      0.005429522584393538
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "name": "ZE",
+     "p": 0.0005,
+     "replicates": 2000,
+     "interval": [
+      4.583829166420264e-05,
+      0.005429522584393538
+     ],
+     "met_at_low_printed_high": [
+      true,
+      true,
+      true
+     ]
+    }
+   ],
+   "joint": {
+    "tried": [
+     "KU",
+     "KA",
+     "RO",
+     "ZE"
+    ],
+    "combinations": 81,
+    "met": 81,
+    "uncounted": false
+   },
+   "moved": [],
+   "labels_changed": [],
+   "responded": {
+    "KU": false,
+    "KA": false,
+    "RO": false,
+    "ZE": false
+   },
+   "why": "",
+   "status": "HOLDS",
+   "r712_status": "HOLDS"
+  }
+ ],
+ "verdict": "SYNOPSIS_REVISED",
+ "known_before_the_run": "C16 is FAILS by R744's committed verdict DIFFERENCE_CONFOUNDED: the verdict SYNOPSIS_REVISED was known before the run",
+ "verdict_of_the_other_29": "SYNOPSIS_UNVERIFIED_IN_PART",
+ "by_status": {
+  "HOLDS": [
+   "C01",
+   "C02",
+   "C03",
+   "C04",
+   "C05",
+   "C06",
+   "C07",
+   "C08",
+   "C18",
+   "C19",
+   "C20",
+   "C21",
+   "C22",
+   "C23",
+   "C24",
+   "C26",
+   "C27",
+   "C29",
+   "C30"
+  ],
+  "HOLDS_MOVED": [
+   "C09",
+   "C10",
+   "C11",
+   "C12",
+   "C14",
+   "C15",
+   "C17",
+   "C25"
+  ],
+  "ON_THE_LINE": [],
+  "TURNS_ON_NOTATION": [
+   "C13"
+  ],
+  "FAILS": [
+   "C16"
+  ],
+  "NOT_COMPUTABLE": [
+   "C28"
+  ],
+  "NOT_REPRODUCED": [],
+  "NOT_DECIDED": []
+ },
+ "r712": {
+  "verdict": "SYNOPSIS_REVISED",
+  "by_status": {
+   "FAILS": [
+    "C10",
+    "C16",
+    "C22"
+   ],
+   "HOLDS": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C12",
+    "C18",
+    "C19",
+    "C20",
+    "C23",
+    "C24",
+    "C26",
+    "C27",
+    "C29",
+    "C30"
+   ],
+   "HOLDS_MOVED": [
+    "C09",
+    "C11",
+    "C13",
+    "C14",
+    "C15",
+    "C17",
+    "C25"
+   ],
+   "NOT_REPRODUCED": [
+    "C21"
+   ],
+   "RUN_FAIL": [
+    "C28"
+   ]
+  }
+ },
+ "changed_against_r712": [
+  {
+   "id": "C10",
+   "r712": "FAILS",
+   "r745": "HOLDS_MOVED"
+  },
+  {
+   "id": "C12",
+   "r712": "HOLDS",
+   "r745": "HOLDS_MOVED"
+  },
+  {
+   "id": "C13",
+   "r712": "HOLDS_MOVED",
+   "r745": "TURNS_ON_NOTATION"
+  },
+  {
+   "id": "C21",
+   "r712": "NOT_REPRODUCED",
+   "r745": "HOLDS"
+  },
+  {
+   "id": "C22",
+   "r712": "FAILS",
+   "r745": "HOLDS"
+  },
+  {
+   "id": "C28",
+   "r712": "RUN_FAIL",
+   "r745": "NOT_COMPUTABLE"
+  }
+ ],
+ "run_errors": {
+  "r564_target_309family": "en runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"analysis/r564_target_309family.py\", line 664, in <module>\n    mx_final_sign, mx_final = finals.most_common(1)[0]\n                              ~~~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n"
+ },
+ "side_errors": {}
+}
