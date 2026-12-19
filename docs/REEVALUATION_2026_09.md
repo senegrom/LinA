@@ -5214,22 +5214,26 @@ same day, on the lead's question about R712's sandbox, are built in the same way
 words" in its lead-in. The lead reads the user's words as the second sentence does: of the two readings that the lead
 had put to the user, the one with the words set aside. The reviewer of the fourth round held that the line has the
 form of a report of the user's words, and that the first sentence alone could also be read as leaving C13 aside; the
-user has been asked to confirm the reading. The reading that stands is thus the round's second registered reading: the
-71 notation words of the core set aside from the residue and from everything written, 171 of 4,585 = 3.73%, under the
-criterion's 5%. Read so, the claim holds with a value moved (the report's `notation_status`; the synopsis has 210
-tokens, 3.99%). Beside it stands the legacy reader's 242 of 4,656 = 5.2%, which fails. The registered status of C13
-stays TURNS_ON_NOTATION, which is what the run found, and the report is not edited. The verdict does not move: C16
-fails, and of the other 29 claims C28 is still not computable. Two things stay on record with the decision: the rule
-that sets these words aside was written post hoc, on this number (R742), and the registration left the choice to the
-user, not to the run. The documents' lines on the residue now lead with the reading that stands.
+lead asked which was meant. The answer came the same day from the user's side, after the round's second commit: the
+choice had been put to the user with "set aside" as the name of this reading (the 71 words with a lost sign set aside,
+so that 171 tokens, 3.7%, stands, with 242 tokens, 5.2%, reported beside it), and the user answered with exactly that
+phrase. So the user chose the reading that was offered under that name, and the reservation falls. (No reviewer has
+read this note of the confirmation; the review had ended before it came.) The reading that stands is thus the round's
+second registered reading: the 71 notation words of the core set aside from the residue and from everything written,
+171 of 4,585 = 3.73%, under the criterion's 5%. Read so, the claim holds with a value moved (the report's
+`notation_status`; the synopsis has 210 tokens, 3.99%). Beside it stands the legacy reader's 242 of 4,656 = 5.2%,
+which fails. The registered status of C13 stays TURNS_ON_NOTATION, which is what the run found, and the report is not
+edited. The verdict does not move: C16 fails, and of the other 29 claims C28 is still not computable. Two things stay
+on record with the decision: the rule that sets these words aside was written post hoc, on this number (R742), and the
+registration left the choice to the user, not to the run. The documents' lines on the residue now lead with the
+reading that stands.
 
-Left open: C28, whose source no longer runs on the layer's TY 2; the seven null claims without a positive control of
-their own, which this round reads and does not test; and the user's confirmation of the lead's reading of the line of
-2026-12-19 on C13. R712's sandbox cannot take a source's writes with its run cache at the default place (shown on
-copies of the repository, not in the repository itself); its script is pinned by this round's registration and is not
-edited, and the caches must lie outside the repository. Asked whether a later round should mend the sandbox, the user
-answered on 2026-12-19: "LinA: leave it." (the line that brought the answer added: "So R712's sandbox stays as it is,
-with the documented note."). It stays as it is.
+Left open: C28, whose source no longer runs on the layer's TY 2; and the seven null claims without a positive control
+of their own, which this round reads and does not test. R712's sandbox cannot take a source's writes with its run
+cache at the default place (shown on copies of the repository, not in the repository itself); its script is pinned by
+this round's registration and is not edited, and the caches must lie outside the repository. Asked whether a later
+round should mend the sandbox, the user answered on 2026-12-19: "LinA: leave it." (the line that brought the answer
+added: "So R712's sandbox stays as it is, with the documented note."). It stays as it is.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

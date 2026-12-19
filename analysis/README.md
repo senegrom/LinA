@@ -1329,14 +1329,14 @@ streams of 1,000,000 shuffles (`LINA_R745_RUNS`; about eleven minutes on the lea
 `reports/r745/synopsis_on_computed_quantities.json`, `reports/r745/claims.tsv` and its results text. The verdict is
 SYNOPSIS_REVISED, which was known before the run (C16 fails by R744's verdict); of the other 29 claims 19 hold, eight
 hold with a value moved (C09, C10, C11, C12, C14, C15, C17, C25), C13 turns on the notation and C28 is not computable
-(r564 does not run on the current corpus). By the user's answer of 2026-12-19, as the lead reads it (section 41 of
-`../docs/REEVALUATION_2026_09.md` has the answer as it was received and what is open about it), the residue of C13 is
-read with the words that hold a lost sign set aside (171 tokens, 3.7%), with the other reading (242 tokens, 5.2%)
-beside it; the registered status and the report stand as the run wrote them. Every run cache must lie outside the
-repository: where the folder of R712's sandbox lies inside it, as each cache does by default, the sandbox cannot make
-the folder for a source's writes, and the source fails at its first write (found in the review after the run; shown on
-a made-up repository and, with the real R572, in a copy of this one; not tried in the repository itself), and a
-capture that R742 makes there is kept though its run failed. By the user's answer of 2026-12-19 the sandbox stays as
+(r564 does not run on the current corpus). By the user's answer of 2026-12-19 (section 41 of
+`../docs/REEVALUATION_2026_09.md` has the answer as it was received and how its reading was confirmed), the residue of
+C13 is read with the words that hold a lost sign set aside (171 tokens, 3.7%), with the other reading (242 tokens,
+5.2%) beside it; the registered status and the report stand as the run wrote them. Every run cache must lie outside
+the repository: where the folder of R712's sandbox lies inside it, as each cache does by default, the sandbox cannot
+make the folder for a source's writes, and the source fails at its first write (found in the review after the run;
+shown on a made-up repository and, with the real R572, in a copy of this one; not tried in the repository itself), and
+a capture that R742 makes there is kept though its run failed. By the user's answer of 2026-12-19 the sandbox stays as
 it is, with this note. `r745_after_the_run.py` was written after the first review of the round's documents, rewritten
 after the second and mended after the third and the fourth; nothing in it has a weight. Its part A lists, from the
 registered report, bases that moved without a change of status (C06's 23 pairs for 77; the two openers of C20; C21's
