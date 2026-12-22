@@ -1,0 +1,142 @@
+R748 -- DO THE WORDS OF OTHER LANGUAGES LEAN TO LINEAR B'S NAMES AS LINEAR A'S DO? (registered)
+NorthEuraLex forms.csv sha256 30601828761662c5...; seed 74820261222; 176 initials, 5 samples of a language, 1000 surrogate sets each;
+Linear B's names begin with 724 different pairs of signs, its common words with 792
+
+LINEAR A
+   entry words, the baseline corpus: 176 initials; d +0.091, surrogates' mean -0.006, surplus +0.097, z +3.32, R701's p 0.0010
+   entry words, the current corpus: 175 initials; d +0.103, surrogates' mean -0.012, surplus +0.115, z +3.93, R701's p 0.0002
+   entry words, the current corpus, RA2 and the like folded: 174 initials; d +0.115, surrogates' mean -0.013, surplus +0.128, z +4.10, R701's p 0.0002
+   words that stand in no entry, the baseline corpus: 129 initials; d +0.016, surrogates' mean +0.032, surplus -0.017, z -0.47, R701's p 0.7259
+   words that stand in no entry, the current corpus: 126 initials; d +0.008, surrogates' mean +0.038, surplus -0.030, z -0.84, R701's p 0.8346
+
+R701'S AND R704'S TEST, CALIBRATED (sets drawn from each model, each tested as Linear A was)
+   the baseline corpus, F1: surplus +0.097, z 3.28, p by the published rule 0.0010; of 40000 sets 7.9% have p < 0.01; calibrated p 0.0249; plain test 0.0408
+   the baseline corpus, F2: surplus +0.112, z 3.90, p by the published rule 0.0002; of 10000 sets 4.9% have p < 0.01; calibrated p 0.0036; plain test 0.0048
+   the baseline corpus, F3: surplus +0.122, z 4.52, p by the published rule 0.0002; of 10000 sets 9.1% have p < 0.01; calibrated p 0.0028; plain test 0.0018
+   the baseline corpus: the largest calibrated p 0.0249; one set in a hundred reaches a surplus of +0.111, a planted layer of 15% in 23, 20% in 41, 25% in 65, 30% in 81, 40% in 98, 50% in 100 of 100 sets; R704's rule gives INDETERMINATE
+   the current corpus, F1: surplus +0.115, z 3.88, p by the published rule 0.0002; of 40000 sets 7.7% have p < 0.01; calibrated p 0.0089; plain test 0.0150
+   the current corpus, F2: surplus +0.128, z 4.37, p by the published rule 0.0002; of 10000 sets 3.0% have p < 0.01; calibrated p 0.0009; plain test 0.0008
+   the current corpus, F3: surplus +0.139, z 5.13, p by the published rule 0.0002; of 10000 sets 5.0% have p < 0.01; calibrated p 0.0004; plain test 0.0002
+   the current corpus: the largest calibrated p 0.0089; one set in a hundred reaches a surplus of +0.113, a planted layer of 15% in 22, 20% in 42, 25% in 63, 30% in 79, 40% in 97, 50% in 100 of 100 sets; R704's rule gives FORMANT_LINK_CALIBRATED
+   the contrast inside Linear A, the baseline corpus: d of 214 words in entries less d of 173 others +0.075, p 0.0580 with the label dealt anew
+   the contrast inside Linear A, the current corpus: d of 214 words in entries less d of 171 others +0.095, p 0.0280 with the label dealt anew
+
+THE OTHER LANGUAGES (92 counted, of 17 families; every number a mean over the families)
+   share of samples with Linear A's z or more 0.5%, mean surplus -0.004, share with Linear A's surplus or more 0.4%
+   Linear A: z +3.93, surplus +0.115; 49.7% of the initials begin a word of either Linear B list (line 37%)
+   without Indo-European: share of samples with Linear A's z or more 0.6%, mean surplus -0.003, share with Linear A's surplus or more 0.4%
+   with the second i of a diphthong left out: share of samples with Linear A's z or more 0.0%, mean surplus +0.001, share with Linear A's surplus or more 0.0%
+   Greek, which does not count: mean surplus +0.041 (expected beforehand: below zero)
+
+VERDICT: OTHER_LANGUAGES_DO_NOT_LEAN
+   Linear A's lean above the other languages', in units of R704's planted layer: 0.24
+   (by the baseline corpus's surplus and z, without weight: OTHER_LANGUAGES_DO_NOT_LEAN, 0.20; with the second i left out: OTHER_LANGUAGES_DO_NOT_LEAN)
+
+EACH LANGUAGE (mean surplus and mean z of its samples; by surplus)
+   Sakha (Turkic): 636 words, 225 initials; surplus +0.077, z +2.74, in either list 0.54
+   Buryat (Mongolic-Khitan): 847 words, 301 initials; surplus +0.071, z +2.38, in either list 0.51
+   Malayalam (Dravidian): 869 words, 379 initials; surplus +0.070, z +2.29, in either list 0.51
+   Northern Khanty (Uralic): 499 words, 194 initials; surplus +0.065, z +2.14, in either list 0.59
+   Northern Pashto (Indo-European): 723 words, 293 initials; surplus +0.065, z +2.11, in either list 0.57
+   Tatar (Turkic): 775 words, 260 initials; surplus +0.062, z +2.11, in either list 0.51
+   Hungarian (Uralic): 660 words, 206 initials; surplus +0.050, z +1.61, in either list 0.53
+   Northern Mansi (Uralic): 706 words, 322 initials; surplus +0.049, z +1.67, in either list 0.45
+   Ossetian (Indo-European): 798 words, 251 initials; surplus +0.048, z +1.67, in either list 0.56
+   Tundra Nenets (Uralic): 725 words, 281 initials; surplus +0.048, z +1.50, in either list 0.42
+   Bashkir (Turkic): 683 words, 257 initials; surplus +0.046, z +1.54, in either list 0.53
+   Udmurt (Uralic): 703 words, 300 initials; surplus +0.044, z +1.46, in either list 0.47
+   Hindi (Indo-European): 827 words, 301 initials; surplus +0.043, z +1.41, in either list 0.45
+   Modern Greek (Indo-European, not counted): 940 words, 362 initials; surplus +0.041, z +1.29, in either list 0.70
+   Chuvash (Turkic): 577 words, 190 initials; surplus +0.039, z +1.37, in either list 0.55
+   Standard Albanian (Indo-European): 705 words, 249 initials; surplus +0.037, z +1.23, in either list 0.47
+   Chukchi (Chukotko-Kamchatkan): 881 words, 357 initials; surplus +0.033, z +1.19, in either list 0.47
+   Komi-Zyrian (Uralic): 698 words, 330 initials; surplus +0.032, z +1.07, in either list 0.43
+   Moksha (Uralic): 721 words, 264 initials; surplus +0.032, z +1.08, in either list 0.49
+   Northern Selkup (Uralic): 646 words, 272 initials; surplus +0.029, z +0.96, in either list 0.47
+   Belarusian (Indo-European): 832 words, 310 initials; surplus +0.027, z +0.90, in either list 0.48
+   Modern Hebrew (Afro-Asiatic): 663 words, 198 initials; surplus +0.027, z +0.91, in either list 0.51
+   Armenian (Indo-European): 698 words, 246 initials; surplus +0.026, z +0.86, in either list 0.55
+   Khalkha Mongolian (Mongolic-Khitan): 604 words, 194 initials; surplus +0.025, z +0.90, in either list 0.53
+   Adyghe (Abkhaz-Adyge): 629 words, 211 initials; surplus +0.024, z +1.05, in either list 0.52
+   Dargwa (Nakh-Daghestanian): 799 words, 295 initials; surplus +0.023, z +0.82, in either list 0.49
+   Nanai (Tungusic): 814 words, 389 initials; surplus +0.023, z +0.78, in either list 0.47
+   Ukrainian (Indo-European): 883 words, 403 initials; surplus +0.022, z +0.71, in either list 0.49
+   Kannada (Dravidian): 849 words, 325 initials; surplus +0.021, z +0.65, in either list 0.48
+   Northern Yukaghir (Yukaghir): 690 words, 302 initials; surplus +0.020, z +0.73, in either list 0.44
+   Meadow Mari (Uralic): 721 words, 241 initials; surplus +0.016, z +0.57, in either list 0.46
+   Northern Uzbek (Turkic): 650 words, 249 initials; surplus +0.016, z +0.54, in either list 0.54
+   North Azerbaijani (Turkic): 695 words, 272 initials; surplus +0.015, z +0.52, in either list 0.50
+   Lak (Nakh-Daghestanian): 663 words, 230 initials; surplus +0.014, z +0.51, in either list 0.45
+   Livonian (Uralic): 715 words, 214 initials; surplus +0.013, z +0.42, in either list 0.54
+   Finnish (Uralic): 962 words, 383 initials; surplus +0.010, z +0.31, in either list 0.51
+   Aleut (Eskimo-Aleut): 767 words, 302 initials; surplus +0.006, z +0.21, in either list 0.49
+   Bulgarian (Indo-European): 832 words, 318 initials; surplus +0.004, z +0.10, in either list 0.55
+   Nganasan (Uralic): 916 words, 398 initials; surplus +0.003, z +0.14, in either list 0.37
+   Polish (Indo-European): 833 words, 317 initials; surplus +0.003, z +0.10, in either list 0.45
+   Manchu (Tungusic): 980 words, 378 initials; surplus -0.001, z -0.04, in either list 0.46
+   Latvian (Indo-European): 855 words, 256 initials; surplus -0.001, z -0.02, in either list 0.52
+   Tamil (Dravidian): 822 words, 311 initials; surplus -0.002, z -0.07, in either list 0.52
+   Telugu (Dravidian): 882 words, 408 initials; surplus -0.002, z -0.05, in either list 0.50
+   Welsh (Indo-European): 705 words, 241 initials; surplus -0.003, z -0.10, in either list 0.60
+   Portuguese (Indo-European): 979 words, 374 initials; surplus -0.004, z -0.12, in either list 0.59
+   Itelmen (Chukotko-Kamchatkan): 446 words, 219 initials; surplus -0.004, z -0.14, in either list 0.58
+   Bengali (Indo-European): 689 words, 228 initials; surplus -0.005, z -0.15, in either list 0.47
+   Kazakh (Turkic): 827 words, 256 initials; surplus -0.005, z -0.16, in either list 0.59
+   Standard Arabic (Afro-Asiatic): 642 words, 203 initials; surplus -0.005, z -0.27, in either list 0.61
+   Kalmyk (Mongolic-Khitan): 529 words, 188 initials; surplus -0.005, z -0.18, in either list 0.54
+   Komi-Permyak (Uralic): 683 words, 336 initials; surplus -0.007, z -0.20, in either list 0.45
+   Kalaallisut (Eskimo-Aleut): 930 words, 350 initials; surplus -0.008, z -0.28, in either list 0.49
+   Lule Sami (Uralic): 1018 words, 275 initials; surplus -0.010, z -0.34, in either list 0.44
+   Lithuanian (Indo-European): 1056 words, 426 initials; surplus -0.010, z -0.30, in either list 0.55
+   Veps (Uralic): 718 words, 319 initials; surplus -0.011, z -0.32, in either list 0.54
+   Avar (Nakh-Daghestanian): 667 words, 270 initials; surplus -0.011, z -0.42, in either list 0.45
+   North Karelian (Uralic): 1021 words, 419 initials; surplus -0.012, z -0.39, in either list 0.43
+   Western Farsi (Indo-European): 653 words, 242 initials; surplus -0.013, z -0.41, in either list 0.59
+   Hokkaido Ainu (Ainu): 731 words, 318 initials; surplus -0.014, z -0.45, in either list 0.48
+   Georgian (Kartvelian): 1006 words, 453 initials; surplus -0.014, z -0.48, in either list 0.46
+   Slovak (Indo-European): 888 words, 355 initials; surplus -0.017, z -0.54, in either list 0.47
+   Evenki (Tungusic): 990 words, 418 initials; surplus -0.018, z -0.66, in either list 0.46
+   Romanian (Indo-European): 860 words, 349 initials; surplus -0.018, z -0.61, in either list 0.48
+   Czech (Indo-European): 825 words, 306 initials; surplus -0.019, z -0.60, in either list 0.49
+   Erzya (Uralic): 746 words, 290 initials; surplus -0.019, z -0.64, in either list 0.51
+   Northern Sami (Uralic): 918 words, 265 initials; surplus -0.020, z -0.65, in either list 0.45
+   Tsez (Nakh-Daghestanian): 652 words, 259 initials; surplus -0.022, z -0.78, in either list 0.45
+   Italian (Indo-European): 1049 words, 510 initials; surplus -0.023, z -0.78, in either list 0.49
+   Southern Sami (Uralic): 920 words, 327 initials; surplus -0.023, z -0.77, in either list 0.40
+   Kildin Sami (Uralic): 615 words, 200 initials; surplus -0.024, z -0.80, in either list 0.37
+   Japanese (Japonic): 874 words, 349 initials; surplus -0.026, z -0.92, in either list 0.44
+   Dutch (Indo-European): 634 words, 208 initials; surplus -0.027, z -0.85, in either list 0.61
+   Inari Sami (Uralic): 913 words, 236 initials; surplus -0.028, z -0.88, in either list 0.39
+   Turkish (Turkic): 796 words, 297 initials; surplus -0.028, z -0.96, in either list 0.47
+   Breton (Indo-European): 609 words, 183 initials; surplus -0.028, z -0.87, in either list 0.55
+   Croatian (Indo-European): 988 words, 433 initials; surplus -0.029, z -0.97, in either list 0.47
+   Olonets Karelian (Uralic): 1133 words, 479 initials; surplus -0.030, z -0.99, in either list 0.49
+   Hill Mari (Uralic): 757 words, 276 initials; surplus -0.031, z -1.01, in either list 0.47
+   Spanish (Indo-European): 950 words, 354 initials; surplus -0.031, z -1.03, in either list 0.60
+   Slovene (Indo-European): 838 words, 361 initials; surplus -0.032, z -0.98, in either list 0.55
+   Southern Yukaghir (Yukaghir): 633 words, 243 initials; surplus -0.035, z -1.23, in either list 0.44
+   Skolt Sami (Uralic): 841 words, 224 initials; surplus -0.035, z -1.13, in either list 0.48
+   Catalan (Indo-European): 756 words, 255 initials; surplus -0.038, z -1.25, in either list 0.54
+   Latin (Indo-European): 914 words, 406 initials; surplus -0.038, z -1.23, in either list 0.54
+   Forest Enets (Uralic): 606 words, 227 initials; surplus -0.043, z -1.51, in either list 0.41
+   Basque (Basque): 1012 words, 334 initials; surplus -0.044, z -1.51, in either list 0.61
+   Estonian (Uralic): 761 words, 337 initials; surplus -0.046, z -1.45, in either list 0.52
+   French (Indo-European): 695 words, 247 initials; surplus -0.051, z -1.66, in either list 0.60
+   Central Siberian Yupik (Eskimo-Aleut): 768 words, 249 initials; surplus -0.056, z -2.23, in either list 0.46
+   Korean (Koreanic): 780 words, 342 initials; surplus -0.063, z -2.13, in either list 0.45
+   Russian (Indo-European): 790 words, 301 initials; surplus -0.071, z -2.17, in either list 0.54
+   Icelandic (Indo-European): 764 words, 210 initials; surplus -0.084, z -2.70, in either list 0.55
+   Abkhaz (Abkhaz-Adyge): fewer than 176 initials
+   Burushaski (Burushaski): fewer than 176 initials
+   Chechen (Nakh-Daghestanian): fewer than 176 initials
+   Mandarin Chinese (Sino-Tibetan): fewer than 176 initials
+   Danish (Indo-European): fewer than 176 initials
+   German (Indo-European): fewer than 176 initials
+   English (Indo-European): fewer than 176 initials
+   Irish (Indo-European): fewer than 176 initials
+   Ket (Yeniseian): fewer than 176 initials
+   Northern Kurdish (Indo-European): fewer than 176 initials
+   Lezgian (Nakh-Daghestanian): fewer than 176 initials
+   Nivkh (Nivkh): fewer than 176 initials
+   Norwegian (Bokmål) (Indo-European): fewer than 176 initials
+   Swedish (Indo-European): fewer than 176 initials

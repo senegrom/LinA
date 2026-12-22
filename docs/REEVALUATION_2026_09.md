@@ -702,8 +702,21 @@ sets, Linear A initials favour Linear B names by +0.110, four times the Greek
 names' own +0.027 (10 of 10 splits), and 18.2% of Linear A initials sit among
 name-only Linear B initials against 9.1% among word-only ones. That is what a
 Minoan component in the Mycenaean onomasticon would produce. An older stratum
-common to both would produce it too, and the test cannot tell the two apart.
-No name is identified.
+common to both would produce it too, and the test cannot tell the two apart. No
+name is identified.
+
+*Corrected on 2026-12-22 (R748, §44).* The p-values of this section are too
+small, and the power, f80 and the false-positive rate are those of another
+test, because the surrogates leave out the pairs of the tested set. Of sets
+drawn from Linear A's own sign patterns 7.9% have p < 0.01, not 0.7%.
+Calibrated, the largest of the three p is 0.025 on the baseline, where R704's
+rule then gives INDETERMINATE, and 0.009 on the current corpus, where the label
+stands. A planted quarter is found in 65 and 63 of 100 sets; 80 of 100 need a
+layer of 30% on the baseline and, on R704's grid, of 40% on the current corpus
+(30% gives 79). The size is 0.20 on the baseline and 0.24 on the current
+corpus. The common words of 92 other languages do not lean to Linear B's names.
+That says nothing about their names, wrong spellings work towards this verdict,
+and Greek words did not lean to Linear B's common words as they should have.
 
 ### 8.2 Where Linear A adds material (R705, R706)
 
@@ -5913,6 +5926,67 @@ generated and frozen; README's link to it says which of its opening sentences ar
 listed at the end of FINDINGS. Two things are the user's to decide: the project's tagline, "Function recovered,
 language mostly not", which this round leaves as it is, and whether the number of about 16% for a family should keep
 its place among the headlines.
+
+## 44. Other languages as a control for the onomastic link, registered (R748)
+
+R704 is the project's one controlled link between the vocabulary of Linear A and that of Linear B: the first two signs
+of Linear A's entry words recur among the initials of Linear B's names more than among those of its common words, by
+as much as a planted layer of about a fifth. §43 noted what its controls leave open. They planted Linear B names and
+Greek words, and never asked how the real words of an unrelated language scatter in the same test. R748 asks it, in a
+design registered before a word of another language was tested (`docs/R748_OTHER_LANGUAGES_CONTROL_REGISTRATION.md`,
+commit 5361bd3). The words are those of NorthEuraLex 0.9, about a thousand concepts in each of 107 languages, written
+in Linear B's spelling by fixed rules.
+
+**Before the run: the p-values of R701 and R704 are too small.** The review of the design found it. Their surrogate
+sets leave out the pairs of the tested set itself, and that pushes their mean away from it. Of sets drawn from Linear
+A's own sign patterns, each tested as Linear A was, 7.9% have p < 0.01 on the baseline and 7.7% on the current corpus
+(model F1), not 1%. With the test so calibrated the three p of the baseline are 0.025, 0.004 and 0.003, where 0.0010,
+0.0005 and 0.0005 were published; on the current corpus the largest is 0.009. R704's rule asks for all three below
+0.01. With these numbers it gives INDETERMINATE on the baseline, on which the finding was made, and
+FORMANT_LINK_CALIBRATED on the current corpus. Its control has the same fault: its false-positive rate of 0.007 and
+its power (0.92 for a planted quarter) belong to another test. At the line that one set in a hundred reaches, a
+planted quarter is found in 65 of 100 sets on the baseline and in 63 on the current corpus. What 80 of 100 sets need
+is a layer of 30% on the baseline and, on R704's grid, of 40% on the current corpus, where 30% gives 79; the published
+f80 is 25%.
+
+**The run: OTHER_LANGUAGES_DO_NOT_LEAN.** Ninety-two languages of 17 families count, with five samples each. Their
+mean surplus is −0.004, against Linear A's +0.115, and 0.5% of the samples reach Linear A's z of 3.93 (means over the
+families; two samples of 460, one of Buryat and one of Sakha). No language reaches it in the mean of its samples. By
+the baseline's lower lines the label is the same. The spelled words meet Linear B's lists often enough for a lean to
+be seen: 50% of the initials begin a word of either list, where the line is 37%.
+
+**One answer known beforehand did not come out.** Greek was expected to lean to Linear B's common words, which are
+Greek. Its words do meet Linear B's lists more often than those of any other language (70%; the next, Standard Arabic,
+61%), but they do not lean to the common words: the surplus is +0.041 (z 1.3) and not below zero. So the lean to the
+names has not been shown to measure how little Greek a vocabulary is, and it must not be read so for Linear A. Three
+thousand years lie between Linear B and this Greek, and R704 had already found Greek names and Greek words hard to
+tell apart by their first two signs (+0.027).
+
+**What follows, as registered.** R704's sentence stands for the current corpus: the lean of Linear A's initials above
+that of the other languages equals a planted layer of about a quarter (0.24). (That the size is not "about a fifth"
+any more comes from the corpus; the other languages take nothing away from it, since their mean is not above zero.) On
+the baseline the size is 0.20, the calibrated p is 0.025 and the label is INDETERMINATE. The control says that the
+common words of other languages do not lean. It does not say that their names would not, since no list of such names
+was at hand, and wrong spellings work towards this verdict. The contrast inside Linear A points the same way and is
+weaker: its words outside entries do not lean, and the difference between the two kinds of words has p = 0.028 (0.058
+on the baseline). No name is identified, no word is read, and nothing follows for the affiliation of Linear A. Buryat
+and Sakha are no candidates for anything.
+
+**Post hoc.** The z of the 460 samples has a standard deviation of 1.45, not 1; 5.9% lie above 2.33 and 5.7% below
+−2.33, where 1% each is expected. That is the fault of the published p-values seen once more: sets drawn from the
+languages' own sign patterns and tested in the same way scatter as widely (1.44, a reviewer's count). Two of the 460
+samples reach Linear A's z on the current corpus and four the baseline's 3.32 (as means over the families 0.5% and
+1.9%), which is of the order of the calibrated p.
+
+**The reviews.** The first draft of the design had twelve findings by the reviewer of R747 and was not fit to be
+registered. Its rule for "detected" was not the line at which Linear A had been detected; its verdict could not see a
+general lean, which is the question; and it did not name the control that Linear A has in its own words outside
+entries. The design was made anew. A second, fresh reviewer had fourteen findings on it, read the mended version, and
+made the calibration again with other code (F1: 0.0245 and 0.0081, where the script has 0.0249 and 0.0089). Three more
+changes came of that, one of them of weight: the check that the spelled lists meet Linear B's stood first in the
+verdict rule and would have hidden a lean that was found. A third reviewer read these texts after the run. The numbers
+were the report's, some of them put so that they misread, and not every registered consequence had been carried into
+every document; both are mended.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

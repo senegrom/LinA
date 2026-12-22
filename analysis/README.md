@@ -12,7 +12,7 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r747` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r748` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -172,9 +172,11 @@ elements, not names or signs. R700 generates the Reading Edition
 (`CORPUS_TRANSLATION_2026_09.md`): a plain-English, calibrated reading of
 every inscription over edition 4, carrying the R692/R696 onomastic marks.
 R701 replaces R693's defective surrogate sampler (Astra review, A07) with a
-cross-fitted transition model: the Linear A effect survives (p ≤ 0.001) but
-the same-language positive control failed for design reasons, so R693's
-verdict is superseded and the inherited-name reading is not yet benchmarked.
+cross-fitted transition model: the Linear A effect survives (published as
+p ≤ 0.001; calibrated by R748 0.025 on the baseline and 0.009 on the current
+corpus) but the same-language positive control failed for design reasons, so
+R693's verdict is superseded and the inherited-name reading is not yet
+benchmarked.
 R702 and R703 come from reading the whole corpus end to end. R702 finds that
 R692's layout loader read the raw support field, so the mistagged Zakros
 tablets (R529/R654) made up 58% of R692's "libation" tokens; it reproduces
@@ -187,10 +189,16 @@ HT 95; an architecture word family -SI-(A-)TE), two weak leads, three
 observations, and eleven observations already covered by earlier rounds.
 R704 supplies the positive control that R701 registered. Planted layers of
 Linear B name initials are detected and common-word layers never are, and a
-stricter positional null leaves the effect intact (p = 0.0005). The observed
-sharing equals a planted layer of about a fifth of Linear A's name-slot
-initials, concentrated where Linear B names differ from Greek words
-(FORMANT_LINK_CALIBRATED). R705 asks at which edge Linear A adds material:
+stricter positional null leaves the effect intact (published p = 0.0005,
+calibrated 0.003). The observed sharing equals a planted layer of about a fifth
+of Linear A's name-slot initials on the baseline (0.20) and of about a quarter
+on the current corpus (0.24), concentrated where Linear B names differ from
+Greek words. By the p-values that R748 calibrated, R704's rule gives
+INDETERMINATE on the baseline and its published label, FORMANT_LINK_CALIBRATED,
+on the current corpus; a planted quarter is found in 65 and 63 of 100 sets, not
+in 92. R748 also finds that the common words of 92 other languages do not lean
+to Linear B's names (Greek did not behave as expected, and wrong spellings work
+towards that verdict). R705 asks at which edge Linear A adds material:
 Linear B's right-edge bias is detected under every null, while Linear A shows
 only a weak, non-significant right tilt (UNDERPOWERED). The post-hoc genre
 controls of R706 show why: that bias is Greek common vocabulary. They also
@@ -1671,6 +1679,16 @@ counts to R712's and R745's where both count the same thing, tries each part on 
 numbers that the documents quote, and reads README, ABSTRACT, STATE and FINDINGS for the sentences that the round
 withdrew. No script of an earlier round is changed but R700's, whose preface is corrected (edition 5.5; no reading
 moves).
+
+`r748_other_languages_control.py` (registered: `docs/R748_OTHER_LANGUAGES_CONTROL_REGISTRATION.md`) asks whether the
+words of unrelated languages lean to Linear B's names as Linear A's entry words do in R701 and R704. It writes the word
+lists of NorthEuraLex 0.9 in Linear B's spelling, puts five samples of each language through R701's test, and holds
+Linear A against them. It also calibrates the p-values and the planted layers of R701 and R704 on sets drawn from
+Linear A's own sign patterns. It needs `LINA_NORTHEURALEX` (the folder with forms.csv and languages.csv, which it
+checks by their hashes) and runs for about five minutes in four processes (`--workers 4`; the result does not depend on
+the number). It writes `reports/r748/other_languages_control.json` and its results text.
+`tests/test_r748_other_languages_control.py` was registered with it; `tests/test_r748_after_the_run.py` holds the
+numbers that the documents quote to the report.
 
 ## Cretan Hieroglyphic legacy guard
 
