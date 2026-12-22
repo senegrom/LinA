@@ -644,6 +644,7 @@ def sentences(d: dict) -> list:
     vessels = k["names_of_vessels"]["lists"]["Akkadian, 2nd millennium"]["the five"]
     hidden = k["without_the_word"]
     by_kind, unnamed = k["counted_or_measured"]["known_case"], k["counted_or_measured"]["rest"]
+    several = k["counted_or_measured"]["with_people"]
     (m_n, m_f), (c_n, c_f) = ((by_kind[x]["rows"], by_kind[x]["with_a_fraction"]) for x in ("MEASURED", "COUNTED"))
     t1, covered = hidden["current"]["T1"], hidden["design"]["controls"]["the_word_taken_for_any_other"]
     return [
@@ -846,6 +847,10 @@ def sentences(d: dict) -> list:
         ("4", say("five of Linear B's names of vessels do not show in this way that its language is Greek",
                   k["names_of_vessels"]["control"]["five_at_a_time"]["both_p_at_0.01_or_less"] == 0), "R754"),
         ("5", "the first tells few signs even in Linear B's much longer list", "R752"),
+        ("5", f"{word(len(several)).capitalize()} of them stand with two to "
+              f"{max(n for x in several.values() for _, n, _ in x['people'])} people (" + word(sum(
+                  all(where == "heading" for *_, where in x["people"]) for x in several.values()))
+              + " of these by the heading of the list)", "R755"),
         ("5", "The endings speak against Greek, and against any language whose names would show endings as regular in "
               "this script", "R690, R706"),
         ("5", "We found no dates, and amounts come back on other tablets no more often than chance allows",

@@ -12,7 +12,7 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r755` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r756` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1740,6 +1740,10 @@ their hashes stand in the report): `ba_semitic_admin_lexicon.jsonl`, `akkadian_l
 
 `r755_counted_or_measured.py` (post hoc) says how many of the rows without a sign for goods have a fraction, and how
 safely a fraction tells on the known rows that something was measured. It takes some seconds.
+
+`r756_shares_at_khania.py` (post hoc, an observation) lists the places where a count is followed by an amount of a
+measured thing, and asks whether the share of one is the same in several of them. It does not test the values of the
+fraction signs.
 
 ## Cretan Hieroglyphic legacy guard
 

@@ -6225,7 +6225,9 @@ four wordings; they are mended and were not read again.
 6. *The beginnings of words.* On the current corpus the first sign of Linear A's words is easier to guess from the
    second than the last from the one before it (R692's sixth probe, 0.13 bits; p about 0.01 on that side), above all in
    words outside entries. Whether that means prefixes needs a language with prefixes as a control.
-7. *HT 8* for the fraction sign read ⅛, and the order of the fraction signs in one number (§43, leads 2 and 3).
+7. *HT 8* for the fraction sign read ⅛, and the order of the fraction signs in
+one number (§43, leads 2 and 3). *(For B, K and L2 see also §52, an observation
+at Khania.)*
 
 ## 47. Words in both scripts (R751, registered)
 
@@ -6433,9 +6435,60 @@ goods have none. A first plan had asked for the share of measured goods among al
 fractions. On known rows from which the sign had been taken away that estimate missed by up to 40 points and more,
 because the rows of one tablet hang together (a work count), and it was dropped before it was made.
 
+**Words that stand with several people** (added on the same day). What the words in the accounts name is not known. For some of them the number says what they do not name. Seventeen words stand in a row with two people or more, from QA-QA-RU with 2 to KA-RU with 82: none of these is the name of one of the people counted. It may name a place, a trade, a group or somebody in charge, or be a word for the entry itself, as A-DU seems to be (it stands with 20 people on HT 88, heads lists of every kind and is left out here). Eight of the seventeen stand on other tablets too, six of these with goods that are measured: KA-PA, DA-RE, DA-SI-\*118, KU-ZU-NI, PA₃-NI and QA-QA-RU. It is a reading of each row and no statistics. For seven of the words the sign for people stands in the row itself, for ten only in the heading of the list (HT 7a, HT 85a, HT 122b), and it rests on the rule that the heading holds for the rows below it.
+
 **Leads.** Those of §46 stay open but for 1, 2 (in part) and 3 (in the main). One comes from this round: di Mino's
 second test, whose lists are drawn from dictionaries by a rule, could be counted again with words whose meaning comes
 from the context alone.
+
+## 52. A share for each at Khania? An observation on the fraction signs B, K and L2 (R756)
+
+The totals fix one fraction sign, J = ½, and cannot test the values that have been proposed for the others (§46). Some
+tablets offer another way. They write a count, of men, of an animal or of something whose sign is not understood, and
+in the next row an amount of a measured thing. KH 7 has ten men with ½ of cyperus and then four men with B. If every
+man gets the same, B is 1/5; J. Younger had drawn that conclusion, and noted KH 4 beside it. This round asks it of all
+places of the kind, by a rule that was written before the shares were seen. The round is post hoc and gives no label.
+
+**What is there.** By the values of Corazza and others (2021: B 1/5, K 1/10, L2 1/20) six of 48 such places have one
+and the same share for each one counted, 1/20 of a unit, all six with cyperus at Khania. The readings are those of the
+printed edition (GORILA III, 25, 29, 39 and 45).
+
+| tablet | what is counted | amount | |
+|---|---|---|---|
+| KH 7a | 10 men | J | |
+| KH 7a | 4 men | B | |
+| KH 11 | 4 of \*306 | B | |
+| KH 11 | 3 of SU | K L2 | |
+| KH 4 | 4 of \*306 | B | breaks off after B |
+| KH 14 | 2 of \*336, an animal's head | K | breaks off after K |
+
+With the counts dealt anew among the amounts the largest group with one share has 3.6 places, and six or more come in
+3% of the deals (p = 0.03; 0.06 for the 26 undamaged places). For cyperus at Khania alone p is 0.0035, but that cut was
+made after the shares had been seen.
+
+**Why this is no test of the values.** It looked like one, and the first draft said so. An independent reviewer was
+asked to refute it, and brought it down:
+
+- B = 1/5 had been inferred from KH 7 before, and it seems not by Younger alone. For B the argument would go in a
+  circle. Without KH 7, and with like entries taken once, three of 12 places have this share (p = 0.16), and three
+  others have another one in common, 1/4.
+- Four different entries can always be made to agree by some values of the share, of B, of K and of L2. The four
+  undamaged places that agree fix no more than B = 1/5 and K + L2 = 3/20, if one gets 1/20.
+- On KH 7a itself the same kind of men gets 1/20 twice and 1/10 once (18 men, 1 J E L2). Younger took 38 men for the
+  18, since there is room for two more tens; then all three agree, but L2 is 3/20, and the three SU of KH 11 fall out.
+  (Both the 18 and its amount stand beside a break.)
+- On KH 11 one \*306 stands before K L2, 3/20, where four \*306 have B, 1/20 for each. (The printed edition has the 1;
+  Younger's page leaves it out.)
+- Five of the six places are by one scribe (KH Scribe 2).
+
+**What stands,** in the reviewer's words: "On two tablets of one scribe at Khania four undamaged entries give one
+twentieth of a unit of cyperus for each one counted, if B is 1/5 and K and L2 together are 3/20, as Corazza and others
+have them; but B = 1/5 had been inferred from one of these tablets before, and other entries of the same scribe give
+other shares." `PAPER.md` does not mention it.
+
+**Lead.** Two articles have to be read before anybody goes on here, neither of them at hand: P. Schrijver, "Fractions
+and food rations in Linear A" (*Kadmos* 53, 2014, 1–44), and Corazza and others (2021). Do they use KH 4, KH 7 and KH
+11, and on what do their values of B, K and L2 rest?
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

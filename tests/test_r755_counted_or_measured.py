@@ -40,6 +40,10 @@ class CountedOrMeasured(unittest.TestCase):
         self.assertEqual((known["MEASURED"]["with_a_fraction"], known["COUNTED"]["with_a_fraction"]), (177, 4))
         self.assertEqual((left["rows"], left["with_a_fraction"], left["of_these_could_be_counted"]), (886, 199, 37))
         self.assertEqual(left["within_the_limits_of_the_rate"], [10, 92])
+        several = report["with_people"]
+        self.assertEqual((len(several), sum(bool(x["elsewhere"]) for x in several.values())), (17, 8))
+        self.assertEqual(max(n for x in several.values() for _, n, _ in x["people"]), 82)
+        self.assertEqual(sum(all(where == "heading" for *_, where in x["people"]) for x in several.values()), 10)
 
     def test_the_kinds(self):
         kind = self.m.kind_of
@@ -66,6 +70,19 @@ class CountedOrMeasured(unittest.TestCase):
         # a heading that names nothing known takes the last one away, as in R750
         self.assertEqual([r[2] for r in self.table("VIR+KA / KA-RA 5 / A-DU / TA-NA 3")], ["COUNTED", None])
         self.assertEqual(self.table("KA-RA 5", support="Nodule"), [])
+
+    def test_the_words_with_people(self):
+        def rec(text, support="Tablet"):
+            tokens = [t for row in text.split("/") for t in (*row.split(), "\n")][:-1]
+            return {"transliteratedWords": tokens, "words": tokens, "support": support}
+        layer = {"A": rec("A-DU VIR+KA / KA-RA 5 / TA-NA 1 / DI-DE GRA 7 / KU-RO 13"),
+                 "B": rec("KA-RA GRA 2 / DA-RE VIR+KA 3"), "C": rec("A-DU VIR+KA 20 / DU-RA 2 ¹⁄₂ / SA-MA 4"),
+                 "D": rec("DA-RE VIR+KA 9", support="Nodule")}
+        r527 = self.m._load("t755_r527", "analysis/r527_arithmetic_error_typology.py")
+        got = self.m.with_people(layer, self.r490, self.r750, self.signs, r527)
+        # TA-NA has one, DI-DE grain, DU-RA a fraction and no heading; SA-MA stands under no heading either
+        self.assertEqual(got, {"DA-RE": {"people": [["B", 3, "row"]], "elsewhere": []},
+                               "KA-RA": {"people": [["A", 5, "heading"]], "elsewhere": ["B"]}})
 
     def test_the_limits_of_a_rate(self):
         low, high = self.m.limits(4, 95)                       # as tables give them: 1.2% and 10.4%

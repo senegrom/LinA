@@ -22,6 +22,11 @@ more stand in one list with them.
 A fraction tells that something was measured, and not what. A row without one tells little: most rows of measured
 things have none.
 
+with_people(), added on the same day: the words of two signs or more that stand in a row with two people or more. Such
+a word is not the name of one of the people that are counted. It may name a place, a trade, a group or somebody in
+charge, or be a word for the entry itself, as A-DU seems to be, which heads lists of every kind and is left out, like
+the words of the accounts themselves.
+
 Usage: r755_counted_or_measured.py     (standard library only; some seconds)
 """
 from __future__ import annotations
@@ -125,17 +130,40 @@ def rest(rows: list, known: dict) -> dict:
             "lists": len(lists), "lists_with_a_fraction": sum(any(fs) for fs in lists.values())}
 
 
+def with_people(layer: dict, r490, r750, signs, r527) -> dict:
+    """{word: {"people": [[record, number, where the sign for people stands]], "elsewhere": [the other records with the
+    word in a row with a number]}} of the words that stand with two people or more; the sign stands in the row, else in
+    the heading above it."""
+    people, rows = collections.defaultdict(list), collections.defaultdict(set)
+    for rid, rec in layer.items():
+        heading = None
+        for row in r750.rows(rec, r490) if rec["support"] in r750.TABLETS else []:
+            sign = next((t for t in row if signs.known(t)), None)
+            if not any(map(r490.is_numeral, row)):
+                heading = sign
+            elif row[0] not in ("KU-RO", "PO-TO-KU-RO"):
+                number, _, _ = r527.parse_quantity(row, "full")
+                several = (sign or heading) and kind_of(sign or heading)[1] == "people" and number is not None and (
+                    number >= 2 and number == int(number))
+                for w in row:
+                    if signs.word(w) and w != "A-DU":
+                        rows[w].add(rid)
+                        if several:
+                            people[w].append([rid, int(number), "row" if sign else "heading"])
+    return {w: {"people": x, "elsewhere": sorted(rows[w] - {rid for rid, *_ in x})} for w, x in sorted(people.items())}
+
+
 def build() -> dict:
     r750 = _load("r750_for_r755", "analysis/r750_short_paper_numbers.py")
     r490 = r750.r747._load("r755_r490", "analysis/r490_decipherment_scorecard.py")
     layer = json.loads(r750.r747.CURRENT.read_text(encoding="utf-8"))
     signs = r750.Signs(layer, r490)
     rows, by_r750 = table(layer, r490, r750, signs), r750.counted_rows(layer, r490, signs)
-    known = known_case(rows)
+    known, r527 = known_case(rows), _load("r527_for_r755", "analysis/r527_arithmetic_error_typology.py")
     return {"round": "r755", "post_hoc": True, "rows": len(rows),
             "with_a_known_sign": sum(r[2] is not None for r in rows), "by_r750": by_r750,
             "other_known_signs": sum(r[2] == "OTHER" for r in rows), "known_case": known,
-            "rest": rest(rows, known)}
+            "rest": rest(rows, known), "with_people": with_people(layer, r490, r750, signs, r527)}
 
 
 def results_lines(d: dict) -> list:
@@ -154,7 +182,11 @@ def results_lines(d: dict) -> list:
             f"rows, about {r['of_these_could_be_counted']} of these are counted things, and "
             f"{' to '.join(map(str, r['within_the_limits_of_the_rate']))} within the 95% limits of that rate",
             f"rows without a known sign that stand in one list with such a row, itself among them: "
-            f"{r['rows_in_one_list_with_a_fraction']}; lists: {r['lists_with_a_fraction']} of {r['lists']}"]
+            f"{r['rows_in_one_list_with_a_fraction']}; lists: {r['lists_with_a_fraction']} of {r['lists']}", "",
+            f"words that stand with two people or more: {len(d['with_people'])}, "
+            f"{sum(bool(x['elsewhere']) for x in d['with_people'].values())} of them on other tablets as well"]
+    out += [f"   {w}: {', '.join(f'{n} on {rid} (the sign in the {where})' for rid, n, where in x['people'])}"
+            + (f"; also {', '.join(x['elsewhere'])}" if x["elsewhere"] else "") for w, x in d["with_people"].items()]
     return out
 
 
