@@ -18,6 +18,11 @@ Rounds from `r687` on (the September 2026 reevaluation and the rounds after it)
 are recorded in [`REEVALUATION_2026_09.md`](REEVALUATION_2026_09.md), not in
 this roadmap.
 
+Direction since 2026-12-22, by the user's decision: no further round only
+corrects details of the corpus, unless a new source turns up. The time goes
+into tests of the main claims. Section 46 of the reevaluation document names
+the candidates.
+
 ## Adjudicated status
 
 | Round | Implemented task | Result |

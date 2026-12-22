@@ -12,7 +12,7 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r749` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r750` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -153,7 +153,9 @@ power-audits the negative reading batteries R508/R518/R519 and R625–R628 and
 relabels their headlines untested-by-construction; R689 and R691 open and
 close an alternation-based route to consonant-series hypotheses for unvalued
 signs (R689 failed its Linear B control; R691's corrected likelihood shows the
-route carries no series information once sign frequency is conditioned on).
+route carries no series information once sign frequency is conditioned on, but
+its expected value counts pairs of a sign with itself; without them the
+partners do carry some, so that the route has to be tested again: R750).
 R692 is a six-probe language-typology battery (onomastic formants shared with
 Linear B names, phonological list ordering, position-restricted sign
 inventories, reduplication, register sub-inventory, directional conditional
@@ -164,11 +166,12 @@ the onomastic-formant sharing against a phonotactic-surrogate null
 once the operator words are removed, and R695 closes the register
 sub-inventory lead after variant collapsing and length matching. R696–R699
 take the onomastic bridge further and find where it stops: stem-level name
-equations are at chance (R696, FDR 0.77), masked-sign recovery through
+equations were called chance (R696, FDR 0.77; by made-up words that copy the
+tested ones, so that whole words do recur after all: R750), masked-sign recovery through
 agreeing Linear B names fails its control (R697), document-conditioned
 variation is indeterminate on this corpus (R698), and a Knossos-versus-
 mainland gradient is not detectable (R699) — the bridge carries name-forming
-elements, not names or signs. R700 generates the Reading Edition
+elements and some whole words, but no signs. R700 generates the Reading Edition
 (`CORPUS_TRANSLATION_2026_09.md`): a plain-English, calibrated reading of
 every inscription over edition 4, carrying the R692/R696 onomastic marks.
 R701 replaces R693's defective surrogate sampler (Astra review, A07) with a
@@ -1699,6 +1702,19 @@ only counts are committed, and the numbers of nine entries whose catalogue numbe
 their seal) and writes `reports/r749/seals_of_the_nodules.json` and its results text in a few seconds.
 `tests/test_r749_seals_of_the_nodules.py` tries the reader and each count on small inputs and makes the report again
 where the page is at hand.
+
+`r750_short_paper_numbers.py` (post hoc) makes the numbers of the short paper, `PAPER.md`, and the sentences that carry
+them: on the current corpus with the functions of the source rounds (R462, R490, R527, R547, R687, R696, R747), and
+else from the committed reports of R688, R696, R711, R724, R744, R745, R747, R748 and R749. It counts for the first
+time how many tokens of R747's class part are the six common signs on sealings, how many totals agree by the plain list
+and what chance gives for the same lists, how often a word stands before the sign for goods by a plain rule, how many
+counted rows have a known sign for what is counted, R687's pairs with each sign keeping the number of its pairs, where
+R691 had let a sign be paired with itself, and the words written alike in both scripts, whole, where R696's surrogates
+had copied the beginnings of the tested words. It writes `reports/r750/short_paper_numbers.json` and its results text
+in under half a minute. `tests/test_r750_short_paper.py` makes the report again, tries each count on small inputs, and
+holds the paper to the sentences in both directions; it also holds README, ABSTRACT, FINDINGS and STATE to the headline
+that the user decided on 2026-12-22, and README and the paper to have no number for a language family. (`r543_…py`,
+which is not used here, stops on the current corpus since R746 wrote Arkhanes for Arkhalkhori.)
 
 ## Cretan Hieroglyphic legacy guard
 

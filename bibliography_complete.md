@@ -109,7 +109,7 @@ Compiled from extensive web research; entries provide author, year, title, journ
 
 - **Davis, Brent E.** (2013). *Minoan Stone Vessels with Linear A Inscriptions*. PhD dissertation, University of Melbourne.
 - **Davis, Brent E.** (2014). *Minoan Stone Vessels with Linear A Inscriptions*. Aegaeum 36. Leuven – Liège: Peeters. xxiv + 419 pp. ISBN 978-90-429-3097-1.
-- **Davis, Brent E.** (2014). "Syntax in Linear A: The Word-Order of the 'Libation Formula'." *Kadmos* 53(1/2), 65–82. DOI: 10.1515/kadmos-2013-0003.
+- **Davis, Brent E.** (2013). "Syntax in Linear A: The Word-Order of the 'Libation Formula'." *Kadmos* 52(1), 35–52. DOI: 10.1515/kadmos-2013-0003.
 - **Davis, Brent E.** (2018). "The Phaistos Disk: A New Way of Viewing the Language Behind the Script." *Oxford Journal of Archaeology* 37(4), 373–410. DOI: 10.1111/ojoa.12151.
 - **Davis, Brent E.** (2020). "Some Reflections on Morphology in the Language of the Linear A Libation Formula." *Kadmos* 59(1/2), 1–24. DOI: 10.1515/kadmos-2020-0001.
 - **Davis, Brent E.** (2022). "Syllabotactic Analysis of Linear A and Cretan Hieroglyphic." Lecture, University of Texas Scripts Workshop. URL: https://sites.utexas.edu/scripts/2022/03/04/brent-davis-university-of-melbourne-syllabotactic-analysis-of-linear-a-and-cretan-hieroglyphic/
@@ -169,7 +169,7 @@ Compiled from extensive web research; entries provide author, year, title, journ
 
 ### The Libation Formula
 
-- **Davis, Brent E.** (2014). "Syntax in Linear A: The Word-Order of the 'Libation Formula'." *Kadmos* 53(1/2), 65–82. DOI: 10.1515/kadmos-2013-0003.
+- **Davis, Brent E.** (2013). "Syntax in Linear A: The Word-Order of the 'Libation Formula'." *Kadmos* 52(1), 35–52. DOI: 10.1515/kadmos-2013-0003.
 - **Davis, Brent E.** (2020). "Some Reflections on Morphology in the Language of the Linear A Libation Formula." *Kadmos* 59(1/2), 1–24. DOI: 10.1515/kadmos-2020-0001.
 - **Younger, John G.** (1996–ongoing). *The Libation Formula*. Online: section of Linear A Texts in phonetic transcription.
 - **Schoep, Ilse** (1994). "Ritual, Politics and Script on Minoan Crete." *Aegean Archaeology* 1, 7–25.
@@ -186,7 +186,7 @@ Compiled from extensive web research; entries provide author, year, title, journ
 
 ### Fraction System
 
-- **Corazza, Michele; Ferrara, Silvia; Montecchi, Barbara; Tamburini, Fabio & Valério, Miguel** (2020). "The Mathematical Values of Fraction Signs in the Linear A Script: A Computational, Statistical and Typological Approach." *Journal of Archaeological Science* 122, 105214. DOI: 10.1016/j.jas.2020.105214. URL: https://www.sciencedirect.com/science/article/pii/S0305440320301357
+- **Corazza, Michele; Ferrara, Silvia; Montecchi, Barbara; Tamburini, Fabio & Valério, Miguel** (2021). "The Mathematical Values of Fraction Signs in the Linear A Script: A Computational, Statistical and Typological Approach." *Journal of Archaeological Science* 125, 105214 (online 2020). DOI: 10.1016/j.jas.2020.105214. URL: https://www.sciencedirect.com/science/article/pii/S0305440320301357
 - **Bennett, Emmett L. Jr.** (1950). *The Minoan Linear Script from Pylos*. PhD dissertation, University of Cincinnati. (Foundational work on numerals and fractions.)
 - **Bennett, Emmett L. Jr.** (1957). *The Pylos Tablets: Texts of the Inscriptions Found 1939–1954*. Princeton, NJ: Princeton University Press.
 - **Schoep, Ilse** (2002). *The Administration of Neopalatial Crete: A Critical Assessment of the Linear A Tablets and their Role in the Administrative Process*. Minos Supplement 17. Salamanca: Universidad de Salamanca.

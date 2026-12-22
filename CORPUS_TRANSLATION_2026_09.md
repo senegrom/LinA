@@ -4,16 +4,16 @@
 
 ## Read this first
 
-**What this is.** A plain-English *reading* of all 1721 Linear A inscriptions, one paragraph each, composed from the programme's evidence-tiered rendering. Linear A is not deciphered. What can be read is the **function** of each document: numerals (exactly; fractions where pinned), commodity logograms (by depiction, through Linear B), the ledger operators KU-RO *total* / PO-TO-KU-RO *grand total* / KI-RO *owed, deficit* (by arithmetic: 61.5% of the testable totals close within one unit, and 42% close exactly, r459/r527), five toponym anchors, the divine title JA-SA-SA-RA-ME (its status as a title, not its meaning), and the six-slot structure of the libation formula (r462). Words are marked *(name)* in two steps. The first looks at their form alone: two or more ordinary signs, on none of the lists of operators, places and formula words (r490). The second looks at their place (at the head of a counted line, directly before a quantity, or in a document classed as a list of names or a personal sealing, which goes by the same form) or asks whether the word occurs at least twice; the others are marked *(name?)*. In a counted line something is entered under the word. Whether it names a person, a place or a thing the mark does not show (r747), and none of these words is read. The *order* of an entry is well attested (r485: 296 of 298 held-out entries predicted, against 293 by the majority order; most of that is the number coming last, r747). Everything else is carried as written and marked *opaque*.
+**What this is.** A plain-English *reading* of all 1721 Linear A inscriptions, one paragraph each, composed from the programme's evidence-tiered rendering. Linear A is not deciphered. What can be read is the **function** of each document: numerals (exactly; fractions where pinned), commodity logograms (by depiction, through Linear B), the ledger operators KU-RO *total* and PO-TO-KU-RO *grand total* (by arithmetic: 61.5% of the testable totals close within one unit, and 42% close exactly, r459/r527), KI-RO *owed, deficit* (the usual reading; the sums do not decide it, r750), five toponym anchors, the divine title JA-SA-SA-RA-ME (its status as a title, not its meaning), and the six-slot structure of the libation formula (r462). Words are marked *(name)* in two steps. The first looks at their form alone: two or more ordinary signs, on none of the lists of operators, places and formula words (r490). The second looks at their place (at the head of a counted line, directly before a quantity, or in a document classed as a list of names or a personal sealing, which goes by the same form) or asks whether the word occurs at least twice; the others are marked *(name?)*. In a counted line something is entered under the word. Whether it names a person, a place or a thing the mark does not show (r747), and none of these words is read. The *order* of an entry is well attested (r485: 296 of 298 held-out entries predicted, against 293 by the majority order; most of that is the number coming last, r747). Everything else is carried as written and marked *opaque*.
 
 **How to read a line.** "RE-ZA (name) 5 1/2" means: *the entry headed by the name-shaped word RE-ZA carries the quantity 5 1/2 of the heading commodity*. "TOTAL 130 1/2" is the scribe's own KU-RO line, and the italic arithmetic note says whether the entries add up to it. A libation line reads slot by slot — "[invocation-word] A-TA-I-*301-WA-JA · [place/dedicand-word] JA-DI-KI-TU …" — because the *order* of the formula is secure and the *meaning* of its words is not.
 
 **What changed in edition 5 (the September 2026 reevaluation, R687–R699).**
 - The negative reading batteries were found to have no power for two-syllable words (R688), so short-word glosses are absent as *unsupported*, not as *refuted*; the long-word no-matches (JA-SA-SA-RA-ME ≠ Asherah; KU-NI-SU ≠ ko-no-so) stand.
 - **†** marks a name-slot word whose initial two-sign element occurs in Linear B **only in names** (R692). As a set, Linear A name-slot initials recur among Linear B name initials more than among Linear B common-word initials, and more than cross-fitted and positional Linear A phonotactic models produce (R701, R704; as calibrated by R748 the largest p is 0.009 on the current corpus, where R704's label stands, and 0.025 on the baseline, where its rule gives INDETERMINATE; the 0.001 of earlier editions was too small; R693's earlier control was defective and is superseded). The common words of 92 other languages, written in Linear B's spelling, do not lean to Linear B's names in this way (R748). Whether their names would is not known, wrong spellings work towards that result, and Greek words did not lean to Linear B's common words as they should have. A planted-layer positive control shows that the test detects a layer of Linear B name initials (a quarter in 63 to 65 of 100 cases, R748) and never mistakes a layer of common-word initials for one (R704). On the current corpus the sharing equals a planted layer of about a quarter of the name-slot initials (0.24; on the baseline 0.20, range 0.10–0.30). It sits in the part of the Linear B onomasticon that Greek words lack: against size-matched sets, Linear A initials favour Linear B names over Greek words about four times as strongly as Greek names themselves do (+0.110 vs +0.027). Whether the shared layer passed from one script's world to the other or goes back to an older common stratum is not decided. Per word the mark is descriptive; no name is identified and nothing follows for affiliation.
-- **‡** marks the eight name-slot words that open a Linear B name at stem level (R696) — a chance-level set (FDR 0.77), listed for completeness, never an equation.
+- **‡** marks the eight name-slot words that open a Linear B name at stem level (R696), five of them whole. Listed for completeness, never an equation; how many such matches chance gives has to be measured again (R750).
 - Word-final alternants (KI-RO / KI-RA / KI-RU; A-DA / A-DE / A-DU) stay distinct words: Linear A alternates final vowels at Linear B's rate but shows none of Linear B's inflectional signature (R687, R690, R692 Q6), and the contrast holds names against names: Greek names carry the signature even at Linear A's sample size, while Linear A's name-slot words do not (R706).
-- No numbered sign receives a value: the three value-recovery routes (context R669; alternation partners R691; Linear B name gap-filling R697) are all closed with positive controls.
+- No numbered sign receives a value. Two routes to one are closed with positive controls (context R669; Linear B name gap-filling R697). The third, the partners of alternation (R691), was judged with a null that cannot occur and is to be tested again (R750).
 
 **Edition 5.1 (after the Astra review, 2026-09-06).** Three changes of form, none of value: the one name-slot word that stands between a commodity sign and its quantity (HT88, `FIGS · KI-KI-NA 7`) is labelled *name or commodity qualifier*, because the classifier's slot label cannot exclude a commodity designation there (the *keikyne* comparison in the literature is a hypothesis this edition does not render); SA-RA2 is labelled an *account-category heading* rather than a disbursement, since no directional cue has been tested; and the † text above states R701's status. The MA-RU words stay name-slot words, never wool vocabulary; HT31's *815-family labels stay vessel-class heads with their counts, never "cups".
 
@@ -27,11 +27,13 @@
 
 **Edition 5.6 (2026-12-22).** The † text above has the calibrated p-values and the control with other languages (R748). No reading changes.
 
+**Edition 5.7 (2026-12-22).** The line on calibration has the project's new headline; *owed* for KI-RO is given as the usual reading, which the sums do not decide; and the route to values by the partners of alternation is no longer called closed. The false-discovery rate that earlier editions gave with ‡ is taken out: it came from made-up words that copy the beginnings of the tested ones (R750). No reading changes.
+
 **Coverage.** 1721 inscriptions; 922 name-slot renderings (54 marked †, 14 marked ‡); 55 operator lines; 574 commodity glosses; 73 libation-slot renderings; 503 opaque tokens. Closure outcomes of KU-RO documents (r527): CLOSES 10, OPEN 10, UNTESTABLE 10, NEAR-MISS 4.
 
 **Symbols.** `(opaque)` no value and no recovered function · `‹dmg›`, `<…>`, `…` damage and lacunae as in edition 4 · `·` the scribe's word divider · `~1/4?`, `JE[ed.3/4?]` weakly pinned or editorial fraction values (r507/r521). The tagged edition-4 line is kept under each reading as *apparatus*.
 
-**Calibration in one line.** Function recovered, language mostly not: about 16% of lexical tokens carry a read value and those collapse to roughly 28 meanings; the rest are roles. Nothing in this edition assigns a sound value to a numbered sign, promotes a reading, or bears on language affiliation.
+**Calibration in one line.** The accounts can be followed; most words cannot be read. About 16% of the lexical tokens carry a read value, most of them signs for goods and people, and those collapse to roughly 28 meanings; the rest is put into a class or left unread. Nothing in this edition assigns a sound value to a numbered sign, promotes a reading, or bears on language affiliation.
 
 ---
 ## Haghia Triada
@@ -47,7 +49,7 @@
 > 5. KU-PA₃-NU (name) 109
 > 6. A-RA-NA-RE‡ (name) 105
 
-- ‡ A-RA-NA-RE opens the Linear B name a-ra-na-ro at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ A-RA-NA-RE opens the Linear B name a-ra-na-ro at stem level (R696: one of 8 such matches; not an identification)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -241,7 +243,7 @@
 > 5. DA-RE (name) 1
 > 6. TE-TU (name) 1
 
-- ‡ TA-NA-TI opens the Linear B name ta-na-ti at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ TA-NA-TI opens the Linear B name ta-na-ti at stem level (R696: one of 8 such matches; not an identification)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -444,7 +446,7 @@
 > 5. KA-SA-RU (name) 6
 > 6. TA-NA-TI‡ (name) 9 ~1/4?
 
-- ‡ TA-NA-TI opens the Linear B name ta-na-ti at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ TA-NA-TI opens the Linear B name ta-na-ti at stem level (R696: one of 8 such matches; not an identification)
 
 - Source status (ed.3): hosts 1 clean open-and-opaque residue token(s): *312-TA (the corpus's hard linguistic frontier; r646)
 
@@ -1108,7 +1110,7 @@
 > 13. oil(+DI) 3
 > 14. I-TA-JA†‡ (name) oil(+DI) 10
 
-- ‡ I-TA-JA opens the Linear B name i-ta-ja at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ I-TA-JA opens the Linear B name i-ta-ja at stem level (R696: one of 8 such matches; not an identification)
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -1789,7 +1791,7 @@
 > 7. 5
 > 8. MI-NU-MI (name?)
 
-- ‡ KI-DA-RO opens the Linear B name ki-da-ro at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ KI-DA-RO opens the Linear B name ki-da-ro at stem level (R696: one of 8 such matches; not an identification)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -1846,7 +1848,7 @@
 > 20. KI (commodity-class word) 1
 > 21. <...>
 
-- ‡ TA-NA-TI opens the Linear B name ta-na-ti at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ TA-NA-TI opens the Linear B name ta-na-ti at stem level (R696: one of 8 such matches; not an identification)
 - Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
@@ -2878,7 +2880,7 @@
 > 6. KU-RU-KU (name) 1
 > 7. A-RA (name) · A-TU (name) 1
 
-- ‡ PI-TA-KE-SI opens the Linear B name pi-ta-ke-u at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ PI-TA-KE-SI opens the Linear B name pi-ta-ke-u at stem level (R696: one of 8 such matches; not an identification)
 - Collation (R709; GORILA I 137 (.5)): the printed edition has A-RA-[.]-A-TU; the apparatus allows A-RA-[.] and A-TU as two words and says the third sign is no longer identifiable. The word divider in this transcription (A-RA | A-TU) is an artefact of the one-illegible-sign notation; read A-RA-[?]-A-TU (or A-RA-[?] | A-TU).
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
@@ -3361,7 +3363,7 @@
 > 7. RO-KE (name) 1/2
 > 8. KA-RI-*310-I (opaque) ~1/4?
 
-- ‡ TA-NA-TI opens the Linear B name ta-na-ti at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ TA-NA-TI opens the Linear B name ta-na-ti at stem level (R696: one of 8 such matches; not an identification)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -3961,7 +3963,7 @@
 > 10. SU (commodity-class word) 2 D[ed.1/5?]
 > 11. <...>
 
-- ‡ PA-RA-NE opens the Linear B name pa-ra-ne at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ PA-RA-NE opens the Linear B name pa-ra-ne at stem level (R696: one of 8 such matches; not an identification)
 - Collation (R709; GORILA I 189 (.2, .6, .7; '.1-9 Palimpseste')): *301-U-RA (.2), RI-SU-MA with vestiges (.6) and SU 2 with a fraction and vestiges (.7) are printed between erasure brackets on a palimpsest face. Not live text: *301-U-RA, RI-SU-MA, SU, 2, ¹⁄₅.
 
 - Source status (ed.3): SigLA's A718 row diverges from the unvalued quadruple 1/5-sign cluster -- fraction-SIGN divergence, arithmetic impact zero (r639)
@@ -3996,7 +3998,7 @@
 > 7. *306+MI (classifier) 1
 > 8. KU-TA (name)
 
-- ‡ PA-RA-NE opens the Linear B name pa-ra-ne at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ PA-RA-NE opens the Linear B name pa-ra-ne at stem level (R696: one of 8 such matches; not an identification)
 
 - Source status (ed.3): hosts 1 clean open-and-opaque residue token(s): *306-TU-JA (the corpus's hard linguistic frontier; r646)
 
@@ -4102,7 +4104,7 @@
 > 19. KI-DA-RO‡ (name) 1
 > *Arithmetic: CLOSES: total (KU-RO) 10 = entry sum (local model, 10 addend(s))*
 
-- ‡ KI-DA-RO opens the Linear B name ki-da-ro at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ KI-DA-RO opens the Linear B name ki-da-ro at stem level (R696: one of 8 such matches; not an identification)
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -21282,7 +21284,7 @@
 > 7. DA-I-PI-TA‡ (name) 2 1/2
 > 8. KA-I-RO (name) 4 (?)
 
-- ‡ DA-I-PI-TA opens the Linear B name da-i-pi-ta at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ DA-I-PI-TA opens the Linear B name da-i-pi-ta at stem level (R696: one of 8 such matches; not an identification)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -21340,8 +21342,8 @@
 > 7. DA-I-PI-TA‡ (name) 1
 > 8. DU-RE-ZA-SE† (name) 2
 
-- ‡ A-TA-NA-TE opens the Linear B name a-ta-na-po-ti-ni-ja at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
-- ‡ DA-I-PI-TA opens the Linear B name da-i-pi-ta at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- ‡ A-TA-NA-TE opens the Linear B name a-ta-na-po-ti-ni-ja at stem level (R696: one of 8 such matches; not an identification)
+- ‡ DA-I-PI-TA opens the Linear B name da-i-pi-ta at stem level (R696: one of 8 such matches; not an identification)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 

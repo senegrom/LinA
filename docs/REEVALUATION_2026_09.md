@@ -200,7 +200,11 @@ endings pass conjunctive gates with Benjamini–Hochberg over a hundred tests.
 R691 (§3B) then locates the mechanism: the enrichment is carried by the
 concentration of alternation-prone signs in a few series, not by pair-level
 preservation beyond sign frequency — read "the labels are not arbitrary", not
-"each alternation keeps its consonant".
+"each alternation keeps its consonant". *(Corrected in December 2026: R691's
+expected value counts pairs of a sign with itself, which two different words
+cannot give. Without them the pairs do keep their consonant beyond the
+frequency of the signs: 1.39 times as often as expected on the corpus of that
+round, 1.41 times in Linear B. See §46.)*
 
 ### 2.3 "Independent" needs two words, not one
 
@@ -273,7 +277,11 @@ signs which alternate most are concentrated in a few Linear B consonant series
 (R and K contribute 25 of 57 same-series pairs) — series-level concentration
 of alternation-prone signs, not pair-by-pair series preservation beyond
 frequency. That is still evidence the labels are not arbitrary; it is not a
-lever on individual unvalued signs.
+lever on individual unvalued signs. *(December 2026: the expected value behind
+rho was wrong, as §46 shows, and the partners carry something after all.
+Whether it is enough to predict the series of a sign has to be tested again
+before the route is called closed or open; until then it corroborates nothing
+of R669's.)*
 
 **C. The vowel-opposition signature (R690, run).** Inflecting languages
 alternate specific vowels (Linear B: -o/-a/-e). Among R687's same-consonant
@@ -401,11 +409,11 @@ directory, never part of the frozen baseline) rather than a ban.
 
 1. Adopt the positive-control rule (§2.4). Relabel the negatives in
    `FINDINGS.md` and the paper by overlay, never by rewriting history.
-2. R689/R691 and R690 are run: the alternation route to series values is
-   closed (rho ≈ 1), and orthographic variation is favoured at 86% power for an
-   LB-strength signature. The remaining compute-bound items are A, D and E.
-   *(A is run as R723/R724 (§21), E as R720/R721 (§20) and D as R725/R726
-   (§22).)*
+2. R689/R691 and R690 are run: the alternation route to series values is closed
+   (rho ≈ 1; open again since December 2026, §46), and orthographic variation
+   is favoured at 86% power for an LB-strength signature. The remaining
+   compute-bound items are A, D and E. *(A is run as R723/R724 (§21), E as
+   R720/R721 (§20) and D as R725/R726 (§22).)*
 3. Declare R682 the provenance endpoint and stop provenance rounds until new
    data arrives.
 4. Test hygiene: tests must not regenerate tracked outputs; hash-compared
@@ -429,8 +437,8 @@ the instruments the R693 result made possible.
 | Document grammar, arithmetic, metrology, genre | R485, R459, R462, R468, R507, R572 … | **robust**; the programme's real result |
 | Etymological / affiliation matching (Semitic, Anatolian, Hurrian, Tyrsenian, Greek, Hattic …) | Bayesian syntheses; R508, R518, R519 | negatives relabelled **untested at two syllables** (R688); no positive; ~16% prior-dominated affiliation posterior unchanged |
 | Internal morphology from endings | R625–R628; R687, R690, R692 Q6, R698 | word-final alternation real at Linear B's rate, **unstructured**, not Greek-type inflection; spelling vs contrast undecidable by co-attestation |
-| Sign-value recovery for numbered signs | R668/R669 (context), R689/R691 (partners), R697 (bridge) | **all three routes closed** with controls; the frontier is data-bound (plates) |
-| Onomastic bridge to Linear B | R644 (exact), R692/R693 (formants), R696 (stems), R697 (signs), R699 (geography) | **formants shared, controlled**; whole stems and signs **not**; Cretan gradient undetectable |
+| Sign-value recovery for numbered signs | R668/R669 (context), R689/R691 (partners), R697 (bridge) | **all three routes closed** with controls (the second was judged with a wrong null and is to be tested again: §46); the frontier is data-bound (plates) |
+| Onomastic bridge to Linear B | R644 (exact), R692/R693 (formants), R696 (stems), R697 (signs), R699 (geography) | **formants shared, controlled**; whole stems and signs **not** (R696's surrogates copy the tested words, and whole words do recur: §46); Cretan gradient undetectable |
 | Register / typology fingerprints | R411, R463, R528, R692, R694, R695 | Linear A lacks the suffixal-inflection signature; OCP deficit in both scripts; register sub-inventory and marker class **closed** |
 | Source criticism and provenance | R617–R686 | asymptote reached on the public corpus |
 | LLM dialogue | experiments/ | quarantined |
@@ -445,6 +453,9 @@ the instruments the R693 result made possible.
   opening common words (p = 0.054), and unattested surrogates produce 6.2 such
   matches on average (FDR 0.77). The r645 anchor candidates sit in a set that
   chance largely explains — a calibration of their tier, not a demotion.
+  *(December 2026: these surrogates copy the beginnings of the tested words, so
+  that their 6.2 is no measure of chance; counted whole, five words are names
+  in Linear B's list, and the surrogates give 0.2. See §46.)*
 - **R697 — masked-sign recovery through the bridge: CONTROL_FAIL.** Filling a
   masked known sign from Linear B names that agree everywhere else recovers it
   in 8.8% of cases (baseline 7.9%), and in 0 of 20 when two names agree. The
@@ -476,12 +487,13 @@ untouched.
 
 Linear A name-slot words and Linear B names share their *beginnings* — the
 name-forming elements — beyond phonotactics (R693), and share nothing further:
-not whole stems (R696), not sign identities (R697), and not detectably more at
-Knossos than on the mainland (R699). The consistent reading is a shared
-onomastic *tradition* rather than shared individuals or shared words: the
-Mycenaean archives, centuries later, still form names from the same initial
-elements the Minoan ledgers used. That is a statement about name-formation in
-the Aegean, obtained with controls; it names no one and reads nothing.
+not whole stems (R696; corrected in December 2026, §46: whole words do recur),
+not sign identities (R697), and not detectably more at Knossos than on the
+mainland (R699). The consistent reading is a shared onomastic *tradition*
+rather than shared individuals or shared words: the Mycenaean archives,
+centuries later, still form names from the same initial elements the Minoan
+ledgers used. That is a statement about name-formation in the Aegean, obtained
+with controls; it names no one and reads nothing.
 
 ---
 
@@ -5924,9 +5936,10 @@ findings were taken.
 The paper's abstract and conclusion are corrected in place, the passages between them have notes marked R747, and
 three paragraphs of its preface list what is withdrawn. `CLEAN_CORE.md` has a note. `CORPUS_TRANSLATION.md` is
 generated and frozen; README's link to it says which of its opening sentences are older. The withdrawn sentences are
-listed at the end of FINDINGS. Two things are the user's to decide: the project's tagline, "Function recovered,
-language mostly not", which this round leaves as it is, and whether the number of about 16% for a family should keep
-its place among the headlines.
+listed at the end of FINDINGS. Two things are the user's to decide: the
+project's tagline, "Function recovered, language mostly not", which this round
+leaves as it is, and whether the number of about 16% for a family should keep
+its place among the headlines. (Both were decided the same day: §46.)
 
 ## 44. Other languages as a control for the onomastic link, registered (R748)
 
@@ -6051,6 +6064,156 @@ nodules, the only one that is not under AT 125, reads "SI-KA or KA-SI" in Younge
 seal on the page, eight without a readable text, and five that the page heads "HT We", its class for another kind of
 sealing. The catalogue of the seal impressions itself was not consulted: its server asks for a check that a program
 must not pass.
+
+## 46. What holds today, on a few pages (R750)
+
+After the rescan of 2026-12-22 (§43 to §45) seven questions went to the user, each with the lead's advice. The answer
+was "Yes to all." So (1) the rounds R746 to R749 are pushed to this repository; (2) nothing more goes to the pull
+request upstream before its maintainer has looked at it; (3) the headline is new, and the number of about 16% for a
+language family is off the front page; (4) a new, short paper says only what holds today; (5) no further round only
+corrects details of the corpus, unless a new source turns up; (6) R746's own choices stand (102 dates and not 117, and
+two texts of Phaistos corrected beyond the two that had been asked for); and (7) a scratch copy of R746 outside the
+repository is deleted. This round carries out (3) and (4). It is post hoc, and it issues no status, verdict or tier
+again.
+
+**The headline.** "Function recovered, language mostly not" claimed too much in its first half. What can be followed is
+how an entry is built, what is counted where a known sign says so, where a total stands and whether it agrees. The new
+headline is "The accounts can be followed; most words cannot be read." README, ABSTRACT, STATE and FINDINGS carry it,
+and so does the preface of the reading edition (5.7; no reading changes). The number for a family came from likelihood
+ratios that the analyst had set (R415, R491). README has it no more; ABSTRACT, STATE and FINDINGS keep it with the
+label that it is a judgement and no measurement, and the long paper has a note at its head.
+
+**The paper.** `PAPER.md` has some 3,000 words beside its table and its list of works. The long paper of June 2026
+stays as the record of the rounds. The numbers of the short one are made by `analysis/r750_short_paper_numbers.py`, on
+the current corpus where the source round runs on it, and else from the committed report of the round. The script also
+writes the sentences that carry the numbers, and some of those without a number that rest on a finding.
+`tests/test_r750_short_paper.py` holds the paper to them in both directions: each sentence stands in the paper, and
+each count in figures in the paper's text stands in one of the sentences. (Numbers written as words outside these
+sentences, and what rests on the works cited, are held by the reading alone.) The paper names what others had found
+before, says that an AI system ran the analyses and wrote the text, and that no specialist has checked it.
+
+**What came out on the way.**
+
+1. *R691's null cannot occur, and what followed from it is open again.* R687 had found that two words of Linear A which
+   differ in one sign share the consonant of that sign more often than chance allows. R691 asked whether this only
+   shows that a few signs stand in many such pairs, and answered yes: beyond that nothing was left (rho = 1.02 in
+   Linear A, on the uncorrected corpus, and 1.13 in Linear B). But its expected value counts pairs of a sign with
+   itself, and two different words cannot give such a pair. With each sign keeping the number of its pairs and none
+   meeting itself, the consonant is shared 1.39 times as often as expected on that corpus (57 pairs, p = 0.008), 1.36
+   times on the current one (53 pairs, p = 0.016; 2,000 sets of pairs each) and 1.41 times in Linear B; for the vowels
+   it is 1.02 and 1.10. So the evidence for the consonants is stronger than §2.2 and §3B say, and the effect is about
+   as large as in Linear B. R691's route, from the partners of a sign without a value to its consonant, was judged with
+   the wrong null; it is neither closed nor open until it has been tested again, and it does not corroborate R669. This
+   is post hoc, and R687's registered verdict stands, UNDERPOWERED_OR_NULL, since neither half of the corpus shows the
+   effect alone.
+2. *R696's made-up words copy the tested ones.* R696 counts words of three signs or more that open a name of Linear B
+   whole or but for their last sign, finds eight, and gets 6.2 from made-up words: a false-discovery rate of 0.77,
+   hence "formants, not whole names". But its made-up words start with two signs of a tested word and mostly go on like
+   it: 84% of those that match begin with the same three signs as a tested word that matches (TA-NA-TI gives
+   TA-NA-TI-PA). Counted whole, five words of the accounts are names in Linear B's list (DA-I-PI-TA, I-TA-JA, KI-DA-RO,
+   PA-RA-NE, TA-NA-TI; three of them in both digitisations), where the same made-up words give 0.2, and never five in
+   300 sets. No pair is promoted.
+3. *An older witness, and a round that the rounds on the names had not quoted.* D. W. Packard (*Minoan Linear A*, 1974)
+   read Linear A with Ventris's values and with nine sets of shuffled ones. The true values gave five times as many
+   parallels with the words of the Knossos tablets, and no more than the others with those of the mainland (so P. M.
+   Steele and T. Meißner, 2017, chapter 6). The rounds on the names (§8.1, §44) had not said so. Nor had they said that
+   R683 of August 2026 had made such a shuffle itself: 13 words of three or more signs stand in both scripts, against
+   2.4 when the signs are dealt anew (p = 0.00002). On the current corpus it is eleven against 1.9 (p below 0.001).
+   They do not keep to the names: six of the eleven stand among them. This is the strongest support for the sound
+   values that the project has.
+4. *What the "class" part holds.* R747 had divided everything written into numbers, read, assigned to a class, plain
+   words and opaque. More than half of the class part, 765 of 1,429 tokens, are six signs on nodules and other
+   sealings. KU, KA, SI, RO and ZE (535) are there as tags of a category or an office, which R749 leaves open; \*301
+   (230) is there as a "count-unit / classifier", by a list that R490 took over, and on a nodule it counts nothing. And
+   163 tokens of the class part are signs for goods: figs, which is also the syllable NI (77), animals (39), wine and
+   olives written with a number (13), vessels (34). R747's sums stay as they are.
+5. *What counts as read.* Of the fourteen words that R490 counts as read only six can be called so: KU-RO and
+   PO-TO-KU-RO by the sums, and PA-I-TO, SE-TO-I-JA, SU-KI-RI-TA and SU-KI-RI-TE-I-JA as places known from Linear B,
+   the last three only probably. KI-RO, U-MI-NA-SI, I-DA, the three spellings of JA-SA-SA-RA-ME, DA-MA-TE and
+   I-DA-MA-TE are readings by custom. The paper's table therefore sorts anew: numbers 35.7% of everything written,
+   signs for goods, animals, people and vessels 14.2, words for totals 0.7 (together 51%), names of places 0.1,
+   readings by custom 0.6, the six signs on sealings 16.4, other signs and words whose kind is suggested 10.7, words
+   not read 12.8, nothing known 8.7.
+6. *What is counted.* A known sign for goods, people or vessels stands in the row, or in the nearest heading over it,
+   in 592 of 1,478 rows with a number on tablets: 40%. "What is counted" can be followed there and nowhere else; the
+   documents had not said so.
+7. *The totals by the way of adding up.* R527 tries three sums for each KU-RO (the entries since the last total, the
+   entries of one commodity, the earlier totals) and keeps the best, a choice that its chance level of 13.5% does not
+   have. 21 of the 25 totals stand under a list that can be added up as a whole. Twelve of these agree with its sum,
+   eight of them exactly, where 9% would agree if any number of the list were its total. Of the four others, where only
+   the entries of one commodity can be added up, three agree, one of them trivially (PH(?) 31a, a single 1 with the
+   total 1). The digital text marks a lost sign beside one of the numbers in six of the nine lists that do not agree
+   with their sum, and in one of the twelve that do. R527 takes only the mark of a lost sign for damage; without the
+   sections that have a broken edge among their entries 12 of 18 agree. And PO-TO-KU-RO on HT 122, which the documents
+   had within one unit, is exact: Younger's commentary reckons 97 as 65 + 31 + 1, and a 1 stands in the row after the
+   first total.
+8. *The order of an entry.* Of the four words that R478 finds after a commodity sign three are its own doing: it takes
+   a word that holds the syllable NI for the sign of figs (MI-DA-NI on HT 41a, I-TI-TI-KU-NI on HT 96a, WA-DI-NI on HT
+   Wc 3008), the fault that §43 had found in R490. By a plain rule (a word is two or more signs joined, one of them at
+   least a syllable that is read; a sign for goods stands by itself or begins a "+" compound; NI and \*21 are figs and
+   sheep by themselves only) the word stands first in 109 of the 110 undamaged rows of tablets that hold both. The one
+   exception is HT 88's NI · KI-KI-NA, which may name a kind of fig (the comparison with later *keikyne* is reported by
+   Steele and Meißner, 2017). Outside Haghia Triada it is 36 of 36, at six sites. That says more for a shared way of
+   writing than C by site, which the number decides.
+9. *The words of account outside Haghia Triada.* Counted by every side of a tablet with a number they stand on 44 of
+   182 sides there and on two of 182 elsewhere, where the bands of damage would give 23 (R547's own pool gave two of
+   157 and 20). It is not a matter of time alone: of the 115 sides elsewhere of the date LM IB one has such a word, for
+   13 expected.
+10. *The six signs and the seals.* Of the 36 seals of Haghia Triada that stand with any of the six signs 20 stand with
+    more than one, and each sign stands with seven to sixteen seals. R749 had argued mainly from the commonest seal.
+11. *KI-RO.* The one tablet on which "assessed = delivered + owed" was found (HT 88: 20 against 6, 7 and 6; R533) puts
+    the 7 after the sign for figs, so that the sum adds figs to men. HT 34, which has 100, 70 and then KI-RO 30 since
+    R716 corrected the last, fits "owed" better, and is one case. The sums do not decide it.
+12. *Tablets that belong together.* R520 had found that the archive reads as a set of independent snapshots. Its null
+    keeps how often each word comes back, and it looks for goods and amounts. By the words alone six pairs of tablets
+    share three or more: HT 86 and HT 95 six, HT 10 and HT 85, HT 85 and HT 122, and ZA 4 and ZA 15 four each, HT 9 and
+    HT 122, and HT 87 and HT 117 three each. With the words dealt anew among the tablets, each on as many as before,
+    there are 0.15 such pairs on average and none in 86 of 100 sets. Younger's commentary notes HT 86 with HT 95, HT 87
+    with HT 117, and the words of HT 85 that come back. Whether they are persons, places or things is not known, and
+    that an amount is entered again elsewhere is still not shown.
+13. *Values that had moved with the corpus.* The ending of Greek names shows in 29 of 30 samples of the size that the
+    corrected corpus leaves, not in 30 (R711); the consonants are shared 1.66 times as often as by R687's chance, not
+    1.85 (Linear B 1.70). That size depends on the counting: R687 takes AU and NWA for signs with a consonant of their
+    own, and with the signs of the grid alone it is 1.54 times (p = 0.002) against 1.61 in Linear B. And of the 69
+    cases of the reading batteries, three of them invented controls, five could have passed, not nine, if the word to
+    compare must have the same length, as the match asks (R688's own stricter count, which no document had quoted).
+14. *Smaller things.* The Greek that R748 used as a control, and that did not behave as expected, is modern Greek; the
+    paper says so. Two references had a wrong volume and year in both bibliographies (Davis on the word order of the
+    formula: *Kadmos* 52, 2013; Corazza and others on the fractions: *Journal of Archaeological Science* 125, 2021).
+    README named an editor for the digital corpus whom its own pages do not name, and gave the numbers of the
+    uncorrected corpus as the corpus's. STATE's list of R746's files had slid below later rounds. R543's script stops
+    on the current corpus, since R746 wrote Arkhanes for Arkhalkhori.
+
+**The review.** An independent reviewer, a separate run of the same AI system, counted most of the paper's numbers from
+the corpus before it saw the lead's, and then held the paper, the script, the test and the documents against the
+sources, in four parts with 38, 13, 11 and 5 findings; a first reader, who had nothing but the paper, read two
+versions. Each finding was checked at the sources, and all were taken. Most of what stands above is theirs: the null of
+R691, the made-up words of R696, R683's own shuffle, the rows that do not say what is counted, the signs for goods in
+the class part, the tablets that belong together. The first reader saw by adding up that the words which the paper had
+called words of the libation formula could not be that (they are for the most part spellings of one name), that its
+example for a total argued in a circle with its value for J, and that a list of places held guesses. The five of the
+last part were a miscount, which also changed the rule for a word in point 8 (105 of 106 rows became 109 of 110), and
+four wordings; they are mended and were not read again.
+
+**Direction.** The leads that remain and that test a main claim, each to be registered before it runs:
+
+1. *The consonants of signs without a value* (R691 again, with the right null): first on Linear B, where the answers
+   are known, and on Linear A only if that control passes.
+2. *Whole words in both scripts* (Packard's experiment and R696 again): Linear A with Ventris's values and with
+   shuffled ones, against the words of Knossos and against those of the mainland, names and other words apart, beside
+   made-up words that do not copy the tested ones. The registration has to say what points 2 and 3 above already show.
+3. *A published decipherment* (T. di Mino, *Ya Diktu*, 2026, Semitic): whether its method finds as much in a text where
+   the answer is known to be another.
+4. *One word, two spellings?* The surplus of shared consonants sits in the pairs of words of which one stands at Haghia
+   Triada and the other elsewhere: 1.65 times as often as expected (p = 0.014), against 1.02 within Haghia Triada and
+   1.22 elsewhere (a reviewer's count by the right null, post hoc). If these are the same words with another vowel,
+   they would say something about names, or about dialects.
+5. *KI-RO:* whether differences such as HT 34's (100, 70, 30) stand beside KI-RO more often than beside other words
+   (§43, lead 4).
+6. *The beginnings of words.* On the current corpus the first sign of Linear A's words is easier to guess from the
+   second than the last from the one before it (R692's sixth probe, 0.13 bits; p about 0.01 on that side), above all in
+   words outside entries. Whether that means prefixes needs a language with prefixes as a control.
+7. *HT 8* for the fraction sign read ⅛, and the order of the fraction signs in one number (§43, leads 2 and 3).
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

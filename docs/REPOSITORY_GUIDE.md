@@ -13,7 +13,8 @@ Current structure:
 
 ```text
 /
-├── STATE.md, FINDINGS.md, PAPER_admin_system.md   canonical science
+├── STATE.md, FINDINGS.md, PAPER.md                canonical science
+├── PAPER_admin_system.md                         long paper of June 2026, a record
 ├── CORPUS_TRANSLATION.md                         legacy/generated reference output
 ├── START_HERE.md, CONTRIBUTING.md                 operational entry points
 ├── docs/                                          governance and research status
@@ -42,7 +43,7 @@ When surfaces disagree, use this order:
    translation-facing questions;
 4. `STATE.md`;
 5. `FINDINGS.md`;
-6. `PAPER_admin_system.md`;
+6. `PAPER.md`, then the older `PAPER_admin_system.md`;
 7. the legacy corpus translation; and
 8. git history.
 
@@ -52,7 +53,7 @@ A commit message or presentation page cannot promote a claim.
 
 Historical science runs through `r573`; the maintenance-only project interval
 574–616 is followed by evidence-intake and controlled follow-up science
-`r617`–`r686` and the 2026 reevaluation rounds `r687`–`r749`
+`r617`–`r686` and the 2026 reevaluation rounds `r687`–`r750`
 ([`REEVALUATION_2026_09.md`](REEVALUATION_2026_09.md)). The missing `r622`
 address is intentional; `r671`–`r673` and `r722` are also unused, and no
 record says why. `r625`–`r628` contain parallel registered scripts rather

@@ -25,6 +25,8 @@
 - **Salgarella, E.** *Writing in Bronze Age Crete: 'Minoan' Linear A*. Cambridge Elements in Ancient Languages, 2024.
 - **Salgarella, E. and Petrakis, V.** (eds.) *ASASA(RAME) Vol. 1. The Wor(l)ds of Linear A: Interdisciplinary Approaches to Documents and Inscriptions of a Cretan Bronze Age Script*. *Athens University Review of Archaeology* supplement, published online 2026. [Official open volume](https://epub.lib.uoa.gr/index.php/aura/article/view/2642).
 - **Davis, B.** *Minoan Stone Vessels with Linear A Inscriptions*. Aegaeum 36. Peeters, 2014.
+- **Packard, D.W.** *Minoan Linear A*. University of California Press, 1974. (Statistical tests of Ventris's sound values on Linear A; five times as many parallels with the words of the Knossos tablets as by shuffled values, as Steele and Meißner 2017 report.)
+- **Steele, P.M. and Meißner, T.** "From Linear B to Linear A: The problem of the backward projection of sound values." In P.M. Steele (ed.), *Understanding Relations Between Scripts: The Aegean Writing Systems*. Oxbow, 2017, chapter 6. [Deposited version](https://www.repository.cam.ac.uk/handle/1810/265228).
 - **Gordon, C.H.** *Evidence for the Minoan Language*. Ventnor Publishers, 1966.
 - **Gordon, C.H.** *Forgotten Scripts*. 1968; revised and enlarged 1982.
 - **La Marle, H.** *Reading Linear A: Script, Morphology and Glossary of the Minoan Language*. Geuthner, Paris, 2005.
@@ -38,9 +40,13 @@
 
 ## Key Journal Articles
 
-- **Davis, B.** "Syntax in Linear A: The Word-Order of the 'Libation Formula'." *Kadmos* 53 (2014).
+- **Davis, B.** "Syntax in Linear A: The Word-Order of the 'Libation Formula'." *Kadmos* 52 (2013), pp. 35–52. DOI 10.1515/kadmos-2013-0003.
 - **Davis, B.** "The Phaistos Disk: A New Way of Viewing the Language Behind the Script." *Oxford Journal of Archaeology* 37(4) (2018), pp. 373–410.
-- **Corazza, M., Ferrara, S., Montecchi, B., Tamburini, F. and Valerio, M.** "The mathematical values of fraction signs in the Linear A script." *Journal of Archaeological Science* 122 (2020), 105214.
+- **Corazza, M., Ferrara, S., Montecchi, B., Tamburini, F. and Valerio, M.** "The mathematical values of fraction signs in the Linear A script." *Journal of Archaeological Science* 125 (2021), 105214 (online 2020). DOI 10.1016/j.jas.2020.105214.
+- **Bennett, E.L. Jr.** "Fractional quantities in Minoan bookkeeping." *American Journal of Archaeology* 54 (1950), pp. 204–222.
+- **Weingarten, J.** "Seal-use in LM IB Ayia Triada: A Minoan Elite in Action. I. Administrative considerations." *Kadmos* 26 (1987), pp. 1–43.
+- **Montecchi, B.** "Classification, Use, and Function of Hanging Nodules in the Neopalatial Administrative Practices (Minoan Crete)." *Archäologischer Anzeiger* 2017/1, pp. 1–18.
+- **Dellert, J. et al.** "NorthEuraLex: a wide-coverage lexical database of Northern Eurasia." *Language Resources and Evaluation* 54 (2020), pp. 273–301. (The lists of R748.)
 - **Duhoux, Y.** "Pre-Hellenic Language(s) of Crete." *Journal of Indo-European Studies* 26 (1998), pp. 1–39.
 - **Duhoux, Y.** "How Not to Decipher the Phaistos Disc: A Review." *American Journal of Archaeology* 104 (2000).
 - **Rendsburg, G.A.** "Someone Will Succeed in Deciphering Minoan: Cyrus H. Gordon and Minoan Linear A." *Biblical Archaeologist* 59 (1996).

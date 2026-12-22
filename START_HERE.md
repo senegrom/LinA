@@ -1,9 +1,9 @@
 # Start here: repository map and current research programme
 
-For the scientific result, [`STATE.md`](STATE.md) remains canonical. For the
-publishable administrative argument, read
-[`PAPER_admin_system.md`](PAPER_admin_system.md). This file is the operational
-entry point for maintained code and new analysis rounds.
+For the scientific result, [`STATE.md`](STATE.md) remains canonical. For a
+short account of what holds today, read [`PAPER.md`](PAPER.md); the long paper
+of June 2026 is [`PAPER_admin_system.md`](PAPER_admin_system.md). This file is
+the operational entry point for maintained code and new analysis rounds.
 
 ## Current numbering
 
@@ -11,7 +11,7 @@ entry point for maintained code and new analysis rounds.
   external-evidence and controlled follow-up work `r617`–`r686` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Reevaluation and follow-up rounds:** `r687`–`r691` are the September 2026
-  reevaluation, and `r692`–`r749` are its follow-up rounds (`r722` was never
+  reevaluation, and `r692`–`r750` are its follow-up rounds (`r722` was never
   used). Each round is documented in
   [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
@@ -19,10 +19,10 @@ entry point for maintained code and new analysis rounds.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current outcome: r617–r686 and the 2026 reevaluation r687–r749
+## Current outcome: r617–r686 and the 2026 reevaluation r687–r750
 
 The bullets below give the outcome of `r617`–`r686`. The 2026 reevaluation
-rounds `r687`–`r749` came after them; their outcomes are in
+rounds `r687`–`r750` came after them; their outcomes are in
 [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md), and
 [`STATE.md`](STATE.md) gives the current state.
 
