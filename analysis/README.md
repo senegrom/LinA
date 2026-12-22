@@ -12,9 +12,8 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r746`
-  ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with `r722` unused and two
-  scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
+- 2026 reevaluation programme: `r687`–`r747` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+  with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
   analysis and the lists and exact counts made after its run), and two under `r745` (the registered analysis and the
@@ -80,7 +79,9 @@ standard library.
 | `r652` | Master correction queue + live-prediction register (reports/queue/); stroke-edit typology for the five pending numerals |
 | `r653` | CORPUS_TRANSLATION.md edition 4: one adopted edition-anchored correction (HT119 67→68) + source-trust annotation layer (203 records); folds the r654 consensus decision into the readable flagship |
 | `r654` | Consensus-edition branch merged as apparatus (three surfaces; 1 adopted change = the edition-4 HT119 adoption; 0 grade moves); merge review + repairs in `reports/r654/`; blob packaging removed — sources committed plain, hashes preserved; interpretive revision 1 neutralizes the legacy ≈-gloss family (88 entries, 26 records) |
-| `r655` | CLEAN_CORE.md: the 93-token remaining frontier on one page; finding — 84/93 bear `*NNN` signs, 0 multi-sign word candidates (palaeography, not a bilingual); the "uncatalogued"/"hapax" descriptions are corrected by `r656`/`r658` |
+| `r655` | CLEAN_CORE.md: the 93 clean tokens of the opaque residue on one page; finding — 84/93 bear `*NNN` signs, 0
+multi-sign word candidates (palaeography, not a bilingual); the "uncatalogued"/"hapax" descriptions are corrected by
+`r656`/`r658` |
 | `r656` | Recurrence correction: r559's flag is frequency ≥ 3, so "open" ≠ hapax; 93 clean-core occurrences = 85 exact types (77 hapax, 8 frequency-2) |
 | `r657` | Historical global-pairing result for seven independent repeats: exact 6/7, broad 7/7, tail 45/135,135 = 1/3,003. R685 supersedes its inferential interpretation because this null does not preserve site/support dependence; all types remain OPAQUE and P38 remains live. |
 | `r658` | Sign-catalogue audit: the frontier is unvalued, not uncatalogued — r620 maps 48/55 sign IDs and 86/93 occurrences; 77/84 tokens fully mapped; seven true crosswalk gaps |
@@ -1650,8 +1651,26 @@ R743's tests rebuild R743's layer with build(with_r746=False), its errata test h
 them to the manifest committed at a268e57, and its adoption test reads the values before R746 from
 `reports/r746/before_r746.json`; R744's and R745's tests give their pinned scripts R743's layer, and R745's also R712's
 report and table of null controls as committed at 90fa2d2, and five new tests hold that each of the five scripts of the
-two rounds stops on the files as they are; R710's test gains step G13; R728's to R743's tests of the readers leave
-R746's two scripts out of their scan by name.
+two rounds stops on the files as they are; R710's test gains step G13; R728's to R743's tests of the readers leave the
+scripts of later rounds out of their scan (`tests/later_rounds.py`).
+
+`r747_headline_claims_reread.py` (post hoc) asks what the numbers of the synopsis rest on, where R712 and R745 asked
+whether they come out again. It counts, on the current layer, which words the tier FUNCTION holds for their spelling
+alone (R490's name rule, and the syllable NI taken for figs), where they stand and what puts the rest of the tier
+there; the name rule on the committed Linear B tables; what the tier READ holds; how much of R478's order is the number
+coming last; the same order without the editors' rows; the order of neighbouring words on the drawings; what R411's own
+program says of Linear A without its single signs and of Mycenaean Greek; whether the site's labels of joined fraction
+signs are the sums of its own values; the order in which fraction signs stand in one number; the sums of the numbers
+written with each commodity, as R475 counts and with three gaps of its count closed; how many of the plain words occur
+once or twice, as the words of R572's ceiling do; how many texts each hand of the nodules writes; and what the two
+lists of HT 8 sum to. Two parts need local inputs (`LINA_LINEARB_JS`: linearb.xyz's data; `LINA_SIGNREADER_DEFAULT`:
+the sign boxes of the default reader's build); without them the parts are kept from the report on disk, if that report
+was made on the same layer, and the report says so. It writes `reports/r747/headline_claims_reread.json` and its
+results text in about three seconds. `tests/test_r747_headline_claims_reread.py` makes the report again, holds its
+counts to R712's and R745's where both count the same thing, tries each part on small inputs counted by hand, pins the
+numbers that the documents quote, and reads README, ABSTRACT, STATE and FINDINGS for the sentences that the round
+withdrew. No script of an earlier round is changed but R700's, whose preface is corrected (edition 5.5; no reading
+moves).
 
 ## Cretan Hieroglyphic legacy guard
 

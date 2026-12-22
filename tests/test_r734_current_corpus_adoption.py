@@ -42,21 +42,9 @@ import sys
 import unittest
 from pathlib import Path
 
+from later_rounds import scripts_after
+
 ROOT = Path(__file__).resolve().parents[1]
-# R742's scripts (its errata module, its claims script and its adoption), which read the layer and are classified
-# by R742's adoption round: taken out of the scan here
-R742_SCRIPTS = {"analysis/r742_metadata_errata.py", "analysis/r742_claims_examined.py",
-                "analysis/r742_current_corpus_adoption.py"}
-# R743's scripts (its errata module and its adoption), classified by R743's adoption round: taken out too
-R743_SCRIPTS = {"analysis/r743_petras_first_edition_errata.py", "analysis/r743_current_corpus_adoption.py"}
-# R744's two scripts (its dating table and its test of the commodity mix by date) read the layer as R743 left it;
-# R746's adoption round classifies them: taken out of the scan here
-R744_SCRIPTS = {"analysis/r744_dating_table.py", "analysis/r744_commodity_mix_by_date.py"}
-# R745's script (the synopsis on computed quantities) reads the layer as R743 left it, through R712's sandbox and,
-# for R525 under parser L, directly; R746's adoption round classifies it: taken out of the scan here
-R745_SCRIPTS = {"analysis/r745_synopsis_on_computed_quantities.py"}
-# R746's scripts (its errata module and its adoption), classified by R746's adoption round: taken out too
-R746_SCRIPTS = {"analysis/r746_dates_sites_phaistos_errata.py", "analysis/r746_current_corpus_adoption.py"}
 REPORT = ROOT / "reports" / "r734"
 ADOPTION = REPORT / "current_corpus_adoption.json"
 TOOL = ROOT / "tools" / "signreader"
@@ -182,7 +170,7 @@ class R734CurrentCorpusAdoption(unittest.TestCase):
         new = ((set(r735.CONSUMERS) | set(r737.CONSUMERS) | set(r738.CONSUMERS) | set(r740.CONSUMERS)
                 | set(r741.CONSUMERS))
                - set(self.mod.CONSUMERS))
-        new |= R742_SCRIPTS | R743_SCRIPTS | R744_SCRIPTS | R745_SCRIPTS | R746_SCRIPTS
+        new |= scripts_after(741)
         self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(len(set(cons["found"]) - new), 21)      # 20, and R733's script (classified: not a reader)

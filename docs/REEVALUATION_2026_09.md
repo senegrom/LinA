@@ -41,9 +41,16 @@ open-and-opaque residue; after R572's reclassification it is 210 tokens
 **The structural layer.** Entry template PN < CLF < COM < NUM (R485, 99.3%
 held-out); KU-RO closure 61.5% with a one-sided damage bound [61.5, 80]
 (R459/R489); libation slot order C = 1.0 on 16 inscriptions (R462); fractions:
-J = ½ pinned by an undamaged closure (R468), ⅛ additivity-dependent, ¼ and
-3/20 at N = 1 (R507), all correction-robust (R639). These are the programme's
-real results and none of them is touched by anything below.
+J = ½ pinned by an undamaged closure (R468), ⅛ additivity-dependent, ¼ and 3/20
+at N = 1 (R507), all correction-robust (R639). These are the programme's real
+results and none of them is touched by anything below.
+
+*Read again on 2026-12-22 (R747, §43).* The numbers of these two paragraphs
+come out again, but not all of them carry their sentences. "The role of ~84% of
+tokens" counts words in plain signs for their spelling alone, and so does
+"95.5% is formula, names and numbers". Most of the template's 99.3% is the
+number coming last. And ⅛, ¼ and 3/20 rest on the site's own labels of joined
+signs, so that only J = ½ is pinned.
 
 **The source-criticism arc (R664–R686).** Correct in substance: Zolden is a
 derived compilation (R679: adverse-locus overlap 77 vs 28.6 expected,
@@ -5674,6 +5681,238 @@ Younger, whose head calls it a bar; the data reviewer's find); and what the thre
 layer other than R743's. Not at hand: Hallager's edition of the roundels, the publication of the Arkhanes tablets by
 their editors (Lembesi, Olivier and Godart 1975), the first edition of KH 92 and KH 93 beyond its plates. As before: SY
 Za 3's signs, until ArchEph 2008 is at hand.
+
+## 43. What the headline numbers carry (R747)
+
+On 2026-12-22 the user asked for all earlier work to be looked at again with fresh eyes: for mistakes, weak evidence,
+missed leads and better approaches. R712 and R745 had asked whether the numbers of the synopsis come out again on the
+corrected corpus, and they do. This round asks the question before that one: does a number carry the sentence it is
+quoted for? It reads the code behind the claims that head README, ABSTRACT, STATE, FINDINGS and the paper, and counts
+what the sentences leave out. It is post hoc. No status of R712 or R745 is re-issued, since a status says only that a
+number comes out again. `analysis/r747_headline_claims_reread.py` makes every count below unless another source is
+named; `reports/r747/headline_claims_reread.json` holds them.
+
+**"Function-assigned" was mostly a matter of spelling.** The coverage line said that 65.8% of the word types have a
+function. Of those 626 types 455 are *plain words*: two or more signs of known sound, unread, names or not. Two rules
+of R490 put them into the tier, and neither looks at anything but the spelling. `is_pn_shaped()` calls such a word a
+"personal-name slot" wherever it stands (422 types). And 33 more were taken for fig entries before that rule was even
+asked, because the syllable NI stands in them: KU-NI-SU, WA-DU-NI-MI and others. Of the 455 words 273 stand at least
+once in a counted entry, directly before a number or before a commodity sign and its number; 182 never do. An entry
+shows a word's place. It does not show whether the word names a person, a place or a thing. In Linear B, where the
+words are known, the name rule calls 3,661 of 3,839 words names. Of these 44.3% stand in a name slot at least once,
+and 72 common words alone (*pa-ro*, *ko-wo*, *pe-mo*, *o-na-to* and others) make up 28.1% of the tokens. Many of
+Linear A's plain words may well be names, but the count does not show it. One finding beyond spelling points that way:
+the first two signs of the words in entries lean to the initials of Linear B's names, and those of the other words do
+not (R692, R704).
+
+The other 171 types of the tier have their class from a compound or commodity sign in them (89), from "-VS" (12), from
+a hand-made list (39), or from a later round's test, mostly one of place or volume (31). So the line is now told in
+four parts: 8.7% of the types are read, 18.0% are assigned to a class, 47.8% are plain words and 25.4% are opaque.
+
+**The capstone goes with it.** "94.4% of everything written is formula, names and numbers" (R559, R572) held by
+definition, because the names in it are those plain words. So did its other half, that the open and opaque residue is
+"the only material in which genuinely new linguistic content could hide": the plain words had been taken out
+beforehand. R655's remark that the frontier "is barely lexical" follows from the same step. Of everything written and
+not damaged, 4,661 tokens (655 more are damaged), 1,666 are numbers (35.7%), 566 are read (12.1%, 500 of them
+commodity signs), 1,429 are assigned to a class (30.7%), 595 are plain words (12.8%: 7.7% in a counted entry, 5.0%
+elsewhere) and 405 are opaque (8.7%). The residue is still counted as the user decided on 2026-12-19: 3.7% with the 71
+words with a lost sign set aside, and 5.1% beside it. It is the unread part of the open text once the plain words are
+left out.
+
+**So does the "reachable ceiling".** The documents said that no method can class more than 84.5% of the types (76.8%
+over the corrected corpus's own universe, R745). R572 reaches this by taking out the opaque types of one or two
+occurrences. The plain words were outside that wall only because the name rule had already given them a function: 427
+of the 455 occur once or twice as well. With them in the wall about 32% of the types and 76% of the tokens are left.
+The number bounded the method of the count, and not what can be found out.
+
+**"Read" is narrower than it sounds.** Of the 83 read types 69 are spellings of commodity signs, three are the total
+words and six are place names, of which FINDINGS calls one secure. The other five are "divine titles" of the libation
+formula (12 tokens), readings that the project does not otherwise treat as read. They stay in the count, which this
+round does not change, and the documents now say what it holds.
+
+**The ledger entry's order is mostly the number.** C = 0.992, and 99.2% of held-out entries are predicted "against 47%
+at random". Of the 1,109 pairs of slots 985 (89%; 86% with the heading's commodity imputed) say only that the number
+comes last. A rule that knows nothing else, and sets the rest at random, gives the exact order of 93.6% of the entries
+(91.5%); the template gives 99.0%. R485's own output had a stronger baseline than chance beside its 296 of 298
+held-out entries: 293 by the commonest order of each set of slots. The headlines quoted the weak one. Without the
+number C is 0.935 on 124 pairs (0.952 on 165): the word stands before the commodity in 82 of 86, before a numbered
+sign in 20 of 21, and the numbered sign before the commodity in 14 of 17. That smaller claim is the finding. The rows
+of the digital text are the editors' entries and not lines of the tablet; in one stream, cut at the numbers alone, a
+word stands before a commodity sign 39 times and after it 4 times, and a numbered sign 3 times and 2. The order inside
+the rows is the tablet's: on the drawings the next word stands to the right or on a lower line in 832 of 838 cases.
+
+**"Isolating-leaning" is withdrawn.** The label came from R411, and R411 did not compute it. The program's "PRIMARY
+VERDICT" is a fixed string, printed for any list of words, Mycenaean Greek included. What the program does compute is
+a tally of heuristics. The tally calls Linear A isolating as long as 869 single signs, sealing tags and abbreviations,
+count as short words among its 1,588 tokens. Without them agglutinative and isolating tie. For Greek, an inflecting
+language, at Linear A's size, it gives agglutinative for three lists of ten and the same tie for seven (five draws,
+each with and without its single signs), and the inflecting type for none; so it fails on the one answer that is
+known. The number quoted for the label, a within-word information gap of 0.62 bits (R463), says that neighbouring
+signs in a word depend on each other. In Linear B it is as large or larger: 0.70 to 0.93 bits in five draws of as many
+words of two signs or more, against 0.65 for Linear A by the same estimate. What stands is the controlled finding of
+R692 and R706: Linear A's words do not show the word-final regularity by which Greek inflection shows itself at the
+same size.
+
+**Verdicts that a program cannot change.** R411 is not alone. Twenty-five older scripts, between R411 and R638, print
+a verdict as a fixed sentence (a work count by a scan of the code for lines with the word VERDICT, and so a lower
+bound; among them R459, R468, R521, R522, R527, R541 and R549; in some the numbers inside the sentence are computed).
+Such a sentence is a conclusion written by hand after the run, and the program prints it again whatever corpus it is
+given. That is no error of theirs. But a re-run of such a script confirms nothing by its verdict, only by its numbers.
+R742 had found seven claims of the synopsis with labels of this kind, and R745 put computed quantities in their place;
+outside the thirty claims nobody has.
+
+**"`-TE` (allative)" is withdrawn as a name.** R338 took the case from "MinGr", the project's own working grammar of
+April 2026, a hypothesis with a list of endings and their supposed cases; R510 carried it on. The case was matched
+with itself. Word-final `-TE` is commoner than chance; no case is known.
+
+**⅛ is not pinned.** R507 counted two undamaged relations for the sign read ⅛, with the sums ⅝ and ⅜. Those sums are
+the site's labels of two signs written together, and each is the sum of the values that the site itself gives to the
+two signs. The relations return what was put in. Only J = ½ is pinned by a KU-RO total (HT 104, where two of them make
+one; R468).
+
+**The commodity ladder falls as an order.** Grain > oil > wine ≈ figs ≈ olives > aromatics > livestock was read from
+the sums of the numbers written with each commodity (R475: a row's number goes to its first sign or, if it has none,
+to the sign of the heading over it). As R475 counts, the current corpus has at Haghia Triada grain 5,215, oil 925,
+figs 881, wine 588, olives 172 and aromatics 83. Oil over figs hangs on one tablet. R475 sees whole numbers only, and
+so it reads a row whose quantity is a fraction alone as a heading and hands its sign to the rows below. HT 32 writes
+OLE+NE twice, once with a fraction and once without, each time over the same kind of rows: as R475 counts oil has 925;
+with every such row as an entry 701; and by the reading of HT 32 alone anything from 544 to 877 is possible (work
+counts), against figs' 867 to 881. R529 and R552 had already printed figs above oil there, and R529's own verdict on
+the ladder was PARTIAL. With such rows read as entries, the signs inside '+' compounds read and the animals counted by
+their numbered signs too (as R479 did), Haghia Triada has grain 5,264, figs 867, oil 701, wine 587, olives 175,
+aromatics 86 and animals 77: grain first by far, then figs, oil and wine, then three small groups. Elsewhere the order
+is another one, and hides have the largest sum (2,348, all at Malia, against grain's 449). In all together the animals
+stand above olives and aromatics (243, 235, 194), by one tablet, ZA 22. The count covers the documents that R475
+takes, which leaves out some, Thera's among them; and R475's text ends a heading at a row with a sign of its own,
+which its code does not (wine would have 360 and not 587: a work count; the steps stay). And the numbers count
+different things, volumes, heads and vessels, so that their sums rank no amounts, as the September review had said
+(`ASTRA.md`, A09), a point that §6 had not answered.
+
+**The common sealing tags.** R567 reads KU, KA, RO and ZE as category or office tags, and R572 adds SI, with p =
+0.0005 each. The p holds against a model that draws the sealings of a person from seven dossiers, of which the largest
+has eight. The rounds' own curves say how far the model would have to be stretched. It fits when all its volumes are
+multiplied by 21 for KU and KA, by 13 for SI, so that one person with very many sealings is not excluded there. For RO
+and ZE it does not fit even then, and of the 349 name-shaped words of Haghia Triada (R567's count, on the baseline)
+two begin with RO and none with ZE. The synopsis gave the p without the model. The seals say more than the model (see
+the first lead).
+
+**The dedicated hands were found that way.** R464 said that each scribal hand of the nodules is "dedicated" to one tag
+(hand-purity z = −20), and the paper called this result confound-free. The hands are L. Godart's; GORILA V lists them
+in its table of all documents (p. 83–113). A hand on a nodule with one sign can be recognised on that sign only, so
+that a pure hand is what the attribution gives, whether or not the scribes were dedicated. In print one hand stands on
+two texts, DA-KA and, with a question mark, SI-KA, which share the sign KA. The other seven impure hands of R464 are
+no hands of these nodules: at HT Wa 1022, 1025, 1030, 1041, 1045, 1047 and 1048 Younger's commentary, from which the
+digital text has its scribes, gives hands that belong exactly one hundred numbers higher, where it gives them too. The
+digital text itself cuts every scribe number above 99 to two digits (the hands 100 to 106 to "10", on 103 nodules) and
+loses the last nodule of each of Younger's ranges. Of the common tags RO and KA have no hand in print at all. A first
+comparison with the printed table (without p. 93, which is blank in the copy at hand) finds nine entries that the
+print has not, one that is another hand, and some seventy hands that are missing (work counts). These are corrections
+for a later round of the corpus.
+
+**That the ledger was invented in Linear A is not shown.** "Linear A is the pivot where the tabular ledger was
+invented" stood among the robust findings, as if from the code. The code had the Linear A half. The Hieroglyphic half
+was typed from handbooks, and R488 says that the entry and the words for totals "have NO CH counterpart". For the
+entry the current handbook finds one: "The layout of information in the clay documents (mostly the 4-sided bars and
+the tablets) looks very similar to what we find in Linear A, with sequences of syllabic signs sometimes followed by a
+logographic sign and then a fraction sign and/or numeral" (P. M. Steele, in *Cretan Hieroglyphic*, ed. Civitillo,
+Ferrara and Meissner, Cambridge 2024, p. 128–129). Nor did one script simply follow the other: both are attested in
+the Protopalatial period, in contact "within the same archive rooms" (L. Godart, there p. xix–xxi). Long lists and
+words for totals are what is left to compare, and Godart himself thinks that Linear A kept the accounts while the
+older script was first used on seals (p. xx). So the claim may be right in part; what was wrong was to call it a
+result.
+
+**Smaller sentences of the same kind.** *Planned tablets:* a short last line (62% of tablets, R542) is what any list
+leaves that simply ends; what is shown is that writing is not squeezed toward the end. *Zakros without a sealing
+bench:* the corpus holds inscribed pieces, four from Zakros; one room of its House A gave 564 nodules (E. Hallager,
+*Proceedings of the Danish Institute at Athens* 1, 1995, 12). *The operators' tiers* (R533): totals are larger than
+entries because they are totals; that KI-RO's numbers are smaller and SA-RA2's larger than those of plain entries has
+p = 0.04 and 0.03 before any correction for five tests. *KU-NI-SU* was "a cereal" in README and the paper, and open
+everywhere else (R713). *In the paper alone:* the cult was "Old-Palatial" by one inscription, SY Za 1, which the
+printed table dates MM III B to LM I A (GORILA V, 112), and no dated witness of the formula in Linear A is older than
+MM III, the beginning of the New Palace period (the argument for an older formula is another one, the "Archanes
+formula" on seals: Godart, as above, p. xix); and the "structural" absence of land records and work assignment was a
+search for Greek words (R493), which a language that is not Greek does not have. And wherever the older rounds speak
+of *names*, hapaxes among them, names that travel or die, they mean words of that shape.
+
+**The reading edition's preface** said that 61.5% of the totals "close exactly". They close within one unit; 42% close
+exactly (R459, R527; 60% and 40% on the current corpus). It also said that words are called names because the grammar
+of the document puts them in the name slot. That is half of it. R490's rule of spelling chooses the words. Their place
+in the line, the kind of the document or a second occurrence then decides between "(name)" and "(name?)"; and a nodule
+counts as a personal sealing because the word on it has the form of a name. The preface is corrected in the edition's
+generator (edition 5.5), and no reading moves.
+
+**Four of these were known.** The third-party review of September 2026 (`ASTRA.md`) had the majority baseline (A11)
+and the units of the ladder (A09). It said that the residue "is a pipeline subset, not the only place where new
+meanings could be recovered", and asked to "qualify method-dependent ceilings in the summaries" (A12). §6 accepted A11
+and adopted A12 as doctrine. README, ABSTRACT, STATE and the paper kept the opposite sentences all the same, through
+more than forty rounds, and two rechecks of the synopsis passed over them, because they held each claim to its number
+and not to its words. `tests/test_r747_headline_claims_reread.py` therefore looks for a list of the withdrawn
+sentences in the four current documents.
+
+**Checked, and it stands.** KU-RO is a total: 15 of 25 testable sections close within one unit, against 13.5% when the
+roles are shuffled within the tablet (R527, on the baseline). The libation formula has a fixed order: its slots are
+families of words and not places, so the order is found and not defined. None of 77 pairs in sixteen inscriptions is
+inverted on the baseline (R462; five long texts give 62 of them, a work count), and none of the 23 that the corrected
+corpus leaves, where words with damage do not count (R745). The operators are rare outside Haghia Triada beyond what
+damage and length explain (R547). J = ½. The sign reader's 24 held-out documents stay out of its training; in the
+comparison with BOTHROS three of the benchmark's photographs are training images under other numbers, as the reader's
+own README says.
+
+**Leads.** Six better approaches came out of the reading.
+
+1. *Seals against signs.* The paper leaves the common tags open "pending seal-identity data this corpus does not
+   encode". The data were at hand. Younger's commentary, which the site carries, names the seal of nearly every
+   nodule, and GORILA V prints the museum numbers, which agree with it: each number goes with one seal, while a seal
+   can have several numbers. D. Bourdeau joined seals and signs in October 2026 (issue 15 at mwenge/lineara.xyz); the
+   lead has made the join again, with the same result (work counts). The commonest seal, AT 125, stands on some 250
+   nodules with KA, SI, KU, RO, I, \*301, TA and ZE, and with the words too. So a sign does not name the owner of the
+   seal. The five tags stand on seven to fifteen seals each; R567 had said beforehand that one or two seals for a big
+   tag would bring the reading as persons back. \*301 and ZE keep for the most part to other seals than KA, KU, RO and
+   SI, as J. Weingarten had seen in 1987 (Hallager 1995, p. 12). A round with the whole table of seals, signs and
+   hands is to follow.
+2. *The order of fraction signs.* In one number the signs should fall from large to small, and no round had used it.
+   The current corpus has 67 neighbouring pairs of 32 kinds, none in both orders. The site's values rise in three of
+   20 comparable pairs. The values that Corazza and others published in 2020 rise in one of 33, and in three of 37 if
+   the two that are marked as doubtful are taken in (as an encyclopaedia's table gives them). The site's ⅓ for sign B,
+   for which they have ⅕, is the doubtful one, and both reading editions print it. The paper itself was not read; its
+   authors may have used the order themselves, so this is no independent proof.
+3. *HT 8.* The tablet writes 10 and 5 at the head of its two lists, and no round has used it, since R468 and R507 take
+   totals from KU-RO alone. With the site's values the first four entries under the 5 (2, 1⅜, ½ and 1⅛) make exactly
+   5; two halves follow. If the sign read ¼ is ¼ and J is ½, that sum holds only if the sign read ⅛ is ⅛. But a mark
+   after PA₃ in this list, which Younger reads as a 1, is an open variant of the record (R740), and with it the four
+   make 6. The entries under the 10 make 9½. The literature has used the tablet for the ⅛ (`linear-a-compendium.md`);
+   the project has not.
+4. *HT 34.* R715 and R716 corrected its KI-RO from 37 to 30 (GORILA prints 30 and an erased 7). Since then the tablet
+   writes 100, 70 and KI-RO 30 one after the other, which is what "owed" would give, and no round has looked at it
+   again: R469 and R533 had found "assessed = delivered + owed" on HT 88 alone, within one unit. One tablet with round
+   numbers is a hint and no proof.
+5. *Other languages for the onomastic link.* R704's controls planted Linear B names and Greek words, and its
+   surrogates carry Linear A's own sign patterns. How the real words of an unrelated language scatter in the same test
+   has not been tried. This control is the next round's.
+6. *A published decipherment to test.* A Semitic reading of Linear A made with the help of a language model was
+   published by its author in the summer of 2026 (T. di Mino, *Ya Diktu*). The project's instruments with known
+   answers could test it in a registered round.
+
+**The review.** Two independent reviewers read the round. The first made a recount from the data and the older code
+before seeing any file of it, and then read it twice. The recount changed two parts at once: the name rule had been
+imitated on Linear B by a pattern of the lead's (3,714 words for 3,661), and seven of ten results for Greek had been
+told as "agglutinative" where the program's tally ties. The first reading had 31 findings, twelve of them of fact. The
+weightiest: the new line in four parts repeated the fault that it corrects (the 33 words with NI had stayed among the
+classed ones); the reachable ceiling rests on the same spelling rule and had been left standing; and two corrections
+were wrong themselves (the origin of "allative", and "twenty times" for RO and ZE). The second had nine, among them
+the row of a fraction alone. The hands, the ledger's invention and the smaller sentences came from a second pass of
+the lead's over the claims listed as robust, and a second, fresh reviewer read those and had 21 findings, eight of
+them of fact: that seven and not eight impure hands are wrong, and by Younger's page; that livestock would have been
+last with every animal sign counted; that the handbook speaks of the layout of an entry and not of the ledger. All
+findings were taken.
+
+**What the documents say now.** README, ABSTRACT, STATE and FINDINGS are corrected where they state current results.
+The paper's abstract and conclusion are corrected in place, the passages between them have notes marked R747, and
+three paragraphs of its preface list what is withdrawn. `CLEAN_CORE.md` has a note. `CORPUS_TRANSLATION.md` is
+generated and frozen; README's link to it says which of its opening sentences are older. The withdrawn sentences are
+listed at the end of FINDINGS. Two things are the user's to decide: the project's tagline, "Function recovered,
+language mostly not", which this round leaves as it is, and whether the number of about 16% for a family should keep
+its place among the headlines.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

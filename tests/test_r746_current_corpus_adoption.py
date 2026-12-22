@@ -59,6 +59,8 @@ import types
 import unittest
 from pathlib import Path
 
+from later_rounds import scripts_after
+
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r746"
 ADOPTION = REPORT / "current_corpus_adoption.json"
@@ -2111,7 +2113,8 @@ class R746CurrentCorpusAdoption(unittest.TestCase):
         scripts of R744 and R745 name no file of the layer (they are not found), and each stops through a check of
         that hash."""
         m = self.mod
-        cons = m.consumers()
+        later = scripts_after(746)
+        cons = {k: [f for f in v if f not in later] for k, v in m.consumers().items()}
         self.assertEqual(cons["unclassified"], [])
         self.assertEqual(cons["classified_not_found"], [])
         r743 = m._B

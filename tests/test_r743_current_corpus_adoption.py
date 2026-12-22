@@ -30,6 +30,8 @@ import unittest
 from fractions import Fraction
 from pathlib import Path
 
+from later_rounds import scripts_after
+
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r743"
 ADOPTION = REPORT / "current_corpus_adoption.json"
@@ -37,9 +39,6 @@ RESULTS = ROOT / "analysis" / "r743_current_corpus_adoption_results.txt"
 R742_LAYER = "dbfa13cdd7c0d3227fe3c1e96cc01c22856b9a75ae1e04edcc76bb8255f3727e"
 R742_LOG = "a6db861b3d6d64389dbdfd48a3d08accd03ef89fdc6436c0c3e0ea0ba8883ae7"
 NEW_SCRIPTS = ["analysis/r743_current_corpus_adoption.py", "analysis/r743_petras_first_edition_errata.py"]
-# R746's scripts (its errata module and its adoption), which read the layer and are classified by R746's adoption
-# round: taken out of the scan here
-R746_SCRIPTS = {"analysis/r746_dates_sites_phaistos_errata.py", "analysis/r746_current_corpus_adoption.py"}
 # the reports as R743 left them, before R746 regenerated them (before_r746.json): 90fa2d2, by its full hash (R744
 # and R745, which lie between, touched neither the layer nor R711-R714)
 R746_SNAPSHOT_REV = "90fa2d2686bf54133c9135c778703af38b966698"
@@ -922,11 +921,7 @@ class R743CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual(m.carriers("analysis/r458_diachronic_axis.py", "the rest", t), {})
 
     def test_every_reader_of_the_current_corpus_is_accounted_for(self):
-        # R744's two scripts and R745's came after this round: they read the layer as R743 left it and pin its
-        # sha256. R746's adoption round, the next one, classifies them with its own two scripts. All five are taken
-        # out of the scan here.
-        later = {"analysis/r744_dating_table.py", "analysis/r744_commodity_mix_by_date.py",
-                 "analysis/r745_synopsis_on_computed_quantities.py"} | R746_SCRIPTS
+        later = scripts_after(743)
         cons = {k: [f for f in v if f not in later] for k, v in self.mod.consumers().items()}
         self.assertEqual(cons["unclassified"], [])
         self.assertEqual(cons["classified_not_found"], [])

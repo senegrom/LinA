@@ -35,6 +35,8 @@ import sys
 import unittest
 from pathlib import Path
 
+from later_rounds import scripts_after
+
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r742"
 ADOPTION = REPORT / "current_corpus_adoption.json"
@@ -42,17 +44,6 @@ R741_LAYER = "c0fa041d9d6bfea04749e26cd6385b00ca1ae1f4bf97a1332ae0d9b07241efd1"
 R741_LOG = "193313f3682ae4d4248ec36b635ba93f1725c8df856487bc0d35f14672dc66d8"
 NEW_SCRIPTS = ["analysis/r742_claims_examined.py", "analysis/r742_current_corpus_adoption.py",
                "analysis/r742_metadata_errata.py"]
-# R743's scripts (its errata module and its adoption), which read the layer and are classified by R743's adoption
-# round: taken out of the scan here
-R743_SCRIPTS = {"analysis/r743_petras_first_edition_errata.py", "analysis/r743_current_corpus_adoption.py"}
-# R744's two scripts (its dating table and its test of the commodity mix by date) read the layer as R743 left it;
-# R746's adoption round classifies them: taken out of the scan here
-R744_SCRIPTS = {"analysis/r744_dating_table.py", "analysis/r744_commodity_mix_by_date.py"}
-# R745's script (the synopsis on computed quantities) reads the layer as R743 left it, through R712's sandbox and,
-# for R525 under parser L, directly; R746's adoption round classifies it: taken out of the scan here
-R745_SCRIPTS = {"analysis/r745_synopsis_on_computed_quantities.py"}
-# R746's scripts (its errata module and its adoption), classified by R746's adoption round: taken out too
-R746_SCRIPTS = {"analysis/r746_dates_sites_phaistos_errata.py", "analysis/r746_current_corpus_adoption.py"}
 # the reports as R742 left them, before R743 regenerated them (before_r743.json): f6ee3ad, by its full hash
 R743_SNAPSHOT_REV = "f6ee3add6721b6699a8dbae1671356ccb1e90d0b"
 
@@ -857,8 +848,7 @@ class R742CurrentCorpusAdoption(unittest.TestCase):
         self.assertEqual(pre["D8_c12_computed"], r712_now["post_hoc"]["D8_c12_computed"]["current"])
 
     def test_every_reader_of_the_current_corpus_is_accounted_for(self):
-        # R743's: its own adoption round; R744's, R745's and R746's: R746's
-        later = R743_SCRIPTS | R744_SCRIPTS | R745_SCRIPTS | R746_SCRIPTS
+        later = scripts_after(742)
         cons = {k: [f for f in v if f not in later] for k, v in self.mod.consumers().items()}
         self.assertEqual(cons["unclassified"], [])
         self.assertEqual(cons["classified_not_found"], [])

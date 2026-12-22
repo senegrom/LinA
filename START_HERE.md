@@ -11,7 +11,7 @@ entry point for maintained code and new analysis rounds.
   external-evidence and controlled follow-up work `r617`–`r686` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Reevaluation and follow-up rounds:** `r687`–`r691` are the September 2026
-  reevaluation, and `r692`–`r746` are its follow-up rounds (`r722` was never
+  reevaluation, and `r692`–`r747` are its follow-up rounds (`r722` was never
   used). Each round is documented in
   [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
@@ -19,10 +19,10 @@ entry point for maintained code and new analysis rounds.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current outcome: r617–r686 and the 2026 reevaluation r687–r746
+## Current outcome: r617–r686 and the 2026 reevaluation r687–r747
 
 The bullets below give the outcome of `r617`–`r686`. The 2026 reevaluation
-rounds `r687`–`r746` came after them; their outcomes are in
+rounds `r687`–`r747` came after them; their outcomes are in
 [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md), and
 [`STATE.md`](STATE.md) gives the current state.
 
@@ -103,9 +103,10 @@ rounds `r687`–`r746` came after them; their outcomes are in
   The GORILA fraction erratum on the same line stays open for plate
   collation (closure verdict-invariant either way).
 - `r639`: the fraction pins are correction-robust — J = 1/2 (HT104) and the
-  additivity-dependent 1/8 (HT51b's 5/8 ligature) survive the GORILA HT9a
-  erratum, the HT13 lacuna, and the HT123a sign-identity dispute, singly
-  and combined; HT9a's jackknife is a non-pin under either total reading.
+  additivity-dependent 1/8 (HT51b's 5/8 ligature; no pin since `r747`: the
+  5/8 is the site's own label) survive the GORILA HT9a erratum, the HT13
+  lacuna, and the HT123a sign-identity dispute, singly and combined; HT9a's
+  jackknife is a non-pin under either total reading.
   Sign-level: HT 6a's A717 agrees with the baseline's 𐝓; HT 115a's A718 is
   queued (arithmetic impact zero). Sweep: master is the only branch; the
   corrupt bootstrap payload is removed (unrecoverable); the external
@@ -168,12 +169,13 @@ rounds `r687`–`r746` came after them; their outcomes are in
   records, ledgered). Caveat history in
   `reports/r654/MASTER_MERGE_REVIEW.md`.
 - `r655`: `CLEAN_CORE.md` renders the 93 clean-core residue tokens (r646)
-  as the whole remaining linguistic frontier on one page — each with its
-  full administrative line context and shape. Key finding: the frontier
-  is barely lexical — 84/93 bear a numbered `*NNN` sign (a palaeography
-  problem), 0 are multi-sign word candidates; the standing unlock is
-  plate-level sign adjudication (RILA-S1 tables), not a bilingual. Every
-  token stays OPAQUE.
+  on one page, each with its full administrative line context and shape.
+  Key finding: they are barely lexical — 84/93 bear a numbered `*NNN` sign
+  (a palaeography problem), 0 are multi-sign word candidates; the standing
+  unlock is plate-level sign adjudication (RILA-S1 tables), not a
+  bilingual. Every token stays OPAQUE. The page is not the whole of what is
+  left to read, as it was called: the coverage count had taken the unread
+  words in plain signs out beforehand, as names (`r747`).
 - `r656`–`r663`: correct two r655/r646 descriptions and classify sign
   deployment. "Open" meant *below r559's recurrence threshold of 3*, not
   hapax — the 93 occurrences are 85 types. R657's global-pairing arithmetic
@@ -345,9 +347,11 @@ rounds `r687`–`r746` came after them; their outcomes are in
   reconciled; overlay in `data/provenance/r647_sigla_gap_overlay.tsv`.
 
 `r617`–`r686` leave the core r573 coverage and affiliation statements
-unchanged. Later, R712 corrected the coverage line on the current corpus and
-R718 withdrew the two affiliation negatives as untested (`STATE.md`). Full outputs
-are the numbered `analysis/r617_*` through `analysis/r686_*` ledger (with the
+unchanged. Later, R712 corrected the coverage line on the current corpus,
+R718 withdrew the two affiliation negatives as untested, and R747 withdrew
+fifteen sentences, the share of "function-assigned" words among them
+(`STATE.md`). Full outputs are the numbered `analysis/r617_*` through
+`analysis/r686_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
