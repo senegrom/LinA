@@ -5881,8 +5881,9 @@ own README says.
    nodules with KA, SI, KU, RO, I, \*301, TA and ZE, and with the words too. So a sign does not name the owner of the
    seal. The five tags stand on seven to fifteen seals each; R567 had said beforehand that one or two seals for a big
    tag would bring the reading as persons back. \*301 and ZE keep for the most part to other seals than KA, KU, RO and
-   SI, as J. Weingarten had seen in 1987 (Hallager 1995, p. 12). A round with the whole table of seals, signs and
-   hands is to follow.
+   SI, as J. Weingarten had seen in 1987 (Hallager 1995, p. 12). The round that
+   this lead asked for is R749 (§45), for seals and signs; the hands wait for a
+   second reading of the printed table.
 2. *The order of fraction signs.* In one number the signs should fall from large to small, and no round had used it.
    The current corpus has 67 neighbouring pairs of 32 kinds, none in both orders. The site's values rise in three of
    20 comparable pairs. The values that Corazza and others published in 2020 rise in one of 33, and in three of 37 if
@@ -5987,6 +5988,69 @@ changes came of that, one of them of weight: the check that the spelled lists me
 verdict rule and would have hidden a lean that was found. A third reviewer read these texts after the run. The numbers
 were the report's, some of them put so that they misread, and not every registered consequence had been carried into
 every document; both are mended.
+
+## 45. The seals behind the signs (R749)
+
+R567 read KU, KA, RO and ZE, four of the common signs on the nodules of Haghia Triada, as tags of an office or a
+category, and left a prediction for the day when the seals would be known: the single-sign tags would show many
+different seals, at least five times the one or two of the words DA-KA, I-RA₂ and SI-KA. One or two seals for a common
+sign would have brought the reading as persons back. The seals were at hand all the time (§43, first lead): J.
+Younger's commentary, which the site carries, names the seal of nearly every nodule. D. Bourdeau joined them with the
+digital text in October 2026 and drew the main conclusion of this section: "the sign is not the seal-owner's identity"
+(issue 15 at mwenge/lineara.xyz). J. Weingarten's groups of 1987, quoted below, rest on such a join in print. R749
+makes it again with a reader of its own. The prediction was made before this project had joined the seals; everything
+else here was chosen with the table in view.
+
+**The prediction holds for R567's four signs, and it was a weak one.** The current corpus has 858 nodules named HT Wa.
+Two are not counted here (1021bis, with three seals, and the joined 1845+1733). Of the other 856, 821 have a readable
+text and a seal, in 373 entries of Younger's page (an entry is one text under one seal, with neighbouring numbers).
+
+| text | nodules | entries | seals | the commonest seals |
+|---|---|---|---|---|
+| \*301 | 223 | 111 | 16 | AT 13: 122, AT 9: 22, AT 99: 20 |
+| KU | 147 | 61 | 13 | AT 125: 42, AT 19: 37, AT 95: 31 |
+| KA | 145 | 35 | 15 | AT 125: 57, AT 95: 37, AT 105: 27 |
+| RO | 85 | 40 | 11 | AT 125: 31, AT 95: 21, AT 105: 14 |
+| SI | 85 | 27 | 7 | AT 125: 49, AT 95: 13, AT 79: 13 |
+| ZE | 39 | 30 | 11 | AT 13: 12, AT 125: 7, AT 45: 7 |
+| TE | 25 | 19 | 11 | AT 34: 8, AT 79: 5, AT 13: 3 |
+| I | 25 | 9 | 4 | AT 125: 20, AT 105: 3 |
+| TA | 12 | 6 | 2 | AT 125: 11 |
+| DA-KA, I-RA₂, SI-KA | 5, 8, 6 | 5, 8, 6 | 1, 2, 2 | AT 125: 5, 7, 5 |
+
+R567's four reach the line of ten seals, and so do \*301 and TE. SI, which R572 added, has seven, I has four and TA
+two. But most of the distance comes from the number of nodules. Among as few nodules as the words have, the four signs
+show 3.2 to 5.0 seals on average, against the words' 1, 2 and 2. A difference is left all the same: as few seals as
+DA-KA has come up in 0.1 to 1.0% of such draws, as few as I-RA₂ in 0.3 to 4.1%, as few as SI-KA in 2 to 12%.
+
+**What the seals exclude: that the sign names the owner of the seal.** The commonest seal, AT 125, stands with twelve
+different texts: KA 57, SI 49, KU 42, RO 31, I 20, \*301 14, TA 11, I-RA₂ 7, ZE 7, DA-KA 5, SI-KA 5 and I+\*301 once.
+Of the 821 nodules 381 have another text than the commonest one of their seal. The words are no exception. The paper
+had called DA-KA, I-RA₂ and SI-KA "genuinely per-person", but 17 of their 19 nodules were sealed with this same seal.
+All three may name persons; at most one of them can be the owner of AT 125.
+
+So the limit that §43 set beside KU, KA and SI, one person with very many sealings, is gone if that person is meant to
+be the owner of a seal. Two readings are left untouched. The sign may name someone who gives, receives or answers for
+the goods. And if AT 125 was the seal of an office that passed through several hands, a word may name the person who
+used it that day. The seals cannot tell.
+
+**What they show.** Seal and sign go together all the same (1.52 bits over the 373 entries, 0.77 when the texts are
+dealt anew, p = 0.0005, the smallest that 2,000 deals can give). Some seals keep to one sign: AT 19 has KU on 37 of 39
+nodules, AT 13 has \*301 on 122 of 139. The largest one, AT 125, carries every sign of the table but TE. And there are
+two circles. KA, KU, RO and SI share their seals (overlaps of 0.55 to 0.81); \*301 shares its seals with ZE (0.61) and
+hardly with those four (0.07 or 0.08), as Weingarten had pointed out (E. Hallager, *PDIA* 1, 1995, 12). ZE stands
+between the two (0.21 or 0.22 with each of the four). Bourdeau reads the signs as a class of consignment that any
+sealer could apply. That fits, and so does R567's office or category. Neither is shown, and no sign is read.
+
+**Limits.** The seal numbers are D. Levi's as Younger gives them. The museum numbers beside them go with one seal
+each, but only 43 of the 108 stand in more than one entry, and they come from the same page: no second witness. Nine
+entries give a catalogue number that is not that of the other entries of their seal; the seal's own number was taken.
+The page gives five of Levi's numbers one and the same number in the later catalogue (CMS II, 6 no. 13), which is a
+slip of the page and no identity; were it one, the four signs would still have 12, 13, 10 and 11 seals. One of SI-KA's
+nodules, the only one that is not under AT 125, reads "SI-KA or KA-SI" in Younger. Left out are 22 nodules without a
+seal on the page, eight without a readable text, and five that the page heads "HT We", its class for another kind of
+sealing. The catalogue of the seal impressions itself was not consulted: its server asks for a check that a program
+must not pass.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

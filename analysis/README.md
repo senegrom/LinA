@@ -12,7 +12,7 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r748` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r749` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1689,6 +1689,16 @@ checks by their hashes) and runs for about five minutes in four processes (`--wo
 the number). It writes `reports/r748/other_languages_control.json` and its results text.
 `tests/test_r748_other_languages_control.py` was registered with it; `tests/test_r748_after_the_run.py` holds the
 numbers that the documents quote to the report.
+
+`r749_seals_of_the_nodules.py` (post hoc) joins the texts of the nodules of Haghia Triada with the seals that Younger's
+commentary names, and settles the prediction that R567 had left for the day when the seals would be known. It counts
+seals per sign and per word in nodules and in entries of the page, draws from each sign as many nodules as a word has,
+counts how many nodules carry another text than the commonest one of their seal, and measures whether text and seal go
+together. It needs `LINA_R736_INPUTS` (the folder with Younger's archived pages; the page is checked by its hash; of it
+only counts are committed, and the numbers of nine entries whose catalogue number is not that of the other entries of
+their seal) and writes `reports/r749/seals_of_the_nodules.json` and its results text in a few seconds.
+`tests/test_r749_seals_of_the_nodules.py` tries the reader and each count on small inputs and makes the report again
+where the page is at hand.
 
 ## Cretan Hieroglyphic legacy guard
 
