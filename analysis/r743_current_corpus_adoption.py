@@ -70,6 +70,11 @@ LINA_SIGNREADER_DEFAULT). Where a local input of one of the two is missing, the 
 found on disk are kept, if that report was made on the same layer (R742's kept_from_disk()); the transcript says for
 each what is kept, or why nothing is, and the report's key kept_from_the_report_on_disk names them.
 Run every job at the lowest CPU priority.
+Since R746 (step G13) the current corpus is no longer the layer this round produced. Both of its layers still rebuild
+byte for byte (R710 with with_r746=False, with and without R743), and its committed outputs stand; the round does not
+run again, because R711-R714 now describe the later layer, and main() stops with a message. R743's errata module, like
+R729's to R742's, reads R710's default build() and must not be re-run after R746. R746's adoption imports this
+script's functions as a library, as this script imports R742's.
 """
 from __future__ import annotations
 
@@ -103,6 +108,7 @@ RUNS = RUNS_ROOT / "adoption"
 TEST_LAYERS = ROOT / "data" / "intake" / "local" / "r743_layers"       # inside the repository: R741's write_layer()
 PRE_R743_SHA = "dbfa13cdd7c0d3227fe3c1e96cc01c22856b9a75ae1e04edcc76bb8255f3727e"      # R742's layer (f6ee3ad)
 PRE_R743_LOG_SHA = "a6db861b3d6d64389dbdfd48a3d08accd03ef89fdc6436c0c3e0ea0ba8883ae7"  # its changelog
+POST_R743_SHA = "2a2a7e7590348bfd26785b1a6743dab1b7b58b2b885f8559da6872065e8e5208"     # R743's layer (a268e57)
 SNAPSHOT_REV = "f6ee3add6721b6699a8dbae1671356ccb1e90d0b"       # f6ee3ad
 LA_PIN = "data/corpus_current/linear_a_current.json"
 R711 = "analysis/r711_current_corpus_reruns.py"
@@ -596,6 +602,9 @@ def unread_line(f: str, x: dict) -> str:
 
 
 def main() -> dict:
+    if sha(CURRENT) != POST_R743_SHA:               # before anything is written or built
+        raise SystemExit("the current corpus has moved on since R743 (R746 added step G13): R743's layers rebuild "
+                         "with R710's build(with_r746=False), and its committed outputs stand")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     RUNS.mkdir(parents=True, exist_ok=True)
     r710 = _load("r710_for_r743_adoption", "analysis/r710_current_corpus.py")
@@ -606,7 +615,7 @@ def main() -> dict:
     w("R743 -- STEP G12 AND R743'S ANNOTATIONS ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES, BY KIND OF CHANGE")
     w("=" * 78)
     w()
-    _, after, log_after, *_ = r710.build()
+    _, after, log_after, *_ = r710.build(with_r746=False)
     _, before, log_before, *_ = r710.build(with_r743=False)
     assert layer_text(after) == CURRENT.read_text(encoding="utf-8"), "the committed layer is not R710's build"
     # inside the repository, like the test layers: R689 prints its corpus's path relative to the repository and stops

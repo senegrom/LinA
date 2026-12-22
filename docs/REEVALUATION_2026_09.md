@@ -4578,6 +4578,16 @@ lingots)", have not been held against the layer's records. Not at hand: Hallager
 Rapport 1991-1995, Raison and Pope 1994, Oren et al. 1996, Protonotariou-Deilaki 1990, Sakellarakis and Sakellaraki
 1979, volume II of the Archanes book. As before: SY Za 3's signs, until ArchEph 2008 is at hand.
 
+*2026-12-21: on 2026-12-20 the user handed the questions that close this section over ("Lina: you decide."), and they
+were decided on the user's side the same day, each as the lead had recommended; R746 (§42) is the round that follows.
+The twelve records named ARKH take the site 'Arkhanes' and ARG Zg 1 'Argos'; AN Zb 1 keeps 'Anemospilia' and the four
+records named CR keep 'Crete'. Of the records with a token '≈', PH Wc 46 alone is corrected. The two rules for a class
+are not adopted: an edition's word divider against Younger stays an open variant, and no context is written by the
+site's later-value convention. Nothing of this round or of R746 has been sent to the pull request; whether any of it is
+to be offered there goes back to the user (§42). This round's commit was pushed on 2026-12-13 (§40), and the registered
+successor to R712 and C16's own design are R745 and R744 (§41, §40). Where this section says "the layer", "the current
+layer" or "now", it means the layer as R743 left it.*
+
 ## 40. The commodity mix by date, registered (R744)
 
 R712's C16 is the synopsis sentence "the corpus is diachronically flat: commodity differences are place (HT vs Khania
@@ -4822,6 +4832,13 @@ strata by site; a lead for a layer round, which the lead has not checked: by the
 page, PH 12 a has \*180 and \*339 joined and VIR apart from them, in another order than the layer's group, and
 PH 13 a has \*328 and \*180 apart, where the layer follows the site's joined groups; and what the corpus cannot
 answer, whether the sign's absence from the LM I documents is a matter of date or of place.
+
+*2026-12-21: the first of these and the lead for a layer round were decided on the user's side on 2026-12-20, after the
+user's words "Lina: you decide.", and R746 (§42) is the round that follows. What was decided had 117 of the 119 periods
+written and two waiting; the lead holds fifteen more back, so that 102 are written and seventeen are not, each of these
+with a flag. PH 12 a and PH 13 a were collated on the page, and by the lead's addition PH 13 c and PH 9 b with them:
+their joins go, and the order of their tokens stays. R746 counts this round's tests again on its layer, post hoc and
+without weight, beside the registered result, which stands on R743's layer (§42).*
 
 ## 41. The synopsis on computed quantities, registered (R745)
 
@@ -5234,6 +5251,429 @@ cache at the default place (shown on copies of the repository, not in the reposi
 this round's registration and is not edited, and the caches must lie outside the repository. Asked whether a later
 round should mend the sandbox, the user answered on 2026-12-19: "LinA: leave it." (the line that brought the answer
 added: "So R712's sandbox stays as it is, with the documented note."). It stays as it is.
+
+*2026-12-21: this round's three commits were pushed on the user's word of 2026-12-19 ("LinA: push yes.";
+3e4c88f..90fa2d2, the run on GitHub is green). R746 (§42) changes the layer. This round's registered script is pinned
+to R743's layer and is not run again, and its report stands as registered. R746's adoption counts C13's second reading
+again on the new layer, post hoc: the same 71 words set aside, 168 of 4,590 tokens, 3.66%, beside the legacy reader's
+239 of 4,661, 5.13%.*
+
+## 42. The decisions of 2026-12-20: contexts, sites and five records of Phaistos, step G13 (R746)
+
+R743 and R744 closed with seven questions for the user (§39, §40). On 2026-12-20 the user handed them over: "Lina: you
+decide." The line that brought those words added that the seven were now for the one who passes the user's answers on
+to decide, and asked for the question, the evidence each way and the lead's recommendation, one paragraph each. The
+decisions came the same day, each as the lead had recommended: one layer round for four of the questions (the dating
+table's periods; the sites 'Arkhalkhori' and 'Crete'; the other records with a token '≈'; the lead on PH 12 a and PH 13
+a), committed and not pushed; no change for two (an edition's word divider against Younger stays an open variant; no
+context is written by the site's later-value convention); and nothing sent to the site's pull request until this round
+is done, after which that step goes back to the user. Only the first sentence quoted is the user's own; the decisions
+are told here as taken on the user's side. `analysis/r746_dates_sites_phaistos_errata.py` records the round as data,
+R710's build applies it as step G13 behind `build(with_r746)`, and `analysis/r746_current_corpus_adoption.py` re-runs
+or accounts for what reads the layer. The result in one line: step G13 writes 102 contexts, thirteen sites and the text
+of five records of Phaistos, and no verdict, label or claim status that the adoption follows moves. The round is post
+hoc.
+
+**Whose decisions.** The four questions and their answers were decided on the user's side, on the lead's
+recommendations. What the lead decided inside the round, after reading the sources, the module's table DECISIONS names
+as the lead's, with what was not taken: which rows of the dating table are not written, the form of the four text
+records of Phaistos besides PH Wc 46, and two records beyond the two that the question named. Each row of the step can
+be struck; a strike changes the layer's bytes and means the chain again.
+
+**GORILA V on twelve documents of Phaistos.** The foreword of the "Index des signes" of GORILA V (138) says of twelve
+documents, "PH 8, 9, 10, 12, 13, 14, 15, 16, 17, 22, 26 Wc 46", all from "vano 25", that they were "suffisamment
+complexes à indexer pour que nous décidions de les réduire (sauf en ce qui concerne les « fractions » qu'ils portent)
+en leurs éléments les plus simples, c'est-à-dire les signes". Each sign is entered under the mention "PHAISTOS" with
+the preposition "in"; "qui veut reconstituer les éventuels « groupes de signes » sera donc obligé de se reporter à
+l'édition"; "le signe, même s'il est entouré, dans le document, d'autres signes, ne fait pas nécessairement partie d'un
+« groupe de signes » au sens strict du terme"; and "nous ne privilégions, par la force des choses, aucun sens de
+lecture". So for these documents the edition's own index asserts neither a sign group nor a direction of reading. The
+edition to which it sends the reader is GORILA I, whose copies give the signs from the left as they stand on the
+tablet; Younger gives five of the sides in the opposite order (PH 10, PH 12 a, PH 13 a, PH 13 c, PH 14) and two
+documents in the copies' order (PH 9, PH 15).
+
+**The rules.** *A context.* R743's decision on its six contexts states the layer's rule: "the layer writes a context
+only where a source gives, without reserve and in a value of the field, the date of the find context or of the piece by
+its find place". The round keeps it whole and adds one condition of its own, that no edition held has the piece out of
+its context. Whose reserve counts: a doubt in Younger's own words holds a row back, and so does an edition's "out of
+context"; a first edition's hedge on a context that Younger gives plainly does not, and the flag then gives the
+edition's words. *A site.* The record takes the place that its own name stands for where Younger's heading, and for the
+tablets GORILA III's, names it and the site's value names another place. *A text.* PH Wc 46 is R731's case: GORILA and
+Younger agree against the record. The four other records are corrected by a rule that the round states for these
+documents: a join goes where GORILA V's index enters the signs singly and Younger sets them apart or divides them
+otherwise; a break mark stands where both sources have the break; a join or a spacing that one witness has and another
+has not, and an order of the signs that one witness alone gives, are open variants; the order of the record's tokens is
+not changed.
+
+**Step G13: 110 records.** After step G12 and before step H (R746-01 to R746-08): the field `context` of 102 records,
+the field `site` of thirteen (six of them among the 102), and the text of five records of Phaistos (four of them among
+the 102).
+
+- **The contexts** (R746-01). R744's dating table (`reports/r744/dating.tsv`, pinned by R744) has a period for 119
+  records whose field `context` is empty: 87 from the head of the record's entry in Younger's page and 32 from the
+  statement that stands over a section (Zakros 21, Khania 11). Where the table and the site's field both name a period,
+  310 records, they agree. (Since the step they agree in 412 of 412, 102 of them by construction: beside the table the
+  field is no second witness of a date.) 102 of the 119 are written: 81 from a head and 21 from Zakros's statement, "LM
+  IB context."; by value LMIB 53, MMII 26, MMIII 18, LMIA 3 and MMIIIB 2, each a value that the field has. Each
+  record's flag `context_changed` gives the words of the page: the head's own bracket (the module's table HEAD_WORDS,
+  44 entries, held at import against the pinned table's own quotation of the head, and against the page where it is at
+  hand) or the statement. Where a source held says more, the flag has it. For the 21 rows of Zakros the head has
+  "provenience unknown"; GORILA III has the tablets ZA 4 to ZA 33 all from the palace ("Zakros : Palais, aile Est (ZA
+  4-33)", XIV), names a room for thirteen others, and reports as the statement of their editors "Zakros : MR I B"
+  (XVI). KH 7 has GORILA III's "Papapostolou 1976 : MR I", the period without its phase, and the note that hangs on
+  that line (below). KH 95, KH 96 and KH 97 have the words of their first editions, which are less firm than the heads
+  at KH 96 ("the excavated deposit appears to belong to a pure LM IB destruction level"; "This context, if rightly
+  interpreted"); the field takes the head's date there, because the hedges are on a find spot far from the excavated
+  area and on the tablet's own date, and no source held names another period or has the piece out of its context.
+- **Seventeen rows are not written**, each with a flag `context_kept_empty` that gives the source's words. Fourteen are
+  the rows that the table itself marks as doubted. Khania's eleven rest on the statement over the section, "The
+  documents here all come from presumed LM IB contexts."; the note under it names eight of them ("KH 1-4, 79/89, 88, 90
+  from Plateia Ayia Aikaterini"). For KH 1 to KH 4 GORILA III reports another date as the statement of their editor,
+  "Hallager 1975 : MR III A" (XVI, XVII), and its note 1, on the line "Papapostolou 1976 : MR I", has at least one
+  scribe who "se retrouve Odos Katré et Plateia Aghias Aikatérinis : ou bien ce lettré a joui d'une existence
+  remarquablement longue, ou bien une des deux datations est à réviser". KH 79 has another edition (Hallager and
+  Pålsson 1975, XIX), for which GORILA III reports no date. KH 92 and KH 93 are not in the note; a source held gives
+  them a context, the first edition of KH 95 ("found in the very southern part of the ditch in exactly the same general
+  context as KH 92 and KH 93", where "the accompanying pottery was mainly LM IB"), and no value is written from a
+  sentence on another tablet. KH 101 has nothing. KN 2, KN 28a and KN 28b have a question mark in the head ("MM
+  IIIB?"). The fifteenth is KN 49: its head has "(South-West House, MM IIA; the inscription could just as well be
+  Hieroglyphic)", and MM IIA is no value of the field. R743 left empty three contexts whose date was no value of the
+  field, each a date across two periods or of an era; one phase of a period that the field has is a case that R743 did
+  not meet, and the rule's letter is applied to it. The last two are KH 94 and KH 99, which the decision had waiting
+  until their entries were read. Their first editions have them out of context: KH 94 "was found out of context in a
+  disturbed LM IIIC deposit", in which the majority of the pottery "was LM IIIB"; KH 99 "was found slightly out of
+  context in an LM II deposit" and "had probably slid into this path together with other LM I sherds". The periods of
+  the two deposits are no values of the field either. The site's own field holds the period of such a deposit at KH 100
+  (LMIIIA) and at KH Wc 2123 (Geometric), two finds that their edition has out of context; whether KH 94 and KH 99
+  should follow that practice goes back to the user.
+- **The Arkhanes tablets** are written, with an open variant. The six records of ARKH 1, ARKH 3 and ARKH 4 take
+  Younger's LM IB, which the site wrote on the four other records of the seven tablets. Three sources held name three
+  dates for them: Younger's heads have "(Kapetanaki Street, LM IB context)"; GORILA III reports as the statement of
+  their editors, Lembesi, Olivier and Godart 1975, "Arkhanès : MR I A-B" (XVI); and the book on Archanes that R743 read
+  has "They came to light in 1970 during the course of a rescue excavation at Tzami, in the deposits of an LM IA level
+  in the area of the Archive." (333). An open variant at the locus "period metadata" stands on all ten records.
+- **The sites** (R746-02, R746-03). The twelve records named ARKH take 'Arkhanes' and ARG Zg 1 takes 'Argos', two new
+  values of the field. GORILA III, which edits the seven tablets, heads their section "1. ARKHANÈS"; Younger's page has
+  the headings ARKALOKHORI, for the two axes AR Zf 1 and AR Zf 2, and ARKHANES, for the records named ARKH, and files
+  ARG Zg 1 under ARGOS. The site's 'Arkhalkhori' is its value for the two axes, which GORILA IV has under "1.
+  ARKALOKHORI" (142-143) and which keep it; no source held puts a record named ARKH or the piece from Argos there.
+- **PH Wc 46** (R746-04). The record had \*328-E | ≈ | TI: a word of two syllabograms, the site's token between two
+  readings, and a third sign. GORILA II 96 shows two signs; GORILA V's index enters the roundel under "328" and under
+  the fraction "704 E", and has it under neither syllabogram; Younger has "\*328 E" in the column of the logograms, a
+  space between the two, and no third sign. The record takes \*328 | ¹⁄₄, the site's label of the fraction sign E, in
+  its three token lists and in both glyph strings. The TI is in no source held; Hallager's edition of the roundels,
+  which Younger's entry cites, is not held.
+- **PH 13 a** (R746-05). HIDE+[?]-\*328 becomes HIDE+[?] | \*328, and the break mark moves from before the sign 180 to
+  after the sign 328, where GORILA I 303's copy has it (Younger has it before the sign 328, in his order). The order of
+  the two tokens stays, which is the copy's from the left; Younger's order is an open variant. parsedInscription
+  follows the tokens.
+- **PH 13 c** (R746-06). ]TE-ZU becomes ]TE | ZU, in the order that the record had, which is Younger's; the copy's
+  order is an open variant. This side is the lead's addition to what was decided: the same document, the same fault.
+- **PH 12 a** (R746-07). VIR+[?]-\*339-HIDE+[?] becomes three tokens, VIR+[?] | \*339 | HIDE+[?], in the order that the
+  record had. Three witnesses divide the three signs in three ways: GORILA I 301's tabular copy sets the sign 100/102
+  and the sign 339 at one spacing, with the sign that Younger reads as the fraction L twice before them, and the sign
+  180 at the distance of a column; GORILA V's index enters the three singly; Younger has "• \*180-\*339 VIR". The
+  record's one group of three is in none of them, and each of the two joins that a witness has is in neither of the two
+  others. Younger's division and order and the tabular copy's spacing are open variants. The three signs apart are the
+  form that the independent reviewer's own reading proposed before it saw the lead's draft, which had Younger's row.
+- **PH 9 b** (R746-08). \*412-VS-VIN becomes \*412-VS | VIN. Younger has the vase sign and the wine sign apart in both
+  states of his page, and GORILA V's index enters them singly; GORILA I 298's tabular copy sets the two side by side
+  before the number and does not say whether they are one entry: an open variant. The record is the independent
+  reviewer's find, in its own reading of the twelve documents, which the lead's reading had passed over.
+
+**What the step leaves, and why.** The order of the tokens of the four records: GORILA V privileges no direction, and
+the order that Younger alone gives is an open variant (PH 12 a, PH 13 a), as is the copy's where the record has
+Younger's (PH 13 c). So the two sides of PH 13 run opposite ways in the token lists, as they did. The numeral of PH 12
+a, which GORILA I's tabular copy dots and Younger has plain, and the fraction signs of PH 12 and PH 13, which GORILA
+V's index dots at PH 12 a and Younger underlines: the record's labels show none of these doubts. The glyph strings
+`transcription` of the four records, which have the copy's order from the left. 'Arkhalkhori' on AR Zf 1 and AR Zf 2,
+'Anemospilia' on AN Zb 1 and 'Crete' on the four records named CR, as decided. The seventeen rows above.
+
+**Annotations.** Fifteen open variants in fourteen records, none applied: at PH 12 a Younger's division of the three
+signs, his order and his bullet (OPEN_EDITION_VS_YOUNGER) and the spacing of GORILA I's tabular copy (OPEN_EDITION);
+Younger's order at PH 13 a; the copy's order at PH 13 c; the tabular copy's two signs side by side at PH 9 b; and, on
+the ten records of the Arkhanes tablets, their date (the locus "period metadata" that R641's four variants on a period
+have, three of them with the status OPEN_EDITION_ADJUDICATION and KN Zf 13's with OPEN_OBJECT_CLASS_DISPUTE; the status
+here is the layer's for an edition against Younger). A note is appended to R731's variant on PH 12 a, whose locus names
+the layer before the round. Two inherited flags are replaced in place: AN Zb 1's `site_changed` flag, which said of the
+twelve records named ARKH that their value "is not changed in this round" and left it open whether AN Zb 1 would take a
+value given to them, gains a sentence after that one; PH 9 b's `younger_later_text` flag, which named the record's
+token as \*412-VS-VIN and said that GORILA V 314 was not read, gains a sentence. 132 flags are new, on 126 records:
+`site_changed` 13, `context_changed` 102, `context_kept_empty` 17.
+
+**The layer.** 1,434 corrections in 502 records (1,312 in 474): step G13 122 rows in 110 records (102 of a context,
+thirteen of a site, seven of the text of five records) and step H 606 rows, as before, one of them changed: PH 13 c's
+row marks ]TE where it marked ]TE-ZU. 112 marks are withheld (111): the break after the sign 328 of PH 13 a is recorded
+and not written into the token. The content moves in 110 records, the annotations in 128. Open variants: 228 in 172
+records (213 in 161); resolved: 18, as before; flags: 234 on 199 (102 on 80). The standard word census and R705's
+lexicon have 592 types and 849 tokens (593 and 850): \*328-E leaves them. No lost-sign token moves (96 in 76 records).
+The glyph string equals the concatenated glyph tokens in 1,598 records (1,597: PH Wc 46 comes), differs in 108 and is
+empty in 15; four records have a token '≈' of its own (five). The field `context` is empty in 226 records (328) and has
+LMIB in 1,364 (1,311), MMII in 53 (27), MMIII in 28 (10), LMIA in 23 (20) and MMIIIB in 9 (7); no value is new to the
+field. The field `site` has 'Arkhanes' in twelve records and 'Argos' in one, and 'Arkhalkhori' in two (fifteen).
+Without R746 the old layer and its change log rebuild byte for byte (2a2a7e75…, 3bb7e176…); the new layer is 67fd117c…,
+its change log 0c492ef7…. It was built twice ("How the adoption ran", below).
+
+**What moves in what the adoption follows: no label, no verdict and no claim status.**
+
+- R711: CURRENT_CORPUS_RUN_FAIL (R703), as before; no label moves. Seed-0 values move in five rounds (R692, R694, R698,
+  R705, R706) and in R711's post-hoc diagnostic on R703 (L2's corrected p 0.001728 → 0.001735, its labels as before),
+  every one of them at the step that corrects PH Wc 46, which takes the word \*328-E out of each word list. One p-value
+  of those lists stands on opposite sides of a line on the two layers: the upper tail of the asymmetry of conditional
+  entropy that R692 computes on Linear A, 0.0175 → 0.0085 (35/2,001 → 17/2,001), across 0.01, the alpha that R692
+  registered for each of its probes. R692 registered its probe Q6 on the lower tail (a final conditional entropy lower
+  than the shuffle gives); that p goes from 0.983 to 0.992, and Q6 is NOT_DETECTED on both layers. No label of R692
+  reads the upper tail, and 0.0085 is not below the 0.0083 of the Bonferroni line that R692 also reports. The two
+  numbers are the draws of string-hash seed 0, which R711's list prints; under seeds 1 and 2, which R711 runs as well,
+  the same p goes the other way across 0.01 (0.0100 → 0.0110 and 0.0095 → 0.0110; by the adoption's cached runs, which
+  are not committed). It stands at about 0.01 on both layers, and the side is the draw's. The other moved p-values of
+  R692 that stand near 0.01 are below it on both layers: its final-restriction p (Q3, DETECTED), 0.0025 → 0.0040, and
+  its p for the same onset with another vowel, 0.0040 → 0.0055. The nearest to 0.05 is R706's entropy p for non-entry
+  types, 0.0375 → 0.0330. R699's label and its entry-initial comparison are the same on the two layers.
+- R712: SYNOPSIS_REVISED, as before; the claims that fail are C10, C16 and C22, and C21 and C28 stand unverified. Nine
+  claims move in a value and none in its status. With PH 12 a's three signs apart: C01 (R478's order-consistency of the
+  entry template, 0.9932 → 0.9924 hoisted and 0.9927 → 0.9919 raw, on 934 entries as before; by R712's cached runs of
+  R478, which are not committed, nine discordant pairs of 1,109 for eight of 1,103, the line now reading a commodity
+  sign before a sign that R478 takes for a count unit) and C07 (R489's resampled C 0.993 → 0.992, its lower bound 0.987
+  → 0.986, ROBUST as before). With PH 9 b's wine sign apart: C09 (R489's modularity of the commodity baskets, Q 0.11 →
+  0.15, FRAGILE / WIDE as before). C10 (read 6.9 → 6.7 of R572's 1,237 baseline types; FAILS on both layers), C11 (read
+  15.7 → 15.8, opaque 11.2 → 11.3 of 3,591), C13 (R572's printed residue 4.73 → 4.72%), C14 (R572's ceiling 82.1 →
+  82.4% of types) and C15 (R559's share of formula, names and numbers 94.3 → 94.4%). C16, which fails as registered
+  since R742 and by R744's verdict in R745: R458's early-against-late chi-square on tablets goes from 29.68 to 34.36
+  and its permutation p from 0.0371 to 0.0188 (36.58 and 0.016 with PH 12 a alone), its label "weak" as before; its
+  early stratum has 17 commodity tokens for 15, the hide sign of PH 12 a and the wine sign of PH 9 b. Of its
+  diagnostics D1, D2, D5 and D6 move. The coverage on the corpus's own denominators (D1) is 8.7 / 65.8 / 25.4% of 951
+  types and 18.9 / 67.6 / 13.5% of 2,995 lexical tokens (8.9 / 65.6 / 25.5% of 954 and 18.9 / 67.7 / 13.4% of 2,991):
+  83, 626 and 242 types (85, 626, 243) and 566, 2,024 and 405 tokens (564, 2,025, 402). Four types leave and one comes:
+  the word \*328-E, the two joined tokens of PH 13 a and PH 12 a, which R572 had as read types of their own, and
+  \*412-VS-VIN, in whose place \*412-VS comes. D2: R572's ceiling is claimed on 1,019 types against 951 (1,016 against
+  954), still not valid. D5 counts 1,666 numerals (1,665: the fraction of PH Wc 46) and 625 damaged lexical tokens
+  dropped, as before. D6: everything written 4,661 (4,656); the residue on the corpus's own core is 239 tokens, 5.13%
+  (242, 5.2%), still not under the 5% of C13 (below, with the reading that sets the words with a lost sign aside).
+- R713: nothing moves. R476's table names the new site: Arkhanes 12 records (LEDGER 6, UNCLASSIFIABLE 3, LIBATION 2,
+  NAMED_ALLOC 1) where it had Arkhalkhori 15 (LIBATION 5); the LIBATION total stays 186.
+- R714, regenerated with `--refresh-corrections r746`: no round changes class and no mark moves; its column of
+  corrections moves in four rows by their values (R458, R489, R559, R572). 136 important results hold, nine rounds
+  stand moved from CURRENT to QUALIFIED and 24 classified rounds carry corrections, as before. R714 keeps the mark on
+  R525's downgrade: under parser L C22 holds on both layers, and the units and pools of R525's five tests are the same
+  on both; one count of its text moves, the tablets with more than one commodity (79 → 80; 80 → 81 under parser L), PH
+  12 a being one more.
+- KU-RO and KI-RO: the results files of R397, R459, R533 and R558 are identical on the two layers. R727, run again on
+  the new layer (`reports/r746/r727_on_corrected_layer.json`), keeps both verdicts and its qualifier; against R743's
+  re-run it counts 1,331 words for 1,335 and 138 attested pairs for 139 (TE-ZU leaves with PH 13 c's token), and both
+  control arms of stage C move at the step of PH 13 (C1's firing rates 0.82 → 0.8225 and 0.9875 → 0.9725 and its
+  degree-null rate 0.025 → 0.035; C2's 21-sign firing rate 0.4075 → 0.39 and its degree-null rate 0.0075 → 0.0175, of
+  400 draws each), and so do values of the arm from Linear B to Linear A, of the two reverse arms (for instance
+  REV_LA_to_LB's firing rate, 0.907 → 0.916) and of the positive control on the two halves of Linear A, whose firing
+  rates stay. The sign reader's rescoring: no held-out gold moves, and every reader scores as on R743's layer.
+
+**Where the moves come from (post hoc).** A path of six test layers by kind of change stands between the two layers:
+R743's layer, then cumulatively the contexts, the sites, PH Wc 46's text, the two sides of PH 13, PH 12 a's text and PH
+9 b's text, each with R743's annotations; then "the rest", R746's annotations, where a move would stop the run. At the
+contexts and at the sites no number of R711 to R714, of R525 or of R727 moves; what the two fields change is lines of
+text, and two counts of the recount below that are made by the layer's own fields. R458, one of the three scripts of
+the chain that read the field `context`, takes its strata by site and prints the periods of their records: its early
+records have MMII 51, none 14, LMIB 6 and MMIII 6, where they had none 42, MMII 25, LMIB 6 and MMIII 4. R555, the
+second of the three, counts the contexts of Khania's tablets: LMIB 86 and none 16, where it had 80 and 22. R547's and
+R476's tables print the site's name, and R520's a code of it. The numbers move with the text of the five records:
+R711's values and the word census at PH Wc 46; the coverage at all four steps of text; C01, C07 and R525's count at PH
+12 a; C09 at PH 9 b; C16 at PH 12 a and PH 9 b; R727's rates at PH 13 and its count of words at PH Wc 46, PH 13 and PH
+12 a. No followed value moves at the rest. One line does, which the second review found: R555's census of the keys of
+the records counts `r710` 557 times for 533, the records that carry an annotation. The adoption has since compared 42
+results as wholes, numbers and all, on the last test layer and on the new one: 41 are equal, and the run stops on a
+line that its table does not name. A table of changed words compares 38 results files with every number and every hash
+of an input masked; two results are not compared, having none on either layer (R703, R564). 34 differ at all, seven of
+them in the hashes of their inputs alone, and seven have other lines once the numbers are masked (R458, R485, R520,
+R522, R547, R559 and R476). The lines that stand at another place and are the same otherwise: one of R478 and three of
+R522.
+
+**Numbers on opposite sides of a line.** Of 63 numbers that the pattern reads as p-values in twelve files, one stands
+on opposite sides of 0.05 or of 0.01 as printed: R692's, above. R528, the source of C19, has no line with a p-value
+that differs between the layers (by R712's cached runs, which are not committed, its text differs in two counts of
+tokens), so that nothing is across by its fractions either. Of 295 numbers from 0 to 1 that the pattern does not read,
+compared in 15 files, two stand on opposite sides of a line. One is a p-value, in a column of R559's null calibration
+of F1: the ADMIN register against the corpus-wide null, 0.0485 → 0.0610 (97/2,001 → 122/2,001), across 0.05, in the
+column that R559's own text sets aside for the within-register one. It is the value that crossed 0.05 the other way in
+R743 (0.0505 → 0.0485), and along the path it reads 0.0485, 0.0570, 0.0540, 0.0540 and 0.0610: a p near 0.05 from 2,000
+replicates carries a Monte Carlo error of about 0.005, and each step that changes R559's stream of tokens draws its
+null anew. No label and no claim reads it. The other is no p: the chance of the binomial in R538's search for doublets
+of a base sign and its subscript variant, for the swap of PA for PA3, 0.0099 → 0.0100 (by R712's cached runs of R538,
+its clean words have 98 distinct signs for 99 since \*328-E left them); R538's own p there is 1.0000 on both layers.
+That number is also the one such number that is printed on a line. The adoption's two tables of such numbers hold what
+this run met and no other; the first run of the chain stopped on R538's number, which the tables did not have, as it is
+built to (below). The lists do not compare a line that one layer alone has, and one such line holds a p near 0.01:
+R522's table of document openers gains a row for the broken token ]TE, to which PH 13 c's ]TE is added (seven
+occurrences, five of them at the head of a document; p 0.0107, "at/near null" by R522's own label); R712's row for C20,
+the claim that reads R522, does not move.
+
+**The commodity mix by date, recounted (post hoc; no weight).** R744's registered script and its dating table are
+pinned, and the script stops on any layer but R743's: its verdict, DIFFERENCE_CONFOUNDED, stands on that layer. The
+decision asked for a recount beside it. The adoption calls R744's own functions and the exact count of
+`analysis/r744_after_the_run.py` on layers held in memory; the periods, the sites and the find spots are the pinned
+table's, and a layer gives the tokens alone. The control is R743's layer: it gives the margins, the early documents,
+the mixes, the statistic and the exact p of the whole stratum and of each of the twelve registered leave-outs as R744's
+two committed reports have them, number for number (the whole stratum chi-square 115.46, exact p 1.861e-06; the weakest
+leave-out, without room III 8 of Malia, 0.0215). The contexts, the sites, PH Wc 46 and PH 13 move no document's
+commodity tokens. With PH 12 a's signs apart R458's reader, which takes a token by its head, names the hide sign of PH
+12 as well as its VIR: 20 early tokens for 19, chi-square 123.18, exact p 1.121e-07, the weakest leave-out 0.0137. With
+PH 9 b's wine sign apart PH 9 comes into the early stratum as its eleventh document with a token: 21 early tokens (HIDE
+15, VIN 2, VIR 2, FIC 1, GRA 1), chi-square 117.28, exact p 1.134e-07, and thirteen leave-outs for the registered
+twelve, the weakest again the one without room III 8 of Malia, 0.0050. On every layer of the path the call is DIFFERENT
+and stands with each leave-out. One made-up reading is counted beside them, GORILA I's tabular copy of PH 12 a's line
+(a group of three signs whose head R458's reader does not name, then the hide sign as a logogram of its own): 20 early
+tokens, chi-square 122.93, exact p 3.470e-07, the weakest leave-out 0.0078. Three margins of the registered script do
+not read what their names say on a layer other than R743's, and the report counts each and mends none: the commodity
+tokens "written with a lost element" are those with a '[' in their label, which the site's names VIR+[?] and HIDE+[?]
+hold (ten early tokens on R743's layer and eleven on the new one; in seven and eight of them every bracket stands in
+the name); the sites are the pinned table's column, which has 'Arkhalkhori' in the ten rows of the Arkhanes tablets;
+and "by the layer's field alone" is taken by the table's column of R743's field (eleven early records with two
+commodity tokens; by the new layer's own field 57 records with 20). No verdict is re-issued: the checks of the
+instrument and the positive control were not run again, and the registered run estimated each p from 1,000,000
+permutations where these are exact counts. What R744 found post hoc is not counted again either: that the call is
+carried by one sign, and that its weakest leave-out holds only against a late stratum that includes Khania.
+
+**The residue with the words with a lost sign set aside, recounted (post hoc; no weight).** By the user's decision of
+2026-12-19 the open-and-opaque residue is read with the core's 71 words with a lost sign set aside (§41): 171 of 4,585
+tokens, 3.73%, on R743's layer, beside the legacy reader's 242 of 4,656. R745's registered script is pinned to that
+layer too, so that no committed output said what the reading is once the core moves. The lead added a second recount
+after the adoption had first run to its end: R745's own function is called on the file of every layer of the path (it
+reads R742's capture of R572's run on that file, which R742's script makes in a run of its own), with R743's layer as
+the control, which must give C13's second reading of R745's committed report, number for number, and with the legacy
+reader's count held to R712's D6 on both layers. On the new layer the same 71 words are set aside, and the residue is
+168 of 4,590 tokens, 3.66%, beside the legacy reader's 239 of 4,661, 5.13%: under the 5% of the claim's criterion with
+the words set aside and not under it by the legacy reader, as on R743's layer. R559's core holds the tokens of opaque
+types that stand in no repeated sequence, occur fewer than three times and are no known structure; five of its slots
+move, one of them twice. PH Wc 46's slot stays in it with its new token, \*328 for \*328-E. With the two sides of PH 13
+the signs ZU and \*328 each stand a third time as a token of their own, and the two tokens of each that stood in the
+core leave it (ZU at HT 66 and at HT 97a; \*328 at PH Wc 46 and at PH Zb <47>); with PH 12 a's signs apart its \*339
+comes in. None of the joined tokens that the step parts at the four other records was in the core, and none of the 71
+is touched: the results text lists them as slots, and the test finds each at its place on every layer. No status is
+re-issued: R745's verdict and its status of C13, TURNS_ON_NOTATION, stand on R743's layer.
+
+**How the adoption ran.** The chain first ran on 2026-12-20, after the fourth round of the data review: the committed
+reports of R711, R712 and R713 put back, R710's build, R711, R712, R713, R714 with its refresh, the module's report and
+the adoption. The layer that it built has the hash of the build in memory that the review had read. The adoption's
+first run took six hours (by the chain's log), with the re-runs on the six test layers, which are cached since, and
+stopped at its end on R538's number (above), having written R727's report alone. The lead then ran the adoption's
+main() once from its caches with its outputs sent outside the repository and with the classification of such numbers
+made to collect them instead of stopping (a work run: one number lacking and no other stop), rewrote the two tables of
+numbers as this round's own, and found one assertion of the adoption's test wrong against the run (it took a source on
+a grid to have p-values that differ wherever its text differs; R528's text differs in two counts alone). On 2026-12-21
+the adoption alone ran twice with a comparison of every output, equal on 115 files; after the lead had added the
+recount of the residue it ran twice again, equal on 115 files (by the chains' logs). The second review then found a
+sentence of the layer wrong (below). It was mended, and on 2026-12-21 the whole chain ran a second time, with the
+adoption twice, equal on 115 files. The layer that it built has the hash that the data reviewer had worked out
+beforehand by exchanging that sentence alone. After the review's second round had two functions of the adoption script
+changed, the adoption ran once more, on 2026-12-22, with all 115 outputs as before. By the same review the adoption
+takes a capture of R572 only from a run that ended without an error, outside the repository and with its results text,
+lists the words that it sets aside, and compares the results as wholes at the rest. 43 tracked scripts name the current
+corpus (R743's 38, the three registered scripts of R744 and R745, and R746's two), none unclassified; of the 46 scripts
+run on it three read the field `context` and 27 the field `site` by their own text, as R742's two tables have them, and
+none names translatedWords or the records' annotations.
+
+**The review.** The data were reviewed independently by one reviewer in four rounds before the layer was written. The
+reviewer's own reading came first: before it saw a reading or a draft of the lead's, it read the twelve documents of
+Phaistos on the page (GORILA I, II and V and Younger's two states), the entries behind the dating table's 119 rows and
+the sources for the sites, and wrote its recount. Where both had read the same thing the two readings agreed. From the
+recount come PH 9 b, which the lead's census had passed over; the form of PH 12 a, where the lead's first draft had
+Younger's row; that Younger's rows reverse the copies on five sides and not on all; that Younger does not say that the
+E of PH Wc 46 is the fraction, though by the habit of his tables of roundels it is; the Arkhanes tablets written with
+an open variant on all ten records, where the lead's first draft had held six rows back and flagged the four others;
+and that the site's field follows the heads that have a period followed by the word "context" (272 of 277 such heads,
+by the reviewer's count), whatever their doubt, so that the lead's sentence that the site's field holds none of the
+doubted rows as a matter of practice was dropped. The lead redesigned the module on the recount, and round 1 read the
+redesign: 24 findings, by the reviewer's classes two wrong against a source or a count, two unsupported, eight
+misleading and twelve of wording. The two that were wrong stood in notes that the layer does not carry: 'MR III A' is
+the statement of Hallager 1975, which edits KH 1 to KH 4, and KH 79 has another edition; and the two records of one
+object, FO Zc 1 and ARKH Zc 8, had two values of the field before the round as well, a slip that the reviewer's own
+hand-back had made first. Of the others the weightiest: R743's rule has two conditions, and the redesign had kept the
+first and dropped the second without saying so, writing KN 49 in a value that the field did not have (KN 49 is held
+since: 102 written for 103); "the two axes of the cave of Arkalokhori", in four strings of the layer, where no source
+held has a cave; "the excavators' book" for the Archanes volume, whose authors did not find the tablets (the phrase was
+the reviewer's own, from its recount, and it withdrew it); the numeral of PH 12 a's tabular copy, which is dotted; PH 9
+b under a rule named for a join that no source has, where the tabular copy may have it (the rule was renamed); one flag
+for KH 1 to KH 4 and KH 79 that gave both of Khania's statements and assigned neither; and KH 7's flag, which quoted
+GORILA III's date without the note that the page hangs on that line. On the lead's four questions the reviewer found no
+fact against the order kept at PH 13 a (and one against the order that it had itself preferred), none against holding
+the fourteen doubted rows (and GORILA III's statement for KH 1 to KH 4 for it), KH 96 rightly written, and none against
+leaving 'Arkhalkhori' on the two axes. The lead held each finding against the page or a count before taking it; all
+were taken. Round 2, on the mended strings, had two findings wrong against a source, both in flags of the layer, and
+five of wording. GORILA III's note 1 names two of Khania's three places of finding, where the flags had "both places of
+finding", a phrase of the lead's that round 1 had let pass. And KH 96 came from the far end of one ditch, "more than 30
+meters away from the nearest excavated area", where the mended flag had a trench that lay far from any other: the lead
+had taken that from the reviewer's answer on KH 96 without holding it against the page, against the rule kept since
+R743. The reviewer judged that holding KN 49 is the rule as R743 applied it, by its letter, on a kind of case that R743
+did not meet. Round 3 had three findings of wording, one of them in a string of the layer; round 4 one, in a note that
+the layer does not carry. After two rounds in a row with wording only the review ended, and the layer was built from
+the strings that round 4 had read. The reviewer opened 66 page images in all, two of them in the fifth round (its own
+count). The adoption script, the two test files and the hand-over to the earlier rounds' scripts and tests were written
+beside the review by another hand than the lead's, from the lead's brief; the lead read them at the level of their
+structure and ran them, and wrote the two tables of numbers, the recount of the residue and its tests after the chain.
+A fifth round read the one sentence of the layer that the second review had made the lead mend, with two notes that the
+layer does not carry: the sentence held against the reviewer's count, and three points of wording in the notes were
+taken.
+
+**The second review.** After the first chain a second independent reviewer read the prose, the scripts and the tests.
+It first made a recount of its own from the machine outputs, before it opened any prose: the census of the layer, both
+builds byte for byte, the followed values with their steps, the exact counts of R744's recount with an enumerator of
+its own, and the residue on all eight layers. Every number held. Its first round then had 37 findings, by its classes
+five wrong against a source or a count, three stale, seven unsupported or unsaid, fifteen on the tests and the code and
+seven of wording. The five that were wrong: the sentence on R641's variants, carried by ten records of the layer (it
+gave all of them one status; it had come from two records that the data reviewer had happened to open, and nobody had
+counted the layer); "three types leave", where four leave and one comes; six slots of the core for five; and two
+docstrings, one of which said that no script run on the layer reads the annotations. The weightiest of the others: the
+one p across 0.01 is one draw, and two other seeds give the opposite; four short accounts of the round gave the lead's
+departures from what was decided to the user's side by silence; the recount of the residue rested, on the new layer, on
+nothing but its own report; and some tests could not fail, or held less than their docstrings said. The lead held each
+finding against the outputs, the code or the layer before taking it. Round 2, by a fresh reviewer, began with a recount
+again (the 71 words at their places on both layers, the residue, the types, the parties); every number held, and so did
+the 42 results at 'the rest', compared again line by line once the code had been read. It checked the mends and had
+thirteen findings: one wrong, five stale, one misleading, two on the code and four of wording. The wrong one was a
+sentence of the mends: that every value that rests on R745 comes out the same on the new layer, against what two of
+those entries say themselves (the ceiling and the corners of the coverage claims move by some tenths of a per cent).
+The weightiest of the stale ones: FINDINGS and the paper gave the count of single tablets on which R458's commodity
+test turns, which is R743's layer's, as the current one. By the reviewer's recount two of the 47 early tablets return
+the label to FLAT / null on the new layer when left out, PH 12 a and PH(?) 31 a, and PE 1, the one tablet of Petras
+with a commodity sign, turns it to DRIFT (p 0.008). The two on the code: planted cases that this round's data do not
+hold passed a stop without a word, slots of the core that move on side by side, and the same lines in another order in
+the one result that the table of 'the rest' names. Both are closed, with the reviewer's cases as tests. Round 3,
+narrow, held the two functions to an oracle on some 141,000 and 328,000 made-up inputs and found nothing that passes
+wrongly; it had five findings, one sentence owed (the run of 2026-12-22, above) and four of wording.
+
+**Earlier rounds.** R743's adoption script stops with a message if run again, and its errata module, like those of R729
+to R742, must not be re-run: R710's `build(with_r746=False)` rebuilds R743's layer and its change log byte for byte.
+R744's two registered scripts and R745's registered script pin the layer by its hash and stop on any other; R745's also
+pins the text of R712's report, which this round's chain makes again, and so stops in every mode on the files as they
+stand. Their committed results stand as registered. Their tests give them what they pin: R743's layer rebuilt, and for
+R745 R712's report and table of null controls as committed at 90fa2d2, read from the repository's history (without the
+history R745's test file is skipped whole).
+
+**The pull request upstream.** Nothing was sent, as decided. The changes of this round are not in the pull request;
+whether any of them should be offered there goes back to the user with the round.
+
+**Not adopted, and open.** For the user: the push of this round's commit, which by the decision is not pushed; whether
+any change of this round or of R743 is offered to the pull request; and each of the lead's decisions inside the round,
+which can be struck at the price of a chain. Of those the ones that depart from what was decided: 102 contexts are
+written and not 117, since the fourteen rows that the dating table marks as doubted and KN 49 are held back by R743's
+rule; PH 13 c and PH 9 b are corrected beyond the two sides that the question named; PH 12 a has its three signs apart,
+and the order of the tokens stays at all four records. Three things that only the user can settle: whether KH 94 and KH
+99 take the period of the deposit in which they lay, as the site's own field does at KH 100 and at KH Wc 2123 (LMIIIC
+and LMII would be two new values of the field); whether the field should have a value for MM IIA (KN 49); and whether
+the Arkhanes tablets keep LMIB, where three sources held name three dates and the publication of their editors is not
+held. Leads not acted on, from the module's NOTES: KH 92 and KH 93, which the first edition of KH 95 has in a context
+whose pottery was mainly LM IB (their own first edition is held as plates only); the dating table reads KH 94's head as
+LMIIIC, where the head names two periods (the table is pinned; R744's strata take the document in neither stratum
+either way); the table's find spots against the layer's field; the glyph strings of the twelve documents, which follow
+now GORILA's order, now Younger's; in the whole of R743's layer 26 tokens in 25 records join a logogram's name, a vase
+sign or a complex sign to other signs by a hyphen (a work count; three are this round's, and the 23 others were not
+held against the sources); the site's spelling 'Arkhalkhori', where GORILA IV and Younger have ARKALOKHORI (the
+reviewer noted four more of the site's spellings in passing, 'Mokhilos', 'Haghios Stehanos', 'Nerokurou' and
+'Papourou', which the lead has not checked); ARM Zg 1's MMII against its head's "LM II/III A1-IIIA 1-2 context"; MA 1
+c's support 'Tablet', where MA 1 a and MA 1 b have '3-sided bar' (faces of one piece by GORILA I 268-269 and by
+Younger, whose head calls it a bar; the data reviewer's find); and what the three margins of R744's script count on a
+layer other than R743's. Not at hand: Hallager's edition of the roundels, the publication of the Arkhanes tablets by
+their editors (Lembesi, Olivier and Godart 1975), the first edition of KH 92 and KH 93 beyond its plates. As before: SY
+Za 3's signs, until ArchEph 2008 is at hand.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

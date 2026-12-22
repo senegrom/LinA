@@ -1,6 +1,6 @@
 {
   "round": "r712",
-  "fingerprint": "e7e21100336845079a0a1f140de751748a73724f63549a3e111a1ebf79c4d05b",
+  "fingerprint": "9ec5a291b76fefd9a2cf62fda616d2d6bc8002176f321ac29aac1cde2cc43636",
   "claims": 30,
   "sources": [
     "r458_diachronic_axis",
@@ -43,8 +43,8 @@
         "p": 5e-05
       },
       "current": {
-        "C_hoisted": 0.9932,
-        "C_raw": 0.9927,
+        "C_hoisted": 0.9924,
+        "C_raw": 0.9919,
         "entries": 934.0,
         "p": 5e-05
       },
@@ -187,8 +187,8 @@
         "label": "ROBUST"
       },
       "current": {
-        "C": 0.993,
-        "lo": 0.987,
+        "C": 0.992,
+        "lo": 0.986,
         "label": "ROBUST"
       },
       "run_errors": [],
@@ -233,7 +233,7 @@
         "label": "FRAGILE / WIDE"
       },
       "current": {
-        "Q": 0.11,
+        "Q": 0.15,
         "label": "FRAGILE / WIDE"
       },
       "run_errors": [],
@@ -259,7 +259,7 @@
       },
       "current": {
         "types": 1237.0,
-        "read": 6.9,
+        "read": 6.7,
         "func": 50.6,
         "opaque": 19.6
       },
@@ -286,9 +286,9 @@
       },
       "current": {
         "tokens": 3591.0,
-        "read": 15.7,
+        "read": 15.8,
         "func": 56.4,
-        "opaque": 11.2
+        "opaque": 11.3
       },
       "run_errors": [],
       "stale_text": {},
@@ -330,7 +330,7 @@
       },
       "current": {
         "residue": 220.0,
-        "residue_pct": 4.73
+        "residue_pct": 4.72
       },
       "run_errors": [],
       "stale_text": {},
@@ -350,7 +350,7 @@
         "ceiling_tokens_pct": 94.0
       },
       "current": {
-        "ceiling_types_pct": 82.1,
+        "ceiling_types_pct": 82.4,
         "ceiling_tokens_pct": 93.1
       },
       "run_errors": [],
@@ -369,7 +369,7 @@
         "formula_pct": 95.5
       },
       "current": {
-        "formula_pct": 94.3
+        "formula_pct": 94.4
       },
       "run_errors": [],
       "stale_text": {},
@@ -394,8 +394,8 @@
       },
       "current": {
         "place_chi2": 144.4,
-        "time_chi2": 29.68,
-        "time_perm_p": 0.0371,
+        "time_chi2": 34.36,
+        "time_perm_p": 0.0188,
         "label": "weak"
       },
       "run_errors": [],
@@ -851,31 +851,31 @@
   "post_hoc": {
     "D1_coverage_actual_denominators": {
       "types": {
-        "read": 85,
+        "read": 83,
         "function": 626,
-        "opaque": 243,
-        "total": 954,
+        "opaque": 242,
+        "total": 951,
         "shares_pct": [
-          8.9,
-          65.6,
-          25.5
+          8.7,
+          65.8,
+          25.4
         ]
       },
       "tokens": {
-        "read": 564,
-        "function": 2025,
-        "opaque": 402,
-        "total": 2991,
+        "read": 566,
+        "function": 2024,
+        "opaque": 405,
+        "total": 2995,
         "shares_pct": [
           18.9,
-          67.7,
-          13.4
+          67.6,
+          13.5
         ]
       }
     },
     "D2_ceiling": {
-      "ceiling_types_claimed": 1016,
-      "current_type_universe": 954,
+      "ceiling_types_claimed": 1019,
+      "current_type_universe": 951,
       "valid": false
     },
     "D3_r520": {
@@ -898,9 +898,9 @@
         "damaged_lexical_dropped": 19
       },
       "current": {
-        "lexical_tokens": 2991,
-        "types": 954,
-        "numerals": 1665,
+        "lexical_tokens": 2995,
+        "types": 951,
+        "numerals": 1666,
         "damaged_lexical_dropped": 625
       }
     },
@@ -918,16 +918,16 @@
         "printed_pct": 3.99
       },
       "current": {
-        "core_tokens": 250,
-        "core_types": 222,
-        "core_tokens_r559": 250,
+        "core_tokens": 247,
+        "core_types": 219,
+        "core_tokens_r559": 247,
         "oo_moved": 8,
-        "everything_written": 4656,
-        "residue": 242,
-        "residue_pct": 5.2,
+        "everything_written": 4661,
+        "residue": 239,
+        "residue_pct": 5.13,
         "criterion_met": false,
         "printed_residue": 220,
-        "printed_pct": 4.73
+        "printed_pct": 4.72
       }
     },
     "D7_r552_archive_order": {
@@ -981,6 +981,6 @@
   },
   "input_hashes": {
     "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
-    "current": "2a2a7e7590348bfd26785b1a6743dab1b7b58b2b885f8559da6872065e8e5208"
+    "current": "67fd117cac23382e04a9eeb3ae0105598a2d462c541c3cf32c729d037d388d17"
   }
 }

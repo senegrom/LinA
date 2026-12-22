@@ -12,12 +12,12 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r745`
+- 2026 reevaluation programme: `r687`–`r746`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with `r722` unused and two
   scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
-  `r740`, `r741` and `r743` (the errata data and the adoption re-runs), and three under `r742` (the errata data, an
-  examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered analysis
-  and the lists and exact counts made after its run), and two under `r745` (the registered analysis and the
+  `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
+  data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
+  analysis and the lists and exact counts made after its run), and two under `r745` (the registered analysis and the
   counts made after its run).
 
 The filename gap is intentional. A substantive correction belongs in a new
@@ -1269,6 +1269,11 @@ values as R742 left them to the manifest committed at f6ee3ad, and its adoption 
 `reports/r743/before_r743.json`; R728's to R742's tests of the readers leave R743's two scripts out of their scan by
 name.
 
+*R746: the current corpus has moved on (step G13, below): the field `context` of 102 records, the field `site` of
+thirteen and the text of five records of Phaistos change, and the counts above are those of R743's layer.
+build(with_r746=False) rebuilds that layer byte for byte, R743's adoption script now stops with a message if run again,
+and R743's errata module must not be re-run after R746 either.*
+
 R744 is the registered design for the diachronic question, one of the two halves of the user's answer 3 of 2026-12-06
 (`r744_dating_table.py`, `r744_commodity_mix_by_date.py`; `r744_after_the_run.py` post hoc). The registration
 (`../docs/R744_COMMODITY_MIX_BY_DATE_REGISTRATION.md`) governs, and the test pins its text and the script's.
@@ -1309,6 +1314,19 @@ word for word the two headings of part B, the labels of its blocks, the eight li
 stratum and the lines that the documents cite; the thirteen lines of the registered tests, the eight with one more
 singleton left out and the eight of the arms' table it builds from the report's own rows. R728's to R743's tests
 of the readers leave R744's two registered scripts out of their scan by name.
+
+*R746: the layer that R744 was registered on is R743's, and the current corpus has moved on (step G13, below). The
+registered script and the script of the dating table pin that layer by its hash and stop on any other, and the post hoc
+script reads the layer through the registered one: none of the three is run again, and their committed outputs stand.
+R744's tests give the scripts R743's layer, rebuilt in memory (build(with_r746=False)) and held to the pinned hash; for
+the registered script it is written to a temporary file, to which the script's path of the layer is pointed while the
+tests run. One test of each of the three files holds that the script stops on the layer on disk and leaves its committed
+outputs as they were: the registered script in its check of the pins, which its registered run and its margins make
+before anything is read, run or written (its self-test reads no corpus); the post hoc script in that same check, before
+it counts a test; and the script of the dating table before it builds or writes the table (without Younger's pages it
+stops earlier still, with its other message). The dating table is the source of step G13's contexts: of the 119 records
+that it dates and R743's layer left without a context, step G13 writes 102. R746's adoption counts the registered tests
+again on the layers of its path, post hoc and beside the registered result (below).*
 
 R745 is the registered successor to R712's claims check, the other half of the user's answer 3 of 2026-12-06
 (`r745_synopsis_on_computed_quantities.py`; `r745_after_the_run.py` post hoc). The registration
@@ -1369,6 +1387,271 @@ stand-ins refuse a path that leads elsewhere); on the committed outputs it holds
 part B's counts and arithmetic and the results text with the lines that the documents cite; and with the run caches of
 R712, R742 and R745 it builds the report again from the capture and a fresh traced run. R728's to R743's tests of the
 readers leave the registered script out of their scan by name.
+
+*R746: the layer that R745 was registered on is R743's, and R746's chain made R712's report again on the new layer. The
+registered script pins the layer and R712's report by their hashes: on the files as they now are it stops in every mode,
+and the post hoc script stops on the layer; neither is run again, and their committed outputs stand. R745's tests give
+the registered script what it pins: R743's layer in a temporary file under R712's path of the current corpus, and R712's
+report and its table of null controls as the commit 90fa2d2 has them, read from git where the files on disk are no
+longer the pinned texts and held to the script's pins (in a clone without the history that holds that commit the tests
+of `tests/test_r745_synopsis_on_computed_quantities.py` are skipped). One test holds the stops of the registered script
+on the files as they are, and one the stop of the post hoc script. The two readings of C13's residue above (171 tokens,
+3.7%; 242 tokens, 5.2%) are of R743's layer; R746's adoption counts both again on the layers of its path with the
+registered script's own function, post hoc and beside the registered result (below).*
+
+R746 is the layer round of four of the seven questions that R743 and R744 left open
+(`r746_dates_sites_phaistos_errata.py`, `r746_current_corpus_adoption.py`; post hoc). On 2026-12-20 the user handed the
+seven over (the user's own words: "Lina: you decide."), and they were decided the same day on the user's side, on the
+lead's recommendations: one layer round for four, no change for two, and nothing sent to the site's pull request until
+the round is done. The errata module records the round as data. DECISIONS names each decision as whose it is, with what
+the lead decided within the round after reading the sources and what was not taken; RULES gives the ground that each
+change rests on. CONTEXT_ROWS: the 119 rows of R744's dating table (`reports/r744/dating.tsv`, pinned by its text hash)
+that have a period where the layer's field `context` is empty, typed in the module and held to the table when the module
+is loaded (contexts_against_the_table()). CONTEXT_WRITTEN: the 102 that step G13 writes. CONTEXT_HELD: the seventeen
+that it does not, by ground (doubted_statement 11, doubted_head 3, not_a_value_of_the_field 1, out_of_context 2).
+CONTEXT_FIELD_VALUES: the eleven values of the field on R743's layer; a period that is none of them is not written, and
+the step adds no value to the field. HEAD_WORDS: the words of the 44 heads of Younger's entries from which the table
+reads a period, which the flags quote; they are held to the table's own quotations when the module is loaded
+(heads_against_the_table()) and, by a function that no part of main() calls, to the last state of Younger's page where
+it is on the machine (heads_against_the_page(); `LINA_R736_INPUTS`). TEXT (step G13, after G12 and before H; 122 rows in
+110 records, change ids R746-01 to R746-08): 102 records change in the field `context` and thirteen in the field `site`
+(the twelve records named ARKH take 'Arkhanes' and ARG Zg 1 'Argos', two new values of the field; six records change in
+both fields; each row asserts the old value and writes a change-log row of kind context_metadata or site_metadata), and
+five change in their text (TEXT_RECORDS; TEXT_KINDS gives each its kind on the adoption's path): PH Wc 46 (three tokens
+become the sign and the fraction, in both glyph strings too), PH 13 a (one token becomes two and the break mark moves,
+so that parsedInscription changes), and PH 13 c, PH 12 a and PH 9 b (one token becomes two, three and two, and no glyph
+string changes). Each edit asserts the tokens that it replaces, each glyph-string fragment must occur once, and the
+order of a record's tokens is not changed. OPEN_VARIANTS: fifteen in fourteen records (two at PH 12 a, one each at PH 13
+a, PH 13 c and PH 9 b, and one on the period of each of the ten records of the Arkhanes tablets). VARIANT_NOTES: a note
+on R731's variant at PH 12 a. FLAGS_REPLACED: two inherited flag texts replaced in place (AN Zb 1's site_changed and PH
+9 b's younger_later_text), each found exactly once or the pass raises. FLAGS: 132, one per changed field
+(context_changed 102, site_changed 13, the site's before the context's on a record that has both) and context_kept_empty
+on the seventeen rows that are not written. H_CHANGED and HELD_ADDED: the one row of step H that changes and the one
+withheld mark that comes. APPROX_PRE and APPROX_NEW: the records with a token '≈' of its own, five before the step and
+four after it. PHAISTOS_TWELVE: the twelve documents of Phaistos that GORILA V's index reduces to their signs, with the
+layer's records. NOTES: eight, the last of them the leads that the round does not act on. No part of main() needs a
+local input. R710's build applies the module behind build(with_r746): it forks an eleventh time, after step G12, runs
+R743's tail on the copy, then step G13, R732's step H unchanged and R746's annotation pass, which re-checks every
+inherited annotation against the new layer. The module's census (main()) reads build() and build(with_r746=False):
+R743's layer and change log, by their hashes; step G13's 122 rows and its edit against R743's layer, field by field; the
+rows against the dating table; step H (606 rows on both layers, one of them changed, at PH 13 c; 112 marks withheld for
+111); the three token lists in step; the lost-sign tokens (96 in 76 records on both layers, the uncounted gaps as
+recorded); the glyph strings (parsedInscription equals the concatenated glyph tokens in 1,598 records for 1,597, PH Wc
+46 being the one more); the word census (592 types and 849 tokens for 593 and 850); the glosses of the tokens that the
+step writes, each the gloss that R743's layer gives every token of the label, or the label where that layer has no such
+token (PH 9 b's `*412-VS` alone); the token '≈'; the annotations (128 records move, those that the tables name); the
+counts that the texts state, on both layers; the values of the field `context`, the same eleven before and after the
+step; the labels of the twelve documents; and the inherited strings that name the site's 'Arkhalkhori' (one, AN Zb 1's
+flag). It stops where the two hashes, the edit, step H, the token lists, an uncounted gap, a gloss, the glyph of the
+fraction, the annotations, the counts that the texts state or the values of the field are not what the tables say. The
+outputs are `reports/r746/dates_sites_phaistos_errata.json` and `r746_dates_sites_phaistos_errata_results.txt`.
+
+`r746_current_corpus_adoption.py` accounts for every script that names the current corpus and re-runs those whose
+outputs describe it, as R743's adoption did, with R743's, R742's and R741's runners as a library (R711 to R714 are
+regenerated before it; it runs the KU-RO rounds, R699, R727 and the sign reader's rescoring itself). The kinds of change
+are built from the module's rows by record and field, and for the text records from its table TEXT_KINDS: the contexts
+(102 records), the sites (13), PH Wc 46's text, PH 13's text (its two sides), PH 12 a's text and PH 9 b's text. A path
+of six test layers (R743's layer, then cumulatively each kind as the new layer has it; then the rest, R746's
+annotations, where a move stops the run) puts each moved value with its kind. A text kind can move whatever reads the
+tokens, the contexts a reader of the field `context` and the sites a reader of the field `site`; field_readers()
+recounts R742's two tables of such readers from the code of the scripts run on the layer, and the run stops where a
+table is not the recount (of the 46 scripts three read `context` by their own text, R458, R555 and R703, and 27 read
+`site`; fourteen more name a local module that reads `site`, and none one that reads `context`). No label, verdict or
+claim status that the adoption follows moves, and no value that the path follows in the re-run rounds moves at the
+contexts or at the sites: each moves at one or more of the four text kinds. Outside the followed values two lines of
+R555 move: its count of the contexts of Khania's tablets (LMIB 86 and none 16 for 80 and 22) at the contexts, and its
+census of the keys of the records (`r710` 557 for 533) at the rest. lines_at_the_rest() compares 42 results as wholes
+on the last test layer and on the new one, numbers and all: 41 are equal, and the run stops on a line that its table
+REST_LINES does not name (it names that census alone). What moves: R711's seed-0 values in five rounds (R692, R694,
+R698, R705 and R706) and in its post hoc diagnostic on R703, each at PH Wc 46's text, the step at which the word
+`*328-E` leaves the word lists (the standard filter and R705's lexicon count 592 types and 849 tokens for 593 and 850);
+R712's values in nine claims, with no status moved (C01, C07, C09, C10, C11, C13, C14, C15 and C16: C09's Q is 0.15 for
+0.11, at PH 9 b's text, and C16's time chi-square and permutation p are 34.36 and 0.0188 for 29.68 and 0.0371, at PH 12
+a's text and PH 9 b's text, the claim failing as before; the report has each value along the path) and its diagnostics
+D1, D2, D5 and D6 (the coverage on the corpus's own denominators is 8.7 / 65.8 / 25.4% of 951 types and 18.9 / 67.6 /
+13.5% of 2,995 tokens, for 8.9 / 65.6 / 25.5% of 954 and 18.9 / 67.7 / 13.4% of 2,991; the residue on the corpus's own
+core is 239 tokens of 4,661, 5.13%, for 242 of 4,656, 5.2%; D7 and D8 stay); R714's column in four rows (R458's,
+R489's, R559's and R572's), by their values, with no round changing its class; one count of R525's inputs, its tablets
+with more than one commodity (80 for 79 under its own parser and 81 for 80 under parser L, at PH 12 a's text; the units
+and pools of its tests do not move, and C22 holds under parser L on both layers); and R727's summary, rates and stage
+C, at PH 13's text, where the pair TE-ZU leaves its attested sign pairs (138 for 139): the rate at which its degree
+null fires in the two control arms of stage C is 0.035 for 0.025 (C1) and 0.0175 for 0.0075 (C2), of 400 draws each,
+and values of the arm from Linear B to Linear A, of the two reverse arms and of the positive control on the two halves
+of Linear A (whose firing rates stay) move too; its census counts 1,331 Linear A words for 1,335 (the count moves at PH
+Wc 46's text, at PH 13's text and at PH 12 a's text); both verdicts and its qualifier stand. R713's values, the KU-RO
+results files, R699's label and entry-initial comparison and the sign reader's rescoring do not move. The changed
+words: of 38 results compared (the results that the adoption follows but R703's and R564's, which neither layer has) 34
+differ at all (seven in their input hash alone) and seven in words: R458's (the contexts of its early records, MMII 51
+and none 14 for none 42 and MMII 25; their mix, with VIN among the six printed where CYP was; their closers; its list
+of words by early and late count, where ZU comes in and TI drops out; and a line of an asymptotic chi-square that the
+new layer alone has, its p printed as '<1e-12'), R485's (three lines of its table for the sequence CLF, COM, NUM),
+R520's (the key of a site in its count of name-bearing tablets, 'Arkh' for 'ARKH'), R522's (two rows of `]TE` come, and
+a row of DA-KA and one of OLE go), R547's and R476's (the site's row, 'Arkhanes' with 12 records for 'Arkhalkhori' with
+15) and R559's (HT 97a's row, 4/14 for 5/14, ZU without its mark). That table compares R743's layer with the new one
+and counts lines; the two fields show in it (R458's line of contexts; the site's rows and key) and in no value that the
+path follows. lines_in_another_order() lists apart the lines that only stand at another place (one line of R478's
+results text and three of R522's). The table of p-values across a line compares the 63 numbers that the pattern reads
+as p-values in 12 files, as they are printed, and finds one, among R711's seed-0 values of R692: the upper tail of its
+entropy statistic on Linear A (`q3q4q6_la.entropy.p_greater`), 0.0175 → 0.0085 (35/2,001 → 17/2,001), across 0.01, at
+PH Wc 46's text. No label of R692 reads that tail: its Q6 reads the lower one (0.983 → 0.992) and is NOT_DETECTED on
+both layers. The value is the draw of string-hash seed 0; under seeds 1 and 2 it goes the other way (0.0100 → 0.0110
+and 0.0095 → 0.0110, by the adoption's cached runs, which are not committed). No p is printed on a line
+(p_on_a_line()), and R528, whose p stands on the grid (1 + k) / 2,001 and which is read by its fractions wherever its
+two texts differ, has none across a line. numbers_unread_across() lists every number from 0 to 1 that the pattern does
+not read and that stands on opposite sides of a line (295 compared in 15 files), two in all, both without a name. One
+is a p in a column of a table: R559's ADMIN register against the corpus-wide null, 0.0485 → 0.0610 (97/2,001 →
+122/2,001), across 0.05, in the column that R559 sets aside; R743's step had taken the same number the other way
+(0.0505 → 0.0485), and along the path it reads 0.0485 up to the sites, 0.0570 at PH Wc 46's text, 0.0540 at PH 13's
+text and at PH 12 a's, and 0.0610 at PH 9 b's. The other is no p: the chance of the binomial in R538's control for the
+swap of PA for PA3, 0.0099 → 0.0100, beside R538's own p, which is 1.0000 on both layers; numbers_unread_on_a_line()
+lists it too, the one such number that is printed on a line. Neither kind is taken on trust: a number under another
+name must be in NAMED_NUMBERS and one without a name in UNNAMED_NUMBERS, each of which says what the number is and
+whether it is a p, or the run stops. The two tables are this round's own and hold what its run met and no more:
+NAMED_NUMBERS is empty, and UNNAMED_NUMBERS has R559's number, in R743's words, and R538's, which is new; R743's other
+entries are not met on this layer and are not carried. The lists have the limits that R743's paragraph names (above): a
+line that one layer alone has is not compared, and one such line holds a p near 0.01, R522's new row of `]TE` (0.0107,
+by R522's own label 'at/near null'). A result that one layer has and the other lacks stops the run (not_compared_of()).
+
+The adoption makes two recounts, each post hoc, without weight and beside a registered result that stands. The first is
+of R744 (r744_recount()). R744's registered script and its dating table are pinned, and the script stops on any layer
+but R743's; the adoption calls the script's own functions (its documents, its margins, the registered statistic and
+bins) and the exact count of `r744_after_the_run.py` (every arrangement of the early label within the registered bins)
+on layers held in memory, and runs neither script's main(). The periods, the sites and the find spots are the pinned
+table's; a layer gives the tokens alone. The control is R743's layer: it must give the margins, the early documents, the
+mixes, the statistic and the exact p of the whole stratum and of each registered leave-out as R744's two committed
+reports have them, number for number, or the run stops (the whole stratum: chi-square 115.46, exact p 1.861e-06; the
+weakest leave-out, without room III 8 of Malia, 0.0215). Then every layer of the path is read, and the tests are counted
+again where a document's commodity tokens are not those of the layer before. No document's commodity tokens move at the
+contexts, at the sites, at PH Wc 46's text or at PH 13's text. At PH 12 a's text PH 12 counts VIR and HIDE where it
+counted VIR (R458's reader takes a token by its head): 20 early tokens for 19, chi-square 123.18, exact p 1.121e-07,
+weakest leave-out 0.0137. At PH 9 b's text PH 9 counts VIN, its first commodity token, and joins the early documents
+with a token: on the new layer they are 11 with 21 tokens (HIDE 15, VIN 2, VIR 2, FIC 1, GRA 1), the whole stratum has
+chi-square 117.28 and an exact p of 1.134e-07, and the weakest leave-out, again without room III 8 of Malia, 0.00497.
+The call is DIFFERENT with every leave-out on every layer. The new layer has thirteen leave-outs for the registered
+twelve, PH 9 being one more, and two of the twelve leave out more than they did (without PH 12 two tokens for one;
+without Vano 25 of Phaistos seven documents and eight tokens for six and six). One made-up reading is counted on the new
+layer, GORILA I's tabular copy of PH 12 a (a group of three signs whose head R458's reader does not name, then the hide
+sign as a logogram of its own), whose spacing the module records as an open variant: PH 12 counts HIDE alone, 20 early
+tokens, chi-square 122.93, exact p 3.470e-07, weakest leave-out 0.00782. No verdict is re-issued: the checks of the
+instrument and the positive control are not run again, and the registered run estimated each p from 1,000,000
+permutations where these are exact counts. Three margins of the registered script do not read what their names say on a
+layer other than R743's; the adoption counts and says each and mends none: the commodity tokens "written with a lost
+element" are those with a `[` in their label, which the site's names `VIR+[?]` and `HIDE+[?]` hold (in the early stratum
+10 tokens on R743's layer and 11 on the new one, of which 7 and 8 hold every bracket in a sign's name); the sites are
+the pinned table's column, which has 'Arkhalkhori' for the ten rows of the Arkhanes tablets; and "by the layer's field
+alone" takes the early records by the table's column of R743's field (11 records with 2 commodity tokens on both layers,
+where the field of the new layer itself gives 57 with 20). The last two counts, which the recount makes by the layer's
+own fields, are the only values of the report that move at the sites and at the contexts. The second recount, which the
+lead added after the adoption had first run to its end, is of R745's reading of C13's residue (r745_residue_recount()).
+By the user's answer of 2026-12-19 the residue is read with the core's words with a lost sign set aside (above); R745's
+registered script pins R743's layer and stops on any other, so that it does not say what that reading is on a later
+layer. The adoption calls the script's own function notation_side() on the file of every layer of the path; the
+function reads R742's capture of R572's run on that file, which R742's script makes in a run of its own, and neither
+script's main() is run. The control is R743's layer: it must give C13's notation side of R745's committed report,
+number for number, or the run stops, and the legacy reader's count by the capture must be R712's D6 on R743's layer and
+on the new one. R742's captures are used only where the run behind them ended without an error, left its results text
+and lies outside the repository (the stops of R745's post hoc script). The words set aside are 71 on every layer, the
+same slots with the same tokens, listed in the results text. The residue without them is 171 tokens of 4,585 (3.73%) on
+R743's layer and 168 of 4,590 (3.66%) on the new one, beside the legacy reader's 242 of 4,656 (5.20%) and 239 of 4,661
+(5.13%): under the 5% of C13's criterion with the words set aside and not under it by the legacy reader, on every layer
+of the path. The core moves at three steps: at PH Wc 46's text the roundel's slot stays in it with another token
+(`*328` for `*328-E`); at PH 13's text four slots leave it (ZU at HT 66 and at HT 97a, `*328` at PH Wc 46 and at PH Zb
+<47>); and at PH 12 a's text one enters it (PH 12 a's `*339`). No status is re-issued: R745's verdict and its status of
+C13, TURNS_ON_NOTATION, stand as registered, on R743's layer.
+
+The adoption accounts for 43 tracked scripts that name the current corpus (R743's 38, the two registered scripts of
+R744, the registered script of R745 and R746's two): the three registered scripts are classified as their code is, each
+pinning R743's layer by its hash and stopping on any other, and R745's stopping in every mode once R712's report is made
+again on a later layer; the classes of R745's script and of R742's examination say what the recount of the residue calls
+of them (R745's function, and through it R742's capture of R572's run). None of the 46 scripts run on the layer names
+translatedWords or the records' annotations. R729's to R743's errata modules read R710's default build() and must not be
+re-run after R746; R743's adoption script stops with a message if run again. The test layers are written into the
+gitignored folder `data/intake/local/r746_layers`; the run caches lie under `LINA_R746_RUNS` and R712's own under
+`LINA_R712_RUNS`, both of which must lie outside the repository where R712's sandbox is to take a source's writes (R745,
+above), and R742's captures for the recount of the residue are kept under `LINA_R742_RUNS`. The chain of re-runs ran
+twice. First on 2026-12-20: the committed reports of R711, R712 and R713 put back, R710's build, R711, R712, R713, R714
+with its refresh, the module's report and the adoption. The adoption's first run stopped at its end, as it is built to,
+on a number of R538's results text that its table of the numbers without a name did not have. The lead filled the two
+tables with what the run meets, and on 2026-12-21 the adoption alone ran twice with a comparison of every output: equal
+on 115 files. The lead then added the recount of R745's reading of the residue, and the adoption ran twice more with
+the comparison, again equal on 115 files (by the chains' logs). After the second review had found one sentence of the
+layer wrong (the source of the ten variants on the Arkhanes tablets, on the statuses of R641's variants) the sentence
+was mended and the whole chain ran again on 2026-12-21, the adoption twice, equal on 115 files. After two functions of
+the adoption script had been changed by the same review, the adoption ran once more on 2026-12-22, with all 115 outputs
+as before. What the round found, and how it was reviewed, is told in §42.
+
+R746's tests. `tests/test_r746_dates_sites_phaistos_errata.py` (21 tests) pins step G13 as data: the module's rows are
+the rows of the pinned dating table, read from the table itself, and each is written or held back;
+build(with_r746=False) rebuilds R743's layer and change log byte for byte, and R746 without R743 raises; each text edit
+asserts the tokens that it replaces, each glyph-string fragment occurs once, each row of a field outside the text
+asserts the old value, and a broken record raises (planted cases reach the guards of the step's own simulation and the
+two of R710's apply_r746() that no run takes); a wrong list of earlier steps stops the build; step G13 moves exactly
+its records, each field as the table gives it; where the step sets signs apart, the new labels joined are the old label
+and no sign is added, lost or moved; step H changes the one row and withholds the one mark that the module names; the
+flags are one per changed field and per row held back, the site's before the context's, each ending with whose decision
+it is, each on the field as the layer has it and each quoting the head or the statement that the table read; the heads
+so quoted are those that the pinned table quotes and, where the last state of Younger's page is on the machine, the
+page's own words (the file must be the one that R736 pins; without it the test skips); the field `context` has the same
+eleven values before and after the step, and the module's main() is run to its stop on a tuple that lacks one of them,
+with its outputs pointed at a temporary folder; the ten records of the Arkhanes tablets carry one open variant each,
+and what its source says of R641's variants is counted on the layer; each string of the layer names the party whose
+decision it tells (120 references of the change log, 115 flags and three variants the user's side; two, seventeen and
+twelve the lead); the two flags replaced in place keep their words and gain a passage; the note on R731's variant is
+appended once; every 'layer' entry of the new layer holds; the annotation pass reproduces the layer and its guards
+raise; the tables' own checks raise on planted faults; the counts that the texts state and the layer's headline
+numbers, with the hashes of the layer and of its change log, are typed in one table of the test; and the report records
+the module, the dating table and the layer. `tests/test_r746_current_corpus_adoption.py` (33 tests) pins the adoption:
+R743's layer and change log rebuild byte for byte; outside the annotations exactly the fields that step G13's rows name
+move; the change log gains the G13 rows and moves the row of step H and the withheld mark that the module names; the
+kinds are built from the module's rows and its table of text kinds (a row of no kind, a text record of no kind and a
+kind without its record stop it), and the path's test layers carry them cumulatively, each differing from the one
+before in its kind's fields alone and the last equal to the new layer outside the annotations; the carriers of each
+kind come from R742's tables of readers, and the recount of the two tables does not hold where a table is not the
+recount (planted); the functions that compare results files and read p-values are R742's and R743's own, imported
+(their controls are in R742's and R743's tests), with this round's two tables of numbers, which stop on a number that
+they do not know and, in the report, name what the run met and no more, and with the table of the results that neither
+layer has (a result that a single layer lacks, or that the table does not name, raises); every reader is classified,
+the three registered scripts are held to their code, and the classes of the two scripts whose functions the recount of
+the residue calls say so; R743's adoption stops; R714's docstring names the round's refresh; the snapshot of 90fa2d2
+reproduces from git and is R743's state. For the recount of R744: the control gives R744's two committed reports again,
+number for number, and a difference planted in any of them is found; the tests of a made-up stratum are counted by
+hand; a layer whose documents have the tokens of the layer before takes its tests and counts none; the made-up
+reading's record is found by its rule and its tokens are typed; what the three margins do not say is counted on both
+layers and held to the registered margins and to the module's rows; a pinned input of R744 that is not the pinned text
+stops the recount; and the recount in the report is held to the arithmetic row by row (the statistic from the two
+mixes, the number of arrangements from the sizes, p as their quotient, the call from p), with the exact count of the
+whole stratum made again for every reading that was counted. For the recount of the residue: C13's row of R745's
+committed report is typed; on made-up sides the recount gives each layer's count, its shares and their sides of the
+line, the slots that leave the core, enter it or stay in it with another token, and the steps of every value, and a
+control that is not the committed report's stops it; in the report every layer's numbers are held to the arithmetic,
+the legacy reader's count to R712's D6, and the words set aside to the layers as the test builds them; with stand-ins
+for the two modules, no capture of a failed run is used. For the rest: on made-up texts a line that the table does not
+name stops the run, and in the report the one line that differs is held to a count made in the test. R727's report on
+the new layer is held to R727's licensing boundary. In the report a source on a grid must be read by its fractions
+wherever its two texts differ, also where no p of it differs (R528 on this layer); the values of R711 to R714 that the
+report holds are the committed reports', and before the round the snapshot's; and the results text is the text of the
+run that wrote the report (by its hash) and prints the moved values, the changed words, the numbers across a line, the
+two recounts and the rest as the report holds them (its summary lines are held by the hash alone). What only the chain
+yields is pinned from the report in three tables (such pins hold a report still and cannot find an error of the run
+that wrote it). Not every guard or branch has a planted case. Of the adoption's stops one was taken by a run: that on a
+number that its two tables do not know, in the chain's first run. The stops inside the two recounts are taken by tests
+with planted cases (a pin of R744 that is not the pinned text; a count of the margin's tokens that is not the
+registered reader's; a made-up reading whose record is not as its rule expects; a control of the residue that is not
+R745's committed report; tokens of the core that only change their places, one alone or several side by side), but for
+R744's control, which is held to planted differences on the function that lists them and whose stop is held to the
+script's text alone. The recount of the readers' tables is planted on the function and not on main()'s stop. Six stops
+of main() are taken by no run and by no test: a value that moves at 'the rest', 'carried forward' against the commit, a
+source that fails on a path layer, a round of R711 or a source of R712 that has a result on the new layer and none on
+the last path layer, and a legacy count of the residue that is not R712's D6 (of the first and the last the test holds
+the script's text alone). Neither are branches of it, among them those for a value of R713 that moves, for a KU-RO file
+that differs, for R699 differing between the two layers, and for a local input of R727 or of the rescoring that is
+missing; the branch for R525's inputs moving, which no run of R743's adoption took, is taken by this round's run.
+R743's tests rebuild R743's layer with build(with_r746=False), its errata test holds the manifest's values as R743 left
+them to the manifest committed at a268e57, and its adoption test reads the values before R746 from
+`reports/r746/before_r746.json`; R744's and R745's tests give their pinned scripts R743's layer, and R745's also R712's
+report and table of null controls as committed at 90fa2d2, and five new tests hold that each of the five scripts of the
+two rounds stops on the files as they are; R710's test gains step G13; R728's to R743's tests of the readers leave
+R746's two scripts out of their scan by name.
 
 ## Cretan Hieroglyphic legacy guard
 

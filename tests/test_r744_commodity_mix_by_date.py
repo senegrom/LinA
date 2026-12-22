@@ -21,9 +21,17 @@ and the margins as the registration states them (features only: no token is tabu
 registered run they hold the report to the rules:
 every p of the test, of a leave-out, of an arm, of the full-size check and of the two other nulls from its own
 counts, every call from its p, their seeds and numbers of permutations, every planted rate from its count, the
-robustness from the rows, the checks and the verdict recomputed from the report's numbers."""
+robustness from the rows, the checks and the verdict recomputed from the report's numbers.
+
+Since R746 (step G13) the current corpus is no longer the layer that the design was registered on. The script is
+pinned by its registration and is not changed: it pins that layer by its hash and stops on any other, and its
+committed report stands. The checks here give the script R743's layer (setUpModule(): rebuilt in memory by R710's
+build(with_r746=False), held to the hash that the script pins, written to a temporary file, the script's path of
+the layer pointed at it and put back when the checks are done), so that each check holds what it held before; one
+check holds that, with its own path, the script stops on the layer on disk before it reads, runs or writes."""
 import collections
 import contextlib
+import hashlib
 import importlib.util
 import io
 import json
@@ -53,6 +61,35 @@ def load(name: str):
     sys.modules[name] = mod
     spec.loader.exec_module(mod)
     return mod
+
+
+_R743 = {}       # setUpModule(): the temporary folder, the script's own path of the layer, the path of R743's layer
+
+
+def setUpModule():
+    """R743's layer for the pinned script: rebuilt in memory, held to the hash that the script pins, written to a
+    temporary file, and the script's path of the layer pointed at it (tearDownModule() puts it back)."""
+    m = load("r744_commodity_mix_by_date")
+    layer = load("r710_current_corpus").build(with_r746=False)[1]
+    data = (json.dumps(layer, ensure_ascii=False, indent=0) + "\n").encode("utf-8")
+    if hashlib.sha256(data).hexdigest() != m.LAYER_SHA256:
+        raise AssertionError("R710's build(with_r746=False) is not the layer that R744's script pins")
+    tmp = tempfile.TemporaryDirectory()
+    try:
+        path = Path(tmp.name) / "linear_a_current.json"
+        path.write_bytes(data)
+    except BaseException:
+        tmp.cleanup()
+        raise
+    _R743.update(tmp=tmp, saved=m.LAYER, path=path)
+    m.LAYER = path
+
+
+def tearDownModule():
+    if _R743:
+        load("r744_commodity_mix_by_date").LAYER = _R743["saved"]
+        _R743["tmp"].cleanup()
+        _R743.clear()
 
 
 def squash(s: str) -> str:
@@ -87,6 +124,35 @@ class Registered(unittest.TestCase):
         self.assertNotIn("[PIN:", self.doc)
         self.assertNotIn("[REVIEW]", self.doc)
         m.check_pins(registered=True)
+
+    def test_the_script_stops_on_the_layer_on_disk(self):
+        """Since R746 the layer on disk is not the layer that the design was registered on. With its own path of
+        the layer the pinned script stops in check_pins(), which load_inputs() calls first and main() before
+        anything but its self-test, with --margins and without: nothing is read, run or written, and the committed
+        report stands. The layer on disk is held against the pin BEFORE the script is given its own path again: on
+        the pinned layer main() would start the registered run."""
+        m = self.mod
+        own, given = _R743["saved"], _R743["path"]
+        self.assertEqual((m.LAYER, m.sha256(given)), (given, m.LAYER_SHA256))    # what the checks here give the script
+        self.assertEqual(own, ROOT / "data" / "corpus_current" / "linear_a_current.json")
+        self.assertNotEqual(m.sha256(own), m.LAYER_SHA256)                       # the layer on disk has moved on ...
+        before = (REPORT.read_bytes(), RESULTS.read_bytes())
+        m.LAYER = own
+        try:
+            for run in (lambda: m.check_pins(registered=False), lambda: m.check_pins(registered=True),
+                        lambda: m.load_inputs(), lambda: m.main(["--margins"]), lambda: m.main([])):
+                with self.assertRaises(SystemExit) as cm:                        # ... so the script stops
+                    run()
+                self.assertEqual(str(cm.exception),
+                                 "the current corpus is not the layer that the design was registered on")
+        finally:
+            m.LAYER = given
+        self.assertEqual((REPORT.read_bytes(), RESULTS.read_bytes()), before)
+        src = SCRIPT.read_text(encoding="utf-8")                 # the layer's check is the first of check_pins() ...
+        at = src.index("def check_pins(registered: bool) -> None:")
+        self.assertLess(src.index("if sha256(LAYER) != LAYER_SHA256:", at), src.index("for name, path in", at))
+        at = src.index("def load_inputs(")                       # ... which load_inputs() calls before it reads
+        self.assertLess(src.index("check_pins(registered)", at), src.index("LAYER.read_text(", at))
 
     def test_the_run_stops_on_a_pin(self):
         m = self.mod

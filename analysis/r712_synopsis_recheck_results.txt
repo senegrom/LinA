@@ -7,8 +7,8 @@ CLAIM CEILING: re-runs and re-reading of existing statistics; no reading, value,
 CLAIMS (committed value -> current-corpus value; status)
   C01 HOLDS           Admin entry template PN < CLASSIFIER < COMMODITY < NUMERAL is near-rigid (order-consistency C = 0.992) against a permutation null
       source r478_admin_entry_template
-      C_hoisted                0.9925 -> 0.9932      
-      C_raw                    0.9919 -> 0.9927      
+      C_hoisted                0.9925 -> 0.9924      
+      C_raw                    0.9919 -> 0.9919      
       entries                     915 -> 934         
       p                         5e-05 -> 5e-05       
   C02 HOLDS           The template predicts held-out entries at 99.3% (vs ~46% random)
@@ -37,8 +37,8 @@ CLAIMS (committed value -> current-corpus value; status)
       label              ROBUST-VALUE / SMALL-N -> ROBUST-VALUE / SMALL-N
   C07 HOLDS           Entry-template C is resampling-stable: 0.992 [0.984, 0.998] (ROBUST)
       source r489_robustness_audit
-      C                         0.992 -> 0.993       
-      lo                        0.984 -> 0.987       
+      C                         0.992 -> 0.992       
+      lo                        0.984 -> 0.986       
       label                    ROBUST -> ROBUST      
   C08 HOLDS           Isolating-leaning typology: within-word MI gap 0.60 bits [0.51, 0.68] (ROBUST)
       source r489_robustness_audit
@@ -47,22 +47,22 @@ CLAIMS (committed value -> current-corpus value; status)
       label                    ROBUST -> ROBUST      
   C09 HOLDS_MOVED     Commodity-basket modularity Q = 0.21 [0.04, 0.47] is soft (FRAGILE / WIDE)
       source r489_robustness_audit
-      Q                          0.21 -> 0.11        
+      Q                          0.21 -> 0.15        
       label              FRAGILE / WIDE -> FRAGILE / WIDE
       why: moved beyond tolerance: ['Q']
   C10 FAILS           Coverage v3, word types: 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE
       source r572_coverage_v3
       types                      1237 -> 1237        
-      read                        6.5 -> 6.9         
+      read                        6.5 -> 6.7         
       func                       74.8 -> 50.6        
       opaque                     18.7 -> 19.6        
       why: criterion not met
   C11 HOLDS_MOVED     Coverage v3, lexical tokens: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE
       source r572_coverage_v3
       tokens                     3591 -> 3591        
-      read                       15.9 -> 15.7        
+      read                       15.9 -> 15.8        
       func                       68.1 -> 56.4        
-      opaque                       16 -> 11.2        
+      opaque                       16 -> 11.3        
       why: moved beyond tolerance: ['func', 'opaque']
   C12 HOLDS           Read signs carry 85.8% of sign occurrences (41.2% of signs read)
       source r572_coverage_v3
@@ -71,22 +71,22 @@ CLAIMS (committed value -> current-corpus value; status)
   C13 HOLDS_MOVED     The open-and-opaque residue is 210 tokens, 3.99% of the corpus
       source r572_coverage_v3
       residue                     210 -> 220         
-      residue_pct                3.99 -> 4.73        
+      residue_pct                3.99 -> 4.72        
       why: moved beyond tolerance: ['residue_pct']
   C14 HOLDS_MOVED     Reachable ceiling: READ + FUNCTION <= 84.5% of types / 94.0% of tokens
       source r572_coverage_v3
-      ceiling_types_pct          84.5 -> 82.1        
+      ceiling_types_pct          84.5 -> 82.4        
       ceiling_tokens_pct           94 -> 93.1        
       why: moved beyond tolerance: ['ceiling_types_pct']
   C15 HOLDS_MOVED     95.5% of everything written is formula, names and numbers
       source r559_formulaicity_index
-      formula_pct                95.5 -> 94.3        
+      formula_pct                95.5 -> 94.4        
       why: moved beyond tolerance: ['formula_pct']
   C16 FAILS           The corpus is diachronically flat: commodity differences are place (HT vs Khania chi2 ~148), not time (early vs late chi2 ~20, permutation p ~0.16)
       source r458_diachronic_axis
       place_chi2                147.9 -> 144.4       
-      time_chi2                 19.78 -> 29.68       
-      time_perm_p              0.1587 -> 0.0371      
+      time_chi2                 19.78 -> 34.36       
+      time_perm_p              0.1587 -> 0.0188      
       label                 FLAT/null -> weak        
       why: criterion not met; labels changed: ['label']
   C17 HOLDS_MOVED     Spelling is 75-90% standardized, with no certifiable site-localism
@@ -182,16 +182,16 @@ VERDICT
         HOLDS otherwise. Moved values and stale text are wording corrections, outside the verdict.
 
 POST-HOC DIAGNOSTICS (written after the verdict was scored; they do not alter it)
-  D1 coverage over the actual lexical universe, types: 85 / 626 / 243 of 954 = READ 8.9% / FUNCTION 65.6% / OPAQUE 25.5%
-  D1 coverage over the actual lexical universe, tokens: 564 / 2025 / 402 of 2991 = READ 18.9% / FUNCTION 67.7% / OPAQUE 13.4%
+  D1 coverage over the actual lexical universe, types: 83 / 626 / 242 of 951 = READ 8.7% / FUNCTION 65.8% / OPAQUE 25.4%
+  D1 coverage over the actual lexical universe, tokens: 566 / 2024 / 405 of 2995 = READ 18.9% / FUNCTION 67.6% / OPAQUE 13.5%
      (r572's ledger divides by its hard-coded baseline denominators, 1237 types and 3591 tokens; on the
       current corpus the damage-marked tokens leave the lexical universe, so its printed shares do not sum
       to 100. C10's criterion, READ < 10 and FUNCTION > 60, holds on the recomputed type shares.)
-  D2 ceiling: r572 claims <= 1016 reachable types against a current universe of 954: NOT VALID on the current corpus (baseline-derived count over a hard-coded denominator)
+  D2 ceiling: r572 claims <= 1019 reachable types against a current universe of 951: NOT VALID on the current corpus (baseline-derived count over a hard-coded denominator)
   D3 r520: the baseline rerun moves the committed null statistics (PN+comm+qty p 8.00e-02 -> 1.03e-01; string-hash order); the verdict is LARGELY NULL committed, LARGELY NULL on the baseline rerun and LARGELY NULL on the current corpus
   D4 r564: 7 of the 12 *309 entries on TY2 carry glyph damage; on the current corpus the damage marks enter the transliteration, and r564 does not run on it (C28's run error). The verdict rests on one tablet whose *309 entries are mostly damaged and cannot be rechecked by its own code.
-  D5 lexical universe: baseline 3591 tokens / 1237 types (19 damaged tokens dropped); current 2991 / 954 (625 dropped: the glyph-only damage R710 writes into the transliteration)
-  D6 open-and-opaque residue on each corpus's own core (r572's recipe, core - oo_moved over everything written): baseline 228 - 18 = 210 of 5266 (3.99%); current 250 - 8 = 242 of 4656 (5.2%): C13's criterion (residue_pct < 5) is NOT met on the corpus's own count (r572 prints 220, 4.73%, from the baseline's core of 228, hard-coded)
+  D5 lexical universe: baseline 3591 tokens / 1237 types (19 damaged tokens dropped); current 2995 / 951 (625 dropped: the glyph-only damage R710 writes into the transliteration)
+  D6 open-and-opaque residue on each corpus's own core (r572's recipe, core - oo_moved over everything written): baseline 228 - 18 = 210 of 5266 (3.99%); current 247 - 8 = 239 of 4661 (5.13%): C13's criterion (residue_pct < 5) is NOT met on the corpus's own count (r572 prints 220, 4.72%, from the baseline's core of 228, hard-coded)
   D7 r552's archive-size order under its survivorship correction: baseline HT > MA > REST > KH > ZA > PH [UNCHANGED], REST - KH +107.6; current HT > MA > KH > REST > ZA > PH [ORDER MOVES], REST - KH -60.8; leading commodity moves: baseline none, current ['REST: *309B obj -> (untagged)'] (no claim carries them; C26 reads only the commodity ladder)
   D8 C12 as r572 computes it: READ signs carry 85.8% of sign occurrences and 120 of 291 signs are READ (41.2%) on the baseline; 82.7% and 127 of 307 (41.4%) on the current corpus. C12's patterns match first the literal v2 line of r572's header (85.8% / 41.2%). C12's criterion (share > 80) on the computed share: met on the baseline, met on the current corpus (post hoc; C12's status reads the literal). r572's final line prints a literal 291 for the number of signs and divides by it (43.6% READ on the current corpus, where r572 counts 307 signs)
 
@@ -215,7 +215,7 @@ NULL CLAIMS AND POSITIVE CONTROLS (R688's rule; read, not rerun): reports/r712/n
 
 INPUT HASHES
   baseline: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
-  current: 2a2a7e7590348bfd26785b1a6743dab1b7b58b2b885f8559da6872065e8e5208
+  current: 67fd117cac23382e04a9eeb3ae0105598a2d462c541c3cf32c729d037d388d17
 
 Outputs:
   reports/r712/synopsis_recheck.json

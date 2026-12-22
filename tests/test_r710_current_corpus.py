@@ -53,9 +53,12 @@ class R710CurrentCorpus(unittest.TestCase):
                    "r737_module": "r737_younger_census_errata.py", "r738_module": "r738_lost_elements_errata.py",
                    "r740_module": "r740_younger_later_text_errata.py", "r741_module": "r741_first_editions_errata.py",
                    "r742_module": "r742_metadata_errata.py",
-                   "r743_module": "r743_petras_first_edition_errata.py"}
+                   "r743_module": "r743_petras_first_edition_errata.py",
+                   "r746_module": "r746_dates_sites_phaistos_errata.py"}
         for key, rel in modules.items():                    # pinned as LF text: the same on any checkout
             self.assertEqual(self.manifest["inputs"][key], self.mod.text_sha256(ROOT / "analysis" / rel), key)
+        self.assertEqual(self.manifest["inputs"]["r744_dating_table"],          # the source of step G13's contexts
+                         self.mod.text_sha256(ROOT / "reports" / "r744" / "dating.tsv"))
 
     def test_untouched_records_equal_the_baseline(self):
         for rid, rec in self.committed.items():
@@ -421,7 +424,10 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertEqual(r738_layer["MA6a"]["r710"]["corrections"], ["G5", "G8"])
         for rid in r738.FLAGS_WITHDRAWN:
             self.assertNotIn("flags", r738_layer[rid]["r710"], rid)
-            self.assertNotIn(rid, self.manifest["flags"], rid)
+            # on the layer as it is now the withdrawn kind is still gone (since R746's step G13, MA 6 a and MA 6 c
+            # carry a flag of another kind, context_changed)
+            self.assertFalse([f for f in self.manifest["flags"].get(rid, [])
+                              if f.startswith("lost_element_not_in_label")], rid)
         annotated = {r for r in r738_layer if r738_layer[r].get("r710") != before[r].get("r710")}
         self.assertEqual(annotated, {"KH8", "MA6a", "MA6c", "SKOZc1"})
         (sko,) = r738_layer["SKOZc1"]["r710"]["open_variants"]
@@ -669,6 +675,82 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertEqual(len(r742_log.held), 111)
         with self.assertRaises(ValueError):                            # R742 is defined on top of R741
             self.mod.build(with_r741=False, with_r742=True)
+
+    def test_step_g13(self):
+        """R746: the layer without it is R743's (2a2a7e75..., change log 3bb7e176...); the content moves in exactly step
+        G13's records: the fields outside the text that its rows name (context, site), and the text of the records
+        whose text it edits; step H's rows and withheld marks move as R746's tables name them, and nowhere else;
+        G13's and H's rows are the manifest's, which pins R746's module and R744's dating table; the annotations move
+        in the records that R746's tables name; every record's three token lists are in step; R746 needs R743. The
+        records and the counts are taken from R746's tables (R746's own tests hold them to typed numbers)."""
+        _, before, before_log, *_ = self.mod.build(with_r746=False)
+        text = json.dumps(before, ensure_ascii=False, indent=0) + "\n"
+        self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(),
+                         "2a2a7e7590348bfd26785b1a6743dab1b7b58b2b885f8559da6872065e8e5208")
+        log = "record\tcorrection\tkind\tlocus\tbefore\tafter\tref\n" + "".join(
+            "\t".join(str(x).replace("\t", " ").replace("\n", "\\n") for x in row) + "\n" for row in before_log.rows)
+        self.assertEqual(hashlib.sha256(log.encode("utf-8")).hexdigest(),
+                         "3bb7e176f113028cc72f43adcb7aba86976ed8433e06d5da455ae1e7d2e729b2")
+        r746 = self.mod.r746
+        text_fields = set(r746.TEXT_FIELDS)
+        moved = {r: {k for k in set(self.built[r]) | set(before[r]) if k != "r710"
+                     and self.built[r].get(k) != before[r].get(k)} for r in self.built}
+        moved = {r: v for r, v in moved.items() if v}
+        self.assertEqual(set(moved), set(r746.TEXT))
+        self.assertEqual({r: v - text_fields for r, v in moved.items()},
+                         {r: {x[1] for x in s.get("metadata", [])} for r, s in r746.TEXT.items()})
+        self.assertEqual({r for r, v in moved.items() if v & text_fields},
+                         {r for r, s in r746.TEXT.items() if s.get("edits")})
+        self.assertLessEqual({x[1] for s in r746.TEXT.values() for x in s.get("metadata", [])}, {"context", "site"})
+        rows = [r for r in self.log.rows if r[1] == "G13"]
+        self.assertEqual({r[0] for r in rows}, set(r746.TEXT))
+        self.assertEqual(len(rows), self.manifest["corrections"]["G13"])
+        self.assertEqual(len([r for r in self.log.rows if r[1] == "H"]), self.manifest["corrections"]["H"])
+        self.assertEqual((len(self.log.rows), len(self.log.by_rec)),
+                         (sum(self.manifest["corrections"].values()), self.manifest["changed_records"]))
+        self.assertEqual([r for r in self.log.rows if r[1] not in ("G13", "H")],        # the earlier steps' rows stay
+                         [r for r in before_log.rows if r[1] != "H"])
+        hrows = lambda lg, rid: sorted((r[3], r[4], r[5]) for r in lg.rows if r[0] == rid and r[1] == "H")  # noqa: E731
+        h_moved = {r: (sorted(set(hrows(before_log, r)) - set(hrows(self.log, r))),
+                       sorted(set(hrows(self.log, r)) - set(hrows(before_log, r))))
+                   for r in self.built if hrows(self.log, r) != hrows(before_log, r)}
+        want = {}
+        for rid, i, a, b in r746.H_GONE:
+            want.setdefault(rid, ([], []))[0].append((f"token {i}", a, b))
+        for rid, i, a, b in r746.H_ADDED:
+            want.setdefault(rid, ([], []))[1].append((f"token {i}", a, b))
+        for rid, i, a, b, c, d in r746.H_CHANGED:
+            want.setdefault(rid, ([], []))[0].append((f"token {i}", a, b))
+            want[rid][1].append((f"token {i}", c, d))
+        self.assertEqual(h_moved, {rid: (sorted(gone), sorted(come)) for rid, (gone, come) in want.items()})
+        self.assertLessEqual(set(h_moved), {r for r, s in r746.TEXT.items() if s.get("edits")})
+        self.assertEqual({k: tuple(v) for k, v in self.log.held.items() if before_log.held.get(k) != v},
+                         {(rid, i): (label, mark) for rid, i, label, mark in r746.HELD_ADDED})
+        self.assertEqual({k: tuple(v) for k, v in before_log.held.items() if self.log.held.get(k) != v},
+                         {(rid, i): (label, mark) for rid, i, label, mark in r746.HELD_GONE})
+        for key in ("r746_module", "r744_dating_table"):
+            self.assertIn(key, self.manifest["inputs"])
+        self.assertEqual([rid for rid, rec in self.committed.items() if not r746.in_step(rec)], [])
+        for rid, spec in r746.TEXT.items():                            # G13 stands before H in a record's corrections
+            done = self.built[rid]["r710"]["corrections"]
+            self.assertEqual([c for c in done if c != "H"][-1], "G13", rid)
+            self.assertEqual([c for c in done if c not in ("G13", "H", "M")], spec["after_steps"], rid)   # M aside
+        annotated = {r for r in self.built if self.built[r].get("r710") != before[r].get("r710")}
+        self.assertEqual(annotated, set(r746.TEXT) | set(r746.OPEN_VARIANTS) | set(r746.VARIANT_NOTES)
+                         | set(r746.FLAGS_REPLACED) | set(r746.FLAGS))
+        counts = self.mod.r735.annotation_counts(self.built)
+        self.assertEqual((counts["open_variant_records"], counts["open_variants"], counts["resolved_variant_records"],
+                          counts["flags"], counts["flag_records"]),
+                         (self.manifest["open_variant_records"], self.manifest["open_variants"],
+                          self.manifest["resolved_variant_records"],
+                          sum(len(v) for v in self.manifest["flags"].values()), len(self.manifest["flags"])))
+        was = self.mod.r735.annotation_counts(before)
+        self.assertEqual(counts["flags"] - was["flags"], sum(len(v) for v in r746.FLAGS.values()))
+        self.assertEqual(counts["open_variants"] - was["open_variants"],
+                         sum(len(v) for v in r746.OPEN_VARIANTS.values()))
+        self.assertEqual(counts["resolved_variants"], was["resolved_variants"])
+        with self.assertRaises(ValueError):                            # R746 is defined on top of R743
+            self.mod.build(with_r743=False, with_r746=True)
 
     def test_token_and_glyph_lists_stay_aligned(self):
         for rid, rec in self.committed.items():

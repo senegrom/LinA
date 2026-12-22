@@ -21,9 +21,10 @@ The current corpus,
 is the baseline with every adopted correction applied. It is derived:
 `analysis/r710_current_corpus.py` (R710) regenerates it byte for byte from the
 frozen baseline and the committed overlays. R716, R728, R729, R730, R731, R732,
-R734, R735, R737, R738, R740, R741, R742 and R743 added the correction classes
-E, F, G, G2, T, G3, G4, G5, G6, G7, G8, G9, G10, G11 and G12, and R731 and R732
-revised class H. Each of them regenerated R711 (the verdict rounds), R712 (the synopsis
+R734, R735, R737, R738, R740, R741, R742, R743 and R746 added the correction
+classes E, F, G, G2, T, G3, G4, G5, G6, G7, G8, G9, G10, G11, G12 and G13, and
+R731 and R732 revised class H. Each of them regenerated R711 (the verdict
+rounds), R712 (the synopsis
 claims) and R713 on the new layer. New work should read the current corpus, but
 some rounds since R710 read the frozen baseline. R715 lists errata of the
 baseline itself. R718 and R723–R726 read it through the earlier instruments they
@@ -337,6 +338,42 @@ Without the local files the committed reports stand, and the tests that need
 them skip. R743's adoption writes its test layers into
 `data/intake/local/r743_layers`, as R742's does, and its run caches are under
 `LINA_R743_RUNS`.
+
+R746, the layer round of the decisions of 2026-12-20, reads its sources from
+local files that were held before the round. None is committed, and no part of
+the errata module's main() reads one: the sources were read by the lead and are
+named in the layer's texts. No file was fetched for the round. R744's dating
+table, `reports/r744/dating.tsv`, is committed and pinned: the module types its
+119 rows with a period and an empty field and is held to the table's text hash
+when it is loaded. The page behind those rows is Younger's, as the Wayback
+Machine holds it (R736's local inputs, `LINA_R736_INPUTS`): the last state of
+his page (the capture of 2023-11-03) for the heads of the entries and the
+statements over the sections, and both archived states for the five texts of
+Phaistos. The module's table HEAD_WORDS holds the words of the 44 heads from
+which the table reads a period; they are held to the table's own quotations when
+the module is loaded, and a function that no part of main() calls holds them,
+with the two statements over the sections of Khania and of Zakros and one line
+of the note under Khania's, to the page where it is on the machine (the test of
+it skips without the page). The printed sources are files that the site serves,
+read as the upstream intake holds them (the folder that `LINA_R742_INPUTS`
+names): GORILA I (pp. 268-269: MA 1; pp. 298-305: PH 9, PH 10, PH 12, PH 13, PH 14 and PH 15), GORILA II (p. 96: PH Wc
+46), GORILA III (its introduction, pp. XII-XVII and XIX, and the title leaf of its first section), GORILA IV (pp.
+142-143 and the title leaf before them) and GORILA V (the foreword of its 'Index des signes', pp. 135-140, and the
+index's entries of the signs that stand on PH 9 b, PH 12, PH 13 and PH Wc 46); `papers/KH94.pdf`, Hallager, Vlasakis
+and Markoulakis 1991, 'New and hitherto unpublished Linear A documents from Kastelli, Khania' (Kadmos 30), the first
+edition of KH 94, KH 95 and KH 96, a scan without a text layer; `papers/KH97.pdf`, Andreadaki-Vlasaki and Hallager 2007
+(Proceedings of the Danish Institute at Athens V), the first edition of KH 97 and of KH 99, which has there its old
+number KH 98; `papers/KH92.pdf`, the first edition of KH 92 and KH 93 (Kadmos 25, 1986), held as two plates only; and
+`papers/ANZb1.pdf`, the book on Archanes that R743 read, of which R746 cites p. 333. Del Freo and Zurbach 2011, p. 86,
+is cited from the page image that R740 read. GORILA I to V are pinned by R742's module and the Archanes volume by
+R743's; the three papers of Khania are pinned by no module and are named here by their file names in the intake. The
+lead read the pages on renders made for the round, which are work files and are not committed, and an independent
+reviewer read the same sources and wrote a recount of them before seeing the lead's reading. Not held, and said so in
+the layer's texts: Hallager's edition of the roundels, which Younger's entry of PH Wc 46 cites; the publication of the
+Arkhanes tablets by their editors (Lembesi, Olivier and Godart 1975), whose statement of a date GORILA III reports;
+Protonotariou-Deilaki 1990, for ARG Zg 1; and Macdonald and Schoep 1992 and Schoep 2007a, for KN 49. Without the local
+files the committed reports stand, and the test that needs Younger's page skips. R746's adoption writes its test layers
+into `data/intake/local/r746_layers`, as R743's does, and its run caches are under `LINA_R746_RUNS`.
 
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
@@ -699,8 +736,9 @@ evidence presently held by the repository.
 6. score r563 predictions before changing any model;
 7. adjudicate changed readings against edition pages; and
 8. only then adopt the accepted corrections into the current corpus
-   (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732, R734, R735,
-   R737, R738, R740, R741, R742 and R743 did); the frozen baseline is not edited.
+   (`data/corpus_current/`, as R716, R717, R728, R729, R730, R731, R732, R734,
+   R735, R737, R738, R740, R741, R742, R743 and R746 did); the frozen baseline
+   is not edited.
 
 The source field `translatedWords` is excluded from evidentiary analysis because
 it contains legacy glosses. It may remain for provenance, but it cannot validate

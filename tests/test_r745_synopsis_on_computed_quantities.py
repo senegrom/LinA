@@ -17,10 +17,22 @@ verdict; and the whole run from made-up runs of the sources to the three outputs
 then hold. A rehearsal on the baseline (with the run caches) holds the four tests under parser L to R733's
 committed streams. After the registered run the same checks hold the committed report to the rules: the verdict
 from the statuses, each row's status from what the row itself records, R712's statuses beside, the baseline's
-tests under parser L against R733's report, and the results text and the table against the report."""
+tests under parser L against R733's report, and the results text and the table against the report.
+
+Since R746 (step G13) the current corpus is no longer the layer that the design was registered on, and R746's chain
+made R712's report again on the new layer. The script is pinned by its registration and is not changed: it pins the
+layer and R712's report and table by their hashes, and on the files as they now are it stops in every mode; its
+committed report stands. The checks here give the script what it pins (setUpModule()): R743's layer, rebuilt in
+memory by R710's build(with_r746=False), held to the script's hash and written to a temporary file, with R712's
+path of the current corpus pointed at it; and R712's report and its table of null controls as R745's last commit has
+them (read from git where the files on disk are no longer the pinned texts, and held to the script's pins), with the
+script's two paths pointed at the copies. The paths are put back when the checks are done. One check holds the stops
+of the script on the files as they are. In a clone without the history that holds R712's report the checks of this
+file cannot be made, and all are skipped."""
 import contextlib
 import copy
 import csv
+import hashlib
 import importlib.util
 import io
 import itertools
@@ -29,6 +41,7 @@ import math
 import os
 import random
 import re
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -100,6 +113,65 @@ def failed(r: dict) -> list:
     return [what for what, ok in r["checks"] if not ok]
 
 
+# R745's last commit, which holds R712's report and table as R745 read them
+R745_COMMIT = "90fa2d2686bf54133c9135c778703af38b966698"
+_OWN = {}        # setUpModule(): the temporary folder, and the script's own three paths
+
+
+def as_pinned(path: Path, pin: str):
+    """The bytes of a file whose text the script pins: the file itself where its text is still the pinned one, else
+    the file as R745's last commit has it, read from git and held to the pin. None where git does not give the file
+    of that commit (a clone without it). A file that git gives and that is not the pinned text raises: the commit
+    named here or the pin is wrong, and that is a failure, not a reason to skip."""
+    if path.is_file() and M.text_sha(path) == pin:
+        return path.read_bytes()
+    try:
+        got = subprocess.run(["git", "show", f"{R745_COMMIT}:{path.relative_to(ROOT).as_posix()}"], cwd=ROOT,
+                             capture_output=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    if hashlib.sha256(got.replace(b"\r\n", b"\n")).hexdigest() != pin:
+        raise AssertionError(f"{path.name} as the commit {R745_COMMIT[:7]} has it is not the text that R745's "
+                             "registered script pins")
+    return got
+
+
+def setUpModule():
+    """What the pinned script pins and R746 left otherwise on disk, given to it for the checks of this file: R743's
+    layer in a temporary file under R712's path of the current corpus, and R712's report and table of null controls
+    as R745's last commit has them under the script's two paths (tearDownModule() puts the three back)."""
+    r712 = M.r712()
+    layer = load("r710_current_corpus").build(with_r746=False)[1]
+    data = (json.dumps(layer, ensure_ascii=False, indent=0) + "\n").encode("utf-8")
+    if hashlib.sha256(data).hexdigest() != M.CURRENT_SHA256:
+        raise AssertionError("R710's build(with_r746=False) is not the layer that R745's registered script pins")
+    texts = {"R712_REPORT": as_pinned(M.R712_REPORT, M.PINS["r712_report"]),
+             "R712_CONTROLS": as_pinned(M.R712_CONTROLS, M.PINS["r712_null_controls"])}
+    if None in texts.values():
+        raise unittest.SkipTest("R712's report and table as R745's registered script pins them are not at hand: "
+                                "the files were made again since (R746) and the history that holds them is not here")
+    tmp = tempfile.TemporaryDirectory()
+    try:
+        folder = Path(tmp.name)
+        (folder / "linear_a_current.json").write_bytes(data)
+        for name, text in texts.items():
+            (folder / getattr(M, name).name).write_bytes(text)
+    except BaseException:
+        tmp.cleanup()
+        raise
+    _OWN.update(tmp=tmp, CURRENT=r712.CURRENT, R712_REPORT=M.R712_REPORT, R712_CONTROLS=M.R712_CONTROLS)
+    r712.CURRENT = folder / "linear_a_current.json"
+    M.R712_REPORT, M.R712_CONTROLS = folder / M.R712_REPORT.name, folder / M.R712_CONTROLS.name
+
+
+def tearDownModule():
+    if _OWN:
+        M.r712().CURRENT = _OWN["CURRENT"]
+        M.R712_REPORT, M.R712_CONTROLS = _OWN["R712_REPORT"], _OWN["R712_CONTROLS"]
+        _OWN["tmp"].cleanup()
+        _OWN.clear()
+
+
 class Pins(unittest.TestCase):
     def test_the_registration_and_the_script_are_the_committed_texts(self):
         self.assertEqual(M.text_sha(REGISTRATION), REGISTRATION_SHA256)
@@ -113,6 +185,8 @@ class Pins(unittest.TestCase):
         self.assertEqual(M.PINS["sources"], M.fingerprint(M.source_scripts()))
         self.assertEqual(M.PINS["committed_results"], M.fingerprint(M.committed_results()))
         self.assertEqual(M.PINS["support"], M.fingerprint(M.support_files()))
+        # since R746 the two files of R712 and the layer are the copies that setUpModule() made and held to these
+        # pins (the files on disk are R746's): the three lines on them say that the copies are in place
         self.assertEqual(M.PINS["r712_report"], M.text_sha(M.R712_REPORT))
         self.assertEqual(M.PINS["r712_null_controls"], M.text_sha(M.R712_CONTROLS))
         self.assertEqual(M.PINS["r744_report"], M.text_sha(M.R744_REPORT))
@@ -160,6 +234,42 @@ class Pins(unittest.TestCase):
                 M.check_pins(True)
         finally:
             M.CURRENT_SHA256, M.current_corpus = keep_sha, keep_corpus
+
+    def test_the_script_stops_on_the_files_as_they_are_since_r746(self):
+        """With its own paths the pinned script stops. On the layer on disk (R712's report as pinned) the registered
+        run stops, and the modes without a run, which do not open the corpus, pass. On R712's report as R746's chain
+        left it (the layer as pinned) every mode stops, the gates and main() with them, before anything is read or
+        run. The two files on disk are held against the pins BEFORE the script is given its own paths again: on the
+        pinned files the gates would pass."""
+        r712 = M.r712()
+        own_layer, own_report = _OWN["CURRENT"], _OWN["R712_REPORT"]
+        given_layer, given_report = r712.CURRENT, M.R712_REPORT
+        self.assertEqual((own_layer, own_report), (ROOT / "data" / "corpus_current" / "linear_a_current.json",
+                                                   ROOT / "reports" / "r712" / "synopsis_recheck.json"))
+        self.assertEqual((M.sha256(given_layer), M.text_sha(given_report)),            # what the checks here give it
+                         (M.CURRENT_SHA256, M.PINS["r712_report"]))
+        self.assertNotEqual(M.sha256(own_layer), M.CURRENT_SHA256)                     # the layer has moved on ...
+        self.assertNotEqual(M.text_sha(own_report), M.PINS["r712_report"])             # ... and R712's report with it
+        self.assertEqual(json.loads(own_report.read_text(encoding="utf-8"))["input_hashes"]["current"],
+                         M.sha256(own_layer))                                          # it is of the layer on disk
+        before = (REPORT.read_bytes(), TSV.read_bytes(), RESULTS.read_bytes())
+        try:
+            r712.CURRENT = own_layer
+            with self.assertRaises(SystemExit) as e:
+                M.check_pins(True)
+            self.assertEqual(str(e.exception), "the current corpus is not the layer that the design was registered on")
+            M.check_pins(False)
+            r712.CURRENT, M.R712_REPORT = given_layer, own_report
+            for run in (lambda: M.check_pins(False), lambda: M.check_pins(True), lambda: M.gates(False),
+                        lambda: M.gates(True), lambda: M.main(["--check"]), lambda: M.main(["--table"]),
+                        lambda: M.main(["--baseline"])):
+                with self.assertRaises(SystemExit) as e:
+                    run()
+                self.assertEqual(str(e.exception), "r712_report is not the pinned text")
+        finally:
+            r712.CURRENT, M.R712_REPORT = given_layer, given_report
+        self.assertEqual((REPORT.read_bytes(), TSV.read_bytes(), RESULTS.read_bytes()), before)
+        M.check_pins(True)                                          # with what the checks give it, the pins hold
 
 
 class Stops(unittest.TestCase):

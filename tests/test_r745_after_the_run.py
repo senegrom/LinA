@@ -14,9 +14,17 @@ as a script for each. These tests run in a made-up repository of their own: the 
 working folder are pointed there, and the stand-ins refuse a path that leads elsewhere. On the committed outputs:
 part A as the registered report gives it, part B's counts against the registered report, its arithmetic from its
 own counts, and the results text with the lines that the documents cite. With the run caches of R712, R742 and R745
-at hand the whole report is built again from R742's capture and a fresh traced run of R572."""
+at hand the whole report is built again from R742's capture and a fresh traced run of R572.
+
+Since R746 (step G13) the current corpus is no longer the layer of the registered run, and the script stops on it
+(its committed report stands; it is not run again): one check holds that stop. The check that builds the whole
+report again gives the script R743's layer: rebuilt in memory by R710's build(with_r746=False), held to the hash
+that the registered script pins, written to a temporary file, with R712's path of the current corpus pointed at it
+for the length of the check and put back after it. R712's and R742's run caches hold their runs by the hash of the
+corpus file's content, so that the runs of that layer are found under the other path."""
 import builtins
 import contextlib
+import hashlib
 import shutil
 import importlib.util
 import io
@@ -53,6 +61,33 @@ def load():
 
 
 A = load()
+
+
+@contextlib.contextmanager
+def r743_layer_as_the_current_corpus():
+    """For the length of a check the registered script's current corpus (R712's path of it) is a temporary file
+    with R743's layer, the layer of the registered run: rebuilt in memory by R710's build(with_r746=False) and held
+    to the hash that the registered script pins. The path is put back when the check is left."""
+    m = A.registered()
+    r712 = m.r712()
+    name = "r710_current_corpus"
+    if name not in sys.modules:
+        spec = importlib.util.spec_from_file_location(name, ROOT / "analysis" / f"{name}.py")
+        sys.modules[name] = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(sys.modules[name])
+    layer = sys.modules[name].build(with_r746=False)[1]
+    data = (json.dumps(layer, ensure_ascii=False, indent=0) + "\n").encode("utf-8")
+    if hashlib.sha256(data).hexdigest() != m.CURRENT_SHA256:
+        raise AssertionError("R710's build(with_r746=False) is not the layer that R745's registered script pins")
+    saved = r712.CURRENT
+    with tempfile.TemporaryDirectory() as folder:
+        path = Path(folder) / "linear_a_current.json"
+        path.write_bytes(data)
+        r712.CURRENT = path
+        try:
+            yield path
+        finally:
+            r712.CURRENT = saved
 
 
 def notation(raw: str) -> bool:
@@ -1121,13 +1156,40 @@ class Report(unittest.TestCase):
             self.assertIn(line, lines, line)
         self.assertEqual(json.dumps(self.d, ensure_ascii=False, indent=1) + "\n", REPORT.read_text(encoding="utf-8"))
 
+    def test_the_script_stops_on_the_layer_on_disk(self):
+        """Since R746 the layer on disk is not the layer of the registered run: inputs() stops on it once the report
+        is held to the registered run, before a run cache is asked for and before a run is made, and the committed
+        report and results stand. The layer on disk is held against the registered script's pin BEFORE inputs() is
+        called: on the pinned layer it would go on to R742's capture and to a traced run."""
+        m = A.registered()
+        corpus = m.current_corpus()
+        self.assertEqual(Path(corpus), ROOT / "data" / "corpus_current" / "linear_a_current.json")
+        self.assertNotEqual(m.sha256(corpus), m.CURRENT_SHA256)     # the layer on disk has moved on ...
+        before = (REPORT.read_bytes(), RESULTS.read_bytes())
+        with self.assertRaises(SystemExit) as e:                    # ... so nothing is captured, traced or written
+            A.inputs()
+        self.assertEqual(str(e.exception), "the current corpus is not the layer of the registered run")
+        self.assertEqual((REPORT.read_bytes(), RESULTS.read_bytes()), before)
+        src = SCRIPT.read_text(encoding="utf-8")
+        at = src.index("def inputs(")
+        stop = src.index("if m.sha256(corpus) != m.CURRENT_SHA256:", at)
+        self.assertLess(stop, src.index("m742.RUNS_DIR", at))
+        self.assertLess(stop, src.index("m742.capture(", at))
+        self.assertLess(stop, src.index("traced(m, corpus)", at))
+        with r743_layer_as_the_current_corpus() as given:           # the stand-in: R743's layer, and put back after
+            self.assertEqual((m.current_corpus(), m.sha256(given)), (given, m.CURRENT_SHA256))
+        self.assertEqual(Path(m.current_corpus()), Path(corpus))
+
     @unittest.skipUnless(all(os.environ.get(v) and Path(os.environ[v]).is_dir()
                              for v in ("LINA_R712_RUNS", "LINA_R742_RUNS", "LINA_R745_RUNS")),
                          "needs the run caches of R712, R742 and R745 (LINA_R712_RUNS, LINA_R742_RUNS, LINA_R745_RUNS)")
     def test_built_again_from_the_capture_and_a_traced_run(self):
         """The script's own inputs (the stops, R742's capture, a fresh traced run of R572 in R712's sandbox) give
-        the committed report again."""
-        report, cap, is_notation_word, trace = A.inputs()
+        the committed report again, on R743's layer, the layer of the registered run (a temporary file: see
+        r743_layer_as_the_current_corpus())."""
+        with r743_layer_as_the_current_corpus() as corpus:
+            self.assertNotEqual(Path(corpus), ROOT / "data" / "corpus_current" / "linear_a_current.json")
+            report, cap, is_notation_word, trace = A.inputs()
         self.assertEqual(report, self.reg)
         self.assertIsNone(trace["error"])
         self.assertIs(trace["identical_to_r712_run"], True)

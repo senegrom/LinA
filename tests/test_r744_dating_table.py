@@ -7,8 +7,14 @@ the section, layer's field; the check of the statements over the sections on mad
 entry on made-up entries (the longest name wins: HT 154ja under HT 154J and not under HT 154; the two states of a
 joined tablet under the join's entry and none under a cross-reference); the table's counts as the registration states
 them; that the records of one document have one period and one find spot; seventeen records as the lead read them in
-the page (typed here, not derived); and that the results file states the table's hash and counts."""
+the page (typed here, not derived); and that the results file states the table's hash and counts.
+
+Since R746 (step G13) the current corpus is no longer the layer that the table was built on. The script is pinned by
+R744's registration and is not changed: it pins that layer by its hash and stops on any other, and the committed
+table stands. The checks here read R743's layer rebuilt in memory (R710's build(with_r746=False)), held to the hash
+that the script pins; one check holds that the script stops on the layer on disk before it writes anything."""
 import collections
+import hashlib
 import importlib.util
 import json
 import sys
@@ -52,12 +58,45 @@ def load(name: str):
     return mod
 
 
+def r743_layer(sha256: str) -> dict:
+    """R743's layer, the layer that the table was built on, rebuilt in memory by R710's build(with_r746=False) and
+    held to the hash that R744's scripts pin (since R746 the layer on disk has step G13 and is another)."""
+    layer = load("r710_current_corpus").build(with_r746=False)[1]
+    text = json.dumps(layer, ensure_ascii=False, indent=0) + "\n"
+    if hashlib.sha256(text.encode("utf-8")).hexdigest() != sha256:
+        raise AssertionError("R710's build(with_r746=False) is not the layer that R744's scripts pin")
+    return json.loads(text)
+
+
 class DatingTable(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.mod = load("r744_dating_table")
         cls.rows = cls.mod.read_table(TABLE)
-        cls.layer = json.loads(cls.mod.LAYER.read_text(encoding="utf-8"))
+        cls.layer = r743_layer(cls.mod.LAYER_SHA256)
+
+    def test_the_script_stops_on_the_layer_on_disk(self):
+        """Since R746 the layer on disk is not the layer that the script pins: main() stops before it reads a page
+        or writes the table (without Younger's pages it stops earlier still, with its other message), and the
+        committed table is the pinned text still. The layer on disk is held against the pin BEFORE main() is
+        called: on the pinned layer the script would run and write."""
+        m = self.mod
+        self.assertEqual(hashlib.sha256((json.dumps(self.layer, ensure_ascii=False, indent=0) + "\n").encode(
+            "utf-8")).hexdigest(), m.LAYER_SHA256)                         # what the checks here read
+        self.assertNotEqual(m.sha256(m.LAYER), m.LAYER_SHA256)            # the layer on disk has moved on ...
+        before = (TABLE.read_bytes(), RESULTS.read_bytes())
+        with self.assertRaises(SystemExit) as cm:                         # ... so nothing is built or written
+            m.main()
+        pages = load("r736_younger_bullets_census").PAGES                 # which of the two stops it must be
+        self.assertEqual(str(cm.exception),
+                         "the current corpus is not the layer that this table was built on"
+                         if (pages / "misctexts_wayback_2023_last.html").is_file() else
+                         "Younger's pages are not at hand (env LINA_R736_INPUTS): the committed table stands")
+        self.assertEqual((TABLE.read_bytes(), RESULTS.read_bytes()), before)
+        src = (ROOT / "analysis" / "r744_dating_table.py").read_text(encoding="utf-8")
+        stop = src.index("if sha256(LAYER) != LAYER_SHA256:")
+        self.assertLess(stop, src.index("built = build(pages, layer)"))
+        self.assertLess(stop, src.index("OUT_TSV.write_text("))
 
     def test_periods_in_a_head(self):
         p = self.mod.periods_in

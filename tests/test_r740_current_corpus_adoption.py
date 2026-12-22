@@ -38,11 +38,13 @@ R742_SCRIPTS = {"analysis/r742_metadata_errata.py", "analysis/r742_claims_examin
 # R743's scripts (its errata module and its adoption), classified by R743's adoption round: taken out too
 R743_SCRIPTS = {"analysis/r743_petras_first_edition_errata.py", "analysis/r743_current_corpus_adoption.py"}
 # R744's two scripts (its dating table and its test of the commodity mix by date) read the layer as R743 left it;
-# no adoption round has classified them yet: taken out of the scan here
+# R746's adoption round classifies them: taken out of the scan here
 R744_SCRIPTS = {"analysis/r744_dating_table.py", "analysis/r744_commodity_mix_by_date.py"}
 # R745's script (the synopsis on computed quantities) reads the layer as R743 left it, through R712's sandbox and,
-# for R525 under parser L, directly; no adoption round has classified it yet: taken out of the scan here
+# for R525 under parser L, directly; R746's adoption round classifies it: taken out of the scan here
 R745_SCRIPTS = {"analysis/r745_synopsis_on_computed_quantities.py"}
+# R746's scripts (its errata module and its adoption), classified by R746's adoption round: taken out too
+R746_SCRIPTS = {"analysis/r746_dates_sites_phaistos_errata.py", "analysis/r746_current_corpus_adoption.py"}
 REPORT = ROOT / "reports" / "r740"
 ADOPTION = REPORT / "current_corpus_adoption.json"
 TOOL = ROOT / "tools" / "signreader"
@@ -468,7 +470,7 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         later = set(r741.CONSUMERS) - set(self.mod.CONSUMERS)
         self.assertEqual(sorted(later), ["analysis/r741_current_corpus_adoption.py",
                                          "analysis/r741_first_editions_errata.py"])
-        later |= R742_SCRIPTS | R743_SCRIPTS | R744_SCRIPTS | R745_SCRIPTS
+        later |= R742_SCRIPTS | R743_SCRIPTS | R744_SCRIPTS | R745_SCRIPTS | R746_SCRIPTS
         self.assertEqual(set(cons["unclassified"]) - later, set())
         cons = {"found": [f for f in cons["found"] if f not in later],
                 "unclassified": [f for f in cons["unclassified"] if f not in later],
@@ -516,8 +518,8 @@ class R740CurrentCorpusAdoption(unittest.TestCase):
         """R714's docstring names R740's refresh (--refresh-corrections r740), as it names R735's to R738's."""
         r714 = (ROOT / "analysis" / "r714_round_inventory.py").read_text(encoding="utf-8")
         self.assertIn("R740's: r740, on the layer with step G9", r714)
-        self.assertIn("reports/r740/, reports/r741/, reports/r742/ and reports/r743/current_corpus_adoption.json",
-                      r714)                                                  # R743's wording
+        self.assertIn("reports/r740/, reports/r741/, reports/r742/, reports/r743/ and "
+                      "reports/r746/current_corpus_adoption.json", r714)     # R746's wording
 
     def test_no_script_run_on_the_current_corpus_reads_translated_words(self):
         """None of the scripts run on the current corpus names translatedWords, itself or in a local module it names,

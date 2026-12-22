@@ -7,8 +7,8 @@ affiliation. A verdict that holds is one the corrections do not overturn; that d
 
 DATA
   baseline data/lineara.xyz/inscriptions.json  sha256 630abcd0b8aff0c1...
-  current  data/corpus_current/linear_a_current.json  sha256 2a2a7e7590348bfd... (R710)
-  R710 changes: 1312 in 474 of 1721 records (A 69, B 6, B2 4, C 10, D 1, E 13, F 17, G 21, G10 14, G11 22, G12 6, G2 95, G3 46, G4 200, G5 24, G6 18, G7 2, G8 4, G9 9, H 606, M 53, T 72)
+  current  data/corpus_current/linear_a_current.json  sha256 67fd117cac23382e... (R710)
+  R710 changes: 1434 in 502 of 1721 records (A 69, B 6, B2 4, C 10, D 1, E 13, F 17, G 21, G10 14, G11 22, G12 6, G13 122, G2 95, G3 46, G4 200, G5 24, G6 18, G7 2, G8 4, G9 9, H 606, M 53, T 72)
 
 RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0, and 0-2 for r692 r693 r697 r701 r704 r705 r706)
   r687: seeds [0]; reproduced=yes; holds
@@ -54,9 +54,9 @@ RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0
   r694: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "NO_MARKER_CLASS"}
       .final_restricted.p_greater: 0.4313 -> 1
-      .final_restricted.p_less: 0.9135 -> 0.5592
-      .initial_restricted.p_greater: 0.4298 -> 0.4433
-      .initial_restricted.p_less: 0.917 -> 0.9025
+      .final_restricted.p_less: 0.9135 -> 0.5622
+      .initial_restricted.p_greater: 0.4298 -> 0.4408
+      .initial_restricted.p_less: 0.917 -> 0.907
   r695: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "REGISTER_SUBINVENTORY_NOT_ROBUST"}
       .t1_counts.p: 0.0204 -> 0.0143
@@ -70,11 +70,11 @@ RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0
       baseline {"verdict": "CONTROL_FAIL"}
   r698: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "INDETERMINATE"}
-      .results.vowel_alternant_final.p_same_document_less: 0.4924 -> 0.5505
-      .results.other_final.p_same_document_greater: 0.3632 -> 0.6661
-      .results.other_final.p_same_document_less: 0.7745 -> 0.5083
-      .results.non_final.p_same_document_greater: 0.6226 -> 0.5663
-      .results.non_final.p_same_document_less: 0.5581 -> 0.6132
+      .results.vowel_alternant_final.p_same_document_less: 0.4924 -> 0.5476
+      .results.other_final.p_same_document_greater: 0.3632 -> 0.6621
+      .results.other_final.p_same_document_less: 0.7745 -> 0.5094
+      .results.non_final.p_same_document_greater: 0.6226 -> 0.5705
+      .results.non_final.p_same_document_less: 0.5581 -> 0.614
   r699: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "INDETERMINATE"}
       .results.entry_initial.p: 0.1723 -> 0.1513
@@ -99,18 +99,18 @@ RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0
       .c3.instrument.accepted.positional_initial: 1.118e+05 -> 1.128e+05
   r705: seeds [0, 1, 2]; reproduced=yes; holds
       baseline {"verdict": "UNDERPOWERED"}
-      .results.LA.primary.p_right: 0.07973 -> 0.8339
-      .results.LA.primary.p_left: 0.9236 -> 0.1694
-      .results.LA.S1.p_right: 0.2658 -> 0.8007
-      .results.LA.S1.p_left: 0.7375 -> 0.2027
-      .results.LA.S2.p_right: 0.4784 -> 0.8571
-      .results.LA.S2.p_left: 0.5249 -> 0.1462
+      .results.LA.primary.p_right: 0.07973 -> 0.8239
+      .results.LA.primary.p_left: 0.9236 -> 0.1794
+      .results.LA.S1.p_right: 0.2658 -> 0.7641
+      .results.LA.S1.p_left: 0.7375 -> 0.2425
+      .results.LA.S2.p_right: 0.4784 -> 0.8638
+      .results.LA.S2.p_left: 0.5249 -> 0.1429
   r706: seeds [0, 1, 2]; reproduced=yes; holds
       baseline {"labels": {"q6": "Q6_GENRE_ROBUST", "r705": "R705_GENRE_LIMITED"}, "status": "POST_HOC_DIAGNOSTIC"}
       .d2_entropy.LA name-slot types.p_less: 0.2419 -> 0.3483
       .d2_entropy.LA name-slot types.p_greater: 0.7586 -> 0.6522
-      .d2_entropy.LA non-entry types.p_less: 0.8811 -> 0.963
-      .d2_entropy.LA non-entry types.p_greater: 0.1194 -> 0.03748
+      .d2_entropy.LA non-entry types.p_less: 0.8811 -> 0.9675
+      .d2_entropy.LA non-entry types.p_greater: 0.1194 -> 0.03298
       .d3_power.power: 1 -> 0.9667
   r707: seeds [0]; reproduced=yes; holds
       baseline {"verdict": "R690_GENRE_ROBUST"}
@@ -120,7 +120,7 @@ RE-RUNS (own code, seeds, permutation counts and verdict rules; PYTHONHASHSEED 0
       .strata.la_name_slot_final.p_concentration: 0.9862 -> 0.9751
       .g2.power_lb_names: 0.9849 -> 0.9929
       .g2.power_lb_all_r690: 0.8586 -> 0.9169
-  R705 Linear A lexicon: baseline 936 types / 1290 tokens; current 593 types / 850 tokens
+  R705 Linear A lexicon: baseline 936 types / 1290 tokens; current 592 types / 849 tokens
 
 VERDICT
   CURRENT_CORPUS_RUN_FAIL: r703
@@ -131,8 +131,8 @@ POST-HOC DIAGNOSTIC (written after R703 failed to run on the current corpus; it 
   R703 with only L4's word check replaced runs on the current corpus; its seven status labels equal the baseline's
       .L1_roster.pairs: 1.436e+04 -> 9045
       .L1_roster.p_corrected: 0.01323 -> 0.01216
-      .L2_architecture.p_raw: 1.98e-07 -> 9.75e-08
-      .L2_architecture.p_corrected: 0.004762 -> 0.001728
+      .L2_architecture.p_raw: 1.98e-07 -> 9.8e-08
+      .L2_architecture.p_corrected: 0.004762 -> 0.001735
       .L3_nasi_headings.p_raw: 0.001442 -> 0.008145
       .L3_nasi_headings.p_corrected: 0.7582 -> 1
   L4 (PK Za 11 / PK Za 12 aligned), as the current corpus writes the words:
@@ -145,7 +145,7 @@ POST-HOC DIAGNOSTIC (written after R703 failed to run on the current corpus; it 
 
 INPUT HASHES
   baseline: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
-  current: 2a2a7e7590348bfd26785b1a6743dab1b7b58b2b885f8559da6872065e8e5208
+  current: 67fd117cac23382e04a9eeb3ae0105598a2d462c541c3cf32c729d037d388d17
 
 Outputs:
   reports/r711/current_corpus_reruns.json

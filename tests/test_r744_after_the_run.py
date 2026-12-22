@@ -15,12 +15,21 @@ the results text they hold, beside its rebuilding: word for word the two heading
 blocks, the eight lines "against" a part of the late stratum, the lines of the whole stratum and of the weakest
 leave-out, the line without the three singletons of the sign and three lines of the arms' table; and, each built
 here from its own row of the report, the thirteen lines of the registered tests, the eight lines with one more
-singleton left out and the eight lines of the arms' table."""
+singleton left out and the eight lines of the arms' table.
+
+Since R746 (step G13) the current corpus is no longer the layer of R744's registered run. The post hoc script reads
+the layer through the registered one, which is pinned and stops on any other layer, so that its committed report
+stands and it is not run again. The checks here give the registered script R743's layer (setUpModule(): rebuilt in
+memory by R710's build(with_r746=False), held to the hash that the script pins, written to a temporary file, the
+script's path of the layer pointed at it and put back when the checks are done); one check holds that, with the
+registered script's own path, the post hoc script stops on the layer on disk before it builds anything."""
+import hashlib
 import importlib.util
 import json
 import math
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -39,6 +48,36 @@ def load(name: str):
     sys.modules[name] = mod
     spec.loader.exec_module(mod)
     return mod
+
+
+_R743 = {}       # setUpModule(): the temporary folder, the registered script's own path of the layer, R743's layer
+
+
+def setUpModule():
+    """R743's layer for the registered script, through which the post hoc script reads: rebuilt in memory, held to
+    the hash that the registered script pins, written to a temporary file, and that script's path of the layer
+    pointed at it (tearDownModule() puts it back)."""
+    mix = load("r744_commodity_mix_by_date")
+    layer = load("r710_current_corpus").build(with_r746=False)[1]
+    data = (json.dumps(layer, ensure_ascii=False, indent=0) + "\n").encode("utf-8")
+    if hashlib.sha256(data).hexdigest() != mix.LAYER_SHA256:
+        raise AssertionError("R710's build(with_r746=False) is not the layer that R744's script pins")
+    tmp = tempfile.TemporaryDirectory()
+    try:
+        path = Path(tmp.name) / "linear_a_current.json"
+        path.write_bytes(data)
+    except BaseException:
+        tmp.cleanup()
+        raise
+    _R743.update(tmp=tmp, saved=mix.LAYER, path=path)
+    mix.LAYER = path
+
+
+def tearDownModule():
+    if _R743:
+        load("r744_commodity_mix_by_date").LAYER = _R743["saved"]
+        _R743["tmp"].cleanup()
+        _R743.clear()
 
 
 def keys_of(x):
@@ -67,6 +106,32 @@ class AfterTheRun(unittest.TestCase):
         self.assertIn("mix.load_inputs(registered=True)", src)
         self.assertIn("post hoc", src.splitlines()[1])
         self.assertNotIn("random", src.replace("no random draw", ""))
+
+    def test_the_script_stops_on_the_layer_on_disk(self):
+        """Since R746 the layer on disk is not the layer of the registered run: with the registered script's own
+        path of the layer, build() stops in that script's check of its pins, the first thing that it runs, and the
+        committed report and results stand. The layer on disk is held against the pin BEFORE the registered script
+        is given its own path again: on the pinned layer build() would count every test again."""
+        m, mix = self.mod, self.mix
+        own, given = _R743["saved"], _R743["path"]
+        self.assertEqual((mix.LAYER, mix.sha256(given)), (given, mix.LAYER_SHA256))   # what the checks here give it
+        self.assertEqual(own, ROOT / "data" / "corpus_current" / "linear_a_current.json")
+        self.assertNotEqual(mix.sha256(own), mix.LAYER_SHA256)                        # the layer on disk has moved on
+        before = (REPORT.read_bytes(), RESULTS.read_bytes())
+        mix.LAYER = own
+        try:
+            with self.assertRaises(SystemExit) as cm:
+                m.build()
+        finally:
+            mix.LAYER = given
+        self.assertEqual(str(cm.exception), "the current corpus is not the layer that the design was registered on")
+        self.assertEqual((REPORT.read_bytes(), RESULTS.read_bytes()), before)
+        src = SCRIPT.read_text(encoding="utf-8")                  # build() reads its inputs before it counts or reads
+        at = src.index("def build(")
+        self.assertLess(src.index("mix.load_inputs(registered=True)", at), src.index("mix.documents(", at))
+        self.assertLess(src.index("mix.load_inputs(registered=True)", at), src.index("REPORT.read_text(", at))
+        at = src.index("def main(")                               # ... and main() builds before it writes
+        self.assertLess(src.index("r = build()", at), src.index("OUT_JSON.write_text(", at))
 
     def test_rebuilt_report_and_text(self):
         m = self.mod
