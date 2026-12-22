@@ -126,8 +126,9 @@ class ShortPaper(unittest.TestCase):
         entries = [flat(x) for x in works.split("\n- ")[1:]]
         cited = {(name, year) for name, year in CITED.findall(flat(text)) if name not in MONTHS}
         self.assertEqual(sorted(cited), [
-            ("Bennett", "1950"), ("Corazza", "2021"), ("Davis", "2013"), ("Hallager", "1996"), ("Montecchi", "2017"),
-            ("Packard", "1974"), ("Steele", "2017"), ("Weingarten", "1987")])
+            ("Bennett", "1950"), ("Bennett", "2026"), ("Corazza", "2021"), ("Davis", "2013"), ("Gordon", "1966"),
+            ("Hallager", "1996"), ("Mino", "2026"), ("Montecchi", "2017"), ("Packard", "1974"), ("Steele", "2017"),
+            ("Weingarten", "1987")])
         for name, year in cited | {("Bourdeau", "2026")}:            # as an entry's first author, with the year
             self.assertEqual(sum(name in x[:25] and year in x for x in entries), 1, name)
         for x in entries:                                            # a work that was not at hand is named in the text
@@ -407,7 +408,7 @@ class ShortPaper(unittest.TestCase):
         self.assertIn("(PAPER.md)", (ROOT / "PAPER_admin_system.md").read_text(encoding="utf-8")[:900])
 
     def test_the_paper_is_short_and_says_what_it_is(self):
-        self.assertLess(len(body(self.paper).split()), 3250)         # the table with it
+        self.assertLess(len(body(self.paper).split()), 3600)         # the table with it
         for words in ("Which language this is remains unknown.", "No specialist has checked this paper.",
                       "an AI system made by Anthropic", "D. Bourdeau saw this before us (2026)", "as others have shown",
                       "he found, Linear A has five times", "that reviewer was a separate run of the same AI system"):

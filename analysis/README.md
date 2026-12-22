@@ -12,7 +12,7 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r752` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r755` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1726,6 +1726,20 @@ files), and takes half a minute. The script and its test are pinned by the regis
 sign changes with (on Linear B, where the answers are known, down to Linear A's size), from near-equal words on tablets
 that share words, and from words of Linear B that agree in all the other signs. No sign gets a value. It takes about
 half a minute.
+
+`r753_totals_without_the_word.py` (registered: `../docs/R753_TOTALS_WITHOUT_THE_WORD_REGISTRATION.md`) holds the first
+and the last number of every whole list without KU-RO against the sum of the others; near misses give the chance level.
+The script and its test are pinned by the registration; do not edit them. With `--design` it prints the controls and
+the power and nothing of the outcome.
+
+`r754_names_of_vessels.py` (post hoc) holds the names of the vessels on HT 31 against the names of vessels in five
+dictionaries, beside other words of Linear A and other nouns of the same dictionaries, with Linear B's names of vessels
+as the known case. It needs `LINA_LEXICA`, a folder with five files of github.com/plasma-ai/kaphtor (commit e1da545;
+their hashes stand in the report): `ba_semitic_admin_lexicon.jsonl`, `akkadian_lexicon.jsonl`, `hebrew_lexicon.jsonl`,
+`sumerian_epsd2_lexicon.jsonl` and `lsj_glosses.jsonl`. They have open licences and are not kept here.
+
+`r755_counted_or_measured.py` (post hoc) says how many of the rows without a sign for goods have a fraction, and how
+safely a fraction tells on the known rows that something was measured. It takes some seconds.
 
 ## Cretan Hieroglyphic legacy guard
 

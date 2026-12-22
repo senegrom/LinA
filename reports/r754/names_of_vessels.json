@@ -1,0 +1,803 @@
+{
+ "round": "r754",
+ "post_hoc": true,
+ "dictionaries": {
+  "ba_semitic_admin_lexicon.jsonl": "2e8ab55869a0adcd4291411e66e4317b97705253fe540b4d6fa50ca4e5a6e3e2",
+  "akkadian_lexicon.jsonl": "29b08ffdbe9dff4eb042ed0f6be3621ea22bf534ebd17c957744ae0f077cb6f2",
+  "hebrew_lexicon.jsonl": "05f4a37c94845c9a449282b8879e42e45349801dc4436cb43f3c4d8ff5bff8c0",
+  "sumerian_epsd2_lexicon.jsonl": "5b4ad689afd53f7df2d9f238ebbbae835a6e4917f64285f446211af1c14194b2",
+  "lsj_glosses.jsonl": "2cb56f1a613088faa0cace25854e5299d0ddc5674bca93a771e8793e74b69239"
+ },
+ "other_words_of_linear_a": {
+  "2": 127,
+  "3": 202,
+  "4": 103,
+  "5": 36,
+  "6": 9,
+  "7": 3,
+  "8": 1,
+  "16": 1
+ },
+ "loose": {
+  "lists": {
+   "Akkadian, 2nd millennium": {
+    "the five": {
+     "entries": 100,
+     "fit": 4,
+     "of": 5,
+     "found": {
+      "QA-PA3": [
+       "kappu",
+       "karpatu",
+       "qabūtu",
+       "ḫapaltu",
+       "ḫaṣbattu",
+       "ḫiburnu",
+       "ḫubūnu",
+       "ḫuppāʾu"
+      ],
+      "SU-PU": [
+       "saplu",
+       "šappatu",
+       "šappu",
+       "šappāru",
+       "šulpu"
+      ],
+      "KA-RO-PA3": [
+       "karpatu",
+       "ḫuluppaqqu",
+       "ḫuruppu"
+      ],
+      "SU-PA3-RA": [
+       "saplu",
+       "šappāru"
+      ],
+      "PA-TA-QE": []
+     },
+     "other_words_expected": 1.48,
+     "p_other_words": 0.02097,
+     "other_nouns_expected": 3.58,
+     "p_other_nouns": 0.56244,
+     "p_if_all_fit": 0.0012,
+     "share_of_other_words": {
+      "2": 0.48,
+      "3": 0.173
+     }
+    },
+    "seven": {
+     "entries": 100,
+     "fit": 5,
+     "of": 7,
+     "found": {
+      "QA-PA3": [
+       "kappu",
+       "karpatu",
+       "qabūtu",
+       "ḫapaltu",
+       "ḫaṣbattu",
+       "ḫiburnu",
+       "ḫubūnu",
+       "ḫuppāʾu"
+      ],
+      "SU-PU": [
+       "saplu",
+       "šappatu",
+       "šappu",
+       "šappāru",
+       "šulpu"
+      ],
+      "KA-RO-PA3": [
+       "karpatu",
+       "ḫuluppaqqu",
+       "ḫuruppu"
+      ],
+      "SU-PA3-RA": [
+       "saplu",
+       "šappāru"
+      ],
+      "PA-TA-QE": [],
+      "PU-KO": [
+       "pagû"
+      ],
+      "DA-RO-PA": []
+     },
+     "other_words_expected": 2.13,
+     "p_other_words": 0.02251,
+     "other_nouns_expected": 4.33,
+     "p_other_nouns": 0.46953,
+     "p_if_all_fit": 0.0001,
+     "share_of_other_words": {
+      "2": 0.48,
+      "3": 0.173
+     }
+    }
+   },
+   "Akkadian, literary": {
+    "the five": {
+     "entries": 59,
+     "fit": 3,
+     "of": 5,
+     "found": {
+      "QA-PA3": [
+       "kappu",
+       "karpatu",
+       "ḫaṣbu"
+      ],
+      "SU-PU": [
+       "sappu",
+       "šulpu"
+      ],
+      "KA-RO-PA3": [
+       "karpatu",
+       "ḫuluppaqqu"
+      ],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": []
+     },
+     "other_words_expected": 1.49,
+     "p_other_words": 0.12577,
+     "other_nouns_expected": 2.43,
+     "p_other_nouns": 0.49151,
+     "p_if_all_fit": 0.00065,
+     "share_of_other_words": {
+      "2": 0.551,
+      "3": 0.129
+     }
+    },
+    "seven": {
+     "entries": 59,
+     "fit": 4,
+     "of": 7,
+     "found": {
+      "QA-PA3": [
+       "kappu",
+       "karpatu",
+       "ḫaṣbu"
+      ],
+      "SU-PU": [
+       "sappu",
+       "šulpu"
+      ],
+      "KA-RO-PA3": [
+       "karpatu",
+       "ḫuluppaqqu"
+      ],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": [],
+      "PU-KO": [
+       "buginnu"
+      ],
+      "DA-RO-PA": []
+     },
+     "other_words_expected": 2.17,
+     "p_other_words": 0.10756,
+     "other_nouns_expected": 2.89,
+     "p_other_nouns": 0.3047,
+     "p_if_all_fit": 5e-05,
+     "share_of_other_words": {
+      "2": 0.551,
+      "3": 0.129
+     }
+    }
+   },
+   "Hebrew": {
+    "the five": {
+     "entries": 46,
+     "fit": 3,
+     "of": 5,
+     "found": {
+      "QA-PA3": [
+       "gbyʿ",
+       "kpwr",
+       "qbʿt"
+      ],
+      "SU-PU": [
+       "sp",
+       "spl",
+       "spynh"
+      ],
+      "KA-RO-PA3": [],
+      "SU-PA3-RA": [
+       "spl"
+      ],
+      "PA-TA-QE": []
+     },
+     "other_words_expected": 0.86,
+     "p_other_words": 0.02389,
+     "other_nouns_expected": 1.94,
+     "p_other_nouns": 0.28771,
+     "p_if_all_fit": 2e-05,
+     "share_of_other_words": {
+      "2": 0.339,
+      "3": 0.059
+     }
+    },
+    "seven": {
+     "entries": 46,
+     "fit": 4,
+     "of": 7,
+     "found": {
+      "QA-PA3": [
+       "gbyʿ",
+       "kpwr",
+       "qbʿt"
+      ],
+      "SU-PU": [
+       "sp",
+       "spl",
+       "spynh"
+      ],
+      "KA-RO-PA3": [],
+      "SU-PA3-RA": [
+       "spl"
+      ],
+      "PA-TA-QE": [],
+      "PU-KO": [
+       "pk",
+       "pḥ"
+      ],
+      "DA-RO-PA": []
+     },
+     "other_words_expected": 1.25,
+     "p_other_words": 0.01324,
+     "other_nouns_expected": 2.46,
+     "p_other_nouns": 0.16384,
+     "p_if_all_fit": 0.0,
+     "share_of_other_words": {
+      "2": 0.339,
+      "3": 0.059
+     }
+    }
+   },
+   "Sumerian": {
+    "the five": {
+     "entries": 76,
+     "fit": 3,
+     "of": 5,
+     "found": {
+      "QA-PA3": [
+       "kabkul"
+      ],
+      "SU-PU": [
+       "sab",
+       "saŋbar"
+      ],
+      "KA-RO-PA3": [],
+      "SU-PA3-RA": [
+       "saŋbar"
+      ],
+      "PA-TA-QE": []
+     },
+     "other_words_expected": 1.45,
+     "p_other_words": 0.12605,
+     "other_nouns_expected": 1.72,
+     "p_other_nouns": 0.25475,
+     "p_if_all_fit": 0.00078,
+     "share_of_other_words": {
+      "2": 0.512,
+      "3": 0.144
+     }
+    },
+    "seven": {
+     "entries": 76,
+     "fit": 4,
+     "of": 7,
+     "found": {
+      "QA-PA3": [
+       "kabkul"
+      ],
+      "SU-PU": [
+       "sab",
+       "saŋbar"
+      ],
+      "KA-RO-PA3": [],
+      "SU-PA3-RA": [
+       "saŋbar"
+      ],
+      "PA-TA-QE": [],
+      "PU-KO": [],
+      "DA-RO-PA": [
+       "durbur"
+      ]
+     },
+     "other_words_expected": 2.11,
+     "p_other_words": 0.10471,
+     "other_nouns_expected": 2.03,
+     "p_other_nouns": 0.11189,
+     "p_if_all_fit": 6e-05,
+     "share_of_other_words": {
+      "2": 0.512,
+      "3": 0.144
+     }
+    }
+   },
+   "Greek": {
+    "the five": {
+     "entries": 134,
+     "fit": 3,
+     "of": 5,
+     "found": {
+      "QA-PA3": [
+       "kapi",
+       "kupo"
+      ],
+      "SU-PU": [
+       "sipu"
+      ],
+      "KA-RO-PA3": [
+       "kerepe"
+      ],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": []
+     },
+     "other_words_expected": 1.45,
+     "p_other_words": 0.13499,
+     "other_nouns_expected": 1.67,
+     "p_other_nouns": 0.2048,
+     "p_if_all_fit": 0.00112,
+     "share_of_other_words": {
+      "2": 0.465,
+      "3": 0.173
+     }
+    },
+    "seven": {
+     "entries": 134,
+     "fit": 4,
+     "of": 7,
+     "found": {
+      "QA-PA3": [
+       "kapi",
+       "kupo"
+      ],
+      "SU-PU": [
+       "sipu"
+      ],
+      "KA-RO-PA3": [
+       "kerepe"
+      ],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": [],
+      "PU-KO": [
+       "pake",
+       "pakeio",
+       "paukari",
+       "piko",
+       "puko"
+      ],
+      "DA-RO-PA": []
+     },
+     "other_words_expected": 2.09,
+     "p_other_words": 0.10975,
+     "other_nouns_expected": 2.31,
+     "p_other_nouns": 0.17183,
+     "p_if_all_fit": 9e-05,
+     "share_of_other_words": {
+      "2": 0.465,
+      "3": 0.173
+     }
+    }
+   }
+  },
+  "control": {
+   "twelve": {
+    "entries": 134,
+    "fit": 8,
+    "of": 12,
+    "found": {
+     "ti-ri-po": [
+      "turupirio"
+     ],
+     "di-pa": [
+      "depa"
+     ],
+     "qe-to": [
+      "katiri",
+      "katoro",
+      "keuterio"
+     ],
+     "pi-a2-ra": [
+      "piare",
+      "piaroede",
+      "porokio",
+      "porokoo",
+      "purauno"
+     ],
+     "ka-ti": [
+      "katiri",
+      "katoro",
+      "keuterio"
+     ],
+     "u-do-ro": [
+      "udereio"
+     ],
+     "ka-ra-re-u": [
+      "karario",
+      "karero"
+     ],
+     "a-pi-po-re-u": [
+      "epiporema"
+     ],
+     "i-po-no": [],
+     "ku-ru-su-pa3": [],
+     "ko-no-no": [],
+     "po-ro-e-ke-te-ri-ja": []
+    },
+    "other_words_expected": 2.46,
+    "p_other_words": 0.00021,
+    "other_nouns_expected": 4.68,
+    "p_other_nouns": 0.03397,
+    "p_if_all_fit": 0.0,
+    "share_of_other_words": {
+     "2": 0.41,
+     "3": 0.209,
+     "4": 0.078,
+     "5": 0.029,
+     "7": 0.0
+    }
+   },
+   "five_at_a_time": {
+    "sets": 100,
+    "both_p_at_0.01_or_less": 0,
+    "both_p_at_0.05_or_less": 16
+   }
+  }
+ },
+ "strict": {
+  "lists": {
+   "Akkadian, 2nd millennium": {
+    "the five": {
+     "entries": 100,
+     "fit": 3,
+     "of": 5,
+     "found": {
+      "QA-PA3": [
+       "kappu",
+       "karpatu",
+       "qabūtu",
+       "ḫapaltu",
+       "ḫaṣbattu"
+      ],
+      "SU-PU": [
+       "šulpu"
+      ],
+      "KA-RO-PA3": [
+       "karpatu"
+      ],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": []
+     },
+     "other_words_expected": 0.83,
+     "p_other_words": 0.03054,
+     "other_nouns_expected": 1.8,
+     "p_other_nouns": 0.26973,
+     "p_if_all_fit": 7e-05,
+     "share_of_other_words": {
+      "2": 0.268,
+      "3": 0.099
+     }
+    },
+    "seven": {
+     "entries": 100,
+     "fit": 3,
+     "of": 7,
+     "found": {
+      "QA-PA3": [
+       "kappu",
+       "karpatu",
+       "qabūtu",
+       "ḫapaltu",
+       "ḫaṣbattu"
+      ],
+      "SU-PU": [
+       "šulpu"
+      ],
+      "KA-RO-PA3": [
+       "karpatu"
+      ],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": [],
+      "PU-KO": [],
+      "DA-RO-PA": []
+     },
+     "other_words_expected": 1.2,
+     "p_other_words": 0.0964,
+     "other_nouns_expected": 2.25,
+     "p_other_nouns": 0.40559,
+     "p_if_all_fit": 0.0,
+     "share_of_other_words": {
+      "2": 0.268,
+      "3": 0.099
+     }
+    }
+   },
+   "Akkadian, literary": {
+    "the five": {
+     "entries": 59,
+     "fit": 3,
+     "of": 5,
+     "found": {
+      "QA-PA3": [
+       "kappu",
+       "karpatu",
+       "ḫaṣbu"
+      ],
+      "SU-PU": [
+       "šulpu"
+      ],
+      "KA-RO-PA3": [
+       "karpatu"
+      ],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": []
+     },
+     "other_words_expected": 0.5,
+     "p_other_words": 0.00552,
+     "other_nouns_expected": 1.08,
+     "p_other_nouns": 0.0989,
+     "p_if_all_fit": 0.0,
+     "share_of_other_words": {
+      "2": 0.189,
+      "3": 0.04
+     }
+    },
+    "seven": {
+     "entries": 59,
+     "fit": 4,
+     "of": 7,
+     "found": {
+      "QA-PA3": [
+       "kappu",
+       "karpatu",
+       "ḫaṣbu"
+      ],
+      "SU-PU": [
+       "šulpu"
+      ],
+      "KA-RO-PA3": [
+       "karpatu"
+      ],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": [],
+      "PU-KO": [
+       "buginnu"
+      ],
+      "DA-RO-PA": []
+     },
+     "other_words_expected": 0.73,
+     "p_other_words": 0.00187,
+     "other_nouns_expected": 1.27,
+     "p_other_nouns": 0.03497,
+     "p_if_all_fit": 0.0,
+     "share_of_other_words": {
+      "2": 0.189,
+      "3": 0.04
+     }
+    }
+   },
+   "Hebrew": {
+    "the five": {
+     "entries": 46,
+     "fit": 3,
+     "of": 5,
+     "found": {
+      "QA-PA3": [
+       "gbyʿ",
+       "kpwr",
+       "qbʿt"
+      ],
+      "SU-PU": [
+       "sp",
+       "spl",
+       "spynh"
+      ],
+      "KA-RO-PA3": [],
+      "SU-PA3-RA": [
+       "spl"
+      ],
+      "PA-TA-QE": []
+     },
+     "other_words_expected": 0.86,
+     "p_other_words": 0.02389,
+     "other_nouns_expected": 1.89,
+     "p_other_nouns": 0.25375,
+     "p_if_all_fit": 2e-05,
+     "share_of_other_words": {
+      "2": 0.339,
+      "3": 0.059
+     }
+    },
+    "seven": {
+     "entries": 46,
+     "fit": 4,
+     "of": 7,
+     "found": {
+      "QA-PA3": [
+       "gbyʿ",
+       "kpwr",
+       "qbʿt"
+      ],
+      "SU-PU": [
+       "sp",
+       "spl",
+       "spynh"
+      ],
+      "KA-RO-PA3": [],
+      "SU-PA3-RA": [
+       "spl"
+      ],
+      "PA-TA-QE": [],
+      "PU-KO": [
+       "pk",
+       "pḥ"
+      ],
+      "DA-RO-PA": []
+     },
+     "other_words_expected": 1.25,
+     "p_other_words": 0.01324,
+     "other_nouns_expected": 2.41,
+     "p_other_nouns": 0.16184,
+     "p_if_all_fit": 0.0,
+     "share_of_other_words": {
+      "2": 0.339,
+      "3": 0.059
+     }
+    }
+   },
+   "Sumerian": {
+    "the five": {
+     "entries": 76,
+     "fit": 1,
+     "of": 5,
+     "found": {
+      "QA-PA3": [
+       "kabkul"
+      ],
+      "SU-PU": [],
+      "KA-RO-PA3": [],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": []
+     },
+     "other_words_expected": 0.76,
+     "p_other_words": 0.57457,
+     "other_nouns_expected": 0.86,
+     "p_other_nouns": 0.63836,
+     "p_if_all_fit": 3e-05,
+     "share_of_other_words": {
+      "2": 0.268,
+      "3": 0.074
+     }
+    },
+    "seven": {
+     "entries": 76,
+     "fit": 1,
+     "of": 7,
+     "found": {
+      "QA-PA3": [
+       "kabkul"
+      ],
+      "SU-PU": [],
+      "KA-RO-PA3": [],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": [],
+      "PU-KO": [],
+      "DA-RO-PA": []
+     },
+     "other_words_expected": 1.1,
+     "p_other_words": 0.7116,
+     "other_nouns_expected": 0.95,
+     "p_other_nouns": 0.66134,
+     "p_if_all_fit": 0.0,
+     "share_of_other_words": {
+      "2": 0.268,
+      "3": 0.074
+     }
+    }
+   },
+   "Greek": {
+    "the five": {
+     "entries": 134,
+     "fit": 1,
+     "of": 5,
+     "found": {
+      "QA-PA3": [
+       "kapi"
+      ],
+      "SU-PU": [],
+      "KA-RO-PA3": [],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": []
+     },
+     "other_words_expected": 0.73,
+     "p_other_words": 0.55391,
+     "other_nouns_expected": 0.8,
+     "p_other_nouns": 0.56444,
+     "p_if_all_fit": 3e-05,
+     "share_of_other_words": {
+      "2": 0.244,
+      "3": 0.079
+     }
+    },
+    "seven": {
+     "entries": 134,
+     "fit": 2,
+     "of": 7,
+     "found": {
+      "QA-PA3": [
+       "kapi"
+      ],
+      "SU-PU": [],
+      "KA-RO-PA3": [],
+      "SU-PA3-RA": [],
+      "PA-TA-QE": [],
+      "PU-KO": [
+       "puko"
+      ],
+      "DA-RO-PA": []
+     },
+     "other_words_expected": 1.05,
+     "p_other_words": 0.28189,
+     "other_nouns_expected": 1.12,
+     "p_other_nouns": 0.31968,
+     "p_if_all_fit": 0.0,
+     "share_of_other_words": {
+      "2": 0.244,
+      "3": 0.079
+     }
+    }
+   }
+  },
+  "control": {
+   "twelve": {
+    "entries": 134,
+    "fit": 6,
+    "of": 12,
+    "found": {
+     "ti-ri-po": [],
+     "di-pa": [
+      "depa"
+     ],
+     "qe-to": [
+      "keuterio"
+     ],
+     "pi-a2-ra": [
+      "piare",
+      "piaroede"
+     ],
+     "ka-ti": [
+      "katiri",
+      "katoro"
+     ],
+     "u-do-ro": [
+      "udereio"
+     ],
+     "ka-ra-re-u": [
+      "karario",
+      "karero"
+     ],
+     "a-pi-po-re-u": [],
+     "i-po-no": [],
+     "ku-ru-su-pa3": [],
+     "ko-no-no": [],
+     "po-ro-e-ke-te-ri-ja": []
+    },
+    "other_words_expected": 1.39,
+    "p_other_words": 0.00055,
+    "other_nouns_expected": 2.38,
+    "p_other_nouns": 0.00899,
+    "p_if_all_fit": 0.0,
+    "share_of_other_words": {
+     "2": 0.258,
+     "3": 0.11,
+     "4": 0.03,
+     "5": 0.009,
+     "7": 0.0
+    }
+   },
+   "five_at_a_time": {
+    "sets": 100,
+    "both_p_at_0.01_or_less": 12,
+    "both_p_at_0.05_or_less": 31
+   }
+  }
+ }
+}

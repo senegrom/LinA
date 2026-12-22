@@ -11,7 +11,7 @@ the operational entry point for maintained code and new analysis rounds.
   external-evidence and controlled follow-up work `r617`–`r686` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Reevaluation and follow-up rounds:** `r687`–`r691` are the September 2026
-  reevaluation, and `r692`–`r752` are its follow-up rounds (`r722` was never
+  reevaluation, and `r692`–`r755` are its follow-up rounds (`r722` was never
   used). Each round is documented in
   [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
@@ -19,10 +19,10 @@ the operational entry point for maintained code and new analysis rounds.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current outcome: r617–r686 and the 2026 reevaluation r687–r752
+## Current outcome: r617–r686 and the 2026 reevaluation r687–r755
 
 The bullets below give the outcome of `r617`–`r686`. The 2026 reevaluation
-rounds `r687`–`r752` came after them; their outcomes are in
+rounds `r687`–`r755` came after them; their outcomes are in
 [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md), and
 [`STATE.md`](STATE.md) gives the current state.
 

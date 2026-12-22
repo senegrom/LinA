@@ -6210,14 +6210,18 @@ four wordings; they are mended and were not read again.
    what points 2 and 3 above already show. *(Run in part as R751, §47:
    NOT_SHOWN; Packard's shuffled values against Knossos and against the
    mainland apart have not been tried.)*
-3. *A published decipherment* (T. di Mino, *Ya Diktu*, 2026, Semitic): whether its method finds as much in a text where
-   the answer is known to be another.
+3. *A published decipherment* (T. di Mino, *Ya Diktu*, 2026, Semitic): whether
+   its method finds as much in a text where the answer is known to be another.
+   *(Answered in the main: K. Bennett's test of September 2026, with made-up
+   words and a list of English ones, and R754, §50.)*
 4. *One word, two spellings?* The surplus of shared consonants sits in the pairs of words of which one stands at Haghia
    Triada and the other elsewhere: 1.65 times as often as expected (p = 0.014), against 1.02 within Haghia Triada and
    1.22 elsewhere (a reviewer's count by the right null, post hoc). If these are the same words with another vowel,
    they would say something about names, or about dialects.
-5. *KI-RO:* whether differences such as HT 34's (100, 70, 30) stand beside KI-RO more often than beside other words
-   (§43, lead 4).
+5. *KI-RO:* whether differences such as HT 34's (100, 70, 30) stand beside
+   KI-RO more often than beside other words (§43, lead 4). *(KI-RO has a number
+   of its own on five tablets, and HT 34's list is not whole: too few for a
+   count like R753's, §49.)*
 6. *The beginnings of words.* On the current corpus the first sign of Linear A's words is easier to guess from the
    second than the last from the one before it (R692's sixth probe, 0.13 bits; p about 0.01 on that side), above all in
    words outside entries. Whether that means prefixes needs a language with prefixes as a control.
@@ -6308,6 +6312,130 @@ no sign gets a value.
 
 A look at the signs that change with each other at the beginnings and ends of words, for prefixes and endings, gave
 nothing that stands out from chance (a work count). What would help these three ways is more text.
+
+## 49. Totals without the word KU-RO (R753, registered)
+
+KU-RO's meaning is known by arithmetic alone: its number is the sum of a list. If other numbers are sums as well, the
+words beside them get a meaning in the same way. Earlier rounds had tried this on single tablets (R506, R549), never on
+the whole corpus. The rules, the script and its test were fixed by commit 0110dfa.
+
+**The count.** The first and the last number of every whole list without the word are held against the sum of all the
+others, where that is 10 or more. A number that is no total misses the sum by one, two or five steps as easily as by
+none, so that the near misses say how many fits chance gives. The method finds what is known: KU-RO's own numbers fit
+in 6 of 12 cases for 0.3 expected, and with the word taken for any other the totals of HT 9b, HT 11b, HT 104 and HT
+117a come out by the count alone (4 of 17 cases, 0.3 expected, p = 0.002).
+
+**The result.** 31 lists are whole, 29 of them from Haghia Triada, and they give 44 numbers. One fits, 0.6 are expected
+by chance, p = 0.49: NOT_SHOWN. Of the 18 numbers with smaller sums none fits, for 1.4 expected; the two faces of a
+tablet read as one list, and the uncorrected corpus, give the same picture. If the scribes had often put a total
+without the word, it would have been seen: five exact ones always, eight as loose as KU-RO's own in 65 of 100 cases,
+five of them in 31. So a few may have escaped.
+
+**The one that fits** is HT 12. Its entries are 5, 5, 1, 30, 5, 3, 1 and a sixteenth, and DA-I stands under them with
+50, which is their sum but for the sixteenth. J. Younger had noted that this "may be a total, if the small fraction (K
+1/16) is ignored". Chance may have given it, and DA-I stands besides only in a broken line of KH 13, so that it gets no
+meaning by it. HT 8, which had given the idea, does not settle it: its heads are 10 and 5, and the numbers under them
+sum to 9½ (on both faces) and 6 with the site's values of the fraction signs.
+
+**What it says.** Totals without the word are not shown; if there are any, they are few or loose.
+
+**The design** was read twice by an independent reviewer before the registration, without the outcome. The first draft
+had counted six lists that were not whole, and its control had been told the word. After that the reviewer's points
+were small. Another reviewer counted the lists and the fits with other code after the run and found the same fit. One
+list was counted against the rule: the second list of HT 100 has a fraction sign without a value, which the digital
+text writes as "double mina". Without it there are 42 cases, six within five steps, one fit, p = 0.44, and the label is
+the same. The script is pinned and stays as it is.
+
+**Looked at and left,** so that nobody has to look again:
+
+- *KI-RO on HT 123+124a.* The tablet lists olives, \*308 and KI-RO for four names. Were KI-RO what is missing from a
+  fixed share of \*308 for the olives, the two would have to grow together. They do not: KI-TA-I has 31 olives and 9¼
+  of \*308 with KI-RO, PU-VIN 31½ and 8¾, and both besides the same fraction sign, whose value is not known. So no
+  fixed share fits, whatever that sign is worth.
+- *The order of words that recur together.* In Linear B the towns of Pylos keep their order from tablet to tablet (28
+  of 32 pairs, a work count), so that a fixed order might mark a standing list. But the names of persons at Pylos keep
+  theirs too by the same rule (162 of 240, a work count), and without HT 86 and HT 95 Linear A has only 17 such pairs.
+  The test was dropped before its outcome was looked at.
+- *Totals in Cretan Hieroglyphic.* 22 documents have three numerals or more (a work count), most of them damaged: too
+  few.
+
+## 50. The names of the vessels on HT 31, and a decipherment of 2026 (R754)
+
+§46 (lead 3) asked for a test of a published decipherment. T. di Mino's *Ya Diktu* (first released in August 2026; read
+here in the version of December) takes Linear A for a Semitic language. It is the most thorough proposal of its kind:
+60 pages, with an open corpus, a lexicon and programs (github.com/plasma-ai/kaphtor), and its counts are careful. This
+round looks at what its case rests on, and counts for itself the one part that can be counted fairly: the names of the
+vessels on HT 31, four of which C. H. Gordon had taken for Semitic (1966, § 115). It is post hoc and gives no label.
+
+1. *The rules of spelling* had been tested before this round, by K. Bennett (github.com/kbennett2000/linear-a-check,
+   September 2026), on the version of that time. Bennett wrote the rules down and let a program look for Hebrew roots.
+   Of Linear A's own words 99.3% match at least one, of the same words with their signs shuffled 97.9%, of made-up
+   words 98.2%; and of 27 sounds for \*301, for which *na* is said to be the only one that fits, 26 fit 19 of the 20
+   words. (Bennett's numbers; they were not counted again here.) So a match with a root says nothing by itself. Bennett
+   also found four readings that stay tight by rules which the paper states for other words, and draws no conclusion on
+   the language. The test used made-up words and a list of English ones, no text of a known language, so that lead 3 is
+   answered in the main.
+2. *The words with a known meaning.* The version of December brings a test of its own. Eight words "whose meanings are
+   fixed pre-linguistically" are compared with short lists of words from four groups of languages. Semitic wins, with p
+   = 0.0001 and odds of about 794,000 to 1. The same procedure finds Greek for Linear B, and without A-KA-NU, KU-NI-SU
+   and KA-DI Semitic still wins (p = 0.0001). Its code was read here and not run. Two things weaken it. First, the
+   meaning of four of the eight comes from the Semitic likeness itself. A-KA-NU, "bowl", is cut out of A-KA-NU-ZA-TI,
+   which is inked inside a cup (KN Zc 7). KU-NI-SU, "wheat", stands in lists beside other words that have grain as well
+   (HT 86, HT 95). KA-DI, "jar", stands before wine (ZA 15b), and PA-RA, "grain", over a list of grain (HT 128a). (Nor
+   do the sums fix KI-RO's "deficit": R750.) Second, the lists hold the answers. For seven of the eight the Semitic
+   list has the very word that the paper reads there (*aganu*, *suppu*, *kunišu*, *kadu*, *barru*, *kullu*, *kilu*),
+   and the Greek list has all six words of the control (*tosos*, *ophelos*, *tripos*, *depas*, *sitos*, *woinos*), so
+   that the control shows little. Dealing the consonants anew then only shows that words chosen for their likeness are
+   alike. A second test there draws its lists from dictionaries by a rule, which is much better. It finds Akkadian for
+   Linear A (eight words, p about 0.01 by each of two chance levels), Greek for Linear B, and Semitic again without
+   A-KA-NU, KU-NI-SU and KA-DI (p = 0.0002 by one level). It keeps A-KA-NU and KU-NI-SU among the eight. It was not
+   counted again here and stays open.
+3. *What the context gives.* A drawing gives a meaning without any likeness. HT 31 writes five words on or beside drawn
+   vessels: QA-PA₃, SU-PU, KA-RO-PA₃, SU-PA₃-RA and PA-TA-QE. By the rule that such comparisons use (the consonants
+   agree in their order, the vowels are free) four of the five fit one of 100 Akkadian names of vessels of the second
+   millennium: SU-PU fits *šappu* and four others, KA-RO-PA₃ *karpatu* and two others (Gordon had thought of *karpu*),
+   QA-PA₃ *kappu* and seven others, SU-PA₃-RA *saplu* and one other. That looks like much. But 48% of all other words
+   of two signs in Linear A fit one of the 100 as well, and 17% of those of three signs, so that 1.5 of five would be
+   expected (p = 0.02). And if the names of vessels are exchanged for a hundred other Akkadian nouns of the same
+   lengths, these fit 3.6 of the five on average. So the five are no more like names of *vessels* than like other
+   Akkadian nouns; they are short words with common consonants. Literary Akkadian, Hebrew, Sumerian and Greek give
+   three of the five each. The best case for Semitic is literary Akkadian with the first vowel agreeing as well: three
+   of the five, for 0.5 expected by other words (p = 0.006) and 1.1 by other nouns (p = 0.10).
+4. *The known case.* Would the same count know Linear B's names of vessels for Greek? Of the handbook's twelve, eight
+   fit one of 134 Greek names of vessels, where other words of Linear B give 2.5 and other Greek words 4.7. So twelve
+   names just show it (p = 0.03), and five do not: of 100 sets of five none passes at 0.01. If the first vowel has to
+   agree as well, 12 of 100 do.
+
+What it says: the best known argument for Semitic words in Linear A cannot be decided with five names. The likenesses
+are there, and other Akkadian nouns give nearly as many. It does not say that the names are not Semitic; names of
+vessels travel with the vessels. Nor does it say what the language is. (That \*301 is a second sign for *na* is not
+excluded either. Both stand in one word three times, in TA-NA-I-\*301-TI, TA-NA-I-\*301-U-TI-NU and \*301-NA, where
+chance would give 1.5, a work count.)
+
+## 51. Counted or measured? The rows that do not say of what (R755)
+
+In about six of ten rows with a number no known sign says what the number counts (§46). The number itself says
+something. People and animals nearly always come in whole numbers; grain, oil and wine are measured, and their numbers
+often have a fraction. R431 had shown this on rows whose goods are known. Here it is put to use on the others. The
+round is post hoc: its numbers were seen while it was planned.
+
+**The known rows.** A known sign stands in 592 of 1,478 rows or in the heading over them, 40%. Of the rows with people,
+animals or cloth 4 of 95 have a fraction, of those with grain, oil, wine, figs, olives or spices 177 of 477, from 21%
+with grain to 68% with spices. So of 181 known rows with a fraction 177 are of measured goods, 98%.
+
+**The others.** Of the 886 rows without a known sign 199 have a fraction, 22%. By the known rows' rate about 37 of the
+199 could be counted things, and up to about 90 within the uncertainty of that rate, which rests on four rows; so more
+than half, and probably four in five, hold something that was measured. A sign says it in 592 of the 1,478 rows, and a
+fraction makes it probable in 199 more, 13%.
+
+**What it does not say.** Not what was measured. And a row without a fraction tells little, since most rows of measured
+goods have none. A first plan had asked for the share of measured goods among all the 886 rows, from their share of
+fractions. On known rows from which the sign had been taken away that estimate missed by up to 40 points and more,
+because the rows of one tablet hang together (a work count), and it was dropped before it was made.
+
+**Leads.** Those of §46 stay open but for 1, 2 (in part) and 3 (in the main). One comes from this round: di Mino's
+second test, whose lists are drawn from dictionaries by a rule, could be counted again with words whose meaning comes
+from the context alone.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

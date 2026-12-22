@@ -55,7 +55,8 @@ What is computed here (each part a function; the corpus is the current layer).
    made-up words start with two signs of a tested word and mostly go on like it, so that they copy the beginnings it
    then looks for. copied() counts how many of their matches do.
 11. formula(): R462's pairs of slots of the libation formula, on the digital text and on the current corpus.
-12. committed(): the values that are read from the reports of R688, R696, R711, R724, R744, R747, R748, R749 and R751.
+12. committed(): the values that are read from the reports of R688, R696, R711, R724, R744, R747, R748, R749, R751,
+    R753, R754 and R755.
 (R751, run after this script was first written, brought two sentences of the paper: what Linear A's own common syllables
 would give for the eleven words and for the five names.)
 
@@ -592,6 +593,9 @@ def committed() -> dict:
         "seals_of_the_six": {"each_sign_on": {t: len(r749["table"][t]) for t in SIX}, "seals": len(on_seal),
                              "with_more_than_one": sum(n > 1 for n in on_seal.values())},
         "places_in_linear_b": sorted(PLACES & linear_b("lexicon")),
+        "names_of_vessels": report("r754/names_of_vessels.json")["loose"],
+        "without_the_word": report("r753/totals_without_the_word.json"),
+        "counted_or_measured": report("r755/counted_or_measured.json"),
         "own_syllables_give": {"words_alike": alike, "names_of_the_accounts": report("r751/after_the_run.json")[
             "names_of_either_list"]["times_ratio"]},
         "seals_shared": {"*301 with ZE": round(lap("*301", "ZE"), 2),
@@ -637,6 +641,11 @@ def sentences(d: dict) -> list:
     pairs = lambda result: f"{result['consonant']['times_chance']:.1f}"
     e89, w104 = x["HT 89, entries"], x["HT 104, words and whole numbers"]
     both, exact, five = d["written_alike"], d["whole_names"], k["own_syllables_give"]["words_alike"]
+    vessels = k["names_of_vessels"]["lists"]["Akkadian, 2nd millennium"]["the five"]
+    hidden = k["without_the_word"]
+    by_kind, unnamed = k["counted_or_measured"]["known_case"], k["counted_or_measured"]["rest"]
+    (m_n, m_f), (c_n, c_f) = ((by_kind[x]["rows"], by_kind[x]["with_a_fraction"]) for x in ("MEASURED", "COUNTED"))
+    t1, covered = hidden["current"]["T1"], hidden["design"]["controls"]["the_word_taken_for_any_other"]
     return [
         ("Summary", say("make up about half of everything written that is not damaged; seven in ten of these are "
                         "numbers", 46 <= u["can_be_followed"][1] <= 54 and 67 <= u["numbers_among_them_pct"] <= 73),
@@ -670,6 +679,15 @@ def sentences(d: dict) -> list:
                   f"{x['HT 122, KU-RO'][1]} and the {' '.join(x['HT 122, after the first KU-RO'])} that stands after "
                   "the first of them", int(x["HT 122, PO-TO-KU-RO"])
                   == sum(map(int, x["HT 122, KU-RO"] + x["HT 122, after the first KU-RO"]))), "R750"),
+        ("2", f"In {hidden['design']['lists']} whole lists we could test {t1['cases']} first or last numbers", "R753"),
+        ("2", say(f"{word(t1['fit']).capitalize()} is the sum of the others but for a sixteenth, on HT 12, "
+                  "as J. Younger had noted; chance alone gives "
+                  f"{t1['expected']} (p = {t1['p']:.2f}). So no such habit is shown",
+                  t1["label"] == "NOT_SHOWN" and [f["document"] for f in t1["found"]] == ["HT12"]), "R753"),
+        ("2", say(f"with the word covered it finds {word(covered['fit'])} of KU-RO's own totals, where chance gives "
+                  f"{covered['expected']}", covered["p"] < 0.01), "R753"),
+        ("2", say("those are often off, and a few silent ones like them could have escaped us",
+                  hidden["design"]["power"]["5"]["as_sloppy_as_ku_ro"] < 0.5), "R753"),
         ("2", say("KI-RO is usually read as \"owed\". One tablet fits: HT 34 has "
                   f"{x['HT 34, before KI-RO'][0]}, {x['HT 34, before KI-RO'][1]} and then KI-RO with "
                   f"{x['HT 34, KI-RO']}. That is one case, and the sums do not decide whether it is right",
@@ -680,19 +698,25 @@ def sentences(d: dict) -> list:
                   "exception, on HT 88, is a word after the sign for figs", r["not_word_first"] == ["HT88"]
                   and far[0] == far[1] and x["HT 88, after the sign for figs"] == ["KI-KI-NA"]), "R750"),
         ("2", say(f"{word(len(twice['pairs_with_three_or_more'])).capitalize()} pairs of tablets share three or more "
-                  "words: HT 86 and HT 95 share six, HT 10 and HT 85, HT 85 and HT 122 and ZA 4 and ZA 15 four each, "
-                  "HT 9 and HT 122 and HT 87 and HT 117 three each", twice["pairs_with_three_or_more"] == [
+                  "words: HT 86 and 95 share six; HT 10 and 85, HT 85 and 122, ZA 4 and 15 four each; HT 9 and 122, "
+                  "HT 87 and 117 three each", twice["pairs_with_three_or_more"] == [
                       ["HT86", "HT95", 6], ["HT10", "HT85", 4], ["HT122", "HT85", 4], ["ZA15", "ZA4", 4],
                       ["HT117", "HT87", 3], ["HT122", "HT9", 3]]), "R750"),
         ("2", say("If the words are dealt anew among the tablets, there is mostly no such pair",
                   twice["sets_without_such_a_pair_pct"] >= 80 and twice["most_such_pairs"] < 5), "R750"),
         ("2", say("In about four of ten rows with a number such a sign stands in the row or in the heading over it; in "
                   "the others we do not know what is counted", 37 <= d["counted_rows"]["pct"] <= 43), "R750"),
+        ("2", say(f"people and animals nearly always come in whole numbers ({c_f} of {c_n} rows have a fraction), "
+                  f"grain, oil, wine, figs, olives and spices do not ({m_f} of {m_n}). Of the {unnamed['rows']} rows "
+                  f"without a sign {unnamed['with_a_fraction']} have a fraction; up to a fifth of these, or more, "
+                  "could still be counted things",
+                  0.15 < unnamed["of_these_could_be_counted"] / unnamed["with_a_fraction"] < 0.2
+                  and unnamed["within_the_limits_of_the_rate"][1] < unnamed["with_a_fraction"] / 2), "R431, R755"),
         ("2", f"the largest numbers stand with grain, {sums['grain']:,} in all, against {sums['figs']} with figs, "
               f"{sums['oil']} with oil and {sums['wine']} with wine", "R475, R747"),
         ("2", f"The corpus has {word(q['different'])} different signs for fractions", "R750"),
-        ("2", say(f"HT 104 has three entries, {w104[0][0]} with {w104[0][1]} and J, {w104[1][0]} with {w104[1][1]} and "
-                  f"J and {w104[2][0]} with {w104[2][1]}, and then KU-RO with {x['HT 104, KU-RO']}. The whole numbers "
+        ("2", say(f"HT 104 has three entries, with {w104[0][1]} and J, {w104[1][1]} and J, and {w104[2][1]}, "
+                  f"and then KU-RO with {x['HT 104, KU-RO']}. The whole numbers "
                   f"make {x['HT 104, sum of the whole numbers']}, so the two signs J make one, and J is ½",
                   x["HT 104, J"] == 2 and len(w104) == 3
                   and int(x["HT 104, KU-RO"]) == x["HT 104, sum of the whole numbers"] + 1), "R468, R750"),
@@ -710,9 +734,9 @@ def sentences(d: dict) -> list:
               "a vessel, on the others mostly a sign that is not understood", "R473, R750"),
         ("2", f"J, the commonest fraction sign, stands at {word(q['sites_with_j'])} of them", "R541, R750"),
         ("2", say(f"stand on {o['haghia_triada'][0]} of the {o['haghia_triada'][1]} sides of tablets with a number "
-                  f"from Haghia Triada, and on {word(o['elsewhere'][0])} of as many from elsewhere. If the two groups "
-                  f"differed only in how much is broken off, one would expect {round(o['expected_elsewhere'])}, by "
-                  "Haghia Triada's rate at each degree of damage", o["haghia_triada"][1] == o["elsewhere"][1]),
+                  f"from Haghia Triada, and on {word(o['elsewhere'][0])} of as many from elsewhere. If the sides from "
+                  "elsewhere had such words as often as equally damaged ones from Haghia Triada, there would be "
+                  f"{round(o['expected_elsewhere'])}", o["haghia_triada"][1] == o["elsewhere"][1]),
          "R547, R750"),
         ("2", say(f"{o['elsewhere_of_the_same_date'][1]} of the sides from elsewhere are of the same date (LM IB, the "
                   f"phase that ends about 1450 BC), and {word(o['elsewhere_of_the_same_date'][0])} of these has such a "
@@ -741,15 +765,15 @@ def sentences(d: dict) -> list:
               "least once", "R747"),
         ("4", say("Words that differ in one sign only, such as A-KA-RA and A-KA-RU, share the consonant of that sign "
                   f"{pairs(kept['linear_a'])} times as often as by chance (p below 0.02), and as often in Linear B. "
-                  "This allows for signs that stand in many such pairs, an allowance made afterwards; without it the "
+                  "(An allowance for signs that stand in many such pairs was made afterwards; without it the "
                   "numbers are higher", 0.005 < kept["linear_a"]["consonant"]["p"] < 0.02
                   and pairs(kept["linear_a"]) == pairs(kept["linear_b"])
                   and all(v[n][z]["times_chance"] > kept[n]["consonant"]["times_chance"] + 0.1
                           for n in ("linear_a", "linear_b") for z in two)), "R687, R750"),
-        ("4", say("By the rule fixed before the test the question is undecided, because the effect was not found at "
-                  "Haghia Triada alone nor elsewhere alone, where the words are few",
+        ("4", say("By the rule fixed beforehand the question is undecided, because neither Haghia Triada alone nor the "
+                  "other sites alone show the effect, where the words are few",
                   min(min(v["linear_a"][y]["p_of_the_halves"]) for y in two) > 0.05), "R687"),
-        ("4", say("does not speak for the vowels", kept["linear_a"]["vowel"]["p"] > 0.05), "R750"),
+        ("4", say("for the vowels it finds no such effect", kept["linear_a"]["vowel"]["p"] > 0.05), "R750"),
         ("4", f"this shows in {ends['samples_found']} of {ends['samples']} samples", "R706, R711"),
         ("4", say("In Linear A it does not show", ends["p_linear_a"] > 0.05), "R706, R711"),
         ("4", say(f"no pair of vowels is preferred ({ends['vowel_pairs']} pairs of words, p = {ends['vowels_p']})",
@@ -764,29 +788,28 @@ def sentences(d: dict) -> list:
         ("4", say(f"{word(len(both['found'])).capitalize()} words of three or more signs are written alike in the two "
                   "scripts, among them KI-DA-RO, DA-I-PI-TA and three names of places; if the consonants of the signs "
                   "are exchanged at random and the vowels kept, it is "
-                  f"{word(round(both['mean_of_the_sets']))} (p below 0.001)",
+                  f"{word(round(both['mean_of_the_sets']))} (p below 0.001; counted afterwards)",
                   both["p"] < 0.001 and {"KI-DA-RO", "DA-I-PI-TA", *k["places_in_linear_b"]} <= set(both["found"])),
          "R683, R750"),
-        ("4", say(f"Linear A's own common syllables would give about {word(round(five['expected']))} such words "
-                  f"({five['own']:.1f} if they are put together at random; real words of {five['languages']} other "
-                  "languages meet half as many again), and by the rule that we had fixed beforehand "
-                  f"{word(five['linear_a'])} are not enough "
-                  f"(p = {five['p']:.3f}, where we ask for 0.01)", five["label"] == "NOT_SHOWN"
-                  and 1.4 < five["ratio"] < 1.6
+        ("4", say("words made of Linear A's common syllables would be met about "
+                  f"{word(round(five['expected']))} times, by our estimate from {five['languages']} other "
+                  f"languages, and by the rule fixed beforehand {word(five['linear_a'])} is not clearly more "
+                  f"(p = {five['p']:.3f}; we ask for 0.01)", five["label"] == "NOT_SHOWN"
                   and five["linear_a"] == len(both["found"])), "R751"),
-        ("4", say(f"{word(len(exact['whole'])).capitalize()} words of the accounts are written exactly like names in "
-                  f"Linear B: {listed(exact['whole'])}, {word(len(exact['in_both_lists_of_names']))} of them in both "
-                  f"lists. Linear A's own common syllables would give about "
-                  f"{word(round(k['own_syllables_give']['names_of_the_accounts']))}",
-                  exact["sets_with_as_many"][0] == 0), "R644, R696, R750, R751"),
-        ("4", say(f"An earlier count had found nothing ({names['r696']['found']} against "
-                  f"{names['r696']['by_its_made_up_words']:.0f}), but its made-up words mostly copied the real ones",
+        ("4", say(f"{word(len(exact['whole'])).capitalize()} of the {word(len(both['found']))} words that both scripts "
+                  "write alike stand in the accounts and are written like names in Linear B: "
+                  f"{listed(exact['whole'])}, {word(len(exact['in_both_lists_of_names']))} of them in both "
+                  f"lists; about {word(round(k['own_syllables_give']['names_of_the_accounts']))} would be expected",
+                  exact["sets_with_as_many"][0] == 0 and set(exact["whole"]) <= set(both["found"])),
+         "R644, R696, R750, R751"),
+        ("4", say("An earlier count of ours had found nothing, but its made-up words mostly copied the real ones",
                   exact["of_these_copied_pct"] > 75 and names["r696"]["label"] == "EQUATIONS_NOT_ENRICHED"),
          "R696, R711, R750"),
         ("4", say(f"The lean is as large as if a quarter of these beginnings ({names['size'][0]}) came from those "
                   "names", 0.2 < names["size"][0] < 0.3), "R704, R748"),
-        ("4", say("We count this as shown only if p stays below 0.01 in each of three ways of counting. On the "
-                  f"corrected corpus it does, just ({names['p'][0]} at most); on the uncorrected one, where we first "
+        ("4", say("By a rule that we wrote after we had seen the lean, we count it as shown if p stays below 0.01 in "
+                  "each of three ways of counting. On the corrected corpus it just does "
+                  f"({names['p'][0]} at most); on the uncorrected one, where we first "
                   f"saw the lean, it does not ({names['p'][1]}, with a size of {names['size'][1]:.2f})",
                   names["r704s_rule"] == ["FORMANT_LINK_CALIBRATED", "INDETERMINATE"]), "R692, R704, R748"),
         ("4", "Linear A's words outside the accounts show no such lean, though by the same rule the difference between "
@@ -800,7 +823,7 @@ def sentences(d: dict) -> list:
         ("4", f"nearly all of the {names['languages']} are living languages", "R748"),
         ("4", say("Modern Greek was expected to lean to Linear B's ordinary words, and did not",
                   names["greek_surplus"] > 0), "R748"),
-        ("4", "where our spelling of a language is wrong, this would hide a lean and not create one", "R748"),
+        ("4", "a wrong spelling would hide a lean and not create one", "R748"),
         ("4", say("Three names are written with the same signs in Linear B: PA-I-TO, which is Phaistos, SE-TO-I-JA, "
                   "a place on the tablets of Knossos and probably here too, and SU-KI-RI-TA, probably Sybrita",
                   len(k["places_in_linear_b"]) == 3), "R466, R750"),
@@ -813,18 +836,27 @@ def sentences(d: dict) -> list:
         ("4", f"of the {k['readings']['cases']} cases that we tried only {word(k['readings']['could_have_passed'])} "
               "could have passed at all", "R688"),
         ("4", f"lets only {word(k['readings']['gods'][0])} of {word(k['readings']['gods'][1])} gods pass", "R724"),
-        ("5", "We tried three ways to these; with the few texts there are none of them leads anywhere", "R752"),
+        ("4", say(f"{word(vessels['fit'])} of the {word(vessels['of'])} find a match among a hundred Akkadian names of "
+                  "vessels of the second millennium, KA-RO-PA₃ for instance in *karpatu*", vessels["entries"] == 100
+                  and "karpatu" in vessels["found"]["KA-RO-PA3"]), "R754"),
+        ("4", f"other words of Linear A give {vessels['other_words_expected']:.1f} (p = "
+              f"{vessels['p_other_words']:.2f})", "R754"),
+        ("4", f"a hundred other Akkadian nouns give {vessels['other_nouns_expected']:.1f}", "R754"),
+        ("4", "one of them with lists drawn from dictionaries (p about 0.01)", "R754"),
+        ("4", say("five of Linear B's names of vessels do not show in this way that its language is Greek",
+                  k["names_of_vessels"]["control"]["five_at_a_time"]["both_p_at_0.01_or_less"] == 0), "R754"),
+        ("5", "the first tells few signs even in Linear B's much longer list", "R752"),
         ("5", "The endings speak against Greek, and against any language whose names would show endings as regular in "
               "this script", "R690, R706"),
-        ("5", "Whether the scribes wrote dates. We found none, but have no known case to show that our search would "
-              "have found one", "R522"),
-        ("5", "We found no amount that is entered again elsewhere more often than chance allows", "R520"),
+        ("5", "We found no dates, and amounts come back on other tablets no more often than chance allows",
+         "R520, R522"),
         ("5", say("Early and late tablets differ above all in one sign, \\*180, which stands only on early ones, in "
                   "two rooms", len(k["dates"]["rooms"]) == 2 and not k["dates"]["late_with_it"]
                   and k["dates"]["verdict"] == "DIFFERENCE_CONFOUNDED"), "R744"),
         ("5", say("But no site has signs for goods on tablets of both times", not k["dates"]["early_and_late_sites"]),
          "R744"),
-        ("Works cited", f"(the lists of the {names['languages']} languages)", "R748"),
+        ("Works cited", f"(the lists of the {names['languages']} and of the {five['languages']} languages)",
+         "R748, R751"),
     ]
 
 

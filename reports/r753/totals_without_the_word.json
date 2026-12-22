@@ -1,0 +1,290 @@
+{
+ "round": "r753",
+ "registered": true,
+ "design": {
+  "faces": 460,
+  "with_three_numbers_or_more": 198,
+  "lists": 31,
+  "at_haghia_triada": 29,
+  "cases": 44,
+  "controls": {
+   "lists_that_the_word_closes": 13,
+   "its_own_numbers": {
+    "cases": 12,
+    "within_five_steps": 9,
+    "fit": 6,
+    "expected": 0.3,
+    "p": 3.718954425270158e-05
+   },
+   "its_own_misses": [
+    -33,
+    -20,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    170
+   ],
+   "the_word_taken_for_any_other": {
+    "cases": 17,
+    "within_five_steps": 7,
+    "fit": 4,
+    "expected": 0.3,
+    "p": 0.0019074600412753598,
+    "found": [
+     "HT104 END",
+     "HT117a END",
+     "HT11b END",
+     "HT9b END"
+    ]
+   }
+  },
+  "power": {
+   "0": {
+    "exact": 0.001,
+    "as_sloppy_as_ku_ro": 0.001
+   },
+   "3": {
+    "exact": 0.455,
+    "as_sloppy_as_ku_ro": 0.096
+   },
+   "4": {
+    "exact": 0.988,
+    "as_sloppy_as_ku_ro": 0.212
+   },
+   "5": {
+    "exact": 1.0,
+    "as_sloppy_as_ku_ro": 0.309
+   },
+   "8": {
+    "exact": 1.0,
+    "as_sloppy_as_ku_ro": 0.654
+   },
+   "12": {
+    "exact": 1.0,
+    "as_sloppy_as_ku_ro": 0.868
+   }
+  }
+ },
+ "current": {
+  "T1": {
+   "cases": 44,
+   "within_five_steps": 7,
+   "fit": 1,
+   "expected": 0.6,
+   "p": 0.48684188176929316,
+   "label": "NOT_SHOWN",
+   "found": [
+    {
+     "document": "HT12",
+     "which": "END",
+     "number": "50",
+     "sum_of_the_others": "801/16",
+     "numbers": [
+      "5",
+      "5",
+      "1",
+      "30",
+      "5",
+      "3",
+      "1",
+      "1/16",
+      "50"
+     ],
+     "words": [
+      "DA-I"
+     ],
+     "stand_there_without_a_fit": {
+      "DA-I": 0
+     }
+    }
+   ],
+   "words_that_stand_with_totals": []
+  },
+  "beside": {
+   "smaller sums": {
+    "cases": 18,
+    "within_five_steps": 14,
+    "fit": 0,
+    "expected": 1.4,
+    "p": 0.9999999999999996,
+    "found": []
+   },
+   "faces read as one": {
+    "cases": 36,
+    "within_five_steps": 6,
+    "fit": 1,
+    "expected": 0.5,
+    "p": 0.4355260699462225,
+    "found": [
+     {
+      "document": "HT12",
+      "which": "END",
+      "number": "50",
+      "sum_of_the_others": "801/16",
+      "numbers": [
+       "5",
+       "5",
+       "1",
+       "30",
+       "5",
+       "3",
+       "1",
+       "1/16",
+       "50"
+      ],
+      "words": [
+       "DA-I"
+      ],
+      "stand_there_without_a_fit": {
+       "DA-I": 0
+      }
+     }
+    ]
+   },
+   "HT 8": [
+    [
+     "HT8a",
+     "END",
+     "1/2",
+     "18",
+     -18
+    ],
+    [
+     "HT8b",
+     "END",
+     "1/2",
+     "21/2",
+     -10
+    ],
+    [
+     "HT8a",
+     "HEAD",
+     "10",
+     "17/2",
+     1
+    ],
+    [
+     "HT8b",
+     "HEAD",
+     "5",
+     "6",
+     -1
+    ]
+   ]
+  }
+ },
+ "uncorrected": {
+  "T1": {
+   "cases": 41,
+   "within_five_steps": 7,
+   "fit": 1,
+   "expected": 0.6,
+   "p": 0.48684188176929316,
+   "label": "NOT_SHOWN",
+   "found": [
+    {
+     "document": "HT12",
+     "which": "END",
+     "number": "50",
+     "sum_of_the_others": "801/16",
+     "numbers": [
+      "5",
+      "5",
+      "1",
+      "30",
+      "5",
+      "3",
+      "1",
+      "1/16",
+      "50"
+     ],
+     "words": [
+      "DA-I"
+     ],
+     "stand_there_without_a_fit": {
+      "DA-I": 0
+     }
+    }
+   ],
+   "words_that_stand_with_totals": []
+  },
+  "beside": {
+   "smaller sums": {
+    "cases": 17,
+    "within_five_steps": 14,
+    "fit": 0,
+    "expected": 1.4,
+    "p": 0.9999999999999996,
+    "found": []
+   },
+   "faces read as one": {
+    "cases": 34,
+    "within_five_steps": 8,
+    "fit": 1,
+    "expected": 0.7,
+    "p": 0.5334926197902665,
+    "found": [
+     {
+      "document": "HT12",
+      "which": "END",
+      "number": "50",
+      "sum_of_the_others": "801/16",
+      "numbers": [
+       "5",
+       "5",
+       "1",
+       "30",
+       "5",
+       "3",
+       "1",
+       "1/16",
+       "50"
+      ],
+      "words": [
+       "DA-I"
+      ],
+      "stand_there_without_a_fit": {
+       "DA-I": 0
+      }
+     }
+    ]
+   },
+   "HT 8": [
+    [
+     "HT8a",
+     "END",
+     "1/2",
+     "18",
+     -18
+    ],
+    [
+     "HT8b",
+     "END",
+     "1/2",
+     "21/2",
+     -10
+    ],
+    [
+     "HT8a",
+     "HEAD",
+     "10",
+     "17/2",
+     1
+    ],
+    [
+     "HT8b",
+     "HEAD",
+     "5",
+     "6",
+     -1
+    ]
+   ]
+  }
+ }
+}
