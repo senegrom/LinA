@@ -12,7 +12,7 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r750` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r752` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -155,7 +155,8 @@ close an alternation-based route to consonant-series hypotheses for unvalued
 signs (R689 failed its Linear B control; R691's corrected likelihood shows the
 route carries no series information once sign frequency is conditioned on, but
 its expected value counts pairs of a sign with itself; without them the
-partners do carry some, so that the route has to be tested again: R750).
+partners do carry some: R750; with the right expected value the control on
+Linear B fails still: R752).
 R692 is a six-probe language-typology battery (onomastic formants shared with
 Linear B names, phonological list ordering, position-restricted sign
 inventories, reduplication, register sub-inventory, directional conditional
@@ -1715,6 +1716,16 @@ in under half a minute. `tests/test_r750_short_paper.py` makes the report again,
 holds the paper to the sentences in both directions; it also holds README, ABSTRACT, FINDINGS and STATE to the headline
 that the user decided on 2026-12-22, and README and the paper to have no number for a language family. (`r543_…py`,
 which is not used here, stops on the current corpus since R746 wrote Arkhanes for Arkhalkhori.)
+
+`r751_words_in_both_scripts.py` (registered: `../docs/R751_WORDS_IN_BOTH_SCRIPTS_REGISTRATION.md`) asks whether Linear
+A's words stand in Linear B more often than their signs alone would give. It needs `LINA_NORTHEURALEX` (R748's two
+files), and takes half a minute. The script and its test are pinned by the registration; do not edit them.
+`r751_after_the_run.py` (post hoc) puts the five names of the accounts to the same count.
+
+`r752_signs_without_a_sound.py` (post hoc) measures three ways to the signs that have only a number: from the signs a
+sign changes with (on Linear B, where the answers are known, down to Linear A's size), from near-equal words on tablets
+that share words, and from words of Linear B that agree in all the other signs. No sign gets a value. It takes about
+half a minute.
 
 ## Cretan Hieroglyphic legacy guard
 

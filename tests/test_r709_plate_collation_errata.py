@@ -110,7 +110,7 @@ class R709Outputs(unittest.TestCase):
                 self.assertIn(n, block, rid)
         self.assertGreater(present, 40)
         ledger = json.loads(LEDGER.read_text(encoding="utf-8"))
-        self.assertEqual(ledger["edition"], "5.7")            # 5.4; since R747, R748 and R750 sentences of the preface
+        self.assertEqual(ledger["edition"], "5.8")            # 5.4; since then (R747 to R752) sentences of the preface
         self.assertRegex(ledger["input_hashes"]["r709_collation"], r"^[0-9a-f]{64}$")
 
     def test_results_transcript(self):

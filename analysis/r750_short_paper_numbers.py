@@ -55,7 +55,9 @@ What is computed here (each part a function; the corpus is the current layer).
    made-up words start with two signs of a tested word and mostly go on like it, so that they copy the beginnings it
    then looks for. copied() counts how many of their matches do.
 11. formula(): R462's pairs of slots of the libation formula, on the digital text and on the current corpus.
-12. committed(): the values that are read from the reports of R688, R696, R711, R724, R744, R747, R748 and R749.
+12. committed(): the values that are read from the reports of R688, R696, R711, R724, R744, R747, R748, R749 and R751.
+(R751, run after this script was first written, brought two sentences of the paper: what Linear A's own common syllables
+would give for the eleven words and for the five names.)
 
 What is not done. No status, verdict or tier is issued again; no reading or value follows.
 Usage: r750_short_paper_numbers.py    (standard library only; under half a minute)
@@ -550,6 +552,10 @@ def committed() -> dict:
                                             "r724/theonym_positive_control.json"))
     r744, r748 = report("r744/commodity_mix_by_date.json"), report("r748/other_languages_control.json")
     r749 = report("r749/seals_of_the_nodules.json")
+    r751 = report("r751/words_in_both_scripts.json")
+    alike = r751["current"]["questions"]["T1 whole words"]
+    alike |= {"own": round(alike["expected"] / r751["ratio"]["whole"], 2), "ratio": r751["ratio"]["whole"],
+              "languages": r751["languages"]}
     invented = sum(r["category"] == "CONTROL" for r in r688["census_rows"])
     lap = lambda a, b: r749["overlap"].get(f"{a} {b}", r749["overlap"].get(f"{b} {a}"))
     on_seal = collections.Counter(s for t in SIX for s in r749["table"][t])
@@ -586,6 +592,8 @@ def committed() -> dict:
         "seals_of_the_six": {"each_sign_on": {t: len(r749["table"][t]) for t in SIX}, "seals": len(on_seal),
                              "with_more_than_one": sum(n > 1 for n in on_seal.values())},
         "places_in_linear_b": sorted(PLACES & linear_b("lexicon")),
+        "own_syllables_give": {"words_alike": alike, "names_of_the_accounts": report("r751/after_the_run.json")[
+            "names_of_either_list"]["times_ratio"]},
         "seals_shared": {"*301 with ZE": round(lap("*301", "ZE"), 2),
                          "*301 with KA, KU, RO, SI": round(max(lap("*301", s) for s in ("KA", "KU", "RO", "SI")), 2)}}
 
@@ -628,7 +636,7 @@ def sentences(d: dict) -> list:
     listed = lambda ts: f"{', '.join(ts[:-1])} and {ts[-1]}"
     pairs = lambda result: f"{result['consonant']['times_chance']:.1f}"
     e89, w104 = x["HT 89, entries"], x["HT 104, words and whole numbers"]
-    both, exact = d["written_alike"], d["whole_names"]
+    both, exact, five = d["written_alike"], d["whole_names"], k["own_syllables_give"]["words_alike"]
     return [
         ("Summary", say("make up about half of everything written that is not damaged; seven in ten of these are "
                         "numbers", 46 <= u["can_be_followed"][1] <= 54 and 67 <= u["numbers_among_them_pct"] <= 73),
@@ -759,13 +767,20 @@ def sentences(d: dict) -> list:
                   f"{word(round(both['mean_of_the_sets']))} (p below 0.001)",
                   both["p"] < 0.001 and {"KI-DA-RO", "DA-I-PI-TA", *k["places_in_linear_b"]} <= set(both["found"])),
          "R683, R750"),
+        ("4", say(f"Linear A's own common syllables would give about {word(round(five['expected']))} such words "
+                  f"({five['own']:.1f} if they are put together at random; real words of {five['languages']} other "
+                  "languages meet half as many again), and by the rule that we had fixed beforehand "
+                  f"{word(five['linear_a'])} are not enough "
+                  f"(p = {five['p']:.3f}, where we ask for 0.01)", five["label"] == "NOT_SHOWN"
+                  and 1.4 < five["ratio"] < 1.6
+                  and five["linear_a"] == len(both["found"])), "R751"),
         ("4", say(f"{word(len(exact['whole'])).capitalize()} words of the accounts are written exactly like names in "
                   f"Linear B: {listed(exact['whole'])}, {word(len(exact['in_both_lists_of_names']))} of them in both "
-                  "lists. Made-up words with Linear A's own sign patterns give less than one",
-                  exact["made_up_words_whole"] < 0.5 and exact["sets_with_as_many"][0] == 0), "R644, R696, R750"),
+                  f"lists. Linear A's own common syllables would give about "
+                  f"{word(round(k['own_syllables_give']['names_of_the_accounts']))}",
+                  exact["sets_with_as_many"][0] == 0), "R644, R696, R750, R751"),
         ("4", say(f"An earlier count had found nothing ({names['r696']['found']} against "
-                  f"{names['r696']['by_its_made_up_words']:.0f}). It took in words that open such a name but for their "
-                  "last sign, and its made-up words mostly copied the beginnings of the real ones",
+                  f"{names['r696']['by_its_made_up_words']:.0f}), but its made-up words mostly copied the real ones",
                   exact["of_these_copied_pct"] > 75 and names["r696"]["label"] == "EQUATIONS_NOT_ENRICHED"),
          "R696, R711, R750"),
         ("4", say(f"The lean is as large as if a quarter of these beginnings ({names['size'][0]}) came from those "
@@ -798,6 +813,7 @@ def sentences(d: dict) -> list:
         ("4", f"of the {k['readings']['cases']} cases that we tried only {word(k['readings']['could_have_passed'])} "
               "could have passed at all", "R688"),
         ("4", f"lets only {word(k['readings']['gods'][0])} of {word(k['readings']['gods'][1])} gods pass", "R724"),
+        ("5", "We tried three ways to these; with the few texts there are none of them leads anywhere", "R752"),
         ("5", "The endings speak against Greek, and against any language whose names would show endings as regular in "
               "this script", "R690, R706"),
         ("5", "Whether the scribes wrote dates. We found none, but have no known case to show that our search would "

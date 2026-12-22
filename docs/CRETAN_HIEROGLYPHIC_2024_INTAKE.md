@@ -8,7 +8,7 @@ synthesis. It is used as a source-located correction and hypothesis layer above
 secondary digital transcriptions, but below object-level CHIC/facsimile
 adjudication where the two disagree.
 
-The volume is licensed CC BY-NC-ND 4.0. This private repository records
+The volume is licensed CC BY-NC-ND 4.0. This repository records
 bibliographic metadata, page-located facts, derived statistics, and small
 adjudication ledgers. It does not mirror or adapt chapter text, tables, images,
 or facsimiles.

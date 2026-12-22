@@ -407,11 +407,10 @@ class ShortPaper(unittest.TestCase):
         self.assertIn("(PAPER.md)", (ROOT / "PAPER_admin_system.md").read_text(encoding="utf-8")[:900])
 
     def test_the_paper_is_short_and_says_what_it_is(self):
-        self.assertLess(len(body(self.paper).split()), 3150)         # the table with it
+        self.assertLess(len(body(self.paper).split()), 3250)         # the table with it
         for words in ("Which language this is remains unknown.", "No specialist has checked this paper.",
                       "an AI system made by Anthropic", "D. Bourdeau saw this before us (2026)", "as others have shown",
-                      "he found, Linear A has five times", "that reviewer was a separate run of the same AI system",
-                      "It is not public at present."):
+                      "he found, Linear A has five times", "that reviewer was a separate run of the same AI system"):
             self.assertIn(words.lower(), flat(self.paper).lower())
         self.assertIsNone(re.search(r"\b(corrected in place|withdrawn by R|see the preface)\b", self.paper))
 

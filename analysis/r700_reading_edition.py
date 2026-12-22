@@ -36,8 +36,8 @@ What is new in edition 5 (the September 2026 reevaluation):
     distinct words, because Linear A shows none of Linear B's inflectional
     signature (R690, R692 Q6);
   * no numbered sign receives a value: two routes to one are closed with
-    controls (R669, R697); the third (R691) was judged with a wrong null and
-    is to be tested again (R750).
+    controls (R669, R697); the third (R691), first judged with a wrong null,
+    fails its control with the right one as well (R750, R752).
 
 Standard library only; deterministic; idempotent.
 """
@@ -376,7 +376,7 @@ HEADER = """# CORPUS TRANSLATION — Reading Edition (Edition 5, September 2026)
 - **†** marks a name-slot word whose initial two-sign element occurs in Linear B **only in names** (R692). As a set, Linear A name-slot initials recur among Linear B name initials more than among Linear B common-word initials, and more than cross-fitted and positional Linear A phonotactic models produce (R701, R704; as calibrated by R748 the largest p is 0.009 on the current corpus, where R704's label stands, and 0.025 on the baseline, where its rule gives INDETERMINATE; the 0.001 of earlier editions was too small; R693's earlier control was defective and is superseded). The common words of 92 other languages, written in Linear B's spelling, do not lean to Linear B's names in this way (R748). Whether their names would is not known, wrong spellings work towards that result, and Greek words did not lean to Linear B's common words as they should have. A planted-layer positive control shows that the test detects a layer of Linear B name initials (a quarter in 63 to 65 of 100 cases, R748) and never mistakes a layer of common-word initials for one (R704). On the current corpus the sharing equals a planted layer of about a quarter of the name-slot initials (0.24; on the baseline 0.20, range 0.10–0.30). It sits in the part of the Linear B onomasticon that Greek words lack: against size-matched sets, Linear A initials favour Linear B names over Greek words about four times as strongly as Greek names themselves do (+0.110 vs +0.027). Whether the shared layer passed from one script's world to the other or goes back to an older common stratum is not decided. Per word the mark is descriptive; no name is identified and nothing follows for affiliation.
 - **‡** marks the eight name-slot words that open a Linear B name at stem level (R696), five of them whole. Listed for completeness, never an equation; how many such matches chance gives has to be measured again (R750).
 - Word-final alternants (KI-RO / KI-RA / KI-RU; A-DA / A-DE / A-DU) stay distinct words: Linear A alternates final vowels at Linear B's rate but shows none of Linear B's inflectional signature (R687, R690, R692 Q6), and the contrast holds names against names: Greek names carry the signature even at Linear A's sample size, while Linear A's name-slot words do not (R706).
-- No numbered sign receives a value. Two routes to one are closed with positive controls (context R669; Linear B name gap-filling R697). The third, the partners of alternation (R691), was judged with a null that cannot occur and is to be tested again (R750).
+- No numbered sign receives a value. Two routes to one are closed with positive controls (context R669; Linear B name gap-filling R697). The third, the partners of alternation (R691), had been judged with a null that cannot occur (R750); with the right one its control on Linear B fails as well (R752).
 
 **Edition 5.1 (after the Astra review, 2026-09-06).** Three changes of form, none of value: the one name-slot word that stands between a commodity sign and its quantity (HT88, `FIGS · KI-KI-NA 7`) is labelled *name or commodity qualifier*, because the classifier's slot label cannot exclude a commodity designation there (the *keikyne* comparison in the literature is a hypothesis this edition does not render); SA-RA2 is labelled an *account-category heading* rather than a disbursement, since no directional cue has been tested; and the † text above states R701's status. The MA-RU words stay name-slot words, never wool vocabulary; HT31's *815-family labels stay vessel-class heads with their counts, never "cups".
 
@@ -391,6 +391,8 @@ HEADER = """# CORPUS TRANSLATION — Reading Edition (Edition 5, September 2026)
 **Edition 5.6 (2026-12-22).** The † text above has the calibrated p-values and the control with other languages (R748). No reading changes.
 
 **Edition 5.7 (2026-12-22).** The line on calibration has the project's new headline; *owed* for KI-RO is given as the usual reading, which the sums do not decide; and the route to values by the partners of alternation is no longer called closed. The false-discovery rate that earlier editions gave with ‡ is taken out: it came from made-up words that copy the beginnings of the tested ones (R750). No reading changes.
+
+**Edition 5.8 (2026-12-22).** The sentence on the third route to sign values has R752's result. No reading changes.
 
 **Coverage.** {coverage}
 
@@ -489,7 +491,7 @@ def main() -> dict:
     w(f"Output: {OUT_MD.relative_to(ROOT).as_posix()} ({len(text.encode('utf-8'))} bytes); ledger: {OUT_JSON.relative_to(ROOT).as_posix()}")
     result = {"round": "r700", "records": len(ed4), "stats": dict(stats), "genres": dict(genre_counts), "closure": dict(closure_counts),
               "dagger_words": len(dagger), "double_dagger_words": len(ddagger), "output_bytes": len(text.encode("utf-8")),
-              "edition": "5.7", "commodity_qualifier_hedges": meta.get("qualifier_hedges", []),
+              "edition": "5.8", "commodity_qualifier_hedges": meta.get("qualifier_hedges", []),
               "output_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(), "input_hashes": hashes, "ledger": ledger}
     OUT_JSON.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OUT_RESULTS.write_text("\n".join(_out) + "\n", encoding="utf-8")

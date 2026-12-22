@@ -279,9 +279,9 @@ of alternation-prone signs, not pair-by-pair series preservation beyond
 frequency. That is still evidence the labels are not arbitrary; it is not a
 lever on individual unvalued signs. *(December 2026: the expected value behind
 rho was wrong, as §46 shows, and the partners carry something after all.
-Whether it is enough to predict the series of a sign has to be tested again
-before the route is called closed or open; until then it corroborates nothing
-of R669's.)*
+Whether it is enough to predict the series of a sign was measured again by
+R752, §48: the control on Linear B fails still. It corroborates nothing of
+R669's.)*
 
 **C. The vowel-opposition signature (R690, run).** Inflecting languages
 alternate specific vowels (Linear B: -o/-a/-e). Among R687's same-consonant
@@ -410,10 +410,10 @@ directory, never part of the frozen baseline) rather than a ban.
 1. Adopt the positive-control rule (§2.4). Relabel the negatives in
    `FINDINGS.md` and the paper by overlay, never by rewriting history.
 2. R689/R691 and R690 are run: the alternation route to series values is closed
-   (rho ≈ 1; open again since December 2026, §46), and orthographic variation
-   is favoured at 86% power for an LB-strength signature. The remaining
-   compute-bound items are A, D and E. *(A is run as R723/R724 (§21), E as
-   R720/R721 (§20) and D as R725/R726 (§22).)*
+   (rho ≈ 1; a wrong null, §46; with the right one the control fails still,
+   §48), and orthographic variation is favoured at 86% power for an LB-strength
+   signature. The remaining compute-bound items are A, D and E. *(A is run as
+   R723/R724 (§21), E as R720/R721 (§20) and D as R725/R726 (§22).)*
 3. Declare R682 the provenance endpoint and stop provenance rounds until new
    data arrives.
 4. Test hygiene: tests must not regenerate tracked outputs; hash-compared
@@ -437,7 +437,7 @@ the instruments the R693 result made possible.
 | Document grammar, arithmetic, metrology, genre | R485, R459, R462, R468, R507, R572 … | **robust**; the programme's real result |
 | Etymological / affiliation matching (Semitic, Anatolian, Hurrian, Tyrsenian, Greek, Hattic …) | Bayesian syntheses; R508, R518, R519 | negatives relabelled **untested at two syllables** (R688); no positive; ~16% prior-dominated affiliation posterior unchanged |
 | Internal morphology from endings | R625–R628; R687, R690, R692 Q6, R698 | word-final alternation real at Linear B's rate, **unstructured**, not Greek-type inflection; spelling vs contrast undecidable by co-attestation |
-| Sign-value recovery for numbered signs | R668/R669 (context), R689/R691 (partners), R697 (bridge) | **all three routes closed** with controls (the second was judged with a wrong null and is to be tested again: §46); the frontier is data-bound (plates) |
+| Sign-value recovery for numbered signs | R668/R669 (context), R689/R691 (partners), R697 (bridge) | **all three routes closed** with controls (the second was judged with a wrong null, §46; with the right one its control fails still, §48); the frontier is data-bound (plates) |
 | Onomastic bridge to Linear B | R644 (exact), R692/R693 (formants), R696 (stems), R697 (signs), R699 (geography) | **formants shared, controlled**; whole stems and signs **not** (R696's surrogates copy the tested words, and whole words do recur: §46); Cretan gradient undetectable |
 | Register / typology fingerprints | R411, R463, R528, R692, R694, R695 | Linear A lacks the suffixal-inflection signature; OCP deficit in both scripts; register sub-inventory and marker class **closed** |
 | Source criticism and provenance | R617–R686 | asymptote reached on the public corpus |
@@ -6103,9 +6103,12 @@ before, says that an AI system ran the analyses and wrote the text, and that no 
    times on the current one (53 pairs, p = 0.016; 2,000 sets of pairs each) and 1.41 times in Linear B; for the vowels
    it is 1.02 and 1.10. So the evidence for the consonants is stronger than §2.2 and §3B say, and the effect is about
    as large as in Linear B. R691's route, from the partners of a sign without a value to its consonant, was judged with
-   the wrong null; it is neither closed nor open until it has been tested again, and it does not corroborate R669. This
-   is post hoc, and R687's registered verdict stands, UNDERPOWERED_OR_NULL, since neither half of the corpus shows the
-   effect alone.
+   the wrong null; it is neither closed nor open until it has been tested again
+   *(Done since, by R752: with the right expected value its control on Linear B
+   fails still, and the route stays closed.)*, and it does not corroborate
+   R669. This is post hoc, and R687's registered verdict stands,
+   UNDERPOWERED_OR_NULL, since neither half of the corpus shows the effect
+   alone.
 2. *R696's made-up words copy the tested ones.* R696 counts words of three signs or more that open a name of Linear B
    whole or but for their last sign, finds eight, and gets 6.2 from made-up words: a false-discovery rate of 0.77,
    hence "formants, not whole names". But its made-up words start with two signs of a tested word and mostly go on like
@@ -6198,10 +6201,15 @@ four wordings; they are mended and were not read again.
 **Direction.** The leads that remain and that test a main claim, each to be registered before it runs:
 
 1. *The consonants of signs without a value* (R691 again, with the right null): first on Linear B, where the answers
-   are known, and on Linear A only if that control passes.
+   are known, and on Linear A only if that control passes. *(Measured as R752,
+   §48, without a registration and on Linear B alone: the control fails
+   still.)*
 2. *Whole words in both scripts* (Packard's experiment and R696 again): Linear A with Ventris's values and with
    shuffled ones, against the words of Knossos and against those of the mainland, names and other words apart, beside
-   made-up words that do not copy the tested ones. The registration has to say what points 2 and 3 above already show.
+   made-up words that do not copy the tested ones. The registration has to say
+   what points 2 and 3 above already show. *(Run in part as R751, §47:
+   NOT_SHOWN; Packard's shuffled values against Knossos and against the
+   mainland apart have not been tried.)*
 3. *A published decipherment* (T. di Mino, *Ya Diktu*, 2026, Semitic): whether its method finds as much in a text where
    the answer is known to be another.
 4. *One word, two spellings?* The surplus of shared consonants sits in the pairs of words of which one stands at Haghia
@@ -6214,6 +6222,92 @@ four wordings; they are mended and were not read again.
    second than the last from the one before it (R692's sixth probe, 0.13 bits; p about 0.01 on that side), above all in
    words outside entries. Whether that means prefixes needs a language with prefixes as a control.
 7. *HT 8* for the fraction sign read ⅛, and the order of the fraction signs in one number (§43, leads 2 and 3).
+
+## 47. Words in both scripts (R751, registered)
+
+§46 had found eleven words of three signs or more that are written alike in both scripts, against two when the
+consonants are dealt anew among the signs. That is about the sounds. Whether the *words* are shared is another
+question: common syllables are common in both scripts, and words made of them meet by chance. This round asked how many
+that gives. The rules, the script and its test were fixed by commit 86db499, before the words of any other language had
+been held against Linear B's.
+
+**The expected number.** Linear A has 280 different undamaged words of three or four plain syllables. If their signs
+are dealt anew among them, place by place, 3.5 words of Linear B are met (exact). Real words are no such mixture. So
+the same was done for the words of 106 languages of 21 families (NorthEuraLex 0.9 in Linear B's spelling, without
+Greek): they meet 1.48 times as many words of Linear B as their own signs would. That makes 5.2 for Linear A.
+
+**The result.** T1, whole words: eleven, p = 0.016. The line was 0.01, and the label is NOT_SHOWN; twelve words would
+have reached it. T1a, without PA-I-TO, SE-TO-I-JA and SU-KI-RI-TA: eight, p = 0.15. T2, words that differ in the vowel
+of the last sign only: 21 for 14.9 expected, p = 0.07. T3 (Knossos against the mainland) is not to be read, since
+neither T1 nor T2 gives MORE; 19 of 28 stand at Knossos, where Linear A's own signs would send 60%. T5, a description:
+four of the 21 pairs have U in Linear A and O in Linear B, 19% for 14%. By length there are eight words of three signs
+for 5.1 expected, and three of four signs for 0.1; two of these three are places. The registration gives no p by
+length, because one factor for both lengths expects too few words of four signs. The uncorrected corpus gives the same
+labels (p = 0.015).
+
+**What it says.** The eleven words do not show that the two scripts share words. It is not excluded either: if 2% of
+the words were shared, the test would have seen it in 38 of 100 cases, if 4%, in 89. `PAPER.md` now says beside the
+eleven words that Linear A's own common syllables would give about five, as the registration had laid down. R750's
+sentence on the five names of the accounts is corrected as well: by this way of counting 1.1 are expected, not less
+than one (p = 0.005). For the three that stand in both lists of Linear B's names it is 0.85 (p = 0.054). Both counts
+are post hoc, with a factor that was measured on all words and not on names.
+
+**The words themselves,** for whoever looks further; no pair is claimed to be one word. Where they stand in Linear B is
+from the digital corpus linearb.xyz.
+
+| word | in Linear A | in Linear B |
+|---|---|---|
+| DA-I-PI-TA | ZA 8, ZA 10a: in lists, with 2½ and 1 | Knossos, once, on a list of men |
+| I-TA-JA | HT 28a: with oil, 10 | Knossos, twice: a woman (MUL 1); once after *o-pi* |
+| KI-DA-RO | HT 117a: in a list, with 1 | Knossos, once: with 21 units of grain |
+| PA-RA-NE | HT 115a and b: in lists, with 1 and ½ | Knossos, once: with 1 |
+| TA-NA-TI | HT 7a, HT 10b, HT 98a: in lists, with 1, 9¼ and ¾ | Knossos, once: before DA 1, right after a break, so that its beginning may be lost |
+| PA-I-TO | HT 97a, HT 120 | Knossos, often: Phaistos |
+| SE-TO-I-JA | PR Za 1, a stone vessel | Knossos, often: a place |
+| SU-KI-RI-TA | PH Wa 32, a nodule | Knossos, several times: a place |
+| DA-MA-TE | KY Za 2, a stone vessel, alone | Pylos, once (*da-ma-te DA 40*) |
+| I-JA-TE | PH Zb 4, a clay vessel | Pylos, once: a physician |
+| A-RO-TE | CR Zg 4, a stone object | Pylos, once, in a broken line |
+
+The first five are the ones that stand in Linear A's accounts and among the names of Linear B. All five stand in lists
+there too, or with an amount.
+
+**The review.** The first draft took each language's share of met words for its rate. An independent reviewer showed on
+made-up languages that this would have missed a true surplus in more than half of the cases, and proposed the test that
+is registered; a second look before the registration had eight small points. After the run another reviewer counted the
+words met, what their own signs would give (3.5) and p with other code before opening the report, and found the same;
+the factor 1.48 was taken over for this. Of that reviewer's nine points on this section, the next one and the paper all
+were taken; the weightiest stands in §48, point 1.
+
+## 48. The signs without a sound: three ways to them, measured (R752)
+
+§46 had left R691's route open: from the signs that a sign changes with, in pairs of words that differ in one sign, to
+its consonant. It had also asked that the route be registered before it is tried again. This round did not do that: it
+measures the route with the right expected value on Linear B alone, and two other ways beside it. It is post hoc, and
+no sign gets a value.
+
+1. *The signs a sign changes with.* On Linear B the answers are known. Each sign is hidden in turn and its consonant
+   told from its partners. On the whole list (3,596 words of plain syllables, 9,178 pairs) the best guess is right for
+   31 of 55 consonants, where guessing gives 5, and for 26 vowels, where it gives 11. So the partners carry something
+   of the sound, as A. Kober had seen in the 1940s. But a best guess is not yet a value. Sixteen consonants are told
+   with a probability of 0.8 or more, fourteen of them rightly; 39 signs, 71%, stay untold. R691's registered control
+   asks for 80% right and at most half untold, and it fails still, at this line and at R691's own (0.6: 79% right, 56%
+   untold). With 2,400 words five signs are told, with 1,200 none, and with as many as Linear A has (444, of the same
+   lengths) none; there the best guess is right for 6.7 of 52, where guessing gives 4.4. So the route stays closed: the
+   wrong null had closed it for a wrong reason.
+2. *The same word on a tablet that belongs with another.* Six pairs of tablets share three words or more (§46). On one
+   of them a word of the one stands on the other with one sign changed: U-DE-ZA on HT 122, U-\*325-ZA on HT 85, and on
+   HT 10. HT 85 and HT 122 are by one scribe. That would make \*325 sound like DE or nearly so. But 90 pairs of words
+   of one length stand on these tablets, and near-equal words are 2.8 in a thousand: 0.25 are expected, and one is no
+   proof. The drawings speak against a mere variant: \*325 is a circle on a stem, DE a crossed sign. J. Younger had
+   thought of MA-NA, or else ME, for \*325: from the end of the libation text of Poros (PO Zc 1), all of whose signs he
+   found slightly doubtful, and from this very word, which he set beside U-MI-NA-SI.
+3. *The same word in Linear B.* Of the 33 words of four signs or more with one sign of unknown sound none agrees with a
+   word of Linear B in all the others. Eleven of the 36 words of three signs do, and give no sound twice: \*34, for
+   instance, would be TE or WA in one word, RI, PU or RU in another, JA, MA, MU or O in a third.
+
+A look at the signs that change with each other at the beginnings and ends of words, for prefixes and endings, gave
+nothing that stands out from chance (a work count). What would help these three ways is more text.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
