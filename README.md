@@ -50,7 +50,7 @@ The works that the paper rests on are listed at its end. The texts come from the
 
 ## License and contact
 
-**License**: The code in this repository (scripts, tools and tests) is released under the [MIT License](LICENSE). No licence has been chosen for our texts and the corrected corpus. The data of others are not ours to license and keep their own terms:
+**License**: The code in this repository (scripts, tools and tests) is released under the [MIT License](LICENSE). Our own texts, and our corrections and notes in the corpus, are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use them as you like and name the source, as above. This does not cover quotations from the printed editions, nor the corrected corpus as a whole, which also rests on the work of others. The data of others are not ours to license and keep their own terms:
 
 - SigLA's database (`data/sigla/`) and the tables made from it (also in `data/external/zolden/` and `reports/`): E. Salgarella and S. Castellan, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), which excludes commercial use.
 - The texts of lineara.xyz (`data/lineara.xyz/`, and `data/corpus_current/`, which corrects them): the main data file disclaims copyright, the repository names no licence.

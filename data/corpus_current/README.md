@@ -46,6 +46,14 @@ table of corrections). But in the names of some whole signs the `[?]` belongs to
 `HIDE+[?]` (hides) and the compounds that begin with `QA2+[?]`. Beside a number, a fraction or a sign for goods a break
 is marked by U+1076B in `words`, and hardly ever by a bracket.
 
+## Terms of use
+
+Our corrections and notes in this folder are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use them
+as you like and name the source (G. Heise, *Linear A: what holds today*, 2026, github.com/senegrom/LinA). That is our
+part only. The digital text comes from lineara.xyz, whose author disclaims copyright in the data file. The readings go
+back to printed editions and to J. Younger's web pages, which state no licence, and short quotations from them in the
+notes stay theirs.
+
 ## What is not marked or not corrected here
 
 - **Doubtful signs.** The editors put a dot under a sign that is hard to read, and J. Younger underlines it: in
