@@ -54,6 +54,7 @@ The works that the paper rests on are listed at its end. The texts come from the
 
 - SigLA's database (`data/sigla/`) and the tables made from it (also in `data/external/zolden/` and `reports/`): E. Salgarella and S. Castellan, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), which excludes commercial use.
 - The texts of lineara.xyz (`data/lineara.xyz/`, and `data/corpus_current/`, which corrects them): the main data file disclaims copyright, the repository names no licence.
+- Nine pictures made from the 3D models of the INSCRIBE project ([`data/inscribe_pictures/`](data/inscribe_pictures/README.md)): the project reserves all rights in its models, so the licences of this repository do not cover them.
 - Zolden's lists (`data/external/zolden/`): made from published editions and given for research; the code around them is under the MIT License.
 - All sources with their terms: [`data/provenance/corpus_sources.tsv`](data/provenance/corpus_sources.tsv).
 
