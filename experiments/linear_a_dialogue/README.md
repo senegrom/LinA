@@ -32,7 +32,10 @@ The LA1 condition-G reply also copies five of six positional fields from one
 teaching block and is exactly a one-cut splice of teaching blocks 02 and 01.
 LA3's 12/12 result, Fable's exact arithmetic, and the other archived scores
 remain transcript facts, but the "channel works" and "full arc complete"
-headlines are withdrawn. See `CLAIM_AUDIT.md` for the exact distinction.
+headlines are withdrawn. See `CLAIM_AUDIT.md` for the exact distinction. The
+conclusions of conditions E, D-r and F ("word acquisition certified", "the
+channel opened", "production is established") are withdrawn as well; since
+2026-12-24 (R757) a note at the head of their gradings says so.
 
 ## Reproduce the quarantine audit
 
@@ -70,6 +73,7 @@ longest-text selector is unsuitable.
 | `PREREGISTRATION.md` | historical registration with superseding audit annotations |
 | `CLAIM_AUDIT.md` | exact quarantine findings and successor requirements |
 | `audit_claims.py` | repository-relative, deterministic nuisance/copy audit |
+| `synthetic/` | made-up tablets and libation texts for the tests, none of them an inscription, with their keys and generators |
 | `runs/` | frozen prompts, replies, keys, historical grading, and status annotations |
 
 ## Interpretation firewall

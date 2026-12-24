@@ -1,6 +1,8 @@
 # R654 consensus edition
 
-The current complete readable consensus edition is:
+> **An older state (August 2026), made from the uncorrected text. The newest reading edition is [`CORPUS_TRANSLATION_2026_09.md`](CORPUS_TRANSLATION_2026_09.md); what holds today is told in [`PAPER.md`](PAPER.md).**
+
+The complete readable consensus edition of August 2026 is:
 
 [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md)
 

@@ -42,7 +42,7 @@ class R719RoundlessClaimsAudit(unittest.TestCase):
         self.assertEqual(stale, set(self.mod.STALE_FIXES))
 
     def test_stale_wording_is_corrected(self):
-        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        readme = (ROOT / "docs/HISTORY.md").read_text(encoding="utf-8")   # the long front page, until R757
         abstract = (ROOT / "ABSTRACT.md").read_text(encoding="utf-8")
         self.assertIn("closes on 60% of testable sections (one-sided bound 79%)", readme)
         self.assertNotIn("fails its within-corpus null", readme)

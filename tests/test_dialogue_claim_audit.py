@@ -63,6 +63,26 @@ class DialogueClaimAuditTests(unittest.TestCase):
             text = (REPO / relative).read_text(encoding="utf-8")
             self.assertIn("QUARANTINED", text, relative)
 
+    def test_every_grading_says_at_its_head_that_its_conclusions_are_withdrawn(self) -> None:
+        gradings = sorted((REPO / "experiments/linear_a_dialogue/runs").rglob("*grading*.md"))
+        self.assertEqual(len(gradings), 5, [path.name for path in gradings])
+        for path in gradings:
+            head = path.read_text(encoding="utf-8").split("\n## ", 1)[0]
+            self.assertIn("inference QUARANTINED", head, path.name)
+            self.assertIn("CLAIM_AUDIT.md", head, path.name)
+
+    def test_the_made_up_texts_are_declared_beside_them(self) -> None:
+        folder = REPO / "experiments/linear_a_dialogue/synthetic"
+        readme = (folder / "README.md").read_text(encoding="utf-8")
+        self.assertIn("**Nothing in this folder is an inscription.** The 58 texts", readme)
+        self.assertIn("| `synthetic/` |", (folder.parent / "README.md").read_text(encoding="utf-8"))
+        total = 0
+        for path in sorted(folder.glob("*_STIMULUS.txt")):
+            texts = len(AUDIT._numbered_blocks(path.read_text(encoding="utf-8")))
+            self.assertIn(f"| `{path.name}` | {texts} |", readme)
+            total += texts
+        self.assertEqual(total, 58)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -81,6 +81,8 @@ class NamesOfVessels(unittest.TestCase):
         self.assertEqual((got["fit"], got["other_words_expected"], got["p_other_words"]), (2, 0.75, 0.125))
         self.assertEqual((got["other_nouns_expected"], got["p_other_nouns"]), (1.0, round(1 / 51, 5)))
         self.assertEqual(m.against(("SU-PU",), x, random.Random(1), 50)["other_nouns_expected"], 0.0)
+        # kalbatu, the only other noun with four consonants, fits as well as karpatu in every draw
+        self.assertEqual(m.against(("KA-RO-PA3",), x, random.Random(1), 50)["p_other_nouns"], 1.0)
 
     @unittest.skipUnless(os.environ.get("LINA_LEXICA") and REPORT.exists(), "needs the dictionaries (LINA_LEXICA)")
     def test_a_fresh_run_gives_the_committed_report(self):

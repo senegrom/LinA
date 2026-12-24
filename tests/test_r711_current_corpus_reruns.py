@@ -1,6 +1,7 @@
 """R711: the committed re-run rows match the pre-registered design, the verdict follows mechanically from the rows,
 and the fingerprint still matches the inputs (so the rows describe the committed code and data). The re-runs
 themselves are not repeated here (they take hours); running the round with unchanged inputs carries them forward."""
+import copy
 import importlib.util
 import json
 import sys
@@ -53,6 +54,43 @@ class R711Reruns(unittest.TestCase):
         self.assertEqual(self.data["verdict"], expect)
         self.assertEqual((self.data["reproduction_failures"], self.data["run_failures"], self.data["changed"]),
                          (repro, fail, changed))
+
+    def test_the_first_of_two_values_is_the_baselines(self):
+        """A moved value is written [path, baseline, current], and the paper takes the last: the first has to be the one
+        that the round itself committed."""
+        seen = 0
+        for row in self.data["rows"]:
+            if row["round"] in self.data["hash_dependent"] or row["run_fail"]:
+                continue
+            committed = json.loads(self.mod.r709.committed_json_path(row["round"]).read_text(encoding="utf-8"))
+            for path, baseline, current in row["moved_p_or_power"]:
+                x = committed
+                for key in path[1:].split("."):
+                    x = x[key]
+                self.assertEqual(x, baseline, (row["round"], path))
+                self.assertNotEqual(baseline, current, (row["round"], path))
+                seen += 1
+        self.assertGreater(seen, 40)
+
+    def test_the_table_of_moved_values_by_hand(self):
+        """Made-up runs that give what is committed, but for one value of R690 on the current corpus."""
+        mod, done = self.mod, {}
+        for rnd in mod.ROUNDS:
+            result = json.loads(mod.r709.committed_json_path(rnd).read_text(encoding="utf-8"))
+            for s in mod.seeds_of(rnd):
+                done[rnd, "raw", s] = done[rnd, "cur", s] = {"result": result, "labels": mod.r709.labels_of(result)}
+        path, baseline, current = next(r for r in self.data["rows"] if r["round"] == "r690")["moved_p_or_power"][0]
+        other = copy.deepcopy(done["r690", "cur", 0])
+        *way, last = path[1:].split(".")
+        x = other["result"]
+        for key in way:
+            x = x[key]
+        x[last] = current
+        done["r690", "cur", 0] = other
+        rows = {r["round"]: r for r in mod.build_rows(done)}
+        self.assertEqual({k: r["moved_p_or_power"] for k, r in rows.items() if r["moved_p_or_power"]},
+                         {"r690": [[path, baseline, current]]})
+        self.assertTrue(all(r["reproduced"] and not r["labels_changed_on_seeds"] for r in rows.values()))
 
     def test_post_hoc_diagnostic_only_after_the_r703_failure(self):
         diag = self.data["post_hoc_r703"]

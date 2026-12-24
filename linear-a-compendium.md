@@ -1,5 +1,7 @@
 # Linear A — Comprehensive Research Compendium
 
+> **Background, put together in April 2026 with an AI system from secondary sources. It gives no reference for its single statements and quotations, and there is no record that they were checked; some are wrong or disputed. It is not this project's result: for that see [`PAPER.md`](PAPER.md).** On 24 December 2026 (R757) the errors that had been found were corrected in place. The rest was not checked again.
+
 ## Table of Contents
 
 1. [Discovery and History](#1-discovery-and-history)
@@ -36,7 +38,7 @@ Evans coined the term "linear" because, as he wrote, the characters "consisted s
 
 - **1909**: Evans published *Scripta Minoa I* (Oxford), presenting the first systematic account of the Cretan scripts.
 - **1952**: *Scripta Minoa II* appeared posthumously (Evans died in 1941), edited by John Myres with additional transcriptions by Emmett L. Bennett Jr.
-- **1976–1985**: Louis Godart and Jean-Pierre Olivier published GORILA (*Recueil des inscriptions en linéaire A*), the comprehensive five-volume corpus of all known Linear A inscriptions. A supplement began in 2011.
+- **1976–1985**: Louis Godart and Jean-Pierre Olivier published GORILA (*Recueil des inscriptions en linéaire A*), the comprehensive five-volume corpus of all Linear A inscriptions then known. A first supplement, by M. Del Freo and J. Zurbach, appeared in 2024.
 
 ### Chronology of the Script
 
@@ -72,10 +74,10 @@ The first and still definitive compilation of Linear A inscriptions is **GORILA*
 |--------|------|----------|
 | Vol. 1 | 1976 | Tablets published before 1970 |
 | Vol. 2 | 1979 | Nodules, sealings, and roundels published before 1970 |
-| Vol. 3 | 1981 | Tablets, nodules, and roundels published 1975–1976 |
+| Vol. 3 | 1976 | Tablets, nodules, and roundels published 1975–1976 |
 | Vol. 4 | 1982 | Other documents (stone vessels, metal objects, etc.) |
 | Vol. 5 | 1985 | Addenda, corrigenda, concordances, index, and sign plates |
-| Supplement | 2011– | Inscriptions discovered after 1985 |
+| Supplement 1 | 2024 | Inscriptions discovered after 1985 (M. Del Freo and J. Zurbach) |
 
 ### Corpus Statistics
 
@@ -104,11 +106,11 @@ The first and still definitive compilation of Linear A inscriptions is **GORILA*
 | **Khania** (Chania) | KH | 99 | 210 | Northwest coast |
 | **Zakros** | ZA | 31 | 560 | East coast |
 | **Phaistos** | PH | 26 | 35 | South-central |
-| **Archanes** | AR | 7 | — | North-central |
+| **Archanes** | ARKH | 7 | — | North-central |
 | **Knossos** | KN | 6 | 125 | North-central |
 | **Malia** | MA | 6 | 6 | North coast |
 | **Petras** | PE | 2 | — | East |
-| **Myrtos Pyrgos** | PY | 2 | — | South coast |
+| **Myrtos Pyrgos** | PYR | 2 | — | South coast |
 | **Palaikastro** | PK | 2 | — | East coast |
 | **Tylissos** | TY | 2 | 5 | North-central |
 | **Gournia** | GO | 1 | — | East coast |
@@ -129,12 +131,12 @@ Mount Iouktas (IO), Petsophas, Psykhro cave, Kato Syme / Syme Viannou (SY), Trou
 | **Ayios Stephanos** (Laconia, mainland Greece) | Linear A inscription |
 | **Miletus** (Anatolia) | Locally-made vessel fragment — implies a resident Minoan scribe |
 | **Troy** | Linear A material |
-| **Tel Haror** (Israel) | Locally-made pottery with Linear A |
+| **Tel Haror** (Israel) | Inscribed piece of a jar made in Crete; Linear A or Cretan Hieroglyphic |
 | **Tel Lachish** (Israel) | Linear A inscription |
 
 ### Materials Bearing Inscriptions
 
-Clay tablets, roundels, clay disks (some scalloped with central holes), stone offering/libation tables, stone vessels, pottery and pithoi (typically 3–4 symbols), bronze double-axes (notably the Arkalochori Axe), gold and silver hairpins, spindle whorls, seals and sealings, graffiti on plaster walls, clay balls, amulets, mason's marks on stone blocks. Writing was both impressed into clay and written using ink (possibly octopus-derived).
+Clay tablets, roundels, clay disks (some scalloped with central holes), stone offering/libation tables, stone vessels, pottery and pithoi (typically 3–4 symbols), a gold and a silver axe from Arkalochori (the well-known bronze axe from there bears other signs), gold and silver hairpins, spindle whorls, seals and sealings, graffiti on plaster walls, clay balls, amulets, mason's marks on stone blocks. Writing was both impressed into clay and written using ink (possibly octopus-derived).
 
 As historian E. Hallager observed: Linear A's widespread appearance on non-economic items and in ink suggests the script was "much more extensively used during the LM I period than the preserved inscriptions might otherwise lead us to think."
 
@@ -193,16 +195,17 @@ Arithmetic operations (addition, subtraction, multiplication, division) are stra
 
 ### Fraction Signs (Klasmatograms)
 
-The fraction system is one of Linear A's most distinctive features. Minoan bookkeepers employed no fewer than **17 signs for simple unit-fractions** and **30 more for compound fractions**. The system operates on a **base-60 framework**, capable of representing most values of the type n/60.
+The fraction system is one of Linear A's most distinctive features. Minoan bookkeepers employed no fewer than **17 signs for simple unit-fractions** and **30 more for compound fractions** (this project's corpus has sixteen different simple ones). By the values proposed in 2021 the system operates on a **base-60 framework**, capable of representing most values of the type n/60.
 
-A landmark 2020 study by Corazza, Ferrara, Montecchi, Tamburini, and Valerio (*Journal of Archaeological Science*) systematically determined the values:
+A study by Corazza, Ferrara, Montecchi, Tamburini and Valério (*Journal of Archaeological Science* 125, 2021) proposed these values. It took J, E and F as known and searched for the others by computer:
 
 | Sign | Value | Notes |
 |------|-------|-------|
-| **J** | 1/2 | Most common fraction sign |
+| **J** | 1/2 | Most common fraction sign; borne out by the total on HT 104 |
 | **D** | 1/6 | — |
-| **E** | 1/4 | Near-mirror form of J |
-| **F** | 1/8 | Direct proof on tablet HT 8 |
+| **E** | 1/4 | Near-mirror form of J; the numbers on the wall HT Zd 157+156 fit it (M. Pope 1960) |
+| **B** | 1/5 | — |
+| **F** | 1/8 | Fits the same wall, and a list on HT 8 in which one reading is disputed |
 | **K** | 1/10 | Later adapted in Linear B for dry-product measurements |
 | **L2** | 1/20 | — |
 | **L3** | 1/30 | — |
@@ -211,11 +214,11 @@ A landmark 2020 study by Corazza, Ferrara, Montecchi, Tamburini, and Valerio (*J
 
 **Composite fractions** are expressed as sums of unit-fractions: JE = 3/4, DD = 1/3, BB = 2/5, EF = 3/8.
 
-The researchers faced the challenge that "all documents containing sums of fractional values with a registered total were damaged or difficult to interpret," so values were determined through palaeographical examination, computational/statistical analysis, and typological comparison with fraction systems worldwide — reducing approximately 4 million possible combinations.
+The researchers faced the challenge that "all documents containing sums of fractional values with a registered total were damaged or difficult to interpret," so values were proposed through palaeographical examination, computational/statistical analysis, and typological comparison with fraction systems worldwide — reducing approximately 4 million possible combinations.
 
 ### Weights and Measures
 
-- Weight ideogram *118 corresponds to approximately **31.2 kg** in both Linear A and B.
+- \*118, a pair of scales, is Linear B's sign for the talent, its largest weight (about 29 kg). For Linear A the value is assumed.
 - The largest liquid measure was estimated at **17.4–32 litres**.
 - Various commodity-specific units have been tentatively identified from context.
 
@@ -248,13 +251,13 @@ Signs with similar visual forms across related scripts (Linear A, Linear B, Cypr
 
 ### Evidence Supporting the Phonetic Transfer
 
-- The place name **pa-i-to** ("Phaistos") appears with the same spelling in both Linear A and Linear B
-- Personal names **da-i-pi-ta**, **pa-ra-ne**, and **ki-da-ro** appear in both scripts
+- The place name **pa-i-to** ("Phaistos") appears with the same spelling in both Linear A and Linear B, though its last sign is doubtful on both of the Linear A tablets
+- The words **da-i-pi-ta**, **pa-ra-ne**, and **ki-da-ro** are written alike in both scripts; whether they are the same words, and names, is not certain
 - The difference in sound values between corresponding signs in the two scripts is estimated at **9–13%**
 
 ### Why It Doesn't Produce a Recognisable Language
 
-When Linear B phonetic values are applied to Linear A signs, the resulting "words" do not correspond to any known language. The underlying **Minoan language is unrelated to Greek**. The signs can be "read aloud" but the words are meaningless to us because we do not know what language they represent.
+When Linear B phonetic values are applied to Linear A signs, the resulting "words" do not correspond to any known language. The underlying **Minoan language is not known**, and it does not look like Greek. The signs can be "read aloud" but the words are meaningless to us because we do not know what language they represent.
 
 As Dr. Ester Salgarella states: "We can 'read' the Linear A script but we still cannot understand it."
 
@@ -273,7 +276,7 @@ What can be inferred from the script and its patterns:
 | Feature | Evidence |
 |---------|----------|
 | **Morphology** | Agglutinative — copious use of prefixes and suffixes |
-| **Word order** | Verb-Subject-Object (VSO), like ancient Egyptian (Brent Davis, *Kadmos* 2014). OVS has also been proposed. |
+| **Word order** | Verb-Subject-Object (VSO), like ancient Egyptian (Brent Davis, *Kadmos* 52, 2013). OVS has also been proposed. |
 | **Vowel system** | Possibly a three-vowel system (/a/, /i/, /u/); vowel frequencies: a = 39.3%, i = 25.7%, u = 18.1%, e = 14%, o = 2.9% — inconsistent with Indo-European or Afroasiatic |
 | **Affixation** | Significant prefixing — rules out PIE as a parent language (Davis) |
 | **Inflection** | Regular grammatical inflection observed in libation formula variants |
@@ -314,7 +317,7 @@ The **Eteocretan language**, attested ~1,000 years after Linear A in alphabetic 
 
 Despite the language remaining undeciphered, significant aspects of Linear A are understood from context, structural analysis, and comparison with Linear B.
 
-*The readings below are the field's traditional/proposed identifications, compiled as background. For this project's own tested position — which of these survive a within-corpus null (the arithmetic operators, logograms, and core toponyms do; the theonym and vessel-word readings do not) — see `PAPER_admin_system.md` and `README.md`.*
+*The readings below are the field's traditional or proposed identifications, compiled as background. What this project holds of them today stands in [`PAPER.md`](PAPER.md): the sums bear out KU-RO as "total"; KI-RO as "owed" fits three tablets and is not proved; none of the names of places is free of doubt; and on a goddess in the libation formula and on Semitic names of vessels its tests decide nothing.*
 
 ### Administrative / Accounting Nature
 
@@ -335,22 +338,22 @@ The majority of Linear A documents are administrative: inventory records, trade 
 
 ### Identified Place Names
 
-These can be tentatively read using Linear B phonetic values and confirmed against known geography:
+These can be tentatively read using Linear B phonetic values. None is certain:
 
 | Linear A reading | Identification |
 |-----------------|---------------|
-| **pa-i-to** | Phaistos (same spelling in Linear B) |
-| **ku-do-ni** | Kydonia (Khania) |
-| **su-ki-ri-ta** | Sybrita |
-| **se-to-i-ja** | Seteia |
+| **pa-i-to** | Phaistos (same spelling in Linear B; the last sign is doubtful on both tablets) |
+| **ku-zu-ni** (also read ku-do-ni) | Perhaps Kydonia (Khania) |
+| **su-ki-ri-ta** | Probably Sybrita (same spelling in Linear B; also read su-ki-ra-ta) |
+| **se-to-i-ja** | Probably the place *se-to-i-ja* on the Linear B tablets of Knossos (two of the four signs are doubtful) |
 
 ### Possible Divine Names
 
 | Reading | Context | Interpretation |
 |---------|---------|----------------|
-| **ja-sa-sa-ra-me** / **a-sa-sa-ra-me** | Found on 16+ ritual objects (libation tables, sacrificial vessels, statue, silver pin) | Almost certainly a divine name; generally assumed female |
-| **a-ta-i-*301-wa-ja** | Opening of the libation formula | Possibly a deity name or dedicatory phrase; sign *301 has no accepted phonetic value |
-| **i-da-ma-te** / **da-ma-te** | Arkalochori Axe (AR Zf 1, AR Zf 2) and Kythera vessel (KY Za 2) | "Mother Ida" — proposed early form of Demeter (*thea mater*, "god-mother") |
+| **ja-sa-sa-ra-me** / **a-sa-sa-ra-me** | Found on 16+ ritual objects (libation tables, sacrificial vessels, statue, silver pin) | Often taken for the name or the title of a goddess; by B. Davis (2025) for a word for the offering |
+| **a-ta-i-\*301-wa-ja** | Opening of the libation formula | Possibly a deity name or dedicatory phrase; sign \*301 has no accepted phonetic value |
+| **i-da-ma-te** / **da-ma-te** | Gold and silver axes from Arkalochori (AR Zf 1, AR Zf 2) and Kythera vessel (KY Za 2) | "Mother Ida" — proposed early form of Demeter (*thea mater*, "god-mother") |
 
 ### Commodity Logograms
 
@@ -412,15 +415,15 @@ Linear A has resisted decipherment since its discovery in 1900. Every major lang
 
 ### Jan Best — Archaic Phoenician (1972, 2001)
 
-Claimed Linear A notates "an archaic form of Phoenician." **Gary Rendsburg** (Rutgers) published a devastating critique identifying plagiarism of Gordon's work without attribution and "outlandish" philology. Not taken seriously in the scholarly mainstream.
+Holds Linear A for an archaic form of Phoenician. **Gary A. Rendsburg** (*Journal of the Ancient Near Eastern Society* 14, 1982) charged Best's study in *Talanta* 13 (1981) with taking over C. H. Gordon's readings "without acknowledgment", and called its philology "outlandish". The proposal has found little support.
 
 ### Hubert La Marle — Indo-Iranian
 
-Published *Reading Linear A* (Geuthner, Paris, 2005). **John Younger** published a detailed critique demonstrating that La Marle "invented erroneous and arbitrary new transcriptions based on resemblances with many different script systems at will."
+Published *Reading Linear A* (Geuthner, Paris, 2010). **John Younger** (online critique, 2009–2010) objects that La Marle "assigns phonetic values to Linear signs based on superficial resemblances to signs in other scripts". La Marle answered in 2010.
 
 ### Kjell Aartun — Semitic
 
-Published *Die Minoische Schrift: Sprache und Texte* (Harrassowitz, 2 vols., 1992 and 1997). Younger's critique was particularly harsh: Aartun "assumes that Linear A is writing Semitic and that a substitution of Semitic words for the Linear A words (contorted to fit) suffices for a decipherment." He "invents three H-series, 2 z-series, a y-series, and a second d-series" of sign values. Characterised as "pseudoscience."
+Published *Die Minoische Schrift: Sprache und Texte* (Harrassowitz, 2 vols., 1992 and 1997). Younger objects that Aartun "assumes that Linear A is writing Semitic and that a substitution of Semitic words for the Linear A words (contorted to fit) suffices for a decipherment." Aartun "also invents three H-series, 2 z-series [...], a y-series [...], a second d-series [...], and alternative open vowels".
 
 ### Gareth Owens — Pre-Greek Indo-European
 
@@ -449,7 +452,7 @@ Published *Die Minoische Schrift: Sprache und Texte* (Harrassowitz, 2 vols., 199
 
 **Key publications:**
 - *Minoan Stone Vessels with Linear A Inscriptions*, Aegaeum #36 (2014)
-- "Syntax in Linear A: The Word-Order of the 'Libation Formula'", *Kadmos* (2014)
+- "Syntax in Linear A: The Word-Order of the 'Libation Formula'", *Kadmos* 52 (2013)
 - "The Phaistos Disk: A New Way of Viewing the Language Behind the Script", *Oxford Journal of Archaeology* 37(4), pp. 373–410 (2018)
 
 **Current work:** Leading a project using **deep neural networks** to aid decipherment — pre-training language models in potentially related languages, then refining on Linear A to test cognancy levels.
@@ -488,7 +491,7 @@ The "libation formula" is the single most studied Linear A text. It appears on a
 
 Combining elements from multiple attestations (primarily PK Za 12, PK Za 15, KO Za 1), the "Type 0" formula reads:
 
-> **(α) A-TA-I-*301-WA-JA**
+> **(α) A-TA-I-\*301-WA-JA**
 > **(β) JA-DI-KI-TE-TE-DU-PU₂-RE**
 > **(γ) JA-SA-SA-RA-ME**
 > **(δ) U-NA-KA-NA-SI**
@@ -499,9 +502,9 @@ Combining elements from multiple attestations (primarily PK Za 12, PK Za 15, KO 
 
 | Inscription | Location | Notable Content |
 |-------------|----------|-----------------|
-| PK Za 12 | Palaikastro | Contains A-TA-I-*301-WA-JA |
-| PK Za 11 | Palaikastro | Variant: A-TA-I-*301-WA-E |
-| IO Za 6 | Mount Iouktas | Variant: TA-NA-I-*301-U-TI-NU |
+| PK Za 12 | Palaikastro | Contains A-TA-I-\*301-WA-JA |
+| PK Za 11 | Palaikastro | Variant: A-TA-I-\*301-WA-E |
+| IO Za 6 | Mount Iouktas | Variant: TA-NA-I-\*301-U-TI-NU |
 | IO Za 2.2 | Mount Iouktas | Variant: TA-NA-RA-TE-U-TI-NU |
 | IO Za 16 | Mount Iouktas | Peak sanctuary |
 | SY Za 2 | Kato Syme | Syme sanctuary |
@@ -510,8 +513,8 @@ Combining elements from multiple attestations (primarily PK Za 12, PK Za 15, KO 
 
 The opening word shows compositional structure through independently variable elements, demonstrating that these are not rote copies but reflect productive grammar:
 
-- A-TA-I-*301-WA-JA vs. A-TA-I-*301-WA-E
-- TA-NA-I-*301-U-TI-NU vs. TA-NA-RA-TE-U-TI-NU
+- A-TA-I-\*301-WA-JA vs. A-TA-I-\*301-WA-E
+- TA-NA-I-\*301-U-TI-NU vs. TA-NA-RA-TE-U-TI-NU
 
 The A-/TA- alternation may represent an article ("the") vs. demonstrative ("this"). The JA-/A- alternation in ja-sa-sa-ra-me likely reflects a prefix *i/j-* (possibly an article).
 
@@ -528,7 +531,7 @@ Sign *301 has no accepted phonetic value and no clear Linear B equivalent. Propo
 |---------|---------|
 | **Davis** | VSO word order: position δ is the predicate (verbal), position α the subject |
 | **Van Soesbergen** (Hurrian) | Prayers to Teshub, Hebat, and Sharruma; *a-sa-sa-ra-me* = "The young man, he is like the King of Gods" |
-| **Valerio et al.** | *ja-di-ki-te-te-du-pu₂-re* = "Diktaian Master" (Mt. Dikte reference + honorific) |
+| **Valério** (*Kadmos* 46, 2007) | *ja-di-ki-te-te-du-pu₂-re* = "Diktaian Master" (Mt. Dikte reference + honorific) |
 
 ### Grammatical Significance
 
@@ -633,26 +636,26 @@ Proto-script(s) (hypothetical)
 
 | Resource | Description | URL |
 |----------|-------------|-----|
-| **SigLA** | Open-access palaeographic database of 3,000+ signs from 400+ inscriptions (Salgarella & Castellan, Cambridge, 2020) | sigla.phis.me |
-| **lineara.xyz** | 1,800+ inscriptions with interactive search, filtering, scribal analysis | lineara.xyz |
+| **SigLA** | Open-access palaeographic database (Salgarella & Castellan, Cambridge, 2020; some 5,000 signs on nearly 800 drawings in 2026) | sigla.phis.me |
+| **lineara.xyz** | 1,721 records, roughly one for each inscribed side or piece, with search and counts (edited by R. Hogan); the digital corpus that this project uses | lineara.xyz |
 | **Mnamon** | Comprehensive reference pages with sign lists and bibliography (Scuola Normale Superiore) | mnamon.sns.it |
 | **John Younger's Texts** | Complete transliterations of all Linear A in phonetic transcription (maintained since 1994) | academia.edu |
 
 ### Key Recent Publications
 
 - **Ester Salgarella**, *Aegean Linear Script(s): Rethinking the Relationship Between Linear A and Linear B* (Cambridge University Press, 2020)
-- **Salgarella**, *Writing in Bronze Age Crete: 'Minoan' Linear A* (Cambridge Elements, 2024)
-- **Corazza, Ferrara, Montecchi, Tamburini, Valerio**, "The mathematical values of fraction signs in the Linear A script" (*Journal of Archaeological Science*, 2020)
+- **Salgarella**, *Writing in Bronze Age Crete: 'Minoan' Linear A* (Cambridge Elements, 2025), doi 10.1017/9781009520041
+- **Corazza, Ferrara, Montecchi, Tamburini, Valério**, "The mathematical values of fraction signs in the Linear A script" (*Journal of Archaeological Science* 125, 2021, 105214)
 - **Brent Davis**, "The Phaistos Disk: A New Way of Viewing the Language Behind the Script" (*Oxford Journal of Archaeology*, 2018)
 - **Van Soesbergen**, *The Decipherment of Minoan Linear A, Vol. I* (2022)
-- **Revesz**, "Minoan Cryptanalysis" (*Information* 15(2):73, MDPI, 2024)
+- **Nepal and Perono Cacciafoco**, "Minoan Cryptanalysis" (*Information* 15(2):73, MDPI, 2024), doi 10.3390/info15020073
 
 ### Computational and AI Approaches
 
 | Approach | Team | Method | Result |
 |----------|------|--------|--------|
 | Neural decipherment | Luo, Cao, Barzilay (MIT/Google, 2019) | Minimum-cost flow optimisation; 67.3% accuracy on Linear B cognates | Cannot work on Linear A — requires knowledge of the related language |
-| Feature-based similarity | Revesz (Nebraska, 2016–2024) | Visual similarity measures across scripts | Internally consistent but not accepted |
+| Feature-based similarity | Revesz (Nebraska, from 2016) | Visual similarity measures across scripts | Internally consistent but not accepted |
 | Deep neural networks | Davis (Melbourne, ongoing) | Pre-train in candidate languages, refine on Linear A to test cognancy | In progress |
 | Pattern recognition | Various | Statistical analysis of sign distributions, frequencies, co-occurrences | Informative but insufficient alone |
 
@@ -674,12 +677,11 @@ Three compounding problems create a situation where each obstacle reinforces the
 
 ### 2. No Bilingual Text
 
-No "Rosetta Stone" exists. Every successful decipherment of a truly unknown script relied on bilingual or multilingual texts:
+No "Rosetta Stone" exists. Many decipherments began from texts in several languages:
 - Egyptian hieroglyphs → Rosetta Stone
 - Cuneiform → Behistun inscription
-- Linear B → Cretan place names as anchors
 
-No comparable anchor exists for Linear A.
+That of Linear B did not. It was read without a bilingual, with names of Cretan places among its first anchors; but far more of it is left, and its language turned out to be Greek. Which language Linear A writes is not known.
 
 ### 3. Unknown Language Family
 

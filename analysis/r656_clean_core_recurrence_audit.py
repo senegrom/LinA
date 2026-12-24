@@ -9,6 +9,9 @@ all exact repeats at token, physical-object, site, and support level.
 
 FIREWALL: recurrence and provenance only.  No sound value, gloss, lexical READ,
 named morpheme, or language-affiliation claim can be promoted here.
+
+Since R757 (2026-12-24) the page begins with a note on what the corrected corpus
+leaves of the count (NOTE).  The results file and the reports did not change.
 """
 from __future__ import annotations
 
@@ -29,6 +32,14 @@ OUT_RESULTS = ROOT / "analysis/r656_clean_core_recurrence_audit_results.txt"
 
 SUBS = str.maketrans({"₂": "2", "₃": "3", "₄": "4"})
 FACE_RE = re.compile(r"^(.*\d)([a-drv])$")
+# What the corrected corpus leaves of this count; written at the head of the page.
+NOTE = (
+    "> **Counted in August 2026 on the uncorrected text.** Two of the seven repeats on independent "
+    "objects do not hold in the corrected corpus: ARKH Zc 8 and FO Zc 1 are one object entered twice, and "
+    "`PU2` is a piece of a word at both places. Five are left. Four of these come from one site each, "
+    "with neighbouring numbers, so that their keeping to one kind of support says little (R685). "
+    "What holds today: [`PAPER.md`](PAPER.md)."
+)
 EXPECTED_REPEATED = {
     "*301-*301", "*306-TA-JE", "*338", "*659",
     "*805-MI", "*82", "PU2", "QI",
@@ -153,6 +164,8 @@ def write_outputs(result: dict[str, Any]) -> None:
     repeated = result["repeated_types"]
     md = [
         "# CLEAN CORE RECURRENCE — R656 correction and audit",
+        "",
+        NOTE,
         "",
         "R655's 93 entries are **token occurrences**, not 93 corpus-hapax types. ",
         "The registered R559 recurrence gate activates only at frequency three, so ",

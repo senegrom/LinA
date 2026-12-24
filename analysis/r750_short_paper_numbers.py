@@ -9,28 +9,48 @@ that carry the numbers, and some of those without a number that rest on a findin
 holds the paper to them both ways: each of these sentences stands in the paper, and each count in figures in the
 paper's text stands in one of them.
 
+Corrected on 2026-12-24 (R757), after a review of the whole project. (1) Everything reads the corpus through
+prepared(): the layer writes a break beside a word into it ('KU-RO['), and the counts asked for the exact word, so that
+nine sides with a word of account and two totals were missed; fractions with an odd label were lost, and words with a
+lost sign counted as undamaged. (2) Signs.known() knows the vessels by their glyph and goods in the second place of a
+compound. (3) A heading has to be whole and holds no longer than its list (counted()). (4) The chance level beside
+KU-RO's totals was made of the hits themselves; now the totals are exchanged among the lists. (5) The words are dealt
+anew among the tablets of one place. (6) The formula is counted without two doubtful parts. (7) What the words in the
+accounts have to do with names in Linear B, and how they end, comes from R757's report. And new counts stand behind new
+sentences: the lists that are whole, totals on the other side of a tablet, KI beside the entries of HT 118, the order of
+the goods, lists of ones, people followed by food, the vowel signs at the beginning of words. After two more readings
+of the corrected paper on the same night: (8) sheep and pigs without a mark of sex, and wool, are known by their glyph;
+(9) a sign that is not understood is told from no sign, and the roundels stand apart from the nodules; (10) the word and
+the sign for goods are compared in the text between two numbers too, which does not hang on the editors' rows; (11)
+KU-RO's totals are counted once more by one plain rule (plain_totals()). And after a third reading: (12) one rule says
+what is damaged. A word beside a break had been left out as broken, a number or a sign for goods beside a break had been
+kept, because the layer writes the bracket into words and syllables only; so 54% of everything seemed to be followed,
+where it is 47% if both are left out and 47% if both are kept. Now both are left out (prepared() with `breaks`).
+
 What is computed here (each part a function; the corpus is the current layer).
-1. corpus(): how much there is, how much of it occurs once, how much comes from Haghia Triada, and beside how much of
-   what counts as undamaged the digital text marks a lost sign (its field `words`; the count of R747 goes by the
-   transliteration alone).
+1. corpus(): how much there is, how much of it occurs once, how much comes from Haghia Triada, and how much is left out
+   because it stands beside a break or holds a lost sign (by the digital text's field `words` too; the count of R747
+   goes by the transliteration alone).
 2. totals(): R527's testable KU-RO sections. R527 tries three sums (the entries since the last total, those of one kind
-   of goods, the earlier totals) and keeps what fits best; its chance level (any number of the list is the total) has no
-   such choice. Here like stands beside like: the plain sum of the entries since the last total, against the chance of
-   the same lists. Then, among the lists that agree and among those that do not, how many have a lost sign beside one of
-   their numbers. In the report only: R547's count (KU-RO too large, on a damaged tablet) and the sections without a
-   broken edge among their entries, which R527 does not take for damage.
-3. examples(): the sums of HT 89, HT 104 and HT 122, from the tablets' rows. The 97 of HT 122 is 65 + 31 + 1, as
-   Younger's commentary reckons; the row after the first total has a 1.
+   of goods, the earlier totals) and keeps what fits best. Here the plain sum of the entries since the last total
+   counts, and beside it how often a total fits another list (exchanged()). Then which lists are whole, by R753's rule.
+   In the report only: R527's own chance level, which is made of the hits; how many lists have a lost sign beside one of
+   their numbers; R547's count (KU-RO too large, on a damaged tablet) and the sections without a broken edge among their
+   entries, which R527 does not take for damage. plain_totals() counts by one plain rule instead of R527's.
+3. examples(): what the paper says of single tablets (HT 8, 9, 13, 30, 34, 88, 104, 110, 116, 118, 122, 123+124, 127,
+   ZA 15 and the wall HT Zd 157+156), from their rows, and at the head of how many tablets KA-PA stands.
 4. order(): whether the word stands before the sign for goods, in the rows of the tablets that have both. The rule is
    plain: a word is two or more signs joined, one of them at least a syllable that is read, and no matter which
    syllables (NI is figs only by itself, *21 is sheep only by itself and the syllable QI in a word); a sign for goods
    stands by itself or begins a '+' compound. (R478 takes a word that holds the syllable NI for the sign of figs,
-   MI-DA-NI for instance, and leaves out some words by a list; by its rule R747 counted 82 of 86.)
+   MI-DA-NI for instance, and leaves out some words by a list; by its rule R747 counted 82 of 86.) The same in the text
+   between two numbers (between_numbers()), and for the tablets from elsewhere without PH(?) 31, whose find place is not
+   known, and PH 10, on which it is not known where the reading begins.
 5. counted_rows(): in how many rows of the tablets with a number a known sign says what is counted, in the row or in the
-   nearest heading over it.
+   heading over it; and in how many of the others a sign stands before the number that is not understood, or is broken.
 6. offices(): R547's comparison of the four words of account, with its bands of damage. Its units are inscribed sides.
    R547 takes the sides of fifteen series; here every side of a tablet with a number counts. The same for the sides
-   elsewhere that are of the date of Haghia Triada's tablets.
+   elsewhere that are of the date of Haghia Triada's tablets, and for sides with as many numbers.
 7. sealings(): the six commonest signs that stand alone on nodules; what stands on the roundels; how many roundels and
    how many inscribed sides of tablets have a written number. recurring(): how many words stand on more than one tablet,
    and the pairs of tablets that share three words or more, against the words dealt anew: each word on as many tablets,
@@ -42,7 +62,8 @@ What is computed here (each part a function; the corpus is the current layer).
    holds signs for goods: the sign for figs, which is the syllable NI, the animals, some signs for wine and olives that
    are written with a number, and the vessels. In the paper's table they stand with the other signs for goods. The words
    that the line counts as read are told apart: words for totals, names of places that Linear B writes with the same
-   signs, and readings that are customary and not proved.
+   signs, and readings that are customary and not proved. Of the words that are not read it counts how many ever have a
+   number behind them in their row; R747's 273 are those with the number right behind them or behind a sign for goods.
 9. sounds(): R687's test of the sign values on the current corpus, with its seed, in three ways. As R687 has it; with
    the signs of the grid alone (R687 takes AU and NWA for signs with a consonant of their own, which lowers what chance
    gives); and with a null in which each sign keeps the number of its pairs. R691 had made that last comparison, on the
@@ -56,12 +77,11 @@ What is computed here (each part a function; the corpus is the current layer).
    then looks for. copied() counts how many of their matches do.
 11. formula(): R462's pairs of slots of the libation formula, on the digital text and on the current corpus.
 12. committed(): the values that are read from the reports of R688, R696, R711, R724, R744, R747, R748, R749, R751,
-    R753, R754 and R755.
-(R751, run after this script was first written, brought two sentences of the paper: what Linear A's own common syllables
-would give for the eleven words and for the five names.)
+    R753, R754, R755 and R757.
+In sentences() a dagger stands behind a count that was designed after the data had been seen, as in the paper.
 
 What is not done. No status, verdict or tier is issued again; no reading or value follows.
-Usage: r750_short_paper_numbers.py    (standard library only; under half a minute)
+Usage: r750_short_paper_numbers.py    (standard library only; one or two minutes)
 """
 from __future__ import annotations
 
@@ -70,6 +90,7 @@ import hashlib
 import importlib.util
 import itertools
 import json
+import math
 import random
 import re
 import sys
@@ -85,12 +106,26 @@ TABLETS = ("Tablet", "3-sided bar", "4-sided bar", "Lames (short thin tablet)")
 SIX = ("KU", "KA", "SI", "RO", "ZE", "*301")                       # the signs that stand on forty nodules or more
 ACCOUNT_WORDS = {"KU-RO", "PO-TO-KU-RO", "KI-RO", "SA-RA2"}       # R547's four, in its spelling
 W_REGISTER = re.compile(r"[A-Z]+W[a-z]")                           # GORILA's W: nodules, sealings, roundels
+ASIDE = re.compile(r"PH\(\?\)31[a-d]?|PH10[a-d]?")                  # these cannot show what comes first elsewhere
 J_SIGN = "\U00010746"                                              # the fraction sign that GORILA calls J
+WALL_SIGNS = {J_SIGN: ("J", Fraction(1, 2)), "\U00010743": ("E", Fraction(1, 4)), "\U00010744": ("F", Fraction(1, 8))}
 PLACES = {"PA-I-TO", "SU-KI-RI-TA", "SE-TO-I-JA", "SU-KI-RI-TE-I-JA"}   # as in Linear B, and a form of the second
 ANIMAL = re.compile(r"\*2[1-3][FM](\+.*)?")                         # sheep, goats, cattle, with their sex
 BY_NUMBER = re.compile(r"\*131[BC]?(\+.*)?|\*OLIV(\+.*)?")          # signs for wine and olives written with a number
 SIGN = re.compile(r"[A-Z]+[₂₃]?|\*\d+[a-zA-Z]?")                    # one sign inside a word
 GRID = {"", *"DJKMNPQRSTWZ"}                                       # the consonants of the syllabary's grid
+NUMBERS = {*range(0x10107, 0x10134), *range(0x10740, 0x10756)}      # the glyphs of whole numbers and of fractions
+# sheep, goats, cattle and pigs, by themselves and as compounds of one glyph, and wool
+LIVESTOCK = re.compile("[\U0001060F-\U00010616\U00010644\U000106BD\U000106BE\U000106E2]")
+VESSEL = re.compile("[\U000106A0-\U000106B2\U00010727-\U00010736\U000106C4]")   # GORILA's drawn vessels
+UNLISTED = re.compile(r"(VIR|HIDE|QA2)\+\[\?\]")                     # whole signs, of which one part is in no list
+ACCOUNT = re.compile(r"\]?((?:PO-TO-)?KU-RO|KI-RO|SA-RA₂)\[?")      # a word of account, also beside a break
+VOWELS = ("A", "E", "I", "O", "U")
+# what later rounds moved out of R490's part "opaque" into a class (R440, R537, R564, R565; R572 lists them); R567 and
+# R572 moved five of the SIX as well, but only where they stand on sealings
+LATER = set("NI TE KI O DI RE TI E SU SE SA PU TA2 *131B *312 *316 *317 *318 *322 *326 *327 *309 *309-DA-PU *309-JU-KI "
+            "*309-RI-JU *309-RI-WA-JU *309B *309B-*34-PU-PI *309B-KI-PU *309B-RI-JU *309C-DA-JU *309C-RU-KA *815 "
+            "*815-QA-PA3 *815-SU-PA3-RA *815-PA-TA-QE".split())
 SETS = {"linear_a": 2000, "linear_a_uncorrected": 2000, "linear_b": 40}   # how often sounds() deals the pairs anew
 WORDS = ("no one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
          "seventeen eighteen nineteen twenty").split()
@@ -110,6 +145,38 @@ LOST = r747.LACUNA
 
 def report(rel: str) -> dict:
     return json.loads((ROOT / "reports" / rel).read_text(encoding="utf-8"))
+
+
+def prepared(layer: dict, r490, accounts: bool = True, breaks: bool = False) -> dict:
+    """The corpus as the counts read it (since R757). The field `words`, and with it every mark of damage, stays as it
+    is. (1) A number is told by its glyphs: the site's labels '?' and 'L' had hidden seven fraction signs, and the mark
+    of a lost sign beside a raw fraction sign thirty more. (2) A word that holds a sign that is lost or cannot be read
+    ('[?]', but in VIR+[?] and the like) is marked as damaged, by a bracket at its end; it had passed as whole. (3) With
+    `accounts` a word of account that stands beside a break ('KU-RO[', step H of the layer) is that word: for this
+    bracket nine sides of tablets and two totals had been missed. (4) With `breaks` whatever stands beside a break is
+    marked as damaged. Step H writes the bracket into words and syllables only, so that numbers and signs for goods
+    beside a break had passed as undamaged where words had not."""
+    out = {}
+    for rid, rec in layer.items():
+        text = []
+        for t, g in zip(rec["transliteratedWords"], rec["words"]):
+            body = g.replace(LOST, "")
+            if body and all(ord(c) in NUMBERS for c in body):
+                t = t if r490.is_numeral(t) and not r490.is_structural(t) and LOST not in t else body
+            elif "[?]" in UNLISTED.sub(r"\1", t):
+                t += "["
+            elif accounts and ACCOUNT.fullmatch(t):
+                t = ACCOUNT.fullmatch(t).group(1)
+            if breaks and body and LOST in g and not r490.is_structural(t) and not r747.damaged(t):
+                t += "["
+            text.append(t)
+        out[rid] = {**rec, "transliteratedWords": text}
+    return out
+
+
+def legible(t: str) -> bool:
+    """Whether anything of a token can be read."""
+    return bool(re.sub(r"[\[\]?\-+ ]", "", t.replace(LOST, "")))
 
 
 def tokens(rec: dict, r490) -> list:
@@ -134,15 +201,30 @@ class Signs:
     def __init__(self, layer: dict, r490):
         self.why = {t: reason for t, (_, reason) in r747.tiers(layer, r490)["tier"].items()}
         self.heads = r490.READ_LOGOGRAM_HEADS
+        # the vessels by their glyph: the digital text writes '-VS' into the label of half of them only
+        by = lambda glyphs: {t for rec in layer.values() for t, g in zip(rec["transliteratedWords"], rec["words"])
+                             if glyphs.search(g)}
+        self.vessels = by(VESSEL)
+        # the animals too, which it writes QI, MU and AU where their sex is not marked, and wool (*559)
+        self.livestock = {t for t in by(LIVESTOCK) if not re.search(r"[-\[\]]", t)}
 
     def read(self, t: str) -> bool:
         return self.why.get(t, "").startswith("commodity/object logogram")
 
-    def goods(self, t: str) -> bool:
+    def by_label(self, t: str) -> bool:
         return self.read(t) or t.split("+")[0] == "NI" or bool(ANIMAL.fullmatch(t) or BY_NUMBER.fullmatch(t))
 
+    def goods(self, t: str) -> bool:
+        return self.by_label(t) or t in self.livestock
+
+    def vessel(self, t: str) -> bool:
+        return "-VS" in t or t in self.vessels
+
     def known(self, t: str) -> bool:
-        return self.goods(t) or "-VS" in t
+        """A sign for goods, animals, people or vessels, by itself, before others or in the second place of a '+'. (Not
+        by MU there: KI+MU is one glyph, a sign of its own.)"""
+        return self.goods(t) or self.vessel(t) or "-" not in t and any(
+            self.by_label(p) or p in self.heads for p in t.split("+")[1:])
 
     def word(self, t: str) -> bool:
         parts = t.split("-")
@@ -151,22 +233,23 @@ class Signs:
 
 
 # ---------------------------------------------------------------------------------------------------------- the texts
-def corpus(layer: dict, baseline: dict, r490) -> dict:
-    texts = {rid: tokens(rec, r490) for rid, rec in layer.items()}
+def corpus(layer: dict, baseline: dict, r490, raw: dict | None = None) -> dict:
+    """`layer` is the prepared corpus in which all that stands beside a break is damaged, `raw` the corpus itself."""
+    raw = raw or layer
+    texts = {rid: list(filter(legible, tokens(rec, r490))) for rid, rec in layer.items()}
     slots = r747.lexical_slots(layer, r490)
     occ = collections.Counter(t for _, _, t in slots)
     marks = re.compile(r"\+\[[? ]\]|-\[[? ]\]|\[[? ]\]-|\[[? ]\]|[\[\]" + LOST + "]")
     bare = lambda rec: [t for t in (marks.sub("", t) for t in rec["transliteratedWords"]) if t]
-    changed = [k for k in layer if layer[k]["transliteratedWords"] != baseline[k]["transliteratedWords"]]
-    beside = sum(LOST in g and not r490.is_structural(t) and not r747.damaged(t) for rec in layer.values()
-                 for t, g in zip(rec["transliteratedWords"], rec["words"]))
+    changed = [k for k in raw if raw[k]["transliteratedWords"] != baseline[k]["transliteratedWords"]]
     return {"records": len(layer), "with_text": sum(map(bool, texts.values())),
             "find_places_with_text": len({layer[k]["site"] for k in layer if texts[k]}),
-            "text_corrected": len(changed), "by_marks_of_damage_alone": sum(bare(layer[k]) == bare(baseline[k])
+            "text_corrected": len(changed), "by_marks_of_damage_alone": sum(bare(raw[k]) == bare(baseline[k])
                                                                             for k in changed),
             "different_signs_and_words": len(occ), "of_these_once": sum(v == 1 for v in occ.values()),
             "signs_and_words": len(slots), "from_haghia_triada": sum(layer[r]["site"] == HT for r, _, _ in slots),
-            "undamaged_with_a_lost_sign_beside": beside,
+            "damaged_and_left_out": sum(legible(t) and r747.damaged(t) for rec in layer.values()
+                                        for t in tokens(rec, r490)),
             "nodules_with_text": sum(bool(texts[k]) and layer[k]["support"] == "Nodule" for k in layer),
             "nodules_with_one_sign_or_word": sum(len(texts[k]) == 1 and layer[k]["support"] == "Nodule"
                                                  for k in layer)}
@@ -212,7 +295,47 @@ def chance(lists: list) -> float:
     return round(100 * float(sum(share) / len(share)), 1)
 
 
-def totals(layer: dict, r527, r547, r490) -> dict:
+def exchanged(lists: list) -> float:
+    """The share, in per cent, of the pairs of two different lists in which the total of the one agrees within a unit
+    with the sum of the other."""
+    sums = [sum(p[:-1], Fraction(0)) for p in lists]
+    n = len(lists)
+    hits = sum(abs(sums[i] - lists[j][-1]) <= 1 for i in range(n) for j in range(n) if i != j)
+    return round(100 * hits / (n * (n - 1)), 1)
+
+
+def plain_totals(layer: dict, r527, r490) -> list:
+    """By one rule for every tablet: a whole number stands right after KU-RO, and above it, back to the last total or
+    ruled line on the same side, stand two rows or more with a number that can be read. [such totals, those within one
+    unit of the sum, those that agree exactly]. (R527, whose lists the paper counts, drops a list with a lost sign that
+    stands by itself and keeps one in which a word breaks off.)"""
+    out = [0, 0, 0]
+    for rid, rec in layer.items():
+        if rec["support"] not in TABLETS:
+            continue
+        run, line = [], []
+        for t in [*rec["transliteratedWords"], "\n"]:
+            if t != "\n":
+                line.append(t)
+                continue
+            texts = [a for a in line if not r490.is_structural(a)]
+            number = r527.parse_quantity(texts, "full")[0]
+            if "—" in line or texts[:1] == ["KI-RO"] and number is None:
+                run = []
+            elif texts and texts[0] in ("KU-RO", "PO-TO-KU-RO"):
+                if texts[0] == "KU-RO" and len(texts) > 1 and texts[1].isdigit() and len(run) > 1:
+                    out = [n + ok for n, ok in zip(out, (True, abs(sum(run) - number) <= 1, sum(run) == number))]
+                run = []
+            elif number is not None:
+                run.append(number)
+            line = []
+    return out
+
+
+def totals(layer: dict, r527, r547, r490, raw: dict | None = None, whole: set = frozenset()) -> dict:
+    """`raw` is the corpus before it was prepared, for the bands of damage; `whole` the tablets whose list under KU-RO
+    is whole by R753's rule."""
+    raw = raw or layer
     sections = testable(layer, r527)
     agree = [s for s in sections if s["verdict"] != "MISMATCH"]
     miss = [s for s in sections if s["verdict"] == "MISMATCH"]
@@ -222,9 +345,20 @@ def totals(layer: dict, r527, r547, r490) -> dict:
     plain = [s for s in with_rule(r527, "first_commodity", lambda ts: None, lambda: testable(layer, r527))
              if s["n_items"]]
     lost = lambda s: lost_beside_a_number(layer[s["tablet"]], s, r527, r490)
-    band = lambda s: r547.census_doc(s["tablet"], layer[s["tablet"]])["band"]
+    band = lambda s: r547.census_doc(s["tablet"], raw[s["tablet"]])["band"]
     unbroken = with_rule(r527, "is_damaged", lambda ts: any(map(r747.damaged, ts)), lambda: testable(layer, r527))
-    return {"testable": len(sections), "agree": len(agree), "exactly": sum(s["verdict"] == "EXACT" for s in agree),
+    fits = lambda s: s["model"] == "local" and s["verdict"] != "MISMATCH"
+    in_whole = [s for s in plain if s["tablet"] in whole]
+    rows_of = [[*s["addends"][-s["n_items"]:], s["kuro_val"]] for s in plain]
+    return {"with_a_list_at": sorted({layer[s["tablet"]]["site"] for s in plain}),
+            "the_totals_exchanged_pct": exchanged(rows_of) if len(rows_of) > 1 else None,
+            "whole_lists": {"lists": len(in_whole), "agree": sum(map(fits, in_whole)),
+                            "exactly": sum(fits(s) and s["verdict"] == "EXACT" for s in in_whole),
+                            "disagree": sorted(s["tablet"] for s in in_whole if not fits(s))},
+            "damaged_lists_that_agree": sorted(s["tablet"] for s in plain if s["tablet"] not in whole and fits(s)),
+            "damaged_lists_that_do_not": {s["tablet"]: "the total is larger" if s["residual"] > 0 else "smaller"
+                                          for s in plain if s["tablet"] not in whole and not fits(s)},
+"testable": len(sections), "agree": len(agree), "exactly": sum(s["verdict"] == "EXACT" for s in agree),
             "chance_pct": chance([[*s["addends"], s["kuro_val"]] for s in sections]),
             "with_a_list": len(plain), "agree_with_the_list": sum(s["model"] == "local" and s["verdict"] != "MISMATCH"
                                                                   for s in plain),
@@ -244,79 +378,224 @@ def totals(layer: dict, r527, r547, r490) -> dict:
             "without_a_broken_edge": [sum(s["verdict"] != "MISMATCH" for s in unbroken), len(unbroken)]}
 
 
-def examples(layer: dict, r527, r490) -> dict:
+def examples(layer: dict, r527, r490, signs: Signs) -> dict:
     value = lambda row: r527.parse_quantity(row, "full")[0]
-    table = {rid: rows(layer[rid], r490) for rid in ("HT34", "HT89", "HT104", "HT122a", "HT122b")}
+    table = {rid: rows(layer[rid], r490) for rid in ("HT34", "HT9b", "HT104", "HT122a", "HT122b", "HT118", "HT127b",
+                                                     "ZA15a", "ZA15b", "HT116a", "HT116b", "HTZd157+156", "HT30",
+                                                     "HT123+124a", "HT110a", "HT9a", "HT13", "HT8a", "HT8b")}
+    pigs, olives = table["HT118"], [str(value(r)) for r in table["HT123+124a"] if any(t.startswith("OLIV") for t in r)]
+    after = [i for i, r in enumerate(pigs) if r[0] == "KI"]
+    here = lambda rid, head: [str(value(r)) for r in table[rid] if any(t.split("+")[0] == head for t in r)]
+    wall = []                                  # each whole number with the fraction signs that follow it, by the glyphs
+    for text, g in zip(layer["HTZd157+156"]["transliteratedWords"], layer["HTZd157+156"]["words"]):
+        parts = [WALL_SIGNS[x] for x in g if x in WALL_SIGNS]
+        if text.isdigit():
+            wall.append([text, Fraction(text)])
+        elif parts and wall:
+            wall[-1] = [" ".join([wall[-1][0], *(a for a, _ in parts)]), wall[-1][1] + sum(b for _, b in parts)]
     owed = next(i for i, r in enumerate(table["HT34"]) if r[0] == "KI-RO")
     one = lambda rid, word: next(value(r) for r in table[rid] if r[0] == word)
+    head_a, *list_a = table["HT8a"]                            # its first list goes on in the first line of the back
+    end_a, head_b, *list_b = table["HT8b"]
+    make = lambda some: str(sum(map(value, some)))
     first = next(i for i, r in enumerate(table["HT122a"]) if r[0] == "KU-RO")
     above = lambda rid: [r for r in table[rid][:[r[0] for r in table[rid]].index("KU-RO")]
                          if any(map(r490.is_numeral, r))]
     whole = [(r[0], int(next(t for t in r if r490.is_numeral(t)))) for r in above("HT104")]
-    return {"HT 34, before KI-RO": [str(value(r)) for r in table["HT34"][owed - 2:owed]],
+    heads = [rid for rid, rec in layer.items() if rec["site"] == HT and rec["support"] in TABLETS
+             and rows(rec, r490)[:1] and rows(rec, r490)[0][0].strip("[]") == "KA-PA"]
+    return {"HT 8, the head of each list and what its entries make, the second without its last": [
+                [str(value(head_a)), make([*list_a, end_a])], [str(value(head_b)), make(list_b[:-2])]],
+            "HT 34, before KI-RO": [str(value(r)) for r in table["HT34"][owed - 2:owed]],
             "HT 34, KI-RO": str(one("HT34", "KI-RO")),
             "HT 88, after the sign for figs": [r[1] for r in rows(layer["HT88"], r490) if r[0] == "NI" and len(r) > 1],
-            "HT 89, entries": [str(value(r)) for r in above("HT89")], "HT 89, KU-RO": str(one("HT89", "KU-RO")),
+            "HT 9 b, entries": [str(value(r)) for r in above("HT9b")], "HT 9 b, KU-RO": str(one("HT9b", "KU-RO")),
+            "HT 118, names": [str(value(r)) for r in pigs if signs.word(r[0])],
+            "HT 118, KI beside the names": [str(value(pigs[i])) for i in after[:-1]],
+            "HT 118, KU-RO and KI after it": [str(one("HT118", "KU-RO")), str(value(pigs[after[-1]]))],
+            "HT 127 b, the total less what stands above it": str(value(table["HT127b"][-1]) - sum(
+                value(r) or 0 for r in table["HT127b"][next(i for i, r in enumerate(table["HT127b"])
+                                                            if r[0] == "KU-RO"):-1])),
+            "ZA 15 a, entries": [str(value(r)) for r in table["ZA15a"] if value(r)],
+            "ZA 15 b, before and after KU-RO": [str(value(r)) for r in table["ZA15b"] if value(r)],
+            "HT 116 a, entries": {h: here("HT116a", h) for h in ("GRA", "*304", "OLE")},
+            "HT 116 b, totals": {h: here("HT116b", h) for h in ("GRA", "*304", "OLE")},
+            "HT Zd 157+156, the first four numbers": [a for a, _ in wall[:4]],
+            "HT Zd 157+156, each against the one before": [str(b / a) for (_, a), (_, b) in
+                                                           itertools.pairwise(wall[:4])],
+            "HT 123+124 a, olives and their total": [str(sum(Fraction(v) for v in olives[:-1])), olives[-1]],
+            "HT 30, the goods after KI-RO with both amounts": again_after_kiro(table["HT30"], r490, signs),
             "HT 104, words and whole numbers": whole, "HT 104, sum of the whole numbers": sum(n for _, n in whole),
             "HT 104, KU-RO": str(one("HT104", "KU-RO")),
             "HT 104, J": sum(g.count(J_SIGN) for g in layer["HT104"]["words"]),
             "HT 122, KU-RO": [str(one("HT122a", "KU-RO")), str(one("HT122b", "KU-RO"))],
             "HT 122, after the first KU-RO": [str(value(r)) for r in table["HT122a"][first + 1:]],
-            "HT 122, PO-TO-KU-RO": str(one("HT122b", "PO-TO-KU-RO"))}
+            "HT 122, PO-TO-KU-RO": str(one("HT122b", "PO-TO-KU-RO")),
+            "HT 110 a, entries and KU-RO": [str(value(r)) for r in above("HT110a")] + [str(one("HT110a", "KU-RO"))],
+            "HT 110 a, a break after the 100": any(t == "100" and g.endswith(LOST) for t, g in zip(
+                layer["HT110a"]["transliteratedWords"], layer["HT110a"]["words"])),
+            "the total less the entries, HT 9 a and HT 13": [
+                str(one(rid, "KU-RO") - sum(value(r) for r in above(rid))) for rid in ("HT9a", "HT13")],
+            "KA-PA at the head of": len(heads),
+            "PO-TO-KU-RO stands on": sorted({re.sub(r"^([A-Z]+)(\d+)[a-d]?$", r"\1 \2", rid)
+                                             for rid, rec in layer.items()
+                                             if "PO-TO-KU-RO" in rec["transliteratedWords"]}),
+            "the forms of JA-DI-KI-TU": sorted(rid for rid, rec in layer.items() if rec["support"] not in TABLETS
+                                               and any(re.match(r"\]?J?A-DI-KI-T[UE]", x)
+                                                       for x in rec["transliteratedWords"]))}
+
+
+def again_after_kiro(table: list, r490, signs: Signs) -> list:
+    """[how many of the goods that stand after KI-RO stand before it too, whether none has more there than before]: by
+    the whole numbers, and where both have the same whole number, by how many fraction signs follow it."""
+    at, side = next(i for i, r in enumerate(table) if "KI-RO" in r), ({}, {})
+    waiting = None
+    for i, row in enumerate(table):
+        sign = next(filter(signs.known, row), None)
+        numbers = [x for x in row if r490.is_numeral(x)]
+        if sign:
+            waiting = sign
+        if numbers and waiting:
+            whole = sum(int(x) for x in numbers if x.isdecimal())
+            signs_after = sum(len(x) if ord(x[0]) >= 0x10740 else 1 for x in numbers if not x.isdecimal())
+            side[i >= at].setdefault(waiting, (whole, signs_after))
+            waiting = None
+    both = [g for g in side[1] if g in side[0]]
+    return [len(both), all(side[1][g] <= side[0][g] for g in both)]
+
+
+def between_numbers(rec: dict, r490) -> list:
+    """The text of a record cut at its numbers and ruled lines only: lists of (number of the row, token)."""
+    out, n = [[]], 0
+    for t in rec["transliteratedWords"]:
+        n += t == "\n"
+        if t == "—" or r490.is_numeral(t) and not r490.is_structural(t):
+            out.append([])
+        elif not r490.is_structural(t):
+            out[-1].append((n, t))
+    return [x for x in out if x]
 
 
 def order(layer: dict, r490, signs: Signs) -> dict:
     """The rows of the tablets, undamaged, that hold a word and a sign for goods."""
-    first, odd = collections.defaultdict(collections.Counter), []
+    first, odd, runs = collections.defaultdict(collections.Counter), [], collections.Counter()
+    sure = collections.defaultdict(collections.Counter)                          # elsewhere, without the two set aside
     for rid, rec in layer.items():
         if rec["support"] not in TABLETS:
             continue
+        for run in between_numbers(rec, r490):
+            word = [(n, i) for i, (n, t) in enumerate(run) if signs.word(t)]
+            goods = [(n, i) for i, (n, t) in enumerate(run) if signs.goods(t)]
+            if word and goods and not any(r747.damaged(t) for _, t in run):
+                after = [(n, w) for n, i in goods for w, j in word if j > i]
+                runs["word first" if not after else "goods before a word in one row" if any(n == w for n, w in after)
+                     else "goods in a row without a number"] += 1
         for row in rows(rec, r490):
             word = [i for i, t in enumerate(row) if signs.word(t)]
             goods = [i for i, t in enumerate(row) if signs.goods(t)]
             if word and goods and not any(map(r747.damaged, row)):
                 before = max(word) < min(goods)
                 first[rec["site"]][before] += 1
+                if rec["site"] != HT and not ASIDE.fullmatch(rid):
+                    sure[rec["site"]][before] += 1
                 odd += [] if before else [rid]
     both = lambda sites: [sum(first[s][True] for s in sites), sum(sum(first[s].values()) for s in sites)]
     by_r478 = report("r747/headline_claims_reread.json")["template"]["raw"]["by_pair"]
     return {"word_first": both(list(first)), "outside_haghia_triada": both([s for s in first if s != HT]),
             "sites_outside": {s: sum(c.values()) for s, c in sorted(first.items()) if s != HT}, "not_word_first": odd,
+            "outside_without_two_doubtful_tablets": [sum(c[True] for c in sure.values()),
+                                                     sum(sum(c.values()) for c in sure.values()), len(sure)],
+            "in_the_text_between_two_numbers": dict(runs),
             "by_r478s_rule": [by_r478["PN COM"], by_r478["PN COM"] + by_r478["COM PN"]]}
 
 
+def counted(rec: dict, r490, signs: Signs) -> list:
+    """The rows of a tablet with a number, but for totals and what goes on with one: [(number of the row, the row, the
+    known sign that says what is counted or None, "row" or "heading")]. A heading is a row without a number, whole at
+    its end, that holds such a sign; it holds until the next row without a number, a ruled line or a total, or until an
+    entry has such a sign of its own that is another one. (Until R757 a row that breaks off behind its sign counted as a
+    heading too, and a heading was kept after entries of other goods: so 51 rows had their goods from no sound heading.)
+    A number by itself right after a row that breaks off behind its sign belongs to that sign.
+    A total for several goods goes on in rows that hold no word (HT 116b, ZA 15b): these are no entries."""
+    out, heading, torn, total = [], None, None, False
+    pairs = [[]]
+    for t, g in zip(rec["transliteratedWords"], rec["words"]):
+        if t == "\n":
+            pairs.append([])
+        elif t == "—":
+            pairs += [None, []]
+        elif not r490.is_structural(t):
+            pairs[-1].append((t, g))
+    head, i = (lambda t: t.split("+")[0]), -1
+    for row in (p for p in pairs if p is None or p):
+        if row is None:
+            heading, torn, total = None, None, False
+            continue
+        i += 1
+        texts = [t for t, _ in row]
+        sign = next(filter(signs.known, texts), None)
+        if not any(map(r490.is_numeral, texts)):
+            broken = r747.damaged(texts[-1]) or row[-1][1].endswith(LOST)
+            heading, torn, total = (None, sign, False) if broken else (sign, None, False)
+            continue
+        if texts[0] in ("KU-RO", "PO-TO-KU-RO"):
+            heading, torn, total = None, None, sign is not None
+            continue
+        if total and sign and not any(map(signs.word, texts)):
+            continue
+        total = False
+        if sign:
+            if heading and head(sign) != head(heading):
+                heading = None
+            out.append((i, texts, sign, "row"))
+        elif torn and all(map(r490.is_numeral, texts)):
+            out.append((i, texts, torn, "heading"))
+        else:
+            out.append((i, texts, heading, "heading" if heading else None))
+        torn = None
+    return out
+
+
 def counted_rows(layer: dict, r490, signs: Signs) -> dict:
-    n = here = over = 0
+    where, rest = collections.Counter(), collections.Counter()
     for rec in layer.values():
-        heading = False
-        for row in rows(rec, r490) if rec["support"] in TABLETS else []:
-            named = any(map(signs.known, row))
-            if not any(map(r490.is_numeral, row)):
-                heading = named
-            elif row[0] not in ("KU-RO", "PO-TO-KU-RO"):
-                n, here, over = n + 1, here + named, over + (heading and not named)
-    return {"rows_with_a_number": n, "a_known_sign_in_the_row": here, "in_the_heading_alone": over,
-            "pct": round(100 * (here + over) / n)}
+        for _, row, _, w in counted(rec, r490, signs) if rec["support"] in TABLETS else []:
+            where[w] += 1
+            if w is None:                               # what stands right before the number: a word, a sign or nothing
+                i = next(i for i, t in enumerate(row) if r490.is_numeral(t))
+                before = row[i - 1] if i else ""
+                rest["none" if not before or "-" in before and not r747.damaged(before) else
+                     "a broken sign or word" if r747.damaged(before) else
+                     "a compound or a sign without a sound" if re.search(r"\+|^\*", before) else
+                     "a sign of the syllabary"] += 1
+    n, unread = sum(where.values()), rest["a compound or a sign without a sound"] + rest["a sign of the syllabary"]
+    return {"rows_with_a_number": n, "a_known_sign_in_the_row": where["row"], "in_the_heading_alone": where["heading"],
+            "pct": round(100 * (where["row"] + where["heading"]) / n), "before_the_number_in_the_others": dict(rest),
+            "a_sign_not_understood": unread, "a_sign_not_understood_pct": round(100 * unread / n, 1)}
 
 
-def offices(layer: dict, r490, r547) -> dict:
+def offices(layer: dict, r490, r547, raw: dict | None = None) -> dict:
     """The sides of tablets with a number and those of them that have a word of account, at Haghia Triada and elsewhere;
     the share in each of R547's bands of damage at Haghia Triada gives what the same bands elsewhere would hold."""
     pool = []
     for rid, rec in layer.items():
         written = tokens(rec, r490)
         if rec["support"] in TABLETS and any(map(r490.is_numeral, written)):
-            pool.append((rec, r547.census_doc(rid, rec)["band"],
-                         any(r547.norm_a(t).strip() in ACCOUNT_WORDS for t in written), rid))
+            pool.append((rec, r547.census_doc(rid, (raw or layer)[rid])["band"],
+                         any(r547.norm_a(t).strip() in ACCOUNT_WORDS for t in written), rid,
+                         min(4, int(math.log2(sum(map(r490.is_numeral, written)))))))
     home, away = [x for x in pool if x[0]["site"] == HT], [x for x in pool if x[0]["site"] != HT]
     share = {b: Fraction(sum(x[2] for x in home if x[1] == b), max(1, sum(x[1] == b for x in home)))
              for b in r547.BAND_ORDER}
+    # the same by the number of numbers on the side: 1, 2 or 3, 4 to 7, 8 to 15, 16 and more
+    long = {n: Fraction(sum(x[2] for x in home if x[4] == n), max(1, sum(x[4] == n for x in home))) for n in range(5)}
     dates = collections.Counter(x[0]["context"] for x in home)
     same = [x for x in away if x[0]["context"] == dates.most_common(1)[0][0]]
     count = lambda xs: [sum(x[2] for x in xs), len(xs)]
     expected = lambda xs: round(float(sum(share[x[1]] for x in xs)), 1)
     return {"haghia_triada": count(home), "elsewhere": count(away),
             "elsewhere_which": sorted(x[3] for x in away if x[2]), "expected_elsewhere": expected(away),
+            "expected_by_the_length_of_the_side": round(float(sum(long[x[4]] for x in away)), 1),
             "date_of_haghia_triadas_tablets": dates.most_common(1)[0],
             "elsewhere_of_the_same_date": count(same), "expected_of_the_same_date": expected(same)}
 
@@ -329,7 +608,8 @@ def recurring(layer: dict, r490, signs: Signs, sets: int = 1000) -> dict:
             on[re.sub(r"[a-d]$", "", rid)] |= set(filter(signs.word, tokens(rec, r490)))
     times = collections.Counter(t for ts in on.values() for t in ts)
     pairs = [[a, b, n] for (a, b), n in sorted(shared(on).items(), key=lambda x: (-x[1], x[0])) if n >= 3]
-    dealt = [shared(x) for x in words_dealt_anew(on, random.Random(750), sets)]
+    place = {re.sub(r"[a-d]$", "", rid): rec["site"] for rid, rec in layer.items() if rec["support"] in TABLETS}
+    dealt = [shared(x) for x in words_dealt_anew(on, random.Random(750), sets, place)]
     of_three = [sum(n >= 3 for n in c.values()) for c in dealt]
     return {"words": len(times), "on_more_than_one_tablet": sum(n > 1 for n in times.values()),
             "pairs_with_three_or_more": pairs, "the_first_two_share": sorted(on[pairs[0][0]] & on[pairs[0][1]]),
@@ -346,15 +626,16 @@ def shared(on: dict) -> dict:
     return collections.Counter(p for tablets in by.values() for p in itertools.combinations(sorted(tablets), 2))
 
 
-def words_dealt_anew(on: dict, rng: random.Random, sets: int):
-    """The words dealt anew among the tablets by swaps: each word on as many tablets, each tablet with as many words."""
+def words_dealt_anew(on: dict, rng: random.Random, sets: int, place: dict | None = None):
+    """The words dealt anew by swaps among the tablets, with `place` only among those of one place: each word on as many
+    tablets, each tablet with as many words."""
     now = {tablet: set(words) for tablet, words in on.items()}
     ends = [(tablet, t) for tablet in sorted(on) for t in sorted(on[tablet])]
     for k in range(sets + 10):                                      # the first ten sets are for the mixing
         for _ in range(3 * len(ends)):
             i, j = rng.randrange(len(ends)), rng.randrange(len(ends))
             (a, x), (b, y) = ends[i], ends[j]
-            if a != b and x not in now[b] and y not in now[a]:
+            if a != b and x not in now[b] and y not in now[a] and (place is None or place[a] == place[b]):
                 now[a] ^= {x, y}
                 now[b] ^= {x, y}
                 ends[i], ends[j] = (a, y), (b, x)
@@ -364,54 +645,282 @@ def words_dealt_anew(on: dict, rng: random.Random, sets: int):
 
 # --------------------------------------------------------------------------------------- sealings, and what is known
 def sealings(layer: dict, r490, signs: Signs) -> dict:
-    texts = {k: tokens(v, r490) for k, v in layer.items()}
+    texts = {k: list(filter(legible, tokens(v, r490))) for k, v in layer.items()}
     alone = collections.Counter(texts[k][0] for k, v in layer.items()
                                 if v["support"] == "Nodule" and len(texts[k]) == 1)
     with_text = lambda kinds: [k for k, v in layer.items() if v["support"] in kinds and texts[k]]
     written = lambda kinds: [sum(any(map(r490.is_numeral, texts[k])) for k in with_text(kinds)), len(with_text(kinds))]
-    kind = collections.Counter()
+    kind, discs = collections.Counter(), collections.defaultdict(list)
     for k in with_text(("Roundel",)):
-        kind["man" if any(signs.read(t) and t.startswith("VIR") for t in texts[k]) else
-             "goods" if any(map(signs.read, texts[k])) else
-             "vessel" if any("-VS" in t for t in texts[k]) else "other"] += 1
+        discs[re.sub(r"(?<=\d)[ab]$", "", k)] += texts[k]                                  # the two sides of GO Wc 1
+    for ts in discs.values():
+        kind["person" if any(t.startswith("VIR") for t in ts) else "vessel" if any(map(signs.vessel, ts)) else
+             "goods or animal" if any(map(signs.known, ts)) else "other"] += 1
     return {"alone_on_nodules": {s: alone[s] for s in SIX}, "next": alone.most_common(8)[6:],
             "on_the_w_documents": sum(t in SIX for k, ts in texts.items() if W_REGISTER.match(k) for t in ts),
             "roundels_by_what_stands_on_them": dict(sorted(kind.items())),
             "with_a_number": {"roundels": written(("Roundel",)), "sides_of_tablets": written(TABLETS)}}
 
 
-def understood(layer: dict, r490, six: int, signs: Signs) -> dict:
+def understood(raw: dict, table: dict, layer: dict, r490, signs: Signs) -> dict:
+    """The paper's table. It starts from R747's line, which is on the corpus as it stands (`raw`), and carries over what
+    prepared() changes: what stands beside a break or holds a lost or unread sign goes out, and what is a number by its
+    glyphs goes to the numbers. (`table` has the breaks marked at every item, `layer` as the rows are read.)
+    Then the signs for goods, animals, people and vessels leave the parts in which R490's rules have them."""
     was = report("r747/headline_claims_reread.json")
     all_, plain = was["shares"]["everything_written"], was["function_tier"]["plain_words"]
     line = {k: all_[k][0] for k in ("numerals", "read", "assigned_to_a_class", "opaque")}
     line["plain_words"] = all_["plain_words_in_an_entry"][0] + all_["plain_words_elsewhere"][0]
-    whole = sum(line.values())
-    if whole != was["function_tier"]["r572"]["everything_written"]:
+    if sum(line.values()) != was["function_tier"]["r572"]["everything_written"]:
         raise SystemExit("R750: the parts are not the whole")
-    x = r747.tiers(layer, r490)
+    x = r747.tiers(raw, r490)
     if {t for t in SIX if x["tier"][t][0] == "FUNCTION"} != {"*301"}:
         raise SystemExit("R750: of the six signs R490's rules do not class *301 alone")
-    count = lambda rule: sum(n for t, n in x["occ"].items() if rule(t))
-    goods = {"read": count(signs.read), "figs": count(lambda t: t == "NI"), "animals": count(ANIMAL.fullmatch),
-             "wine_and_olives_by_number": count(BY_NUMBER.fullmatch), "vessels": count(lambda t: "-VS" in t)}
-    as_read = {t: n for t, n in x["occ"].items() if x["tier"][t][0] == "READ" and not signs.read(t)}
-    for_totals = {"KU-RO", "PO-TO-KU-RO"}
+    now = lambda rid, i: table[rid]["transliteratedWords"][i]
+    six = sum(t in SIX for rid, rec in table.items() if W_REGISTER.match(rid) for t in tokens(rec, r490))
+    part_of = {"READ": "read", "FUNCTION": "assigned_to_a_class", "OPAQUE": "opaque"}
+    later = lambda rid, t: x["tier"][t][0] == "OPAQUE" and (r490.norm(t) in LATER or t in SIX and W_REGISTER.match(rid))
+    moved = collections.Counter(t for rid, _, t in x["slots"] if later(rid, t))
+    if [len(moved), sum(moved.values())] != was["function_tier"]["rest_of_the_tier"]["by_what_puts_it_there"][
+            "a later round's test"]:
+        raise SystemExit("R750: what later rounds moved is not what R747 counted")
+    gone, known, vessels, counted_words = collections.Counter(), collections.Counter(), 0, set()
+    as_read, plain_names = collections.Counter(), r747.plain_words(x, r490)
+    for rid, i, t in x["slots"]:
+        tier = "assigned_to_a_class" if later(rid, t) else part_of[x["tier"][t][0]]
+        if r490.is_numeral(now(rid, i)) or r747.damaged(now(rid, i)):
+            if t in plain_names:
+                raise SystemExit(f"R750: a plain word is damaged or a number: {t}")
+            gone[tier] += 1
+        elif t not in SIX and signs.known(t):
+            known[tier] += 1
+            vessels += signs.vessel(t)
+        elif tier == "read":
+            as_read[t] += 1
+        elif t in plain_names:
+            behind = itertools.takewhile(lambda x: x != "\n", layer[rid]["transliteratedWords"][i + 1:])
+            counted_words |= {t} if any(r490.is_numeral(x) and not r490.is_structural(x) for x in behind) else set()
+    numbers = sum(r490.is_numeral(t) and not r490.is_structural(t) and not r747.damaged(t)
+                  for rec in table.values() for t in rec["transliteratedWords"])
+    line = {**{k: n - gone[k] for k, n in line.items()}, "numerals": numbers}
+    whole, for_totals = sum(line.values()), {"KU-RO", "PO-TO-KU-RO"}
     by_habit = {t: n for t, n in as_read.items() if t not in PLACES | for_totals}
-    named = lambda words: sum(as_read.get(t, 0) for t in words)
-    if goods["read"] + sum(as_read.values()) != line["read"]:
+    if known["read"] + sum(as_read.values()) != line["read"]:
         raise SystemExit("R750: the signs and words that count as read are not R747's")
-    parts = {"numbers": line["numerals"], "goods_and_people": sum(goods.values()),
-             "words_for_totals": named(for_totals), "places": named(PLACES), "read_by_habit": sum(by_habit.values()),
-             "six_signs_on_sealings": six,
-             "kind_suggested": line["assigned_to_a_class"] - six - (sum(goods.values()) - goods["read"]),
-             "words_not_read": line["plain_words"], "nothing_known": line["opaque"]}
+    parts = {"numbers": numbers, "goods_and_people": sum(known.values()),
+             "words_for_totals": sum(as_read[t] for t in for_totals), "places": sum(as_read[t] for t in PLACES),
+             "read_by_habit": sum(by_habit.values()), "six_signs_on_sealings": six,
+             "kind_suggested": line["assigned_to_a_class"] - six - known["assigned_to_a_class"],
+             "words_not_read": line["plain_words"], "nothing_known": line["opaque"] - known["opaque"]}
+    if sum(parts.values()) != whole:
+        raise SystemExit("R750: the rows of the table are not the whole")
     followed = parts["numbers"] + parts["goods_and_people"] + parts["words_for_totals"]
     return {"everything_written": whole, "parts": {k: [n, round(100 * n / whole, 1)] for k, n in parts.items()},
-            "r747s_line": line, "signs_for_goods_and_people": goods, "read_by_habit": by_habit,
-            "can_be_followed": [followed, round(100 * followed / whole)],
+            "left_out_since_r757": dict(gone), "r747s_line_carried_over": line, "vessels_among_the_goods": vessels,
+            "read_by_habit": by_habit, "can_be_followed": [followed, round(100 * followed / whole)],
             "numbers_among_them_pct": round(100 * parts["numbers"] / followed),
-            "words_not_read": {"different": plain["types"], "ever_in_an_entry_with_a_number":
-                               plain["types_ever_in_an_entry"]}}
+            "without_the_numbers": [followed - numbers, whole - numbers,
+                                    round(100 * (followed - numbers) / (whole - numbers))],
+            "by_support": followed_by_support(table, r490, signs),
+            "if_what_is_damaged_counts_too": with_the_damaged(layer, r490, signs),
+            "words_not_read": {"different": plain["types"], "ever_with_a_number_behind_them_in_their_row":
+                               len(counted_words), "by_r747s_rule": plain["types_ever_in_an_entry"]}}
+
+
+def with_the_damaged(layer: dict, r490, signs: Signs) -> list:
+    """[what can be followed, everything written, per cent], if what stands beside a break or holds a lost sign counts
+    as well."""
+    some = [re.sub(r"^\]+|\[+$", "", t) for rec in layer.values() for t in filter(legible, tokens(rec, r490))]
+    got = sum(r490.is_numeral(t) or t in ("KU-RO", "PO-TO-KU-RO") or t not in SIX and signs.known(t) for t in some)
+    return [got, len(some), round(100 * got / len(some))]
+
+
+def followed_by_support(table: dict, r490, signs: Signs) -> dict:
+    """{group: [numbers, signs for goods and the like and words for totals; everything written and not damaged]}."""
+    out = {k: [0, 0] for k in ("tablets", "nodules and other sealings", "roundels", "the rest")}
+    for rec in table.values():
+        group = ("tablets" if rec["support"] in TABLETS else "roundels" if rec["support"] == "Roundel" else
+                 "nodules and other sealings" if rec["support"] in ("Nodule", "Sealing") else "the rest")
+        for t in tokens(rec, r490):
+            if not r747.damaged(t):
+                number = r490.is_numeral(t)
+                out[group][0] += number or t in ("KU-RO", "PO-TO-KU-RO") or t not in SIX and signs.known(t)
+                out[group][1] += 1
+    return {k: [a, n, round(100 * a / max(1, n))] for k, (a, n) in out.items()}
+
+
+def fractions_among_the_numbers(table: dict, r490) -> dict:
+    """The numbers that are fractions, by their glyphs, and those of them that are J alone."""
+    got = [g.replace(LOST, "") for rec in table.values() for t, g in zip(rec["transliteratedWords"], rec["words"])
+           if r490.is_numeral(t) and not r490.is_structural(t) and not r747.damaged(t)]
+    some = [g for g in got if g and all(0x10740 <= ord(c) <= 0x10755 for c in g)]
+    return {"fractions": len(some), "j_alone": some.count(J_SIGN)}
+
+
+# ----------------------------------------------------------------------------------------- what R757 added to section 2
+def goods_order(layer: dict, r490, signs: Signs) -> dict:
+    """On the sides of tablets with two kinds of goods: which stands first, by the first place of each."""
+    kinds = {"grain": ("GRA", "FAR"), "oil": ("OLE",), "figs": ("NI",), "wine": ("VIN", "*131B", "*131C"),
+             "CYP": ("CYP",)}
+    of = {head: kind for kind, heads in kinds.items() for head in heads}
+    first = collections.Counter()
+    for rec in layer.values():
+        seen = {}
+        for i, t in enumerate(tokens(rec, r490) if rec["support"] in TABLETS else []):
+            head = re.sub(r"^VIN[abc]$", "VIN", t.strip("[]").split("+")[0])              # VINb+WI on KH 5
+            kind = of.get(head) if "-" not in t else None
+            if kind:
+                seen.setdefault(kind, i)
+        for a, b in itertools.permutations(seen, 2):
+            if seen[a] < seen[b]:
+                first.update([(a, b), (a, b, "at Haghia Triada" if rec["site"] == HT else "elsewhere")])
+    pair = lambda a, b, *at: [first[a, b, *at], first[a, b, *at] + first[b, a, *at]]
+    out = {f"{a} before {b}": pair(a, b) for a, b in (("grain", "oil"), ("grain", "figs"), ("grain", "wine"),
+                                                      ("CYP", "figs"), ("figs", "wine"))}
+    return {**out, **{f"figs before wine, {at}": pair("figs", "wine", at) for at in ("at Haghia Triada", "elsewhere")}}
+
+
+def lists_of_ones(layer: dict, r490, least: int = 5) -> dict:
+    """The lists of five entries or more in which every number is a 1 (a list ends at a ruled line and at a total), with
+    whether KI-RO stands in the heading, and those of them that KU-RO closes with the number of the entries."""
+    found = []
+    for rid, rec in layer.items():
+        if rec["support"] not in TABLETS:
+            continue
+        run, line, head = [], [], []
+        for t in [*rec["transliteratedWords"], "\n", None]:
+            if t is not None and t != "\n":
+                line.append(t)
+                continue
+            texts = [x for x in line if not r490.is_structural(x)]
+            total = bool(texts) and texts[0] in ("KU-RO", "PO-TO-KU-RO")
+            if total or "—" in line or t is None:
+                if len(run) >= least and set(run) == {"1"}:
+                    closed = next((x for x in texts if r490.is_numeral(x)), None) if total else None
+                    found.append([rid, rec["site"], len(run), closed, "KI-RO" in head])
+                run, head = [], []
+            if not total and texts:
+                numbers = [x for x in texts if r490.is_numeral(x)]
+                if texts[0] == "KI-RO" and not numbers:                 # it opens a list of its own (HT 88)
+                    run = []
+                head = head if numbers else texts
+                run += ["1" if numbers == ["1"] else "other"] if numbers else []
+            line = []
+    return {"lists": found, "at_haghia_triada": sum(x[1] == HT for x in found),
+            "closed_with_the_number_of_the_entries": [x[0] for x in found if x[3] == str(x[2])]}
+
+
+def people_and_food(layer: dict, r490, signs: Signs) -> dict:
+    """The tablets on which a total of a list of people is followed at once by CYP and then figs, with the goods that
+    follow, and the other totals of lists of people."""
+    follow, others, between = {}, [], []
+    for rid, rec in layer.items():
+        table = rows(rec, r490) if rec["support"] in TABLETS else []
+        for i, row in enumerate(table):
+            if row[0] != "KU-RO" or not any(t.startswith("VIR") for r in table[:i] for t in r):
+                continue
+            goods = []
+            for r in table[i + 1:]:
+                sign = next((t.split("+")[0] for t in r if signs.known(t)), None)
+                if r[0] in ("KU-RO", "PO-TO-KU-RO") or sign is None and any(signs.word(t) for t in r):
+                    break
+                goods += [sign] if sign and sign not in goods else []
+            if goods[:2] == ["CYP", "NI"]:
+                follow[rid] = goods
+                between += [rid] if table[i + 1][0] == "SA-RA₂" else []
+            else:
+                others.append(rid)
+    return {"followed_by_food": follow, "after_sa_ra2": sorted(between), "others": others}
+
+
+def sums(layer: dict, r490, r527, signs: Signs) -> dict:
+    """The written sums at Haghia Triada by the rows of counted(): whole numbers and fractions, by the sign's head; and
+    the largest number on any tablet."""
+    names = {"GRA": "grain", "FAR": "grain", "OLE": "oil", "NI": "figs", "VIN": "wine", "*131B": "wine",
+             "*131C": "wine", "VIR": "people"}
+    out, largest = collections.Counter(), (0, "", "")
+    for rid, rec in layer.items():
+        for _, row, sign, _ in counted(rec, r490, signs) if rec["support"] in TABLETS else []:
+            value = r527.parse_quantity(row, "full")[0] or 0
+            if rec["site"] == HT:
+                kind = "vessels" if sign and signs.vessel(sign) else next(
+                    (names[p] for p in (sign or "").split("+") if p in names), "")
+                out[kind] += value
+            largest = max(largest, (float(value), rid, sign or ""))
+    vessels = [r527.parse_quantity(row, "full")[0] for _, row, sign, _ in counted(layer["HT31"], r490, signs)
+               if sign and signs.vessel(sign)]
+    return {"by_these_rows": {k: round(float(v)) for k, v in out.most_common() if k},
+            "largest_number": [round(largest[0]), *largest[1:]],
+            "largest_number_beside_a_vessel": signs.vessel(largest[2]), "vessels_of_ht31": round(float(sum(vessels)))}
+
+
+# ----------------------------------------------------------------------------------------- what R757 added to section 4
+def whole_words(layer: dict, supports: tuple | None = None) -> dict:
+    """{word: its places} of the undamaged words of two signs or more in signs of the syllabary, known sound or not."""
+    heads = {"AROM", "VAS", "VS"}
+    out = collections.defaultdict(set)
+    for rid, rec in layer.items():
+        if supports is None or rec["support"] in supports:
+            for t, g in zip(rec["transliteratedWords"], rec["words"]):
+                parts = t.split("-")
+                if (len(parts) > 1 and LOST not in g and all(SIGN.fullmatch(p) and p not in heads for p in parts)):
+                    out[t].add(rec["site"])
+    return out
+
+
+def vowels_first(layer: dict, sets: int = 200000) -> dict:
+    """The signs that are plain vowels in Linear B: how often they stand at the beginning of a word, against the other
+    signs, over the different words; and how often five signs taken at random have as high a mean share. Signs with five
+    places or more. R640 (after Zolden) had made this count on the uncorrected corpus."""
+    words = whole_words(layer)
+
+    def share(some) -> dict:
+        at = collections.defaultdict(lambda: [0, 0])
+        for t in some:
+            for i, s in enumerate(t.split("-")):
+                at[s][0] += i == 0
+                at[s][1] += 1
+        every = [v for s, v in at.items() if s not in VOWELS]
+        at = {s: v for s, v in at.items() if v[1] >= 5}
+        mine = [at[v] for v in VOWELS if v in at]
+        if not mine:
+            return {"vowel_signs": 0}
+        rest = [v for s, v in at.items() if s not in VOWELS]
+        mean, shares, rng = sum(a / n for a, n in mine) / len(mine), [a / n for a, n in at.values()], random.Random(757)
+        high = sum(sum(rng.sample(shares, len(mine))) / len(mine) >= mean - 1e-12 for _ in range(sets))
+        return {"vowels": [sum(a for a, _ in mine), sum(n for _, n in mine)], "vowel_signs": len(mine),
+                "others": [sum(a for a, _ in rest), sum(n for _, n in rest)], "other_signs": len(rest),
+                "all_others": [sum(a for a, _ in every), sum(n for _, n in every)],
+                "mean_share_of_the_vowels_pct": round(100 * mean), "p": round((1 + high) / (1 + sets), 5)}
+    return {"all": share(words), "haghia_triada": share([t for t, s in words.items() if HT in s]),
+            "elsewhere": share([t for t, s in words.items() if HT not in s])}
+
+
+def last_vowels(layer: dict) -> dict:
+    """The words of three signs or more on tablets, in signs of the grid: how many end in a sign that Linear B reads
+    with e, and what share of their other signs is read so; the same for Linear B's names (o)."""
+    def share(words, vowel: str) -> list:
+        ends, rest = 0, [0, 0]
+        for t in words:
+            *front, last = [re.sub(r"[₂₃23]", "", s)[-1:].upper() for s in t.split("-")]
+            ends += last == vowel
+            rest[0] += front.count(vowel)
+            rest[1] += len(front)
+        return [ends, len(words), round(100 * ends / len(words)), round(100 * rest[0] / rest[1])]
+    plain = re.compile(r"[A-Z]{1,3}[₂₃]?(-[A-Z]{1,3}[₂₃]?){2,}")
+    mine = [t for t in whole_words(layer, TABLETS) if plain.fullmatch(t)]
+    names = [t for t in linear_b("name_slots", ["lb"]) if plain.fullmatch(t)]
+    return {"linear_a_e": share(mine, "E"), "names_of_linear_b_o": share(names, "O")}
+
+
+def bare_vowels(layer: dict) -> dict:
+    """The different words on tablets that begin with a sign for a bare vowel, at Haghia Triada, elsewhere, and of the
+    words elsewhere those that Haghia Triada does not have."""
+    words = {t: s for t, s in whole_words(layer, TABLETS).items() if t.replace("₂", "2") not in ACCOUNT_WORDS}
+    begin = lambda ts: [sum(t.split("-")[0] in VOWELS for t in ts), len(ts)]
+    return {"haghia_triada": begin([t for t, s in words.items() if HT in s]),
+            "elsewhere": begin([t for t, s in words.items() if set(s) - {HT}]),
+            "elsewhere_only": begin([t for t, s in words.items() if HT not in s])}
 
 
 # ---------------------------------------------------------------------------------------------------------- the words
@@ -498,7 +1007,8 @@ def alike(r687) -> dict:
     words = long(with_rule(r687, "CORPUS", r747.CURRENT, r687.load_la)[1])
     values = r687.plain_values(sorted({s for t in words for s in t.split("-")}), r687.LA_PLAIN_RE)
     out = written_alike(words, long(linear_b("lexicon")), values, random.Random(r687.SEED), 2000)
-    return {"words": len(words), **out,
+    rest = written_alike(words - PLACES, long(linear_b("lexicon")), values, random.Random(r687.SEED), 2000)
+    return {"words": len(words), **out, "without_the_places": {**rest, "found": len(rest["found"])},
             "of_these_names_in_linear_b": sorted(set(out["found"]) & linear_b("name_slots"))}
 
 
@@ -532,6 +1042,14 @@ def whole_names(r696, sets: int = 300) -> dict:
 
 
 def formula(layer: dict, baseline: dict, r462) -> dict:
+    """R462's pairs, without its seventh part, which stands on one stone, and without I-DA-A and I-DA-MI, which R462 put
+    into its second part for their supposed meaning."""
+    doubtful = {t for t, (slot, _) in r462.TOKEN_SLOT.items() if slot == "S7_TANARATE" or t in ("I-DA-A", "I-DA-MI")}
+    kept = {t: slot for t, slot in r462.TOKEN_SLOT.items() if t not in doubtful}
+    return with_rule(r462, "TOKEN_SLOT", kept, lambda: formula_pairs(layer, baseline, r462))
+
+
+def formula_pairs(layer: dict, baseline: dict, r462) -> dict:
     out = {}
     for name, data in (("digital_text", baseline), ("current", layer)):
         several, right, wrong = 0, 0, 0
@@ -555,8 +1073,11 @@ def committed() -> dict:
     r749 = report("r749/seals_of_the_nodules.json")
     r751 = report("r751/words_in_both_scripts.json")
     alike = r751["current"]["questions"]["T1 whole words"]
+    asked = r751["current"]["questions"]
     alike |= {"own": round(alike["expected"] / r751["ratio"]["whole"], 2), "ratio": r751["ratio"]["whole"],
-              "languages": r751["languages"]}
+              "languages": r751["languages"], "without_the_places": asked["T1a without the three places"],
+              "by_length": asked["T1 by length [found, expected]"], "last_vowel": asked["T2 but for the last vowel"],
+              "two_in_a_hundred_seen_pct": round(100 * asked["planted"]["reached_with_a_share_of"]["0.02"])}
     invented = sum(r["category"] == "CONTROL" for r in r688["census_rows"])
     lap = lambda a, b: r749["overlap"].get(f"{a} {b}", r749["overlap"].get(f"{b} {a}"))
     on_seal = collections.Counter(s for t in SIX for s in r749["table"][t])
@@ -565,6 +1086,10 @@ def committed() -> dict:
     early, late, greek = r744["early"], r744["late"], r748["languages"]["ell"]["result"]["samples"]
     could = [v["testable_with_same_length_comparand"] for v in r688["census"].values()]
     sums = report("r747/headline_claims_reread.json")["written_sums"][HT]["with_its_gaps_closed"]
+    r757 = report("r757/names_and_endings_again.json")
+    print_ = (ROOT / "reports" / "r757" / "held_against_the_print.tsv").read_text(encoding="utf-8").split("\n")
+    pages = [line.split("\t") for line in print_ if line and line[0] != "#"][1:]
+    on_seals = collections.Counter(s for t in SIX for s, n in r749["table"][t].items() for _ in range(n))
     return {
         "endings": {"samples_found": round(30 * moved["r706"][".d3_power.power"]), "samples": 30,
                     "p_linear_a": round(moved["r706"][".d2_entropy.LA name-slot types.p_less"], 2),
@@ -585,15 +1110,26 @@ def committed() -> dict:
         "planted_quarter_found_in": round(100 * again["current"]["power_at_that_line"]["0.25"]),
         "readings": {"could_have_passed": sum(could),
                      "cases": sum(v["denominator"] for v in r688["census"].values()) - invented, "invented": invented,
+                     "passed": sum(v["passes"] for v in r688["census"].values()),
+                     "passed": sum(v["passes"] for v in r688["census"].values()),
                      "gods": [r724["passed"], len(r724["controls"])]},
         "dates": {"verdict": r744["verdict"], "sign": early["mix"]["HIDE"], "late_with_it": late["mix"].get("HIDE", 0),
                   "rooms": sorted({d["spot"] for d in early["documents"] if "HIDE" in d["tokens"]}),
                   "early_and_late_sites": sorted({d["site"] for d in early["documents"]} & set(late["mix_by_site"]))},
         "sums_at_haghia_triada": dict(sums),
         "seals_of_the_six": {"each_sign_on": {t: len(r749["table"][t]) for t in SIX}, "seals": len(on_seal),
+                             "seals_on_two_nodules_or_more": sum(n > 1 for n in on_seals.values()),
                              "with_more_than_one": sum(n > 1 for n in on_seal.values())},
+        "again": {k: r757[k] for k in ("names_by_list", "real_names", "real_names_with_the_shared", "whole_names",
+                                       "single_readings", "by_one_length", "first_test", "second_test",
+                                       "favourite_last_vowel")},
+        # a page with ten nodules (" to ") was read beside the 36 sides of tablets
+        "held_against_the_print": {"sides": sum(len(r[1].split("; ")) for r in pages if " to " not in r[1]),
+                                   "breaks_not_marked": sum(int(r[3]) for r in pages),
+                                   "totals": " ".join(line[2:] for line in print_ if line[:1] == "#")},
         "places_in_linear_b": sorted(PLACES & linear_b("lexicon")),
         "names_of_vessels": report("r754/names_of_vessels.json")["loose"],
+        "four_signs_in_both": sorted(t for t in r751["current"]["met"]["whole"] if t.count("-") == 3),
         "without_the_word": report("r753/totals_without_the_word.json"),
         "counted_or_measured": report("r755/counted_or_measured.json"),
         "own_syllables_give": {"words_alike": alike, "names_of_the_accounts": report("r751/after_the_run.json")[
@@ -607,7 +1143,7 @@ def fraction_signs(layer: dict) -> dict:
     for rec in layer.values():
         for g in rec.get("words") or []:
             for ch in g:
-                if 0x10740 <= ord(ch) <= 0x10755:
+                if 0x10740 <= ord(ch) <= 0x1074F:                    # JE and DD, composed ones, come after these
                     signs[ch] += 1
                     sites[ch].add(rec["site"])
     if signs.most_common(1)[0][0] != J_SIGN:
@@ -616,6 +1152,12 @@ def fraction_signs(layer: dict) -> dict:
 
 
 # ------------------------------------------------------------------------------------------------ the paper's sentences
+def table_of_zolden(row: str) -> str:
+    """One row of Zolden's own register of hypotheses, as text."""
+    text = (LINEAR_B / "hypotheses.tsv").read_text(encoding="utf-8")
+    return next(line for line in text.split("\n") if line.startswith(row + "\t"))
+
+
 def word(n: int) -> str:
     return WORDS[n] if n < len(WORDS) else f"{n:,}"
 
@@ -626,265 +1168,452 @@ def say(words: str, holds: bool) -> str:
 
 
 def sentences(d: dict) -> list:
-    """[(where in the paper, words that stand in it, their source)]."""
+    """[(where in the paper, words that stand in it, their source)], in the order of the paper."""
     c, t, x, o, r, q = (d[k] for k in ("corpus", "totals", "examples", "offices", "order", "fraction_signs"))
     s, u, v, f, k = d["sealings"], d["understood"], d["sounds"], d["formula"], d["committed"]
-    sums, names, ends = k["sums_at_haghia_triada"], k["names"], k["endings"]
-    lost = t["a_lost_sign_beside_a_number_of_the_list"]
+    names, ends, again, held = k["names"], k["endings"], k["again"], k["held_against_the_print"]
     part, far, twice, on_seals = u["parts"], r["outside_haghia_triada"], d["recurring"], k["seals_of_the_six"]
+    sure = r["outside_without_two_doubtful_tablets"]
     row = lambda name: f"{part[name][0]:,} | {part[name][1]}% |"
-    rounds = s["with_a_number"]["roundels"]
-    roundel = s["roundels_by_what_stands_on_them"]
+    roundel, goods, first = s["roundels_by_what_stands_on_them"], d["goods_order"], d["vowels_first"]
     kept = {n: v[n]["each_sign_keeps_its_pairs"] for n in v}
-    two = ("as_r687", "grid")
+    two, whole, plain = ("as_r687", "grid"), t["whole_lists"], d["totals_by_one_plain_rule"]
     listed = lambda ts: f"{', '.join(ts[:-1])} and {ts[-1]}"
     pairs = lambda result: f"{result['consonant']['times_chance']:.1f}"
-    e89, w104 = x["HT 89, entries"], x["HT 104, words and whole numbers"]
+    e9, w104, add = x["HT 9 b, entries"], x["HT 104, words and whole numbers"], lambda ns: sum(map(Fraction, ns))
+    with_ki = list(zip(x["HT 118, names"], x["HT 118, KI beside the names"]))
     both, exact, five = d["written_alike"], d["whole_names"], k["own_syllables_give"]["words_alike"]
+    no_places, fewer = both["without_the_places"], five["without_the_places"]
     vessels = k["names_of_vessels"]["lists"]["Akkadian, 2nd millennium"]["the five"]
-    hidden = k["without_the_word"]
-    by_kind, unnamed = k["counted_or_measured"]["known_case"], k["counted_or_measured"]["rest"]
+    greek_vessels = k["names_of_vessels"]["control"]["five_at_a_time"]
+    hidden, rows_ = k["without_the_word"], d["counted_rows"]
+    kinds, unnamed = k["counted_or_measured"]["known_case"], k["counted_or_measured"]["rest"]
+    live = [sum(kinds["COUNTED"]["goods"][n][i] for n in ("people", "animals")) for i in (0, 1)]
+    measured = kinds["MEASURED"]
     several = k["counted_or_measured"]["with_people"]
-    (m_n, m_f), (c_n, c_f) = ((by_kind[x]["rows"], by_kind[x]["with_a_fraction"]) for x in ("MEASURED", "COUNTED"))
     t1, covered = hidden["current"]["T1"], hidden["design"]["controls"]["the_word_taken_for_any_other"]
+    lists, single, last = again["names_by_list"], again["single_readings"], again["favourite_last_vowel"]
+    real, second, one = again["real_names"], again["second_test"], again["first_test"]
+    apart, half = again["by_one_length"], [one[f"{y} list, half names and half other words"] for y in ("first",
+                                                                                                       "second")]
+    whole_table = [n for y in ("lb", "lb2") for n in second[
+        f"{y}, the whole table: seen in pct of cases, by the test's line and by the pairs' own"]]
+    a_and_o = [n for y in ("lb", "lb2") for n in second[
+        f"{y}, a and o alone: seen in pct of cases, by the test's line and by the pairs' own"]]
+    mended = lists["first, six_entries_moved and three missed names added"]
+    ones, sides, between = d["lists_of_ones"], u["by_support"], r["in_the_text_between_two_numbers"]
+    bare = [d["bare_vowels"][k_] for k_ in ("haghia_triada", "elsewhere")]
     return [
-        ("Summary", say("make up about half of everything written that is not damaged; seven in ten of these are "
-                        "numbers", 46 <= u["can_be_followed"][1] <= 54 and 67 <= u["numbers_among_them_pct"] <= 73),
-         "R747, R750"),
-        ("Summary", say("in about four of ten rows with a number, what is counted",
-                        37 <= d["counted_rows"]["pct"] <= 43), "R750"),
-        ("Summary", f"which the common words of {names['languages']} other languages, nearly all of them living, do "
-                    "not", "R748"),
-        ("1", f"It has {c['records']:,} records, roughly one for each inscribed side or piece; on {c['with_text']:,} "
-              "of them at least one sign survives", "R750"),
-        ("1", f"comes to {u['everything_written']:,} items: numbers, single signs and words", "R747"),
-        ("1", f"{c['undamaged_with_a_lost_sign_beside']} of the items stand beside a lost sign", "R750"),
+        ("Summary", say("in about four of ten rows with a number what is counted", 37 <= rows_["pct"] <= 43), "R750"),
+        ("Summary", say("On the tablets about two in three of the undamaged signs and words are numbers, signs for "
+                        "goods and people, or words for totals. On the nodules, small lumps of clay with a seal "
+                        "impression that make up more than half of all pieces, it is one in fifty",
+                        64 <= sides["tablets"][2] <= 69
+                        and 45 <= sides["nodules and other sealings"][1] / sides["nodules and other sealings"][0] <= 55
+                        and c["nodules_with_text"] > c["records"] / 2), "R750, R757"),
+        ("1", f"The corpus has {c['records']:,} records, roughly one for each inscribed side or piece; on "
+              f"{c['with_text']:,} of them something can be made out", "R750, R757"),
+        ("1", say("We held 36 sides of tablets against the printed page", held["sides"] == 36),
+         "R757 (reports/r757/held_against_the_print.tsv)"),
+        ("1", say("Of 551 signs none is misread and two of 189 whole numbers differ, but 11 of 84 breaks are not "
+                  "marked",
+                  held["breaks_not_marked"] == 11 and all(y in held["totals"] for y in (
+                      "signs misread 0 of 551", "differ 2 of 189", "printed breaks 84, of which 11"))),
+         "R757 (reports/r757/held_against_the_print.tsv)"),
+        ("1", f"comes to {u['everything_written']:,} items: numbers, single signs and words", "R747, R757"),
+        ("1", f"Another {c['damaged_and_left_out']:,} items stand beside a break or hold a lost sign and are left out",
+         "R750, R757"),
         ("1", f"Without the numbers there are {c['different_signs_and_words']} different ones, and "
-              f"{c['of_these_once']} of these occur once", "R750"),
-        ("1", say("Two thirds of all signs and words come from one place, Haghia Triada",
-                  0.64 < c["from_haghia_triada"] / c["signs_and_words"] < 0.69), "R750"),
-        ("1", say("More than half of the records are nodules, small lumps of clay with a seal impression, and nearly "
-                  "all of these bear a single sign or word", c["nodules_with_text"] > c["records"] / 2
+              f"{c['of_these_once']} of these occur once", "R750, R757"),
+        ("1", say("Seven in ten of all signs and words come from one place, Haghia Triada",
+                  0.68 < c["from_haghia_triada"] / c["signs_and_words"] < 0.73), "R750, R757"),
+        ("1", say("More than half of the records are nodules, and nearly all of these bear a single sign or word",
+                  c["nodules_with_text"] > c["records"] / 2
                   and c["nodules_with_one_sign_or_word"] > 0.98 * c["nodules_with_text"]), "R750"),
-        ("2", say(f"On tablet HT 89 five entries have the numbers {', '.join(e89[:-1])} and {e89[-1]}. After them "
-                  f"stands KU-RO with {x['HT 89, KU-RO']}, which is their sum",
-                  len(e89) == 5 and sum(map(Fraction, e89)) == Fraction(x["HT 89, KU-RO"])), "R750"),
-        ("2", f"{t['with_a_list']} times it stands under a list that can be added up as a whole. "
-              f"{word(t['agree_with_the_list']).capitalize()} of these totals agree with the sum within one unit, "
-              f"{word(t['agree_with_the_list_exactly'])} of them exactly; if KU-RO's number were just any number of "
-              f"its list, {t['chance_of_the_lists_pct']:.0f}% would agree", "R527, R750"),
-        ("2", f"a lost sign stands beside one of the numbers in {word(lost['disagree'][0])} of the "
-              f"{word(lost['disagree'][1])} lists that do not agree, and in {word(lost['agree'][0])} of the "
-              f"{word(lost['agree'][1])} that do", "R750"),
-        ("2", say(f"On HT 122 it has {x['HT 122, PO-TO-KU-RO']}, which is the totals {x['HT 122, KU-RO'][0]} and "
-                  f"{x['HT 122, KU-RO'][1]} and the {' '.join(x['HT 122, after the first KU-RO'])} that stands after "
-                  "the first of them", int(x["HT 122, PO-TO-KU-RO"])
+        # ---------------------------------------------------------------------------------------- 2, the totals
+        ("2", say(f"On the back of tablet HT 9 seven entries have the numbers {listed(e9)}. After them stands KU-RO "
+                  f"with {x['HT 9 b, KU-RO']}, which is their sum",
+                  len(e9) == 7 and add(e9) == Fraction(x["HT 9 b, KU-RO"])), "R750, R757"),
+        ("2", say(f"{t['with_a_list']} times it closes a list that can be added up, always at Haghia Triada "
+                  f"({plain[0]} times by another rule for damaged lists, with the same outcome). "
+                  f"{word(t['agree_with_the_list']).capitalize()} of these totals agree with the sum within one unit, "
+                  f"{word(t['agree_with_the_list_exactly'])} of them exactly; if the totals are exchanged among the "
+                  f"lists, {t['the_totals_exchanged_pct']:.0f}% agree.†", t["with_a_list_at"] == [HT]
+                  and plain[1:] == [t["agree_with_the_list"], t["agree_with_the_list_exactly"]]), "R527, R757"),
+        ("2", "had counted the sums before us, with ten of 28 exact", "Gurdzhi 2026"),
+        ("2", say(f"Of the {word(t['with_a_list'] - t['agree_with_the_list'])} that do not agree "
+                  f"{word(len(t['damaged_lists_that_do_not']))} have a damaged list.†",
+                  len(t["damaged_lists_that_do_not"]) + len(whole["disagree"])
+                  == t["with_a_list"] - t["agree_with_the_list"]), "R753, R757"),
+        ("2", say("on HT 110 two whole entries make 21, and the total is 100 or more",
+                  x["HT 110 a, entries and KU-RO"] == ["20", "1", "100"] and x["HT 110 a, a break after the 100"]),
+         "R757"),
+        ("2", say(f"In the other two the list is whole. On HT 118 the entries make {add(x['HT 118, names'])}, and the "
+                  f"total is {x['HT 118, KU-RO and KI after it'][0]} (see below); on HT 127 the total is too large by "
+                  f"{x['HT 127 b, the total less what stands above it']}", whole["disagree"] == ["HT118", "HT127b"]),
+         "R753, R757"),
+        ("2", say("On HT 123+124 the olives make 93½, as the total says", x["HT 123+124 a, olives and their total"]
+                  == ["187/2", "187/2"]), "R757"),
+        ("2", say("On HT 116 one sum is exact; a second is off by one",
+                  add(x["HT 116 a, entries"]["*304"]) == add(x["HT 116 b, totals"]["*304"])
+                  and add(x["HT 116 a, entries"]["OLE"]) - add(x["HT 116 b, totals"]["OLE"]) == 1), "R757"),
+        ("2", say("On ZA 15, from Zakros, the first five entries make 78½ and the other four 17, where KU-RO has 78 "
+                  "and 17", add(x["ZA 15 a, entries"][:5]) == Fraction(157, 2)
+                  and add([*x["ZA 15 a, entries"][5:], x["ZA 15 b, before and after KU-RO"][0]]) == 17
+                  and x["ZA 15 b, before and after KU-RO"][1:] == ["78", "17"]), "R757"),
+        ("2", say(f"On HT 122 it has {x['HT 122, PO-TO-KU-RO']}, which, as J. Younger reckoned, is the totals "
+                  f"{x['HT 122, KU-RO'][0]} and {x['HT 122, KU-RO'][1]} and the "
+                  f"{' '.join(x['HT 122, after the first KU-RO'])} that stands after the first of them",
+                  int(x["HT 122, PO-TO-KU-RO"])
                   == sum(map(int, x["HT 122, KU-RO"] + x["HT 122, after the first KU-RO"]))), "R750"),
-        ("2", f"In {hidden['design']['lists']} whole lists we could test {t1['cases']} first or last numbers", "R753"),
-        ("2", say(f"{word(t1['fit']).capitalize()} is the sum of the others but for a sixteenth, on HT 12, "
-                  "as J. Younger had noted; chance alone gives "
-                  f"{t1['expected']} (p = {t1['p']:.2f}). So no such habit is shown",
-                  t1["label"] == "NOT_SHOWN" and [f["document"] for f in t1["found"]] == ["HT12"]), "R753"),
-        ("2", say(f"with the word covered it finds {word(covered['fit'])} of KU-RO's own totals, where chance gives "
-                  f"{covered['expected']}", covered["p"] < 0.01), "R753"),
-        ("2", say("those are often off, and a few silent ones like them could have escaped us",
-                  hidden["design"]["power"]["5"]["as_sloppy_as_ku_ro"] < 0.5), "R753"),
-        ("2", say("KI-RO is usually read as \"owed\". One tablet fits: HT 34 has "
-                  f"{x['HT 34, before KI-RO'][0]}, {x['HT 34, before KI-RO'][1]} and then KI-RO with "
-                  f"{x['HT 34, KI-RO']}. That is one case, and the sums do not decide whether it is right",
+        ("2", say(f"HT 34 has {x['HT 34, before KI-RO'][0]}, {x['HT 34, before KI-RO'][1]} and then KI-RO with "
+                  f"{x['HT 34, KI-RO']}",
                   int(x["HT 34, before KI-RO"][0]) - int(x["HT 34, before KI-RO"][1]) == int(x["HT 34, KI-RO"])),
          "R533, R747, R750"),
-        ("2", say(f"it does so in {r['word_first'][0]} of the {r['word_first'][1]} rows of tablets that have both, and "
-                  f"outside Haghia Triada in all {far[1]}, at {word(len(r['sites_outside']))} sites. The one "
-                  "exception, on HT 88, is a word after the sign for figs", r["not_word_first"] == ["HT88"]
-                  and far[0] == far[1] and x["HT 88, after the sign for figs"] == ["KI-KI-NA"]), "R750"),
+        ("2", say("HT 30 lists goods and then, after KI-RO, five of them again, none with more than before",
+                  x["HT 30, the goods after KI-RO with both amounts"][0] == 5
+                  and x["HT 30, the goods after KI-RO with both amounts"][1]), "R757"),
+        ("2", say("stands beside three of the four words with "
+                  f"{listed(x['HT 118, KI beside the names'])}, which with their own {listed(x['HT 118, names'][:3])} "
+                  f"makes {listed([str(int(a) + int(b)) for a, b in with_ki])} (J. T. Killen 1969, after Montecchi), "
+                  f"and beside the total with {x['HT 118, KU-RO and KI after it'][1]}, the sum of the three",
+                  len(x["HT 118, names"]) == 4 and all((int(a) + int(b)) % 5 == 0 for a, b in with_ki)
+                  and add(x["HT 118, KI beside the names"]) == Fraction(x["HT 118, KU-RO and KI after it"][1])),
+         "R757"),
+        ("2", f"On HT 118 KU-RO has {x['HT 118, KU-RO and KI after it'][0]} where the entries have "
+              f"{add(x['HT 118, names'])}, and there is a break after the {x['HT 118, KU-RO and KI after it'][1]}",
+         "R757"),
+        ("2", say(f"In {hidden['design']['lists']} whole lists we could test {t1['cases']} first or last numbers. "
+                  f"{word(t1['fit']).capitalize()} is the sum of the others but for a small fraction, on HT 12, as J. "
+                  f"Younger had noted; chance alone gives {t1['expected']} (p = {t1['p']:.2f})",
+                  [y["document"] for y in t1["found"]] == ["HT12"]), "R753"),
+        ("2", say("So no such habit is shown", t1["label"] == "NOT_SHOWN"), "R753"),
+        ("2", say("10 and 5 head its two lists, and the entries make 9½ (E. L. Bennett 1980) and, without the last "
+                  "one, 5 (Montecchi 2019)", x["HT 8, the head of each list and what its entries make, the second "
+                                        "without its last"] == [["10", "19/2"], ["5", "5"]]), "R753, R757"),
+        ("2", say(f"with the word covered it finds {word(covered['fit'])} of the "
+                  f"{word(d['totals_where_the_search_looks'])} totals of KU-RO that stand where it looks",
+                  covered["p"] < 0.01), "R753, R757"),
+        # ------------------------------------------------------------------------------------ 2, goods and entries
+        ("2", say("In about four of ten rows with a number a known sign, CYP among them, stands in the row or in the "
+                  "heading over it",
+                  37 <= rows_["pct"] <= 43), "R750, R757"),
+        ("2", say("In about one of seven stands a sign that is not understood, such as \\*304 or DI; the others have "
+                  "only a word or the bare number, or a broken sign", 13.5 <= rows_["a_sign_not_understood_pct"] <= 15.5
+                  and rows_["before_the_number_in_the_others"]["a sign of the syllabary"] > 50), "R757"),
+        ("2", say(f"people and animals nearly always come in whole numbers ({live[1]} of {live[0]} rows have a "
+                  f"fraction), grain, oil, wine, figs, olives and CYP do not ({measured['with_a_fraction']} of "
+                  f"{measured['rows']}).†", live[1] / live[0] < 0.06 < 0.3 < measured["with_a_fraction"]
+                  / measured["rows"]), "R431, R755, R757"),
+        ("2", say(f"Of the {unnamed['rows']} rows without a known sign {unnamed['with_a_fraction']} have a fraction, "
+                  "and most of these probably hold something measured.†",
+                  unnamed["of_these_could_be_counted"] < unnamed["with_a_fraction"] / 3), "R755, R757"),
+        ("2", say("The largest number of all, 3,000, stands beside a vessel on HT 31",
+                  d["sums"]["largest_number"] == [3000, "HT31", "*815-PA-TA-QE"]
+                  and d["sums"]["largest_number_beside_a_vessel"]), "R747, R757"),
+        ("2", say("On four tablets of Haghia Triada small amounts of CYP, figs and, where the sign is preserved, wine "
+                  "follow the total of a list of people, on two of them after the word SA-RA₂.†",
+                  sorted(d["people_and_food"]["followed_by_food"]) == ["HT100", "HT27a", "HT89", "HT94a"]
+                  and all(g[2:3] in ([], ["VIN"]) for g in d["people_and_food"]["followed_by_food"].values())
+                  and d["people_and_food"]["after_sa_ra2"] == ["HT100", "HT94a"]), "R757"),
+        ("2", say("fewer than one row in ten has all three.†", d["rows_with_all_three_pct"] < 10), "R757"),
+        ("2", say(f"it does so in {r['word_first'][0]} of the {r['word_first'][1]} rows of tablets that have both and "
+                  "no broken word (KU-RO, KI-RO and SA-RA₂ not counted as words), and outside Haghia Triada in all "
+                  f"{far[1]} ({sure[1]}, at {word(sure[2])} sites, without PH(?) 31 and PH 10).†",
+                  sure[0] == sure[1] and far[0] == far[1] and r["not_word_first"] == ["HT88"]), "R750, R757"),
+        ("2", say(f"If the text is cut only at the numbers, it is {between['word first']} of "
+                  f"{sum(between.values())}, and in {word(between['goods in a row without a number'])} of the "
+                  f"other {word(sum(between.values()) - between['word first'])} the sign for the goods stands in a "
+                  "heading or an entry without a number.†", between["goods before a word in one row"] == 1), "R757"),
+        ("2", say("the exception, HT 88, where a word follows the sign for figs",
+                  r["not_word_first"] == ["HT88"] and x["HT 88, after the sign for figs"] == ["KI-KI-NA"]), "R750"),
+        ("2", say(f"grain stands before oil on {goods['grain before oil'][0]} of the {goods['grain before oil'][1]} "
+                  f"sides of tablets that have both, CYP before figs on {goods['CYP before figs'][0]} of "
+                  f"{goods['CYP before figs'][1]}, figs before wine on {goods['figs before wine'][0]} of "
+                  f"{goods['figs before wine'][1]} (at Haghia Triada on all "
+                  f"{goods['figs before wine, at Haghia Triada'][1]}).†",
+                  len(set(goods["figs before wine, at Haghia Triada"])) == 1), "R449, R757"),
         ("2", say(f"{word(len(twice['pairs_with_three_or_more'])).capitalize()} pairs of tablets share three or more "
-                  "words: HT 86 and 95 share six; HT 10 and 85, HT 85 and 122, ZA 4 and 15 four each; HT 9 and 122, "
-                  "HT 87 and 117 three each", twice["pairs_with_three_or_more"] == [
+                  "words, KU-RO, KI-RO and SA-RA₂ not counted: HT 86 and 95 share six; HT 10 and 85, HT 85 and 122, ZA "
+                  "4 and 15 four each; HT 9 and 122, HT 87 and 117 three each", twice["pairs_with_three_or_more"] == [
                       ["HT86", "HT95", 6], ["HT10", "HT85", 4], ["HT122", "HT85", 4], ["ZA15", "ZA4", 4],
                       ["HT117", "HT87", 3], ["HT122", "HT9", 3]]), "R750"),
-        ("2", say("If the words are dealt anew among the tablets, there is mostly no such pair",
-                  twice["sets_without_such_a_pair_pct"] >= 80 and twice["most_such_pairs"] < 5), "R750"),
-        ("2", say("In about four of ten rows with a number such a sign stands in the row or in the heading over it; in "
-                  "the others we do not know what is counted", 37 <= d["counted_rows"]["pct"] <= 43), "R750"),
-        ("2", say(f"people and animals nearly always come in whole numbers ({c_f} of {c_n} rows have a fraction), "
-                  f"grain, oil, wine, figs, olives and spices do not ({m_f} of {m_n}). Of the {unnamed['rows']} rows "
-                  f"without a sign {unnamed['with_a_fraction']} have a fraction; up to a fifth of these, or more, "
-                  "could still be counted things",
-                  0.15 < unnamed["of_these_could_be_counted"] / unnamed["with_a_fraction"] < 0.2
-                  and unnamed["within_the_limits_of_the_rate"][1] < unnamed["with_a_fraction"] / 2), "R431, R755"),
-        ("2", f"the largest numbers stand with grain, {sums['grain']:,} in all, against {sums['figs']} with figs, "
-              f"{sums['oil']} with oil and {sums['wine']} with wine", "R475, R747"),
-        ("2", f"The corpus has {word(q['different'])} different signs for fractions", "R750"),
+        ("2", say("If the words are dealt anew among the tablets of one place, seven in ten trials have no such pair, "
+                  f"and none of a thousand has more than {word(twice['most_such_pairs'])}.†",
+                  66 <= twice["sets_without_such_a_pair_pct"] <= 74 and twice["most_such_pairs"] < 6), "R750, R757"),
+        # -------------------------------------------------------------------------------- 2, fractions and sealings
+        ("2", f"The corpus has {word(q['different'])} different signs for fractions", "R750, R757"),
         ("2", say(f"HT 104 has three entries, with {w104[0][1]} and J, {w104[1][1]} and J, and {w104[2][1]}, "
                   f"and then KU-RO with {x['HT 104, KU-RO']}. The whole numbers "
-                  f"make {x['HT 104, sum of the whole numbers']}, so the two signs J make one, and J is ½",
+                  f"make {x['HT 104, sum of the whole numbers']}, so the two signs J make one",
                   x["HT 104, J"] == 2 and len(w104) == 3
                   and int(x["HT 104, KU-RO"]) == x["HT 104, sum of the whole numbers"] + 1), "R468, R750"),
+        ("2", say("on HT 9 and HT 13 the totals of lists with J are off by ¾ and ½",
+                  x["the total less the entries, HT 9 a and HT 13"] == ["3/4", "-1/2"]), "R757"),
+        ("2", say("the first four numbers written there, 1, 1 J, 2 E and 3 E F, grow by half each time if E is ¼ and F "
+                  "is ⅛", x["HT Zd 157+156, the first four numbers"] == ["1", "1 J", "2 E", "3 E F"]
+                  and x["HT Zd 157+156, each against the one before"] == ["3/2", "3/2", "3/2"]), "R757"),
         ("2", say(f"Six signs, KU, KA, SI, RO, ZE and \\*301, stand alone on {sum(s['alone_on_nodules'].values())} of "
                   f"the {c['nodules_with_text']} nodules", min(s["alone_on_nodules"].values()) > s["next"][0][1] + 10),
-         "R750"),
+         "R750, R757"),
         ("2", "at Haghia Triada each of the six is found with "
-              f"{word(min(on_seals['each_sign_on'].values()))} or more different seals, and of the"
-              f" {on_seals['seals']} seals that are found with any of them {on_seals['with_more_than_one']} "
-              "are found with more than one", "R749"),
+              f"{word(min(on_seals['each_sign_on'].values()))} or more different seals, and of the "
+              f"{on_seals['seals_on_two_nodules_or_more']} seals that stand on two or more such nodules "
+              f"{on_seals['with_more_than_one']} are found with more than one of the signs.†", "R749, R757"),
         ("2", say("\\*301 and ZE stand mostly under other seals than KA, KU, RO and SI",
                   k["seals_shared"]["*301 with ZE"] > 0.5 and k["seals_shared"]["*301 with KA, KU, RO, SI"] < 0.1),
          "R749"),
-        ("2", f"On {sum(roundel.values()) - roundel['other']} of {rounds[1]} stands a sign for goods, for a man or for "
-              "a vessel, on the others mostly a sign that is not understood", "R473, R750"),
+        ("2", "HT Wc 3024 has 6 (the digital text lacks it) and six impressions, a seventh having been covered with "
+              "clay, GO Wc 1 has 5 and five, and ZA Wc 2 may have 2 and two", "Anastasiadou 2025"),
+        ("2", f"On {sum(roundel.values()) - roundel['other']} of {sum(roundel.values())} discs stands a sign for "
+              "goods, for an animal, for a person or for a vessel, on the others mostly a sign that is not understood",
+         "R473, R750, R757"),
         ("2", f"J, the commonest fraction sign, stands at {word(q['sites_with_j'])} of them", "R541, R750"),
         ("2", say(f"stand on {o['haghia_triada'][0]} of the {o['haghia_triada'][1]} sides of tablets with a number "
-                  f"from Haghia Triada, and on {word(o['elsewhere'][0])} of as many from elsewhere. If the sides from "
-                  "elsewhere had such words as often as equally damaged ones from Haghia Triada, there would be "
-                  f"{round(o['expected_elsewhere'])}", o["haghia_triada"][1] == o["elsewhere"][1]),
-         "R547, R750"),
-        ("2", say(f"{o['elsewhere_of_the_same_date'][1]} of the sides from elsewhere are of the same date (LM IB, the "
-                  f"phase that ends about 1450 BC), and {word(o['elsewhere_of_the_same_date'][0])} of these has such a "
-                  f"word, where {round(o['expected_of_the_same_date'])} would be expected",
-                  o["date_of_haghia_triadas_tablets"][0] == "LMIB"), "R547, R744, R750"),
-        ("3", f"| Numbers | {row('numbers')}", "R747"),
-        ("3", f"| Signs for goods, animals, people and vessels | {row('goods_and_people')}", "R747, R750"),
+                  f"from Haghia Triada, and on {word(o['elsewhere'][0])} of {o['elsewhere'][1]} from elsewhere: ZA 15, "
+                  "and PH(?) 31, whose find place is not known and which Schoep, Younger and Montecchi give to Haghia "
+                  "Triada", o["elsewhere_which"] == ["PH(?)31a", "ZA15b"]),
+         "R547, R750, R757"),
+        ("2", say("there would be some 35, or 33 if sides of equal length are compared.†",
+                  34.5 <= o["expected_elsewhere"] <= 35.5
+                  and round(o["expected_by_the_length_of_the_side"]) == 33), "R547, R757"),
+        ("2", say(f"{o['elsewhere_of_the_same_date'][1]} of the sides from elsewhere carry the same label of date as "
+                  "the tablets of Haghia Triada (LM IB, the phase that ends about 1450 BC), and "
+                  f"{word(o['elsewhere_of_the_same_date'][0])} of these has such a word, where "
+                  f"{round(o['expected_of_the_same_date'])} would be expected.†",
+                  o["date_of_haghia_triadas_tablets"][0] == "LMIB"), "R547, R744, R757"),
+        ("2", "at Haghia Triada {:.0%} of the different words on tablets begin with a sign for a bare vowel, elsewhere "
+              "{:.0%}, as R. J. Firth (2016) had found.†".format(*(a / n for a, n in bare)), "R545, R757"),
+        # ------------------------------------------------------------------------------------------- 3, the table
+        ("3", f"| Numbers | {row('numbers')}", "R747, R757"),
+        ("3", f"| Signs for goods, animals, people and vessels | {row('goods_and_people')}", "R747, R750, R757"),
         ("3", f"| KU-RO and PO-TO-KU-RO | {row('words_for_totals')}", "R747"),
-        ("3", say(f"| Names of places known from Linear B | {row('places')}",
+        ("3", say(f"| Possible names of places that Linear B has too, none read for certain | {row('places')}",
                   k["places_in_linear_b"] == ["PA-I-TO", "SE-TO-I-JA", "SU-KI-RI-TA"]), "R466, R750"),
         ("3", say("| Words with a customary reading that is not proved: KI-RO, JA-SA-SA-RA-ME and a few others | "
                   f"{row('read_by_habit')}", {"KI-RO", "JA-SA-SA-RA-ME"} < set(u["read_by_habit"])), "R747, R750"),
-        ("3", f"| The six signs on nodules and other sealings, meaning unknown | {row('six_signs_on_sealings')}",
+        ("3",
+         f"| The six signs on nodules, roundels and other sealings, meaning unknown | {row('six_signs_on_sealings')}",
          "R750"),
-        ("3", "| Other signs and words whose kind is suggested by a list, by their form or by their place, meaning "
-              f"mostly unknown | {row('kind_suggested')}", "R747, R750"),
-        ("3", f"| Words in signs of known sound, not read | {row('words_not_read')}", "R747"),
-        ("3", f"| Nothing known | {row('nothing_known')}", "R747"),
+        ("3", "| Signs and words of which only the kind can be guessed: headings such as SA-RA₂, signs before numbers "
+              f"such as \\*304, parts of the libation formula | {row('kind_suggested')}", "R747, R750, R757"),
+        ("3", f"| Words in signs of known sound, not understood | {row('words_not_read')}", "R747"),
+        ("3", "| Other signs and words, not understood: single signs, and words with a sign that has only a number | "
+              f"{row('nothing_known')}", "R747, R757"),
         ("3", f"The first three rows are what can be followed: {u['can_be_followed'][0]:,} of "
-              f"{u['everything_written']:,} items, {u['can_be_followed'][1]}%", "R747, R750"),
-        ("3", say("Six words can be read: KU-RO, PO-TO-KU-RO and four names of places, three of these only "
-                  "probably", len(PLACES) == 4),
-         "R466, R750"),
-        ("3", f"not read are {u['words_not_read']['different']} different ones, and "
-              f"{u['words_not_read']['ever_in_an_entry_with_a_number']} of them stand in an entry with a number at "
-              "least once", "R747"),
-        ("4", say("Words that differ in one sign only, such as A-KA-RA and A-KA-RU, share the consonant of that sign "
-                  f"{pairs(kept['linear_a'])} times as often as by chance (p below 0.02), and as often in Linear B. "
-                  "(An allowance for signs that stand in many such pairs was made afterwards; without it the "
-                  "numbers are higher", 0.005 < kept["linear_a"]["consonant"]["p"] < 0.02
-                  and pairs(kept["linear_a"]) == pairs(kept["linear_b"])
-                  and all(v[n][z]["times_chance"] > kept[n]["consonant"]["times_chance"] + 0.1
-                          for n in ("linear_a", "linear_b") for z in two)), "R687, R750"),
-        ("4", say("By the rule fixed beforehand the question is undecided, because neither Haghia Triada alone nor the "
-                  "other sites alone show the effect, where the words are few",
-                  min(min(v["linear_a"][y]["p_of_the_halves"]) for y in two) > 0.05), "R687"),
-        ("4", say("for the vowels it finds no such effect", kept["linear_a"]["vowel"]["p"] > 0.05), "R750"),
-        ("4", f"this shows in {ends['samples_found']} of {ends['samples']} samples", "R706, R711"),
-        ("4", say("In Linear A it does not show", ends["p_linear_a"] > 0.05), "R706, R711"),
-        ("4", say(f"no pair of vowels is preferred ({ends['vowel_pairs']} pairs of words, p = {ends['vowels_p']})",
-                  ends["vowels_p"] > 0.2), "R690, R711"),
-        ("4", f"would have been seen in {ends['vowels_would_be_seen_pct']}% of cases, provided that the vowels of the "
-              "signs are those of Linear B", "R690, R711"),
-        ("4", say("So the words in the accounts do not end as Greek words do, nor do they show, in this script, other "
-                  "endings as regular as theirs. This does not say which language they belong to",
-                  ends["labels"] == ["ORTHOGRAPHIC_VARIATION_FAVOURED", "Q6_GENRE_ROBUST"]), "R690, R706"),
+              f"{u['everything_written']:,} items, {u['can_be_followed'][1]}%. (It is "
+              f"{u['if_what_is_damaged_counts_too'][2]}% too if what stands beside a break is counted as well.) On the "
+              f"tablets it is {sides['tablets'][2]}%, on nodules and other sealings "
+              f"{sides['nodules and other sealings'][2]}%, on roundels {sides['roundels'][2]}%", "R747, R750, R757"),
+        ("3", say(f"Most of the {u['can_be_followed'][0]:,} are numbers; without the numbers it is "
+                  f"{u['without_the_numbers'][0]} of {u['without_the_numbers'][1]:,}, {u['without_the_numbers'][2]}%",
+                  u["numbers_among_them_pct"] > 55), "R747, R750, R757"),
+        ("3", f"{d['fractions_among_the_numbers']['fractions']} of the numbers are fractions, and only the "
+              f"{d['fractions_among_the_numbers']['j_alone']} that are J alone have a value that a total bears out",
+         "R757"),
+        ("3", say("Two words are understood, KU-RO and PO-TO-KU-RO, though only one tablet bears the second out. Three "
+                  "names of places may be recognised, one of them in two forms", len(k["places_in_linear_b"]) == 3
+                  and x["PO-TO-KU-RO stands on"] == ["HT 122", "HT 131"]), "R466, R750, R757"),
+        ("3", f"not understood are {u['words_not_read']['different']} different ones, and "
+              f"{u['words_not_read']['ever_with_a_number_behind_them_in_their_row']} of them stand in an entry with a "
+              "number at least once", "R747, R757"),
+        # ------------------------------------------------------------------------------------------- 4, the sounds
         ("4", "five times as many parallels among the words of the Knossos tablets as with shuffled sounds",
          "Steele and Meißner 2017"),
         ("4", say(f"{word(len(both['found'])).capitalize()} words of three or more signs are written alike in the two "
-                  "scripts, among them KI-DA-RO, DA-I-PI-TA and three names of places; if the consonants of the signs "
+                  "scripts, among them KI-DA-RO, DA-I-PI-TA and three names of places. If the consonants of the signs "
                   "are exchanged at random and the vowels kept, it is "
-                  f"{word(round(both['mean_of_the_sets']))} (p below 0.001; counted afterwards)",
-                  both["p"] < 0.001 and {"KI-DA-RO", "DA-I-PI-TA", *k["places_in_linear_b"]} <= set(both["found"])),
-         "R683, R750"),
-        ("4", say("words made of Linear A's common syllables would be met about "
-                  f"{word(round(five['expected']))} times, by our estimate from {five['languages']} other "
-                  f"languages, and by the rule fixed beforehand {word(five['linear_a'])} is not clearly more "
-                  f"(p = {five['p']:.3f}; we ask for 0.01)", five["label"] == "NOT_SHOWN"
-                  and five["linear_a"] == len(both["found"])), "R751"),
-        ("4", say(f"{word(len(exact['whole'])).capitalize()} of the {word(len(both['found']))} words that both scripts "
-                  "write alike stand in the accounts and are written like names in Linear B: "
-                  f"{listed(exact['whole'])}, {word(len(exact['in_both_lists_of_names']))} of them in both "
-                  f"lists; about {word(round(k['own_syllables_give']['names_of_the_accounts']))} would be expected",
-                  exact["sets_with_as_many"][0] == 0 and set(exact["whole"]) <= set(both["found"])),
-         "R644, R696, R750, R751"),
-        ("4", say("An earlier count of ours had found nothing, but its made-up words mostly copied the real ones",
-                  exact["of_these_copied_pct"] > 75 and names["r696"]["label"] == "EQUATIONS_NOT_ENRICHED"),
-         "R696, R711, R750"),
-        ("4", say(f"The lean is as large as if a quarter of these beginnings ({names['size'][0]}) came from those "
-                  "names", 0.2 < names["size"][0] < 0.3), "R704, R748"),
-        ("4", say("By a rule that we wrote after we had seen the lean, we count it as shown if p stays below 0.01 in "
-                  "each of three ways of counting. On the corrected corpus it just does "
-                  f"({names['p'][0]} at most); on the uncorrected one, where we first "
-                  f"saw the lean, it does not ({names['p'][1]}, with a size of {names['size'][1]:.2f})",
-                  names["r704s_rule"] == ["FORMANT_LINK_CALIBRATED", "INDETERMINATE"]), "R692, R704, R748"),
-        ("4", "Linear A's words outside the accounts show no such lean, though by the same rule the difference between "
-              f"the two groups is not shown (p = {names['p_of_the_contrast'][0]}, and "
-              f"{names['p_of_the_contrast'][1]} on the uncorrected corpus)", "R748"),
-        ("4", say(f"Nor do the common words of {names['languages']} languages from {names['families']} families, "
-                  f"written as Linear B would write them: {names['share_as_far_pct']}% of the samples drawn from them "
-                  "come as far", names["verdict"] == "OTHER_LANGUAGES_DO_NOT_LEAN"), "R748"),
-        ("4", "where a quarter of the beginnings is taken from Linear B's names, it finds this in "
-              f"{k['planted_quarter_found_in']} of 100 cases", "R748"),
-        ("4", f"nearly all of the {names['languages']} are living languages", "R748"),
-        ("4", say("Modern Greek was expected to lean to Linear B's ordinary words, and did not",
-                  names["greek_surplus"] > 0), "R748"),
-        ("4", "a wrong spelling would hide a lean and not create one", "R748"),
-        ("4", say("Three names are written with the same signs in Linear B: PA-I-TO, which is Phaistos, SE-TO-I-JA, "
-                  "a place on the tablets of Knossos and probably here too, and SU-KI-RI-TA, probably Sybrita",
-                  len(k["places_in_linear_b"]) == 3), "R466, R750"),
-        ("4", say(f"{f['digital_text']['inscriptions']} inscriptions have two or more of its main parts, and of the "
-                  f"{f['digital_text']['pairs']} pairs of parts none stands in the wrong order",
-                  not f["digital_text"]["out_of_order"]), "R462"),
+                  f"{word(round(both['mean_of_the_sets']))} (p below 0.001; without the places it is "
+                  f"{word(no_places['found'])} against {word(round(no_places['mean_of_the_sets']))}).†",
+                  both["p"] < 0.001 and no_places["p"] < 0.005
+                  and {"KI-DA-RO", "DA-I-PI-TA", *k["places_in_linear_b"]} <= set(both["found"])), "R683, R750, R757"),
+        ("4", say("The signs that are plain vowels in Linear B stand at the beginning of a word in "
+                  f"{first['all']['vowels'][0]} of {first['all']['vowels'][1]} places, the other signs in "
+                  f"{first['all']['all_others'][0]} of {first['all']['all_others'][1]:,}, as is to be expected of "
+                  "vowels in a script whose other signs stand for a consonant with a vowel.†",
+                  first["all"]["vowel_signs"] == 5), "R640, R757"),
+        ("4", say(f"On average the five do so in {first['all']['mean_share_of_the_vowels_pct']}% of their places; five "
+                  "common signs taken at random reach this in fewer than one of a thousand trials.†",
+                  first["all"]["p"] < 0.001), "R640, R757"),
+        ("4", say("words that differ in one sign only, such as A-KA-RA and A-KA-RU, share the consonant of that sign "
+                  f"{pairs(kept['linear_a'])} times as often as chance gives. By our line this is not quite shown "
+                  f"(p = {kept['linear_a']['consonant']['p']:.3f}),†",
+                  0.005 < kept["linear_a"]["consonant"]["p"] < 0.02
+                  and all(v["linear_a"][z]["times_chance"] > kept["linear_a"]["consonant"]["times_chance"] + 0.1
+                          for z in two)), "R687, R750"),
+        ("4", say("neither Haghia Triada alone nor the other sites alone show it",
+                  min(min(v["linear_a"][y]["p_of_the_halves"]) for y in two) > 0.05), "R687"),
+        # ----------------------------------------------------------------------------------- 4, words and names
+        ("4", say("Words made of Linear A's common syllables would be met about "
+                  f"{word(round(five['expected']))} times, by our estimate from {five['languages']} other languages",
+                  five["linear_a"] == len(both["found"])), "R751"),
+        ("4", say(f"by the rule fixed beforehand {word(five['linear_a'])} is not clearly more (p = {five['p']:.3f})",
+                  five["label"] == "NOT_SHOWN"), "R751"),
+        ("4", f"if two words in a hundred were shared, it would show this in {five['two_in_a_hundred_seen_pct']}% of "
+              "cases", "R751"),
+        ("4", say(f"Of the {word(five['by_length']['3 signs'][0])} words of three signs chance gives about "
+                  f"{word(round(five['by_length']['3 signs'][1]))}; of the {word(five['by_length']['4 signs'][0])} of "
+                  f"four signs, {listed(k['four_signs_in_both'])}, hardly any ({five['by_length']['4 signs'][1]} to "
+                  f"{apart['4 signs']['expected']:.1f}), as Zolden had found, so that these three are probably the "
+                  "same words, if their doubtful signs are read rightly.†",
+                  sum(y[0] for y in five["by_length"].values()) == five["linear_a"] and apart["4 signs"]["p"] < 0.01
+                  and apart["3 signs"]["p"] > 0.05 and apart["4 signs"]["found"] == sorted(k["four_signs_in_both"])),
+         "R751, R757"),
+        ("4", say("With A-TI-KA, on a roundel from Zakros whose division into words is disputed, it would be "
+                  f"{word(single['with A-TI-KA']['words'])} (p = {single['with A-TI-KA']['p']:.3f}); without PA-I-TO, "
+                  f"whose last sign is doubtful, {word(single['without PA-I-TO']['words'])} "
+                  f"(p = {single['without PA-I-TO']['p']:.2f});†",
+                  single["as_registered"]["words"] == five["linear_a"]),
+         "R751, R757"),
+        ("4", say(f"without all three places {word(fewer['linear_a'])} (p = {fewer['p']:.2f})",
+                  fewer["label"] == "NOT_SHOWN"), "R751"),
+        ("4", say(f"Another {five['last_vowel']['linear_a']} words agree in all but the vowel of the last sign",
+                  five["last_vowel"]["label"] == "NOT_SHOWN"), "R751"),
+        ("4", f"Chance gives about {round(five['last_vowel']['expected'])}, so that this is not shown either "
+              f"(p = {five['last_vowel']['p']:.2f})", "R751"),
+        ("4", say(f"{word(len(exact['whole']))} of the {word(len(both['found']))} stand in the accounts "
+                  f"and, by the digital lists, among the names of Linear B: {listed(exact['whole'])}; about "
+                  f"{word(round(again['whole_names']['all_rules']['expected']))} would be expected "
+                  f"(p = {again['whole_names']['all_rules']['p']:.3f}).†",
+                  again["whole_names"]["all_rules"]["found"] == exact["whole"]), "R696, R750, R751, R757"),
+        ("4", say(f"By the rules before that it is {word(len(again['whole_names']['the_first_rules']['found']))} "
+                  f"(p = {again['whole_names']['the_first_rules']['p']:.2f}).†", set(exact["whole"])
+                  - set(again["whole_names"]["the_first_rules"]["found"]) == {"DA-I-PI-TA", "KI-DA-RO"}), "R757"),
+        ("4", say("calls it confirmed with six words where 0.7 were expected (p = 0.0002)",
+                  "p=0.0002" in table_of_zolden("onomasticon_confirmatory_damos")), "Zolden 2026"),
+        ("4", say(f"by the first list of names as it stands the common words of {names['languages']} other languages "
+                  f"hardly ever do so as clearly ({names['share_as_far_pct']}% of the samples; "
+                  "a test fixed beforehand, R748)",
+                  names["verdict"] == "OTHER_LANGUAGES_DO_NOT_LEAN"), "R748"),
+        ("4", say("the names found only at Knossos are not like those of Pylos by its measure, nor the other way "
+                  f"round, in any of {sum(y['samples'] for y in real.values())} samples.†",
+                  not any(y["p_below_0.01"] for y in real.values())), "R757"),
+        ("4", say(f"With these six among the other words p rises from {names['p'][0]} to "
+                  f"{lists['first, six_entries_moved']['p']:.2f} with the first list ({mended['p']:.2f} if three names "
+                  f"that it has missed are added) and from {lists['second, as_printed']['p']:.3f} to "
+                  f"{lists['second, six_entries_moved']['p']:.2f} with the second.†",
+                  abs(lists["first, as_printed"]["p"] - names["p"][0]) < 0.005 and mended["p"] > 0.01
+                  and min(lists[f"{y}, six_entries_moved"]["p"] for y in ("first", "second")) > 0.01),
+         "R704, R748, R757"),
+        # ------------------------------------------------------------------------------------------ 4, the endings
+        ("4", say(f"this shows in {one['first list, names'][0]} of {one['first list, names'][1]} samples "
+                  f"({one['second list, names'][0]} with the second list), and in "
+                  f"{one['first list, names, 10% of the signs misread'][0]} "
+                  f"({one['second list, names, 10% of the signs misread'][0]}) if a tenth of the signs are misread on "
+                  f"purpose; in Linear A it does not show (p = {one['linear_a']:.2f}).†", one["linear_a"] > 0.05
+                  and one["second list, names"][0] >= 0.85 * one["second list, names"][1]), "R706, R757"),
+        ("4", "Zolden had made a like count for names, 16 where 6.7 were expected", "Zolden 2026"),
+        ("4", say("among as many of Linear B's other words it shows in "
+                  f"{word(one['first list, other words'][0])} of {one['first list, other words'][1]}, and if half of "
+                  f"the words are names in {half[0][0]}.†", one["second list, other words"]
+                  == one["first list, other words"] and half[0] == half[1]), "R757"),
+        ("4", say(f"no pair of vowels is preferred ({second['pairs']} pairs of words, {second['of_two_signs']} of "
+                  f"them of two signs, p = {second['p']:.2f}).†", second["p"] > 0.2 and ends["vowels_p"] > 0.2
+                  and second["pairs"] == ends["vowel_pairs"]), "R690, R711, R757"),
+        ("4", say("this count would have shown it in about nine of ten cases, and the preference for *a* and *o* alone "
+                  "in four to six of ten, provided that the vowels of the signs are those of Linear B.†",
+                  85 <= min(whole_table) and max(whole_table) <= 98 and 36 <= min(a_and_o) and max(a_and_o) <= 63),
+         "R757"),
+        ("4", say("So the words in the accounts do not end as the names in Linear B do",
+                  ends["labels"] == ["ORTHOGRAPHIC_VARIATION_FAVOURED", "Q6_GENRE_ROBUST"]), "R690, R706"),
+        ("4", say(f"a quarter of those with three or more signs ({d['last_vowels']['linear_a_e'][0]} of "
+                  f"{d['last_vowels']['linear_a_e'][1]}) end in a sign that is read with *e*, which has only "
+                  f"{d['last_vowels']['linear_a_e'][3]}% of the other places in them.†",
+                  24 <= d["last_vowels"]["linear_a_e"][2] <= 26 and last["linear_a"][1] == "E"
+                  and last["linear_a_by_the_ratio"][1] == "E"), "R461, R510, R757"),
+        ("4", f"In {last['as_much_or_more']} of {last['languages']} other languages, written as Linear B would write "
+              "them, the last vowel stands out as much if the two shares are subtracted, in "
+              f"{last['as_much_or_more_by_the_ratio']} if they are divided.†", "R757"),
+        # ------------------------------------------------------------------------- 4, vessels, places, the formula
+        ("4", say(f"{word(vessels['fit'])} of the {word(vessels['of'])} find a match among a hundred Akkadian words "
+                  "that a dictionary explains by a vessel, but a hundred other Akkadian nouns match "
+                  f"{vessels['other_nouns_expected']:.1f} of them.†", vessels["entries"] == 100), "R754"),
+        ("4", say("Linear B's own names of vessels, taken five at a time, would not be recognised as Greek in this way "
+                  "either", greek_vessels["both_p_at_0.01_or_less"] == 0), "R754"),
+        ("4", say("KA-PA, which heads four lists at Haghia Triada", x["KA-PA at the head of"] == 4), "R757"),
+        ("4", f"{f['digital_text']['inscriptions']} inscriptions have two or more of these parts, and of the "
+              f"{f['digital_text']['pairs']} pairs of parts none stands in the wrong order.†"
+              if not f["digital_text"]["out_of_order"] else "NOT SO ANY MORE", "R462, R757"),
         ("4", say(f"{word(f['current']['inscriptions'])} inscriptions with {f['current']['pairs']} pairs are left, "
-                  "again without an exception", not f["current"]["out_of_order"]), "R745"),
-        ("4", "No reading of an unread word has passed a test of ours", "R508, R517, R518, R519, R688"),
+                  "again without an exception.†", not f["current"]["out_of_order"]), "R745, R757"),
+        ("4", say("the forms of JA-DI-KI-TU, often taken for Mount Dikte (Davis 2025, after M. Valério), which stand "
+                  "on five vessels", len(x["the forms of JA-DI-KI-TU"]) == 5), "R462, R757"),
+        ("4", say("No reading of an unread word has passed a test of ours", k["readings"]["passed"] == 0),
+         "R508, R517, R518, R519, R688"),
         ("4", f"of the {k['readings']['cases']} cases that we tried only {word(k['readings']['could_have_passed'])} "
               "could have passed at all", "R688"),
         ("4", f"lets only {word(k['readings']['gods'][0])} of {word(k['readings']['gods'][1])} gods pass", "R724"),
-        ("4", say(f"{word(vessels['fit'])} of the {word(vessels['of'])} find a match among a hundred Akkadian names of "
-                  "vessels of the second millennium, KA-RO-PA₃ for instance in *karpatu*", vessels["entries"] == 100
-                  and "karpatu" in vessels["found"]["KA-RO-PA3"]), "R754"),
-        ("4", f"other words of Linear A give {vessels['other_words_expected']:.1f} (p = "
-              f"{vessels['p_other_words']:.2f})", "R754"),
-        ("4", f"a hundred other Akkadian nouns give {vessels['other_nouns_expected']:.1f}", "R754"),
-        ("4", "one of them with lists drawn from dictionaries (p about 0.01)", "R754"),
-        ("4", say("five of Linear B's names of vessels do not show in this way that its language is Greek",
-                  k["names_of_vessels"]["control"]["five_at_a_time"]["both_p_at_0.01_or_less"] == 0), "R754"),
-        ("5", "the first tells few signs even in Linear B's much longer list", "R752"),
-        ("5", f"{word(len(several)).capitalize()} of them stand with two to "
-              f"{max(n for x in several.values() for _, n, _ in x['people'])} people (" + word(sum(
-                  all(where == "heading" for *_, where in x["people"]) for x in several.values()))
-              + " of these by the heading of the list)", "R755"),
-        ("5", "The endings speak against Greek, and against any language whose names would show endings as regular in "
-              "this script", "R690, R706"),
-        ("5", "We found no dates, and amounts come back on other tablets no more often than chance allows",
-         "R520, R522"),
+        # ---------------------------------------------------------------------------------- 5, what is not known
+        ("5", "their endings speak against Greek, and against any language whose names would show endings as regular "
+              "in this script", "R690, R706"),
+        ("5", f"{word(len(several)).capitalize()} of them stand with "
+              f"{word(min(n for y in several.values() for _, n, _ in y['people']))} to "
+              f"{max(n for y in several.values() for _, n, _ in y['people'])} people (" + word(sum(
+                  all(where == "heading" for *_, where in y["people"]) for y in several.values()))
+              + " of these by the heading of the list), so that none is simply the name of the one person counted.†",
+         "R755, R757"),
+        ("5", say(f"At Haghia Triada there are {word(ones['at_haghia_triada'])} such lists with five entries or more, "
+                  f"and KU-RO closes {word(len(ones['closed_with_the_number_of_the_entries']))} of them with the "
+                  "number of the entries: those under KI-RO, for Montecchi lists of missing people.†",
+                  [y[0] for y in ones["lists"] if y[1] != HT] == ["PH(?)31a"]
+                  and [y[0] for y in ones["lists"] if y[4]] == ones["closed_with_the_number_of_the_entries"]), "R757"),
+        ("5", "The first tells few signs even in Linear B's much longer list", "R752"),
         ("5", say("Early and late tablets differ above all in one sign, \\*180, which stands only on early ones, in "
                   "two rooms", len(k["dates"]["rooms"]) == 2 and not k["dates"]["late_with_it"]
                   and k["dates"]["verdict"] == "DIFFERENCE_CONFOUNDED"), "R744"),
         ("5", say("But no site has signs for goods on tablets of both times", not k["dates"]["early_and_late_sites"]),
          "R744"),
-        ("Works cited", f"(the lists of the {names['languages']} and of the {five['languages']} languages)",
-         "R748, R751"),
+        ("5", "We found no dates, and amounts come back on other tablets no more often than chance would explain",
+         "R520, R522"),
+        ("Works cited", f"(the lists of the {names['languages']}, the {last['languages']} and the {five['languages']} "
+                        "languages)", "R748, R751, R757"),
     ]
 
 
+def all_three(layer: dict, r490, signs: Signs) -> float:
+    """The share, in per cent, of the rows with a number that have a word, a known sign and the number."""
+    got = [(row, sign, where) for rec in layer.values() if rec["support"] in TABLETS
+           for _, row, sign, where in counted(rec, r490, signs)]
+    return round(100 * sum(where == "row" and any(map(signs.word, row)) for row, _, where in got) / len(got), 1)
+
+
+def where_the_search_looks(raw: dict, r753, r527) -> int:
+    """How many of the numbers that R753's control tests, with the word KU-RO covered, are KU-RO's own."""
+    some = r753.faces(raw, r527)
+    own = {x["document"]: x["numbers"][-1] for x in r753.lists(some)[1]}
+    masked = r753.lists([f for f in some if f[0] in {n for n, _, read, _ in some if any(r["total"] for r in read)}],
+                        masked=True)[0]
+    return sum(which == "END" and own.get(x["document"]) == number
+               for x, which, number, *_ in r753.heads_and_ends(masked))
+
+
 def build() -> dict:
-    layer = json.loads(r747.CURRENT.read_text(encoding="utf-8"))
+    raw = json.loads(r747.CURRENT.read_text(encoding="utf-8"))
     baseline = json.loads(r747.BASELINE.read_text(encoding="utf-8"))
     load = lambda n, stem: r747._load(f"r750_{n}", f"analysis/{stem}.py")
     r490 = load("r490", "r490_decipherment_scorecard")
     r527, r547 = load("r527", "r527_arithmetic_error_typology"), load("r547", "r547_damage_survivorship_audit")
     r462, r687 = load("r462", "r462_libation_pericope_template"), load("r687", "r687_grid_consistency_minimal_pairs")
-    r696 = load("r696", "r696_onomastic_stem_equations")
+    r696, r753 = load("r696", "r696_onomastic_stem_equations"), load("r753", "r753_totals_without_the_word")
+    table, layer = prepared(raw, r490, accounts=False, breaks=True), prepared(raw, r490)
     signs = Signs(layer, r490)
+    whole = {x["document"] for x in r753.lists(r753.faces(raw, r527))[1]}
     seal = sealings(layer, r490, signs)
     d = {"round": "r750", "post_hoc": True,
          "layer_sha256": hashlib.sha256(r747.CURRENT.read_bytes().replace(b"\r\n", b"\n")).hexdigest(),
-         "corpus": corpus(layer, baseline, r490), "totals": totals(layer, r527, r547, r490),
-         "examples": examples(layer, r527, r490), "order": order(layer, r490, signs),
-         "counted_rows": counted_rows(layer, r490, signs), "offices": offices(layer, r490, r547),
-         "recurring": recurring(layer, r490, signs),
-         "fraction_signs": fraction_signs(layer), "sealings": seal,
-         "understood": understood(layer, r490, seal["on_the_w_documents"], signs), "sounds": sounds(r687),
-         "written_alike": alike(r687), "whole_names": whole_names(r696), "formula": formula(layer, baseline, r462),
-         "committed": committed()}
+         "corpus": corpus(table, baseline, r490, raw), "totals": totals(layer, r527, r547, r490, raw, whole),
+         "totals_by_one_plain_rule": plain_totals(layer, r527, r490),
+         "totals_where_the_search_looks": where_the_search_looks(raw, r753, r527),
+         "examples": examples(layer, r527, r490, signs), "order": order(layer, r490, signs),
+         "rows_with_all_three_pct": all_three(layer, r490, signs), "goods_order": goods_order(layer, r490, signs),
+         "lists_of_ones": lists_of_ones(layer, r490), "people_and_food": people_and_food(layer, r490, signs),
+         "counted_rows": counted_rows(layer, r490, signs), "sums": sums(layer, r490, r527, signs),
+         "offices": offices(layer, r490, r547, raw), "recurring": recurring(layer, r490, signs),
+         "bare_vowels": bare_vowels(raw), "fraction_signs": fraction_signs(raw), "sealings": seal,
+         "understood": understood(raw, table, layer, r490, signs),
+         "fractions_among_the_numbers": fractions_among_the_numbers(table, r490), "sounds": sounds(r687),
+         "vowels_first": vowels_first(raw), "last_vowels": last_vowels(raw), "written_alike": alike(r687),
+         "whole_names": whole_names(r696), "formula": formula(raw, baseline, r462), "committed": committed()}
     return {**d, "sentences": [{"section": a, "words": b, "source": c} for a, b, c in sentences(d)]}
 
 

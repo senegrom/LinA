@@ -431,7 +431,7 @@ def main() -> None:
         i += 1
     flush_before_boundary()
 
-    DOC.write_text("\n".join(out_lines), encoding="utf-8")
+    DOC.write_text("\n".join(out_lines), encoding="utf-8", newline="\n")
 
     # ------------------------------------------------------------------
     # results

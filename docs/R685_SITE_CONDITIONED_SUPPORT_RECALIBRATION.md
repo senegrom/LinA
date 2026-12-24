@@ -1,5 +1,10 @@
 # R685: site-conditioned support recalibration
 
+> **A record of August 2026 (added on 2026-12-24, R757).** It was made from the
+> uncorrected text. Of the seven repeats of unread signs that it tests five are
+> left in the corrected corpus. "Current" on this page means August 2026. What
+> holds today is told in [`PAPER.md`](../PAPER.md).
+
 > **Standalone site-conditioned companion.** R684 remains the current semantic
 > interface. The later and latest standalone round is the post-discovery
 > [`R686 artifact/site deployment-transport audit`](R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md),

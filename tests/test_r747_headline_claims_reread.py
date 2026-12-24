@@ -14,7 +14,7 @@ import unittest
 from fractions import Fraction as F
 from pathlib import Path
 
-from later_rounds import scripts_after
+from later_rounds import OLDER_READERS, scripts_after
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r747" / "headline_claims_reread.json"
@@ -455,7 +455,10 @@ class HeadlineClaims(unittest.TestCase):
         """R746's adoption classifies the scripts up to R746 that name the current corpus. A script of a later round
         that names it (this one is the first) is named in a test of its round until an adoption classifies it."""
         names = re.compile(r"corpus_current|linear_a_current|r712\.CURRENT")
-        later = {p for p in scripts_after(746) if names.search((ROOT / p).read_text(encoding="utf-8"))}
+        older = set().union(*OLDER_READERS.values())                # named in tests/later_rounds.py, with the reason
+        for p in older:
+            self.assertRegex((ROOT / p).read_text(encoding="utf-8"), names)
+        later = {p for p in scripts_after(746) - older if names.search((ROOT / p).read_text(encoding="utf-8"))}
         self.assertIn("analysis/r747_headline_claims_reread.py", later)
         for p in sorted(later):
             tests = (ROOT / "tests").glob(f"test_{Path(p).name[:4]}_*.py")
@@ -495,6 +498,37 @@ class HeadlineClaims(unittest.TestCase):
         self.assertNotIn("because the document grammar puts them in the name slot", edition)
         # CLEAN_CORE.md is R655's own text under a banner of corrections, and the banner names the sentence
         self.assertIn("could still be hiding\" is wrong", (ROOT / "CLEAN_CORE.md").read_text(encoding="utf-8"))
+
+
+class TheLoader(unittest.TestCase):
+    def test_an_old_script_reads_this_checkout(self):
+        """The scripts up to R573 name one computer's folder, for what they open and for what they import; _load() reads
+        their text with this checkout in its place."""
+        spec = importlib.util.spec_from_file_location("r747_loader",
+                                                      ROOT / "analysis" / "r747_headline_claims_reread.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "analysis").mkdir()
+            (Path(d) / "data.txt").write_text("here", encoding="utf-8")
+            (Path(d) / "analysis" / "old.py").write_text(
+                "TEXT = open('Q" + ":/OneDrive/Coding/LinA/data.txt', encoding='utf-8').read()\n"
+                "OTHER = open(__file__, encoding='utf-8').read()\n"
+                "import sys\nsys.path.insert(0, 'Q" + ":/OneDrive/Coding/LinA/analysis')\n"
+                "import made_up_for_r747\n", encoding="utf-8")
+            (Path(d) / "analysis" / "made_up_for_r747.py").write_text("X = 5\n", encoding="utf-8")
+            mod.ROOT, keep = Path(d), list(sys.path)
+            try:
+                old = mod._load("r747_old_script", "analysis/old.py")
+            finally:
+                sys.path[:] = keep
+        self.assertEqual((old.TEXT, old.OTHER[:4], old.made_up_for_r747.X), ("here", "TEXT", 5))
+
+    def test_no_script_comes_from_another_checkout(self):
+        for name, mod in list(sys.modules.items()):
+            path = (getattr(mod, "__file__", None) or "").replace("\\", "/")
+            if re.search(r"/r\d{3}_\w+\.py$", path):
+                self.assertTrue(path.lower().startswith(ROOT.as_posix().lower()), (name, path))
 
 
 if __name__ == "__main__":

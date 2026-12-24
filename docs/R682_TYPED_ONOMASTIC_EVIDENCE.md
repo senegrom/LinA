@@ -1,5 +1,10 @@
 # R682: typed onomastic evidence overlay
 
+> **A record of August 2026 (added on 2026-12-24, R757).** The edition that it
+> describes was made from the uncorrected text, and the lists of names behind
+> it hold entries that name no person (R757). "Current" on this page means
+> August 2026. What holds today is told in [`PAPER.md`](../PAPER.md).
+
 > **Reversible predecessor to the current R684 interface.** R682 remains a
 > closed semantic-frame overlay, but the current semantic edition/interface is
 > [`R684 typed opaque frontier`](R684_TYPED_OPAQUE_FRONTIER.md), validated by

@@ -180,7 +180,7 @@ class Seals(unittest.TestCase):
                   "3.2 to 5.0 seals", "twelve different texts", "17 of the 19 nodules"):
             self.assertIn(x, state)
         self.assertEqual([r["signs"][s]["seals"] for s in four], [13, 15, 11, 11])
-        for rel in ("README.md", "ABSTRACT.md", "FINDINGS.md", "PAPER_admin_system.md", "STATE.md"):
+        for rel in ("docs/HISTORY.md", "ABSTRACT.md", "FINDINGS.md", "PAPER_admin_system.md", "STATE.md"):
             self.assertRegex(flat(rel), r"not name the owner of the seal[^.]*R749", rel)
         self.assertNotIn("pending seal-identity data", flat("PAPER_admin_system.md"))
 

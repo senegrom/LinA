@@ -4,45 +4,72 @@
  "layer_sha256": "67fd117cac23382e04a9eeb3ae0105598a2d462c541c3cf32c729d037d388d17",
  "corpus": {
   "records": 1721,
-  "with_text": 1661,
+  "with_text": 1659,
   "find_places_with_text": 57,
   "text_corrected": 443,
   "by_marks_of_damage_alone": 243,
-  "different_signs_and_words": 951,
-  "of_these_once": 683,
-  "signs_and_words": 2995,
-  "from_haghia_triada": 2002,
-  "undamaged_with_a_lost_sign_beside": 733,
-  "nodules_with_text": 884,
-  "nodules_with_one_sign_or_word": 875
+  "different_signs_and_words": 848,
+  "of_these_once": 593,
+  "signs_and_words": 2653,
+  "from_haghia_triada": 1884,
+  "damaged_and_left_out": 1374,
+  "nodules_with_text": 883,
+  "nodules_with_one_sign_or_word": 874
  },
  "totals": {
-  "testable": 25,
-  "agree": 15,
-  "exactly": 10,
-  "chance_pct": 13.5,
-  "with_a_list": 21,
-  "agree_with_the_list": 12,
-  "chance_of_the_lists_pct": 9.4,
-  "agree_with_the_list_exactly": 8,
+  "with_a_list_at": [
+   "Haghia Triada"
+  ],
+  "the_totals_exchanged_pct": 1.8,
+  "whole_lists": {
+   "lists": 13,
+   "agree": 11,
+   "exactly": 8,
+   "disagree": [
+    "HT118",
+    "HT127b"
+   ]
+  },
+  "damaged_lists_that_agree": [
+   "HT13",
+   "HT85a"
+  ],
+  "damaged_lists_that_do_not": {
+   "HT11a": "the total is larger",
+   "HT27a": "the total is larger",
+   "HT39": "the total is larger",
+   "HT102": "smaller",
+   "HT110a": "the total is larger",
+   "HT122a": "the total is larger",
+   "HT122b": "the total is larger",
+   "HT123+124b": "smaller"
+  },
+  "testable": 27,
+  "agree": 16,
+  "exactly": 11,
+  "chance_pct": 13.0,
+  "with_a_list": 23,
+  "agree_with_the_list": 13,
+  "chance_of_the_lists_pct": 9.1,
+  "agree_with_the_list_exactly": 9,
   "agree_by_one_kind_of_goods": 3,
   "without_a_whole_list": 4,
   "agree_with_a_single_entry": [
    "PH(?)31a"
   ],
-  "disagree": 10,
+  "disagree": 11,
   "a_lost_sign_beside_a_number": {
-   "agree": 2,
-   "disagree": 6
+   "agree": 3,
+   "disagree": 7
   },
   "a_lost_sign_beside_a_number_of_the_list": {
    "agree": [
-    1,
-    12
+    2,
+    13
    ],
    "disagree": [
-    6,
-    9
+    7,
+    10
    ]
   },
   "too_large_on_a_damaged_tablet": [
@@ -51,14 +78,31 @@
    "HT122a",
    "HT122b",
    "HT127b",
-   "HT27a"
+   "HT27a",
+   "HT39"
   ],
   "without_a_broken_edge": [
-   12,
+   13,
    18
   ]
  },
+ "totals_by_one_plain_rule": [
+  24,
+  13,
+  9
+ ],
+ "totals_where_the_search_looks": 7,
  "examples": {
+  "HT 8, the head of each list and what its entries make, the second without its last": [
+   [
+    "10",
+    "19/2"
+   ],
+   [
+    "5",
+    "5"
+   ]
+  ],
   "HT 34, before KI-RO": [
    "100",
    "70"
@@ -67,14 +111,98 @@
   "HT 88, after the sign for figs": [
    "KI-KI-NA"
   ],
-  "HT 89, entries": [
-   "23",
-   "22",
-   "24",
-   "13",
+  "HT 9 b, entries": [
+   "3",
+   "3",
+   "8",
+   "2",
+   "2",
+   "2",
+   "4"
+  ],
+  "HT 9 b, KU-RO": "24",
+  "HT 118, names": [
+   "15",
+   "6",
+   "4",
+   "10"
+  ],
+  "HT 118, KI beside the names": [
+   "10",
+   "4",
+   "1"
+  ],
+  "HT 118, KU-RO and KI after it": [
+   "30",
+   "15"
+  ],
+  "HT 127 b, the total less what stands above it": "14",
+  "ZA 15 a, entries": [
+   "57",
+   "10",
+   "3",
+   "6",
+   "5/2",
+   "5",
+   "4",
    "5"
   ],
-  "HT 89, KU-RO": "87",
+  "ZA 15 b, before and after KU-RO": [
+   "3",
+   "78",
+   "17"
+  ],
+  "HT 116 a, entries": {
+   "GRA": [
+    "16",
+    "40",
+    "16",
+    "5",
+    "12",
+    "20"
+   ],
+   "*304": [
+    "12",
+    "3"
+   ],
+   "OLE": [
+    "5",
+    "1",
+    "6",
+    "5",
+    "1"
+   ]
+  },
+  "HT 116 b, totals": {
+   "GRA": [
+    "100"
+   ],
+   "*304": [
+    "15"
+   ],
+   "OLE": [
+    "17"
+   ]
+  },
+  "HT Zd 157+156, the first four numbers": [
+   "1",
+   "1 J",
+   "2 E",
+   "3 E F"
+  ],
+  "HT Zd 157+156, each against the one before": [
+   "3/2",
+   "3/2",
+   "3/2"
+  ],
+  "HT 123+124 a, olives and their total": [
+   "187/2",
+   "187/2"
+  ],
+  "HT 30, the goods after KI-RO with both amounts": [
+   5,
+   true
+  ],
   "HT 104, words and whole numbers": [
    [
     "DA-KU-SE-NE-TI",
@@ -99,12 +227,34 @@
   "HT 122, after the first KU-RO": [
    "1"
   ],
-  "HT 122, PO-TO-KU-RO": "97"
+  "HT 122, PO-TO-KU-RO": "97",
+  "HT 110 a, entries and KU-RO": [
+   "20",
+   "1",
+   "100"
+  ],
+  "HT 110 a, a break after the 100": true,
+  "the total less the entries, HT 9 a and HT 13": [
+   "3/4",
+   "-1/2"
+  ],
+  "KA-PA at the head of": 4,
+  "PO-TO-KU-RO stands on": [
+   "HT 122",
+   "HT 131"
+  ],
+  "the forms of JA-DI-KI-TU": [
+   "IOZa2",
+   "PKZa11",
+   "PKZa12",
+   "PKZa15",
+   "PKZa8"
+  ]
  },
  "order": {
   "word_first": [
-   109,
-   110
+   112,
+   113
   ],
   "outside_haghia_triada": [
    36,
@@ -121,31 +271,208 @@
   "not_word_first": [
    "HT88"
   ],
+  "outside_without_two_doubtful_tablets": [
+   31,
+   31,
+   5
+  ],
+  "in_the_text_between_two_numbers": {
+   "word first": 104,
+   "goods in a row without a number": 11,
+   "goods before a word in one row": 1
+  },
   "by_r478s_rule": [
    82,
    86
   ]
  },
+ "rows_with_all_three_pct": 6.9,
+ "goods_order": {
+  "grain before oil": [
+   20,
+   23
+  ],
+  "grain before figs": [
+   17,
+   20
+  ],
+  "grain before wine": [
+   13,
+   16
+  ],
+  "CYP before figs": [
+   19,
+   21
+  ],
+  "figs before wine": [
+   16,
+   19
+  ],
+  "figs before wine, at Haghia Triada": [
+   14,
+   14
+  ],
+  "figs before wine, elsewhere": [
+   2,
+   5
+  ]
+ },
+ "lists_of_ones": {
+  "lists": [
+   [
+    "HT25a",
+    "Haghia Triada",
+    8,
+    null,
+    false
+   ],
+   [
+    "HT49a",
+    "Haghia Triada",
+    11,
+    null,
+    false
+   ],
+   [
+    "HT85b",
+    "Haghia Triada",
+    11,
+    null,
+    false
+   ],
+   [
+    "HT87",
+    "Haghia Triada",
+    6,
+    null,
+    false
+   ],
+   [
+    "HT88",
+    "Haghia Triada",
+    6,
+    "6",
+    true
+   ],
+   [
+    "HT94b",
+    "Haghia Triada",
+    5,
+    "5",
+    true
+   ],
+   [
+    "HT117a",
+    "Haghia Triada",
+    10,
+    "10",
+    true
+   ],
+   [
+    "HT117a",
+    "Haghia Triada",
+    5,
+    null,
+    false
+   ],
+   [
+    "PH(?)31a",
+    "Phaistos",
+    5,
+    "1",
+    false
+   ]
+  ],
+  "at_haghia_triada": 8,
+  "closed_with_the_number_of_the_entries": [
+   "HT88",
+   "HT94b",
+   "HT117a"
+  ]
+ },
+ "people_and_food": {
+  "followed_by_food": {
+   "HT27a": [
+    "CYP",
+    "NI",
+    "VIN"
+   ],
+   "HT89": [
+    "CYP",
+    "NI",
+    "VIN"
+   ],
+   "HT94a": [
+    "CYP",
+    "NI"
+   ],
+   "HT100": [
+    "CYP",
+    "NI",
+    "VIN",
+    "OLE"
+   ]
+  },
+  "after_sa_ra2": [
+   "HT100",
+   "HT94a"
+  ],
+  "others": [
+   "HT25b",
+   "HT85a",
+   "HT88",
+   "HT102",
+   "HT119",
+   "HT122b",
+   "HT127b"
+  ]
+ },
  "counted_rows": {
-  "rows_with_a_number": 1478,
-  "a_known_sign_in_the_row": 479,
-  "in_the_heading_alone": 113,
-  "pct": 40
+  "rows_with_a_number": 1473,
+  "a_known_sign_in_the_row": 524,
+  "in_the_heading_alone": 88,
+  "pct": 42,
+  "before_the_number_in_the_others": {
+   "none": 476,
+   "a broken sign or word": 165,
+   "a sign of the syllabary": 78,
+   "a compound or a sign without a sound": 142
+  },
+  "a_sign_not_understood": 220,
+  "a_sign_not_understood_pct": 14.9
+ },
+ "sums": {
+  "by_these_rows": {
+   "grain": 5715,
+   "vessels": 4045,
+   "people": 1160,
+   "figs": 777,
+   "oil": 549,
+   "wine": 500
+  },
+  "largest_number": [
+   3000,
+   "HT31",
+   "*815-PA-TA-QE"
+  ],
+  "largest_number_beside_a_vessel": true,
+  "vessels_of_ht31": 3735
  },
  "offices": {
   "haghia_triada": [
-   44,
+   53,
    182
   ],
   "elsewhere": [
    2,
-   182
+   183
   ],
   "elsewhere_which": [
    "PH(?)31a",
    "ZA15b"
   ],
-  "expected_elsewhere": 22.9,
+  "expected_elsewhere": 35.5,
+  "expected_by_the_length_of_the_side": 32.8,
   "date_of_haghia_triadas_tablets": [
    "LMIB",
    182
@@ -154,7 +481,7 @@
    1,
    115
   ],
-  "expected_of_the_same_date": 12.7
+  "expected_of_the_same_date": 21.1
  },
  "recurring": {
   "words": 421,
@@ -199,12 +526,26 @@
    "MI-NU-TE",
    "SA-RU"
   ],
-  "such_pairs_when_dealt_anew": 0.15,
-  "sets_without_such_a_pair_pct": 86,
-  "most_such_pairs": 3
+  "such_pairs_when_dealt_anew": 0.34,
+  "sets_without_such_a_pair_pct": 72,
+  "most_such_pairs": 4
+ },
+ "bare_vowels": {
+  "haghia_triada": [
+   40,
+   284
+  ],
+  "elsewhere": [
+   55,
+   153
+  ],
+  "elsewhere_only": [
+   54,
+   142
+  ]
  },
  "fraction_signs": {
-  "different": 18,
+  "different": 16,
   "sites_with_j": 8
  },
  "sealings": {
@@ -228,36 +569,36 @@
   ],
   "on_the_w_documents": 765,
   "roundels_by_what_stands_on_them": {
-   "goods": 9,
-   "man": 9,
-   "other": 96,
+   "goods or animal": 18,
+   "other": 85,
+   "person": 9,
    "vessel": 25
   },
   "with_a_number": {
    "roundels": [
     8,
-    139
+    138
    ],
    "sides_of_tablets": [
-    364,
+    365,
     437
    ]
   }
  },
  "understood": {
-  "everything_written": 4661,
+  "everything_written": 3932,
   "parts": {
    "numbers": [
-    1666,
-    35.7
+    1279,
+    32.5
    ],
    "goods_and_people": [
-    663,
-    14.2
+    531,
+    13.5
    ],
    "words_for_totals": [
     32,
-    0.7
+    0.8
    ],
    "places": [
     5,
@@ -265,39 +606,38 @@
    ],
    "read_by_habit": [
     29,
-    0.6
+    0.7
    ],
    "six_signs_on_sealings": [
     765,
-    16.4
+    19.5
    ],
    "kind_suggested": [
-    501,
-    10.7
+    405,
+    10.3
    ],
    "words_not_read": [
     595,
-    12.8
+    15.1
    ],
    "nothing_known": [
-    405,
-    8.7
+    291,
+    7.4
    ]
   },
-  "r747s_line": {
-   "numerals": 1666,
-   "read": 566,
-   "assigned_to_a_class": 1429,
-   "opaque": 405,
+  "left_out_since_r757": {
+   "read": 136,
+   "assigned_to_a_class": 107,
+   "opaque": 99
+  },
+  "r747s_line_carried_over": {
+   "numerals": 1279,
+   "read": 430,
+   "assigned_to_a_class": 1322,
+   "opaque": 306,
    "plain_words": 595
   },
-  "signs_for_goods_and_people": {
-   "read": 500,
-   "figs": 77,
-   "animals": 39,
-   "wine_and_olives_by_number": 13,
-   "vessels": 34
-  },
+  "vessels_among_the_goods": 55,
   "read_by_habit": {
    "KI-RO": 13,
    "U-MI-NA-SI": 2,
@@ -309,14 +649,51 @@
    "I-DA-MA-TE": 1
   },
   "can_be_followed": [
-   2361,
-   51
+   1842,
+   47
   ],
-  "numbers_among_them_pct": 71,
+  "numbers_among_them_pct": 69,
+  "without_the_numbers": [
+   563,
+   2653,
+   21
+  ],
+  "by_support": {
+   "tablets": [
+    1710,
+    2616,
+    65
+   ],
+   "nodules and other sealings": [
+    17,
+    904,
+    2
+   ],
+   "roundels": [
+    59,
+    160,
+    37
+   ],
+   "the rest": [
+    56,
+    252,
+    22
+   ]
+  },
+  "if_what_is_damaged_counts_too": [
+   2490,
+   5306,
+   47
+  ],
   "words_not_read": {
    "different": 455,
-   "ever_in_an_entry_with_a_number": 273
+   "ever_with_a_number_behind_them_in_their_row": 290,
+   "by_r747s_rule": 273
   }
+ },
+ "fractions_among_the_numbers": {
+  "fractions": 314,
+  "j_alone": 97
  },
  "sounds": {
   "linear_a": {
@@ -391,6 +768,76 @@
    }
   }
  },
+ "vowels_first": {
+  "all": {
+   "vowels": [
+    146,
+    214
+   ],
+   "vowel_signs": 5,
+   "others": [
+    422,
+    1651
+   ],
+   "other_signs": 55,
+   "all_others": [
+    448,
+    1722
+   ],
+   "mean_share_of_the_vowels_pct": 60,
+   "p": 0.00036
+  },
+  "haghia_triada": {
+   "vowels": [
+    42,
+    59
+   ],
+   "vowel_signs": 3,
+   "others": [
+    252,
+    800
+   ],
+   "other_signs": 45,
+   "all_others": [
+    275,
+    869
+   ],
+   "mean_share_of_the_vowels_pct": 73,
+   "p": 0.0046
+  },
+  "elsewhere": {
+   "vowels": [
+    102,
+    152
+   ],
+   "vowel_signs": 5,
+   "others": [
+    150,
+    790
+   ],
+   "other_signs": 44,
+   "all_others": [
+    173,
+    853
+   ],
+   "mean_share_of_the_vowels_pct": 58,
+   "p": 0.00012
+  }
+ },
+ "last_vowels": {
+  "linear_a_e": [
+   63,
+   253,
+   25,
+   9
+  ],
+  "names_of_linear_b_o": [
+   777,
+   1380,
+   56,
+   17
+  ]
+ },
  "written_alike": {
   "words": 429,
   "found": [
@@ -408,6 +855,11 @@
   ],
   "mean_of_the_sets": 1.9,
   "p": 0.0005,
+  "without_the_places": {
+   "found": 8,
+   "mean_of_the_sets": 1.9,
+   "p": 0.001
+  },
   "of_these_names_in_linear_b": [
    "DA-I-PI-TA",
    "I-JA-TE",
@@ -443,12 +895,12 @@
  "formula": {
   "digital_text": {
    "inscriptions": 16,
-   "pairs": 77,
+   "pairs": 67,
    "out_of_order": 0
   },
   "current": {
    "inscriptions": 7,
-   "pairs": 23,
+   "pairs": 16,
    "out_of_order": 0
   }
  },
@@ -498,6 +950,7 @@
    "could_have_passed": 5,
    "cases": 66,
    "invented": 3,
+   "passed": 0,
    "gods": [
     1,
     9
@@ -532,7 +985,308 @@
     "*301": 16
    },
    "seals": 36,
+   "seals_on_two_nodules_or_more": 29,
    "with_more_than_one": 20
+  },
+  "again": {
+   "names_by_list": {
+    "first, as_printed": {
+     "names": 1641,
+     "beginnings": 175,
+     "before_names_only": 33,
+     "before_other_words_only": 15,
+     "surplus": 0.115,
+     "p": 0.0075
+    },
+    "first, six_entries_moved": {
+     "names": 1635,
+     "beginnings": 175,
+     "before_names_only": 28,
+     "before_other_words_only": 21,
+     "surplus": 0.054,
+     "p": 0.1555
+    },
+    "first, six_entries_moved and three missed names added": {
+     "names": 1638,
+     "beginnings": 175,
+     "before_names_only": 30,
+     "before_other_words_only": 18,
+     "surplus": 0.082,
+     "p": 0.0482
+    },
+    "second, as_printed": {
+     "names": 1751,
+     "beginnings": 175,
+     "before_names_only": 27,
+     "before_other_words_only": 18,
+     "surplus": 0.128,
+     "p": 0.001
+    },
+    "second, six_entries_moved": {
+     "names": 1745,
+     "beginnings": 175,
+     "before_names_only": 23,
+     "before_other_words_only": 22,
+     "surplus": 0.082,
+     "p": 0.0355
+    },
+    "joined, as_printed": {
+     "names": 2053,
+     "beginnings": 175,
+     "before_names_only": 29,
+     "before_other_words_only": 16,
+     "surplus": 0.102,
+     "p": 0.0147
+    },
+    "joined, six_entries_moved": {
+     "names": 2047,
+     "beginnings": 175,
+     "before_names_only": 25,
+     "before_other_words_only": 20,
+     "surplus": 0.055,
+     "p": 0.1207
+    }
+   },
+   "real_names": {
+    "first list, KN against PY": {
+     "names": 870,
+     "samples": 8,
+     "mean_surplus": -0.007,
+     "highest_surplus": 0.051,
+     "p_below_0.01": 0
+    },
+    "first list, PY against KN": {
+     "names": 567,
+     "samples": 8,
+     "mean_surplus": 0.006,
+     "highest_surplus": 0.047,
+     "p_below_0.01": 0
+    },
+    "second list, Knossos against Pylos": {
+     "names": 795,
+     "samples": 8,
+     "mean_surplus": 0.026,
+     "highest_surplus": 0.067,
+     "p_below_0.01": 0
+    },
+    "second list, Pylos against Knossos": {
+     "names": 698,
+     "samples": 8,
+     "mean_surplus": -0.033,
+     "highest_surplus": 0.036,
+     "p_below_0.01": 0
+    }
+   },
+   "real_names_with_the_shared": {
+    "first list, KN against PY": {
+     "names": 1038,
+     "samples": 8,
+     "mean_surplus": 0.048,
+     "highest_surplus": 0.126,
+     "p_below_0.01": 1
+    },
+    "first list, PY against KN": {
+     "names": 735,
+     "samples": 8,
+     "mean_surplus": 0.068,
+     "highest_surplus": 0.14,
+     "p_below_0.01": 3
+    },
+    "second list, Knossos against Pylos": {
+     "names": 1013,
+     "samples": 8,
+     "mean_surplus": 0.065,
+     "highest_surplus": 0.138,
+     "p_below_0.01": 3
+    },
+    "second list, Pylos against Knossos": {
+     "names": 916,
+     "samples": 8,
+     "mean_surplus": 0.052,
+     "highest_surplus": 0.111,
+     "p_below_0.01": 1
+    }
+   },
+   "whole_names": {
+    "all_rules": {
+     "found": [
+      "DA-I-PI-TA",
+      "I-TA-JA",
+      "KI-DA-RO",
+      "PA-RA-NE",
+      "TA-NA-TI"
+     ],
+     "expected": 1.09,
+     "p": 0.0049
+    },
+    "the_first_rules": {
+     "found": [
+      "I-TA-JA",
+      "PA-RA-NE",
+      "TA-NA-TI"
+     ],
+     "expected": 0.97,
+     "p": 0.0737
+    }
+   },
+   "single_readings": {
+    "as_registered": {
+     "words": 11,
+     "expected": 5.19,
+     "p": 0.0161,
+     "label": "NOT_SHOWN"
+    },
+    "with A-TI-KA": {
+     "words": 12,
+     "expected": 5.28,
+     "p": 0.0073,
+     "label": "MORE"
+    },
+    "without PA-I-TO": {
+     "words": 10,
+     "expected": 5.1,
+     "p": 0.0336,
+     "label": "NOT_SHOWN"
+    },
+    "without SU-KI-RI-TA": {
+     "words": 10,
+     "expected": 5.19,
+     "p": 0.0369,
+     "label": "NOT_SHOWN"
+    }
+   },
+   "by_one_length": {
+    "languages": 106,
+    "3 signs": {
+     "words": 184,
+     "found": [
+      "A-RO-TE",
+      "DA-MA-TE",
+      "I-JA-TE",
+      "I-TA-JA",
+      "KI-DA-RO",
+      "PA-I-TO",
+      "PA-RA-NE",
+      "TA-NA-TI"
+     ],
+     "factor": 1.46,
+     "expected": 5.04,
+     "p": 0.13
+    },
+    "4 signs": {
+     "words": 96,
+     "found": [
+      "DA-I-PI-TA",
+      "SE-TO-I-JA",
+      "SU-KI-RI-TA"
+     ],
+     "factor": 2.5,
+     "expected": 0.16,
+     "p": 0.0006
+    }
+   },
+   "first_test": {
+    "linear_a": 0.363,
+    "words": 345,
+    "first list, names": [
+     37,
+     40
+    ],
+    "first list, other words": [
+     1,
+     40
+    ],
+    "first list, names, 5% of the signs misread": [
+     35,
+     40
+    ],
+    "first list, names, 10% of the signs misread": [
+     33,
+     40
+    ],
+    "first list, names, 20% of the signs misread": [
+     28,
+     40
+    ],
+    "first list, half names and half other words": [
+     17,
+     40
+    ],
+    "second list, names": [
+     36,
+     40
+    ],
+    "second list, other words": [
+     1,
+     40
+    ],
+    "second list, names, 5% of the signs misread": [
+     33,
+     40
+    ],
+    "second list, names, 10% of the signs misread": [
+     26,
+     40
+    ],
+    "second list, names, 20% of the signs misread": [
+     29,
+     40
+    ],
+    "second list, half names and half other words": [
+     17,
+     40
+    ]
+   },
+   "second_test": {
+    "pairs": 31,
+    "of_two_signs": 25,
+    "both_on_tablets": 20,
+    "p": 0.6,
+    "lb: a and o in pct of the pairs, two signs and more": [
+     22,
+     52
+    ],
+    "lb, the whole table: seen in pct of cases, by the test's line and by the pairs' own": [
+     96,
+     86
+    ],
+    "lb, a and o alone: seen in pct of cases, by the test's line and by the pairs' own": [
+     60,
+     38
+    ],
+    "lb2: a and o in pct of the pairs, two signs and more": [
+     23,
+     51
+    ],
+    "lb2, the whole table: seen in pct of cases, by the test's line and by the pairs' own": [
+     96,
+     87
+    ],
+    "lb2, a and o alone: seen in pct of cases, by the test's line and by the pairs' own": [
+     60,
+     39
+    ]
+   },
+   "favourite_last_vowel": {
+    "words": 230,
+    "linear_a": [
+     15.5,
+     "E"
+    ],
+    "languages": 99,
+    "as_much_or_more": 73,
+    "median_of_the_languages": 23.1,
+    "linear_a_by_the_ratio": [
+     2.7,
+     "E"
+    ],
+    "as_much_or_more_by_the_ratio": 21
+   }
+  },
+  "held_against_the_print": {
+   "sides": 36,
+   "breaks_not_marked": 11,
+   "totals": "Pages of the printed editions that a reviewer (another run of the same AI system) held against the corrected corpus on 2026-12-23; a second one read some of them again and others. Totals of the first: 36 inscribed sides, 526 items: signs misread 0 of 551; whole numbers that differ 2 of 189 (HT 27a, HT 113); fractions that differ 0 of 52; signs wrongly joined 2 of 285; printed breaks 84, of which 11 are not marked in the layer."
   },
   "places_in_linear_b": [
    "PA-I-TO",
@@ -963,6 +1717,11 @@
     }
    }
   },
+  "four_signs_in_both": [
+   "DA-I-PI-TA",
+   "SE-TO-I-JA",
+   "SU-KI-RI-TA"
+  ],
   "without_the_word": {
    "round": "r753",
    "registered": true,
@@ -1256,26 +2015,34 @@
   "counted_or_measured": {
    "round": "r755",
    "post_hoc": true,
-   "rows": 1478,
-   "with_a_known_sign": 592,
+   "rows": 1473,
+   "with_a_known_sign": 612,
    "by_r750": {
-    "rows_with_a_number": 1478,
-    "a_known_sign_in_the_row": 479,
-    "in_the_heading_alone": 113,
-    "pct": 40
+    "rows_with_a_number": 1473,
+    "a_known_sign_in_the_row": 524,
+    "in_the_heading_alone": 88,
+    "pct": 42,
+    "before_the_number_in_the_others": {
+     "none": 476,
+     "a broken sign or word": 165,
+     "a sign of the syllabary": 78,
+     "a compound or a sign without a sound": 142
+    },
+    "a_sign_not_understood": 220,
+    "a_sign_not_understood_pct": 14.9
    },
-   "other_known_signs": 20,
+   "other_known_signs": 58,
    "known_case": {
     "COUNTED": {
      "rows": 95,
      "with_a_fraction": 4,
      "goods": {
       "people": [
-       57,
+       51,
        3
       ],
       "animals": [
-       36,
+       42,
        1
       ],
       "cloth": [
@@ -1285,47 +2052,47 @@
      }
     },
     "MEASURED": {
-     "rows": 477,
-     "with_a_fraction": 177,
+     "rows": 459,
+     "with_a_fraction": 172,
      "goods": {
       "grain": [
-       124,
-       26
+       110,
+       23
       ],
       "oil": [
-       119,
+       116,
        41
       ],
       "wine": [
-       71,
-       24
+       72,
+       21
       ],
       "figs": [
-       60,
-       25
+       57,
+       24
       ],
       "olives": [
-       24,
+       25,
        7
       ],
       "spices": [
        79,
-       54
+       56
       ]
      }
     }
    },
    "rest": {
-    "rows": 886,
-    "with_a_fraction": 199,
-    "of_these_could_be_counted": 37,
+    "rows": 861,
+    "with_a_fraction": 196,
+    "of_these_could_be_counted": 36,
     "within_the_limits_of_the_rate": [
      10,
-     92
+     90
     ],
-    "rows_in_one_list_with_a_fraction": 344,
-    "lists": 315,
-    "lists_with_a_fraction": 105
+    "rows_in_one_list_with_a_fraction": 329,
+    "lists": 311,
+    "lists_with_a_fraction": 104
    },
    "with_people": {
     "DA-RE": {
@@ -1334,16 +2101,12 @@
        "HT85a",
        4,
        "heading"
-      ],
-      [
-       "HT122b",
-       2,
-       "heading"
       ]
      ],
      "elsewhere": [
       "HT10a",
       "HT10b",
+      "HT122b",
       "HT7a",
       "PK3"
      ]
@@ -1473,19 +2236,6 @@
       "HT102"
      ]
     },
-    "QA-QA-RU": {
-     "people": [
-      [
-       "HT122b",
-       2,
-       "heading"
-      ]
-     ],
-     "elsewhere": [
-      "HT118",
-      "HT93a"
-     ]
-    },
     "QA-TI-KI": {
      "people": [
       [
@@ -1538,7 +2288,30 @@
     "label": "NOT_SHOWN",
     "own": 3.51,
     "ratio": 1.479,
-    "languages": 106
+    "languages": 106,
+    "without_the_places": {
+     "linear_a": 8,
+     "expected": 5.19,
+     "p": 0.15115791133464807,
+     "label": "NOT_SHOWN"
+    },
+    "by_length": {
+     "3 signs": [
+      8,
+      5.1
+     ],
+     "4 signs": [
+      3,
+      0.1
+     ]
+    },
+    "last_vowel": {
+     "linear_a": 21,
+     "expected": 14.9,
+     "p": 0.07085863920898317,
+     "label": "NOT_SHOWN"
+    },
+    "two_in_a_hundred_seen_pct": 38
    },
    "names_of_the_accounts": 1.09
   },
@@ -1550,143 +2323,238 @@
  "sentences": [
   {
    "section": "Summary",
-   "words": "make up about half of everything written that is not damaged; seven in ten of these are numbers",
-   "source": "R747, R750"
-  },
-  {
-   "section": "Summary",
-   "words": "in about four of ten rows with a number, what is counted",
+   "words": "in about four of ten rows with a number what is counted",
    "source": "R750"
   },
   {
    "section": "Summary",
-   "words": "which the common words of 92 other languages, nearly all of them living, do not",
-   "source": "R748"
+   "words": "On the tablets about two in three of the undamaged signs and words are numbers, signs for goods and people, or words for totals. On the nodules, small lumps of clay with a seal impression that make up more than half of all pieces, it is one in fifty",
+   "source": "R750, R757"
   },
   {
    "section": "1",
-   "words": "It has 1,721 records, roughly one for each inscribed side or piece; on 1,661 of them at least one sign survives",
-   "source": "R750"
+   "words": "The corpus has 1,721 records, roughly one for each inscribed side or piece; on 1,659 of them something can be made out",
+   "source": "R750, R757"
   },
   {
    "section": "1",
-   "words": "comes to 4,661 items: numbers, single signs and words",
-   "source": "R747"
+   "words": "We held 36 sides of tablets against the printed page",
+   "source": "R757 (reports/r757/held_against_the_print.tsv)"
   },
   {
    "section": "1",
-   "words": "733 of the items stand beside a lost sign",
-   "source": "R750"
+   "words": "Of 551 signs none is misread and two of 189 whole numbers differ, but 11 of 84 breaks are not marked",
+   "source": "R757 (reports/r757/held_against_the_print.tsv)"
   },
   {
    "section": "1",
-   "words": "Without the numbers there are 951 different ones, and 683 of these occur once",
-   "source": "R750"
+   "words": "comes to 3,932 items: numbers, single signs and words",
+   "source": "R747, R757"
   },
   {
    "section": "1",
-   "words": "Two thirds of all signs and words come from one place, Haghia Triada",
-   "source": "R750"
+   "words": "Another 1,374 items stand beside a break or hold a lost sign and are left out",
+   "source": "R750, R757"
   },
   {
    "section": "1",
-   "words": "More than half of the records are nodules, small lumps of clay with a seal impression, and nearly all of these bear a single sign or word",
+   "words": "Without the numbers there are 848 different ones, and 593 of these occur once",
+   "source": "R750, R757"
+  },
+  {
+   "section": "1",
+   "words": "Seven in ten of all signs and words come from one place, Haghia Triada",
+   "source": "R750, R757"
+  },
+  {
+   "section": "1",
+   "words": "More than half of the records are nodules, and nearly all of these bear a single sign or word",
    "source": "R750"
   },
   {
    "section": "2",
-   "words": "On tablet HT 89 five entries have the numbers 23, 22, 24, 13 and 5. After them stands KU-RO with 87, which is their sum",
+   "words": "On the back of tablet HT 9 seven entries have the numbers 3, 3, 8, 2, 2, 2 and 4. After them stands KU-RO with 24, which is their sum",
+   "source": "R750, R757"
+  },
+  {
+   "section": "2",
+   "words": "23 times it closes a list that can be added up, always at Haghia Triada (24 times by another rule for damaged lists, with the same outcome). Thirteen of these totals agree with the sum within one unit, nine of them exactly; if the totals are exchanged among the lists, 2% agree.†",
+   "source": "R527, R757"
+  },
+  {
+   "section": "2",
+   "words": "had counted the sums before us, with ten of 28 exact",
+   "source": "Gurdzhi 2026"
+  },
+  {
+   "section": "2",
+   "words": "Of the ten that do not agree eight have a damaged list.†",
+   "source": "R753, R757"
+  },
+  {
+   "section": "2",
+   "words": "on HT 110 two whole entries make 21, and the total is 100 or more",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "In the other two the list is whole. On HT 118 the entries make 35, and the total is 30 (see below); on HT 127 the total is too large by 14",
+   "source": "R753, R757"
+  },
+  {
+   "section": "2",
+   "words": "On HT 123+124 the olives make 93½, as the total says",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "On HT 116 one sum is exact; a second is off by one",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "On ZA 15, from Zakros, the first five entries make 78½ and the other four 17, where KU-RO has 78 and 17",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "On HT 122 it has 97, which, as J. Younger reckoned, is the totals 31 and 65 and the 1 that stands after the first of them",
    "source": "R750"
   },
   {
    "section": "2",
-   "words": "21 times it stands under a list that can be added up as a whole. Twelve of these totals agree with the sum within one unit, eight of them exactly; if KU-RO's number were just any number of its list, 9% would agree",
-   "source": "R527, R750"
-  },
-  {
-   "section": "2",
-   "words": "a lost sign stands beside one of the numbers in six of the nine lists that do not agree, and in one of the twelve that do",
-   "source": "R750"
-  },
-  {
-   "section": "2",
-   "words": "On HT 122 it has 97, which is the totals 31 and 65 and the 1 that stands after the first of them",
-   "source": "R750"
-  },
-  {
-   "section": "2",
-   "words": "In 31 whole lists we could test 44 first or last numbers",
-   "source": "R753"
-  },
-  {
-   "section": "2",
-   "words": "One is the sum of the others but for a sixteenth, on HT 12, as J. Younger had noted; chance alone gives 0.6 (p = 0.49). So no such habit is shown",
-   "source": "R753"
-  },
-  {
-   "section": "2",
-   "words": "with the word covered it finds four of KU-RO's own totals, where chance gives 0.3",
-   "source": "R753"
-  },
-  {
-   "section": "2",
-   "words": "those are often off, and a few silent ones like them could have escaped us",
-   "source": "R753"
-  },
-  {
-   "section": "2",
-   "words": "KI-RO is usually read as \"owed\". One tablet fits: HT 34 has 100, 70 and then KI-RO with 30. That is one case, and the sums do not decide whether it is right",
+   "words": "HT 34 has 100, 70 and then KI-RO with 30",
    "source": "R533, R747, R750"
   },
   {
    "section": "2",
-   "words": "it does so in 109 of the 110 rows of tablets that have both, and outside Haghia Triada in all 36, at six sites. The one exception, on HT 88, is a word after the sign for figs",
+   "words": "HT 30 lists goods and then, after KI-RO, five of them again, none with more than before",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "stands beside three of the four words with 10, 4 and 1, which with their own 15, 6 and 4 makes 25, 10 and 5 (J. T. Killen 1969, after Montecchi), and beside the total with 15, the sum of the three",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "On HT 118 KU-RO has 30 where the entries have 35, and there is a break after the 15",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "In 31 whole lists we could test 44 first or last numbers. One is the sum of the others but for a small fraction, on HT 12, as J. Younger had noted; chance alone gives 0.6 (p = 0.49)",
+   "source": "R753"
+  },
+  {
+   "section": "2",
+   "words": "So no such habit is shown",
+   "source": "R753"
+  },
+  {
+   "section": "2",
+   "words": "10 and 5 head its two lists, and the entries make 9½ (E. L. Bennett 1980) and, without the last one, 5 (Montecchi 2019)",
+   "source": "R753, R757"
+  },
+  {
+   "section": "2",
+   "words": "with the word covered it finds four of the seven totals of KU-RO that stand where it looks",
+   "source": "R753, R757"
+  },
+  {
+   "section": "2",
+   "words": "In about four of ten rows with a number a known sign, CYP among them, stands in the row or in the heading over it",
+   "source": "R750, R757"
+  },
+  {
+   "section": "2",
+   "words": "In about one of seven stands a sign that is not understood, such as \\*304 or DI; the others have only a word or the bare number, or a broken sign",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "people and animals nearly always come in whole numbers (4 of 93 rows have a fraction), grain, oil, wine, figs, olives and CYP do not (172 of 459).†",
+   "source": "R431, R755, R757"
+  },
+  {
+   "section": "2",
+   "words": "Of the 861 rows without a known sign 196 have a fraction, and most of these probably hold something measured.†",
+   "source": "R755, R757"
+  },
+  {
+   "section": "2",
+   "words": "The largest number of all, 3,000, stands beside a vessel on HT 31",
+   "source": "R747, R757"
+  },
+  {
+   "section": "2",
+   "words": "On four tablets of Haghia Triada small amounts of CYP, figs and, where the sign is preserved, wine follow the total of a list of people, on two of them after the word SA-RA₂.†",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "fewer than one row in ten has all three.†",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "it does so in 112 of the 113 rows of tablets that have both and no broken word (KU-RO, KI-RO and SA-RA₂ not counted as words), and outside Haghia Triada in all 36 (31, at five sites, without PH(?) 31 and PH 10).†",
+   "source": "R750, R757"
+  },
+  {
+   "section": "2",
+   "words": "If the text is cut only at the numbers, it is 104 of 116, and in eleven of the other twelve the sign for the goods stands in a heading or an entry without a number.†",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "the exception, HT 88, where a word follows the sign for figs",
    "source": "R750"
   },
   {
    "section": "2",
-   "words": "Six pairs of tablets share three or more words: HT 86 and 95 share six; HT 10 and 85, HT 85 and 122, ZA 4 and 15 four each; HT 9 and 122, HT 87 and 117 three each",
+   "words": "grain stands before oil on 20 of the 23 sides of tablets that have both, CYP before figs on 19 of 21, figs before wine on 16 of 19 (at Haghia Triada on all 14).†",
+   "source": "R449, R757"
+  },
+  {
+   "section": "2",
+   "words": "Six pairs of tablets share three or more words, KU-RO, KI-RO and SA-RA₂ not counted: HT 86 and 95 share six; HT 10 and 85, HT 85 and 122, ZA 4 and 15 four each; HT 9 and 122, HT 87 and 117 three each",
    "source": "R750"
   },
   {
    "section": "2",
-   "words": "If the words are dealt anew among the tablets, there is mostly no such pair",
-   "source": "R750"
+   "words": "If the words are dealt anew among the tablets of one place, seven in ten trials have no such pair, and none of a thousand has more than four.†",
+   "source": "R750, R757"
   },
   {
    "section": "2",
-   "words": "In about four of ten rows with a number such a sign stands in the row or in the heading over it; in the others we do not know what is counted",
-   "source": "R750"
+   "words": "The corpus has sixteen different signs for fractions",
+   "source": "R750, R757"
   },
   {
    "section": "2",
-   "words": "people and animals nearly always come in whole numbers (4 of 95 rows have a fraction), grain, oil, wine, figs, olives and spices do not (177 of 477). Of the 886 rows without a sign 199 have a fraction; up to a fifth of these, or more, could still be counted things",
-   "source": "R431, R755"
-  },
-  {
-   "section": "2",
-   "words": "the largest numbers stand with grain, 5,264 in all, against 867 with figs, 701 with oil and 587 with wine",
-   "source": "R475, R747"
-  },
-  {
-   "section": "2",
-   "words": "The corpus has eighteen different signs for fractions",
-   "source": "R750"
-  },
-  {
-   "section": "2",
-   "words": "HT 104 has three entries, with 45 and J, 20 and J, and 29, and then KU-RO with 95. The whole numbers make 94, so the two signs J make one, and J is ½",
+   "words": "HT 104 has three entries, with 45 and J, 20 and J, and 29, and then KU-RO with 95. The whole numbers make 94, so the two signs J make one",
    "source": "R468, R750"
   },
   {
    "section": "2",
-   "words": "Six signs, KU, KA, SI, RO, ZE and \\*301, stand alone on 759 of the 884 nodules",
-   "source": "R750"
+   "words": "on HT 9 and HT 13 the totals of lists with J are off by ¾ and ½",
+   "source": "R757"
   },
   {
    "section": "2",
-   "words": "at Haghia Triada each of the six is found with seven or more different seals, and of the 36 seals that are found with any of them 20 are found with more than one",
-   "source": "R749"
+   "words": "the first four numbers written there, 1, 1 J, 2 E and 3 E F, grow by half each time if E is ¼ and F is ⅛",
+   "source": "R757"
+  },
+  {
+   "section": "2",
+   "words": "Six signs, KU, KA, SI, RO, ZE and \\*301, stand alone on 759 of the 883 nodules",
+   "source": "R750, R757"
+  },
+  {
+   "section": "2",
+   "words": "at Haghia Triada each of the six is found with seven or more different seals, and of the 29 seals that stand on two or more such nodules 20 are found with more than one of the signs.†",
+   "source": "R749, R757"
   },
   {
    "section": "2",
@@ -1695,8 +2563,13 @@
   },
   {
    "section": "2",
-   "words": "On 43 of 139 stands a sign for goods, for a man or for a vessel, on the others mostly a sign that is not understood",
-   "source": "R473, R750"
+   "words": "HT Wc 3024 has 6 (the digital text lacks it) and six impressions, a seventh having been covered with clay, GO Wc 1 has 5 and five, and ZA Wc 2 may have 2 and two",
+   "source": "Anastasiadou 2025"
+  },
+  {
+   "section": "2",
+   "words": "On 52 of 137 discs stands a sign for goods, for an animal, for a person or for a vessel, on the others mostly a sign that is not understood",
+   "source": "R473, R750, R757"
   },
   {
    "section": "2",
@@ -1705,113 +2578,93 @@
   },
   {
    "section": "2",
-   "words": "stand on 44 of the 182 sides of tablets with a number from Haghia Triada, and on two of as many from elsewhere. If the sides from elsewhere had such words as often as equally damaged ones from Haghia Triada, there would be 23",
-   "source": "R547, R750"
+   "words": "stand on 53 of the 182 sides of tablets with a number from Haghia Triada, and on two of 183 from elsewhere: ZA 15, and PH(?) 31, whose find place is not known and which Schoep, Younger and Montecchi give to Haghia Triada",
+   "source": "R547, R750, R757"
   },
   {
    "section": "2",
-   "words": "115 of the sides from elsewhere are of the same date (LM IB, the phase that ends about 1450 BC), and one of these has such a word, where 13 would be expected",
-   "source": "R547, R744, R750"
+   "words": "there would be some 35, or 33 if sides of equal length are compared.†",
+   "source": "R547, R757"
+  },
+  {
+   "section": "2",
+   "words": "115 of the sides from elsewhere carry the same label of date as the tablets of Haghia Triada (LM IB, the phase that ends about 1450 BC), and one of these has such a word, where 21 would be expected.†",
+   "source": "R547, R744, R757"
+  },
+  {
+   "section": "2",
+   "words": "at Haghia Triada 14% of the different words on tablets begin with a sign for a bare vowel, elsewhere 36%, as R. J. Firth (2016) had found.†",
+   "source": "R545, R757"
   },
   {
    "section": "3",
-   "words": "| Numbers | 1,666 | 35.7% |",
+   "words": "| Numbers | 1,279 | 32.5% |",
+   "source": "R747, R757"
+  },
+  {
+   "section": "3",
+   "words": "| Signs for goods, animals, people and vessels | 531 | 13.5% |",
+   "source": "R747, R750, R757"
+  },
+  {
+   "section": "3",
+   "words": "| KU-RO and PO-TO-KU-RO | 32 | 0.8% |",
    "source": "R747"
   },
   {
    "section": "3",
-   "words": "| Signs for goods, animals, people and vessels | 663 | 14.2% |",
-   "source": "R747, R750"
-  },
-  {
-   "section": "3",
-   "words": "| KU-RO and PO-TO-KU-RO | 32 | 0.7% |",
-   "source": "R747"
-  },
-  {
-   "section": "3",
-   "words": "| Names of places known from Linear B | 5 | 0.1% |",
+   "words": "| Possible names of places that Linear B has too, none read for certain | 5 | 0.1% |",
    "source": "R466, R750"
   },
   {
    "section": "3",
-   "words": "| Words with a customary reading that is not proved: KI-RO, JA-SA-SA-RA-ME and a few others | 29 | 0.6% |",
+   "words": "| Words with a customary reading that is not proved: KI-RO, JA-SA-SA-RA-ME and a few others | 29 | 0.7% |",
    "source": "R747, R750"
   },
   {
    "section": "3",
-   "words": "| The six signs on nodules and other sealings, meaning unknown | 765 | 16.4% |",
+   "words": "| The six signs on nodules, roundels and other sealings, meaning unknown | 765 | 19.5% |",
    "source": "R750"
   },
   {
    "section": "3",
-   "words": "| Other signs and words whose kind is suggested by a list, by their form or by their place, meaning mostly unknown | 501 | 10.7% |",
-   "source": "R747, R750"
+   "words": "| Signs and words of which only the kind can be guessed: headings such as SA-RA₂, signs before numbers such as \\*304, parts of the libation formula | 405 | 10.3% |",
+   "source": "R747, R750, R757"
   },
   {
    "section": "3",
-   "words": "| Words in signs of known sound, not read | 595 | 12.8% |",
+   "words": "| Words in signs of known sound, not understood | 595 | 15.1% |",
    "source": "R747"
   },
   {
    "section": "3",
-   "words": "| Nothing known | 405 | 8.7% |",
-   "source": "R747"
+   "words": "| Other signs and words, not understood: single signs, and words with a sign that has only a number | 291 | 7.4% |",
+   "source": "R747, R757"
   },
   {
    "section": "3",
-   "words": "The first three rows are what can be followed: 2,361 of 4,661 items, 51%",
-   "source": "R747, R750"
+   "words": "The first three rows are what can be followed: 1,842 of 3,932 items, 47%. (It is 47% too if what stands beside a break is counted as well.) On the tablets it is 65%, on nodules and other sealings 2%, on roundels 37%",
+   "source": "R747, R750, R757"
   },
   {
    "section": "3",
-   "words": "Six words can be read: KU-RO, PO-TO-KU-RO and four names of places, three of these only probably",
-   "source": "R466, R750"
+   "words": "Most of the 1,842 are numbers; without the numbers it is 563 of 2,653, 21%",
+   "source": "R747, R750, R757"
   },
   {
    "section": "3",
-   "words": "not read are 455 different ones, and 273 of them stand in an entry with a number at least once",
-   "source": "R747"
+   "words": "314 of the numbers are fractions, and only the 97 that are J alone have a value that a total bears out",
+   "source": "R757"
   },
   {
-   "section": "4",
-   "words": "Words that differ in one sign only, such as A-KA-RA and A-KA-RU, share the consonant of that sign 1.4 times as often as by chance (p below 0.02), and as often in Linear B. (An allowance for signs that stand in many such pairs was made afterwards; without it the numbers are higher",
-   "source": "R687, R750"
+   "section": "3",
+   "words": "Two words are understood, KU-RO and PO-TO-KU-RO, though only one tablet bears the second out. Three names of places may be recognised, one of them in two forms",
+   "source": "R466, R750, R757"
   },
   {
-   "section": "4",
-   "words": "By the rule fixed beforehand the question is undecided, because neither Haghia Triada alone nor the other sites alone show the effect, where the words are few",
-   "source": "R687"
-  },
-  {
-   "section": "4",
-   "words": "for the vowels it finds no such effect",
-   "source": "R750"
-  },
-  {
-   "section": "4",
-   "words": "this shows in 29 of 30 samples",
-   "source": "R706, R711"
-  },
-  {
-   "section": "4",
-   "words": "In Linear A it does not show",
-   "source": "R706, R711"
-  },
-  {
-   "section": "4",
-   "words": "no pair of vowels is preferred (31 pairs of words, p = 0.65)",
-   "source": "R690, R711"
-  },
-  {
-   "section": "4",
-   "words": "would have been seen in 92% of cases, provided that the vowels of the signs are those of Linear B",
-   "source": "R690, R711"
-  },
-  {
-   "section": "4",
-   "words": "So the words in the accounts do not end as Greek words do, nor do they show, in this script, other endings as regular as theirs. This does not say which language they belong to",
-   "source": "R690, R706"
+   "section": "3",
+   "words": "not understood are 455 different ones, and 290 of them stand in an entry with a number at least once",
+   "source": "R747, R757"
   },
   {
    "section": "4",
@@ -1820,78 +2673,168 @@
   },
   {
    "section": "4",
-   "words": "Eleven words of three or more signs are written alike in the two scripts, among them KI-DA-RO, DA-I-PI-TA and three names of places; if the consonants of the signs are exchanged at random and the vowels kept, it is two (p below 0.001; counted afterwards)",
-   "source": "R683, R750"
+   "words": "Eleven words of three or more signs are written alike in the two scripts, among them KI-DA-RO, DA-I-PI-TA and three names of places. If the consonants of the signs are exchanged at random and the vowels kept, it is two (p below 0.001; without the places it is eight against two).†",
+   "source": "R683, R750, R757"
   },
   {
    "section": "4",
-   "words": "words made of Linear A's common syllables would be met about five times, by our estimate from 106 other languages, and by the rule fixed beforehand eleven is not clearly more (p = 0.016; we ask for 0.01)",
+   "words": "The signs that are plain vowels in Linear B stand at the beginning of a word in 146 of 214 places, the other signs in 448 of 1,722, as is to be expected of vowels in a script whose other signs stand for a consonant with a vowel.†",
+   "source": "R640, R757"
+  },
+  {
+   "section": "4",
+   "words": "On average the five do so in 60% of their places; five common signs taken at random reach this in fewer than one of a thousand trials.†",
+   "source": "R640, R757"
+  },
+  {
+   "section": "4",
+   "words": "words that differ in one sign only, such as A-KA-RA and A-KA-RU, share the consonant of that sign 1.4 times as often as chance gives. By our line this is not quite shown (p = 0.016),†",
+   "source": "R687, R750"
+  },
+  {
+   "section": "4",
+   "words": "neither Haghia Triada alone nor the other sites alone show it",
+   "source": "R687"
+  },
+  {
+   "section": "4",
+   "words": "Words made of Linear A's common syllables would be met about five times, by our estimate from 106 other languages",
    "source": "R751"
   },
   {
    "section": "4",
-   "words": "Five of the eleven words that both scripts write alike stand in the accounts and are written like names in Linear B: DA-I-PI-TA, I-TA-JA, KI-DA-RO, PA-RA-NE and TA-NA-TI, three of them in both lists; about one would be expected",
-   "source": "R644, R696, R750, R751"
+   "words": "by the rule fixed beforehand eleven is not clearly more (p = 0.016)",
+   "source": "R751"
   },
   {
    "section": "4",
-   "words": "An earlier count of ours had found nothing, but its made-up words mostly copied the real ones",
-   "source": "R696, R711, R750"
+   "words": "if two words in a hundred were shared, it would show this in 38% of cases",
+   "source": "R751"
   },
   {
    "section": "4",
-   "words": "The lean is as large as if a quarter of these beginnings (0.24) came from those names",
-   "source": "R704, R748"
+   "words": "Of the eight words of three signs chance gives about five; of the three of four signs, DA-I-PI-TA, SE-TO-I-JA and SU-KI-RI-TA, hardly any (0.1 to 0.2), as Zolden had found, so that these three are probably the same words, if their doubtful signs are read rightly.†",
+   "source": "R751, R757"
   },
   {
    "section": "4",
-   "words": "By a rule that we wrote after we had seen the lean, we count it as shown if p stays below 0.01 in each of three ways of counting. On the corrected corpus it just does (0.009 at most); on the uncorrected one, where we first saw the lean, it does not (0.025, with a size of 0.20)",
-   "source": "R692, R704, R748"
+   "words": "With A-TI-KA, on a roundel from Zakros whose division into words is disputed, it would be twelve (p = 0.007); without PA-I-TO, whose last sign is doubtful, ten (p = 0.03);†",
+   "source": "R751, R757"
   },
   {
    "section": "4",
-   "words": "Linear A's words outside the accounts show no such lean, though by the same rule the difference between the two groups is not shown (p = 0.028, and 0.058 on the uncorrected corpus)",
+   "words": "without all three places eight (p = 0.15)",
+   "source": "R751"
+  },
+  {
+   "section": "4",
+   "words": "Another 21 words agree in all but the vowel of the last sign",
+   "source": "R751"
+  },
+  {
+   "section": "4",
+   "words": "Chance gives about 15, so that this is not shown either (p = 0.07)",
+   "source": "R751"
+  },
+  {
+   "section": "4",
+   "words": "five of the eleven stand in the accounts and, by the digital lists, among the names of Linear B: DA-I-PI-TA, I-TA-JA, KI-DA-RO, PA-RA-NE and TA-NA-TI; about one would be expected (p = 0.005).†",
+   "source": "R696, R750, R751, R757"
+  },
+  {
+   "section": "4",
+   "words": "By the rules before that it is three (p = 0.07).†",
+   "source": "R757"
+  },
+  {
+   "section": "4",
+   "words": "calls it confirmed with six words where 0.7 were expected (p = 0.0002)",
+   "source": "Zolden 2026"
+  },
+  {
+   "section": "4",
+   "words": "by the first list of names as it stands the common words of 92 other languages hardly ever do so as clearly (0.5% of the samples; a test fixed beforehand, R748)",
    "source": "R748"
   },
   {
    "section": "4",
-   "words": "Nor do the common words of 92 languages from 17 families, written as Linear B would write them: 0.5% of the samples drawn from them come as far",
-   "source": "R748"
+   "words": "the names found only at Knossos are not like those of Pylos by its measure, nor the other way round, in any of 32 samples.†",
+   "source": "R757"
   },
   {
    "section": "4",
-   "words": "where a quarter of the beginnings is taken from Linear B's names, it finds this in 63 of 100 cases",
-   "source": "R748"
+   "words": "With these six among the other words p rises from 0.009 to 0.16 with the first list (0.05 if three names that it has missed are added) and from 0.001 to 0.04 with the second.†",
+   "source": "R704, R748, R757"
   },
   {
    "section": "4",
-   "words": "nearly all of the 92 are living languages",
-   "source": "R748"
+   "words": "this shows in 37 of 40 samples (36 with the second list), and in 33 (26) if a tenth of the signs are misread on purpose; in Linear A it does not show (p = 0.36).†",
+   "source": "R706, R757"
   },
   {
    "section": "4",
-   "words": "Modern Greek was expected to lean to Linear B's ordinary words, and did not",
-   "source": "R748"
+   "words": "Zolden had made a like count for names, 16 where 6.7 were expected",
+   "source": "Zolden 2026"
   },
   {
    "section": "4",
-   "words": "a wrong spelling would hide a lean and not create one",
-   "source": "R748"
+   "words": "among as many of Linear B's other words it shows in one of 40, and if half of the words are names in 17.†",
+   "source": "R757"
   },
   {
    "section": "4",
-   "words": "Three names are written with the same signs in Linear B: PA-I-TO, which is Phaistos, SE-TO-I-JA, a place on the tablets of Knossos and probably here too, and SU-KI-RI-TA, probably Sybrita",
-   "source": "R466, R750"
+   "words": "no pair of vowels is preferred (31 pairs of words, 25 of them of two signs, p = 0.60).†",
+   "source": "R690, R711, R757"
   },
   {
    "section": "4",
-   "words": "16 inscriptions have two or more of its main parts, and of the 77 pairs of parts none stands in the wrong order",
-   "source": "R462"
+   "words": "this count would have shown it in about nine of ten cases, and the preference for *a* and *o* alone in four to six of ten, provided that the vowels of the signs are those of Linear B.†",
+   "source": "R757"
   },
   {
    "section": "4",
-   "words": "seven inscriptions with 23 pairs are left, again without an exception",
-   "source": "R745"
+   "words": "So the words in the accounts do not end as the names in Linear B do",
+   "source": "R690, R706"
+  },
+  {
+   "section": "4",
+   "words": "a quarter of those with three or more signs (63 of 253) end in a sign that is read with *e*, which has only 9% of the other places in them.†",
+   "source": "R461, R510, R757"
+  },
+  {
+   "section": "4",
+   "words": "In 73 of 99 other languages, written as Linear B would write them, the last vowel stands out as much if the two shares are subtracted, in 21 if they are divided.†",
+   "source": "R757"
+  },
+  {
+   "section": "4",
+   "words": "four of the five find a match among a hundred Akkadian words that a dictionary explains by a vessel, but a hundred other Akkadian nouns match 3.6 of them.†",
+   "source": "R754"
+  },
+  {
+   "section": "4",
+   "words": "Linear B's own names of vessels, taken five at a time, would not be recognised as Greek in this way either",
+   "source": "R754"
+  },
+  {
+   "section": "4",
+   "words": "KA-PA, which heads four lists at Haghia Triada",
+   "source": "R757"
+  },
+  {
+   "section": "4",
+   "words": "16 inscriptions have two or more of these parts, and of the 67 pairs of parts none stands in the wrong order.†",
+   "source": "R462, R757"
+  },
+  {
+   "section": "4",
+   "words": "seven inscriptions with 16 pairs are left, again without an exception.†",
+   "source": "R745, R757"
+  },
+  {
+   "section": "4",
+   "words": "the forms of JA-DI-KI-TU, often taken for Mount Dikte (Davis 2025, after M. Valério), which stand on five vessels",
+   "source": "R462, R757"
   },
   {
    "section": "4",
@@ -1909,49 +2852,24 @@
    "source": "R724"
   },
   {
-   "section": "4",
-   "words": "four of the five find a match among a hundred Akkadian names of vessels of the second millennium, KA-RO-PA₃ for instance in *karpatu*",
-   "source": "R754"
-  },
-  {
-   "section": "4",
-   "words": "other words of Linear A give 1.5 (p = 0.02)",
-   "source": "R754"
-  },
-  {
-   "section": "4",
-   "words": "a hundred other Akkadian nouns give 3.6",
-   "source": "R754"
-  },
-  {
-   "section": "4",
-   "words": "one of them with lists drawn from dictionaries (p about 0.01)",
-   "source": "R754"
-  },
-  {
-   "section": "4",
-   "words": "five of Linear B's names of vessels do not show in this way that its language is Greek",
-   "source": "R754"
-  },
-  {
    "section": "5",
-   "words": "the first tells few signs even in Linear B's much longer list",
-   "source": "R752"
-  },
-  {
-   "section": "5",
-   "words": "Seventeen of them stand with two to 82 people (ten of these by the heading of the list)",
-   "source": "R755"
-  },
-  {
-   "section": "5",
-   "words": "The endings speak against Greek, and against any language whose names would show endings as regular in this script",
+   "words": "their endings speak against Greek, and against any language whose names would show endings as regular in this script",
    "source": "R690, R706"
   },
   {
    "section": "5",
-   "words": "We found no dates, and amounts come back on other tablets no more often than chance allows",
-   "source": "R520, R522"
+   "words": "Sixteen of them stand with three to 82 people (nine of these by the heading of the list), so that none is simply the name of the one person counted.†",
+   "source": "R755, R757"
+  },
+  {
+   "section": "5",
+   "words": "At Haghia Triada there are eight such lists with five entries or more, and KU-RO closes three of them with the number of the entries: those under KI-RO, for Montecchi lists of missing people.†",
+   "source": "R757"
+  },
+  {
+   "section": "5",
+   "words": "The first tells few signs even in Linear B's much longer list",
+   "source": "R752"
   },
   {
    "section": "5",
@@ -1964,9 +2882,14 @@
    "source": "R744"
   },
   {
+   "section": "5",
+   "words": "We found no dates, and amounts come back on other tablets no more often than chance would explain",
+   "source": "R520, R522"
+  },
+  {
    "section": "Works cited",
-   "words": "(the lists of the 92 and of the 106 languages)",
-   "source": "R748, R751"
+   "words": "(the lists of the 92, the 99 and the 106 languages)",
+   "source": "R748, R751, R757"
   }
  ]
 }

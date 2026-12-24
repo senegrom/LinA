@@ -32,6 +32,14 @@ probes have seven, so a field-count rule gets those ten cases right and fails
 only the two SWAP cases. The registered binomial calculation assumes
 exchangeable coin flips and therefore does not describe this instrument.
 
+Conditions E, D-r and F were not audited with a rule of their own, and their
+gradings (`runs/20260814/`) stood without a note until 2026-12-24 (R757). Their
+conclusions, "word acquisition certified", "the channel opened" and "production
+is established", are withdrawn as well: no simpler rule was fixed before the
+runs against which the scores could be held, and the two invented words had the
+same meanings for every subject. What a successor has to do about it stands
+below (requirements 2 and 4).
+
 ## What remains true
 
 - The archived Fable output contains the recorded 10/10 D1 classifications,

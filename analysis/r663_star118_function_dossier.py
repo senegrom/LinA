@@ -16,6 +16,11 @@ Two finite-population hypergeometric tests are predeclared:
 
 The maximum result is an unnamed BOUND/DUAL-DEPLOYMENT FUNCTION candidate.  A
 phonetic value, gloss, named suffix, or language claim is prohibited.
+
+Since R757 (2026-12-24) the page begins with a note on the corrected corpus and on
+the sign's use in Linear B (NOTE), has a paragraph on the latter (IN_LINEAR_B), and
+keeps the section that R669 had added by hand and that a new run had taken out.
+The results file and the reports did not change.
 """
 from __future__ import annotations
 
@@ -39,8 +44,28 @@ OUT_JSON = ROOT / "reports/r663/star118_function_dossier.json"
 OUT_TSV = ROOT / "reports/r663/star118_occurrences.tsv"
 OUT_PRED = ROOT / "reports/r663/P41_P42_star118_predictions.json"
 OUT_MD = ROOT / "STAR118_DOSSIER.md"
+MANUAL_MARKER = "<!-- manual sections below are preserved by r663 -->"
 TARGET = "*118"
 ROUND = "r663"
+# What the round did not consider; the first stands at the head of the page.
+NOTE = (
+    "> **Round R663 (August 2026), on the uncorrected text.** In the corrected corpus "
+    "the sign stands alone six times and not three, each time with a number, and 20 "
+    "times in words. In Linear B the same sign, a pair of scales, is the largest unit "
+    "of weight, the talent of about 29 kg, and J. Younger takes Linear A's lone `*118` "
+    "so, with a question mark. This dossier did not consider that; it would fit its "
+    "first model. It speaks for it that three of the four tablets with the lone sign "
+    "(HT 12, HT 24, HT 38) also have the sign for wool or for cloth, which the digital "
+    "text has on five tablets in all (J. Younger finds cloth on two more; counted "
+    "afterwards). What holds today: [`PAPER.md`](PAPER.md)."
+)
+IN_LINEAR_B = (
+    "**In Linear B** `*118` is the talent, the largest unit of weight. In the corrected",
+    "corpus of Linear A it stands by itself before a number at HT 12, HT 24b (three",
+    "times), HT 38 and KN 2. J. Younger has it there as \"(TALENT?)\", and lineara.xyz",
+    "glosses it \"talent\". That does not explain its use at the end of words such as",
+    "`DA-SI-*118` (added by R757).",
+)
 
 spec = importlib.util.spec_from_file_location(
     "r662_star118_helpers", ANALYSIS / "r662_sign_deployment_classifier.py")
@@ -329,6 +354,8 @@ def main() -> None:
     md = [
         "# `*118` dossier — dual deployment without a reading",
         "",
+        NOTE,
+        "",
         "R662 finds that `*118` behaves like the syllabogram control inventory,",
         "but deployment similarity cannot distinguish phonography from a bound",
         "morphographic element or polyvalence. R663 therefore audits the sign",
@@ -341,8 +368,11 @@ def main() -> None:
         "- Bound positions: 2 initial, 3 medial, 18 final.",
         "- Repeated complete forms: `DA-SI-*118` ×4, `*21F-*118` ×3,",
         "  `I-QA-*118` ×2.",
-        "- `*21F-*118` crosses Khania and Zakros and crosses tablet/vessel",
-        "  support, while retaining an animal-class base.",
+        "- `*21F-*118` stands at Khania and at Zakros, each time on a tablet (the",
+        "  digital text files the two tablets of Zakros as stone vessels), and keeps",
+        "  an animal-class base.",
+        "",
+        *IN_LINEAR_B,
         "",
         "## Paradigm test",
         "",
@@ -367,7 +397,13 @@ def main() -> None:
         "P41 and P42 are recorded under `reports/r663/`.",
         "",
     ]
-    OUT_MD.write_text("\n".join(md), encoding="utf-8")
+    # Keep the hand-written section below the marker, as r659 does.
+    page = "\n".join(md)
+    if OUT_MD.exists():
+        existing = OUT_MD.read_text(encoding="utf-8")
+        if MANUAL_MARKER in existing:
+            page = page.rstrip("\n") + "\n\n" + existing[existing.index(MANUAL_MARKER):]
+    OUT_MD.write_text(page, encoding="utf-8")
 
     lines = [
         "=" * 78,

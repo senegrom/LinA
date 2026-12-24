@@ -1,5 +1,7 @@
 # NUMBERED-SIGN PRIORITY — R658/R659
 
+> **Rounds R658 and R659 (August 2026), counted on the uncorrected text. Three ways to the sounds of these signs have been tried since; none led to one (R752; [`PAPER.md`](PAPER.md), section 5).**
+
 The clean frontier is not blocked uniformly. R620 already codepoint-maps 
 48 of its 55 numbered sign IDs. The first priority is therefore value and 
 function for recurrent mapped signs; only seven singleton signs still need 
@@ -42,7 +44,9 @@ relative margin of 0.10 before inspecting Linear A.
 
 All 22 eligible Linear A numbered signs abstain after object/form-disjoint
 validation, leave-one-object stability checks, 10,000 paired-label simulations
-per sign, and global Holm correction. The high-burden targets remain priorities
+per sign, and global Holm correction. Only `*301` could have passed: the rule
+asks for support from 16 words, and the other 21 signs stand in 2 to 14 usable
+ones (added by R757). The high-burden targets remain priorities
 for new epigraphic evidence, but none is now a provisional value:
 
 | sign | diagnostic winner | frozen common support | result |

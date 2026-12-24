@@ -1,5 +1,9 @@
 # R680 display-span provenance contract
 
+> **A record of August 2026 (added on 2026-12-24, R757).** The edition that it
+> describes was made from the uncorrected text. "Current" on this page means
+> August 2026. What holds today is told in [`PAPER.md`](../PAPER.md).
+
 R680 is an additive provenance layer over the frozen R678 evidence-first
 semantic frame. It answers one narrow question: which pinned diplomatic token
 span produced each inherited display label?

@@ -260,6 +260,8 @@ def lines(m: dict) -> list:
 
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
+    if not os.environ.get("LINA_R736_INPUTS"):
+        raise SystemExit("R749 needs J. Younger's page: set LINA_R736_INPUTS to the folder that holds " + str(PAGE))
     raw = (Path(os.environ["LINA_R736_INPUTS"]) / PAGE).read_bytes()
     if hashlib.sha256(raw).hexdigest() != PAGE_SHA256:
         raise SystemExit("Younger's page is not the pinned capture")

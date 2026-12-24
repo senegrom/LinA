@@ -83,7 +83,8 @@ def places(layer: dict) -> list:
         for first, second in itertools.pairwise(rows(rec)):
             a, b = [t for t, _ in first], [t for t, _ in second]
             goods = next((t for t in b if MEASURED.fullmatch(t)), None)
-            if goods is None or any("-" in t for t in b) or any(MEASURED.fullmatch(t) for t in a) or "KU-RO" in a:
+            if goods is None or any("-" in t for t in b) or any(MEASURED.fullmatch(t) for t in a) or any(
+                    t.strip("[]") == "KU-RO" for t in a):                 # step H of the layer writes a break into it
                 continue
             (count, odd, lost_a), (whole, signs, lost_b) = amount(first), amount(second)
             if count and not odd and (whole or signs):

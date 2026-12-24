@@ -1,5 +1,13 @@
 # Condition E (stage 2) and D-r gradings — 2026-08-14 (run record, firewalled)
 
+> **Superseding audit status (2026-08-24): inference QUARANTINED.** The scores
+> below stay as a record. Do not cite “word acquisition certified”, “the
+> channel opened”, “language-like event” or “production is established”: no
+> competing simple rule was fixed beforehand, and the meanings of the invented
+> words were not varied between runs. Nothing here shows a channel to speakers
+> of Linear A. See `../../CLAIM_AUDIT.md`. (This note was missing here until
+> 2026-12-24, R757.)
+
 External replies via the user; graded mechanically (crosswalk decode +
 fraction-aware numeral parser) against `synthetic/STAGE2_KEY.md` and
 `synthetic/REMEDIAL_KEY.md`. Raw replies preserved in

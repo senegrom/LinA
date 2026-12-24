@@ -59,6 +59,8 @@ class SharesAtKhania(unittest.TestCase):
                      "KU-RO 4 / CYP <B>", "*306 4 / CYP", "*306 4 / *334 2"):
             self.assertEqual(self.places(text), [], text)
         self.assertEqual(self.m.places({"N": tablet("*306 4 / CYP <B>", support="Nodule")}), [])
+        # a total counts what others have counted; KI-RO is no total
+        self.assertEqual([(p["counted"], p["count"]) for p in self.places("KI-RO 4 / CYP <B>")], [("KI-RO", 4)])
 
     def test_what_is_broken(self):
         for text in ("*306 # 4 / CYP <B>", "*306 4 # / CYP <B>", "*306 4 / CYP <B,#>", "*306 4 / CYP # <B>"):
@@ -100,7 +102,7 @@ class SharesAtKhania(unittest.TestCase):
 
     def test_the_sentences_of_the_documents(self):
         r = json.loads(REPORT.read_text(encoding="utf-8"))["current"]
-        self.assertEqual((r["all"]["places"], r["all"]["largest"], r["khania"]["places"]), (48, 6, 20))
+        self.assertEqual((r["all"]["places"], r["all"]["largest"], r["khania"]["places"]), (47, 6, 20))
         self.assertEqual([x.split(",")[0] for x in r["shares"]["1/20"]], [
             "KH4: 4 *306", "KH7a: 10 E-NA-SI \U00010101 VIR+*313b", "KH7a: 4 QA-TI-KI VIR+*313b", "KH11: 3 SU",
             "KH11: 4 *306", "KH14: 2 *336"])

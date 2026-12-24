@@ -5,16 +5,18 @@
 > nuisance-only rules reach the registered pass thresholds in conditions D
 > and G. The literal transcripts and scores remain archived, but the former
 > "channel demonstrated" and "full arc complete" interpretations are
-> withdrawn. See `CLAIM_AUDIT.md` and `audit_claims.py`.
+> withdrawn. See `CLAIM_AUDIT.md` and `audit_claims.py`. Two sentences on the
+> corpus were corrected on 2026-12-24 (R757): what most of it is, and what the
+> tests of the formula words have shown.
 
 **Framing.** Treat the script as the language of an alien civilisation: no
 shared vocabulary, no informant, no bilingual. Establish communication where
 verification is possible — **accounting** — and only then climb toward
 registers where it is not — **poetry**. This is the Lincos/CETI ordering
 (mathematics first, because arithmetic is the one channel where both parties
-can *check* each other), and it happens to match the corpus itself: 95.5% of
-everything written in Linear A is formula, names and numbers, and the libation
-pericope is the only connected-text "poetry" the civilisation left us.
+can *check* each other), and it happens to match the corpus itself, most of
+which comes from administration; the libation pericope is the only
+connected-text "poetry" the civilisation left us.
 
 **The governing caveat.** The civilisation is not answering; the
 corpus is frozen, and our interlocutors are models trained on human literature
@@ -71,15 +73,16 @@ to find — command, not just comprehension); multi-tablet bookkeeping
 
 The libation pericope is the corpus's only connected-text register, and it has
 one testable property: a rigid slot order (r462; order-consistency C = 1.0 on
-16 inscriptions). Meaning is not recoverable — r518 showed every semantic
-reading of the formula words fails its null — so the *only* honest probe is
-**grammaticality, not translation**: synthetic pericopes built from attested
-slot-fillers, half respecting the slot order, half violating it (swapped
-slots, doubled slots, register-mixed intrusions), judged valid/invalid blind.
-A valid design would need to distinguish order learning from simpler surface
-rules. This instrument does not: "VALID iff exactly six fields" scores
-**10/12**, the registered G1 pass threshold, because only the two SWAP probes
-preserve field count. The coin-flip null is therefore inadequate.
+16 inscriptions). Its meaning is not known: no semantic reading of the formula
+words has passed a test (most could not have: R688, R724). So the *only* honest
+probe is **grammaticality, not translation**: synthetic pericopes built from
+attested slot-fillers, half respecting the slot order, half violating it
+(swapped slots, doubled slots, register-mixed intrusions), judged
+valid/invalid blind. A valid design would need to distinguish order learning
+from simpler surface rules. This instrument does not: "VALID iff exactly six
+fields" scores **10/12**, the registered G1 pass threshold, because only the
+two SWAP probes preserve field count. The coin-flip null is therefore
+inadequate.
 
 LA3's archived 12/12 score and explicit repairs remain descriptive facts, but
 they were not tested against a preregistered adversarial baseline. LA1's

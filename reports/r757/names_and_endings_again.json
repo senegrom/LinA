@@ -1,0 +1,298 @@
+{
+ "round": "r757",
+ "post_hoc": true,
+ "sets": 4000,
+ "names_by_list": {
+  "first, as_printed": {
+   "names": 1641,
+   "beginnings": 175,
+   "before_names_only": 33,
+   "before_other_words_only": 15,
+   "surplus": 0.115,
+   "p": 0.0075
+  },
+  "first, six_entries_moved": {
+   "names": 1635,
+   "beginnings": 175,
+   "before_names_only": 28,
+   "before_other_words_only": 21,
+   "surplus": 0.054,
+   "p": 0.1555
+  },
+  "first, six_entries_moved and three missed names added": {
+   "names": 1638,
+   "beginnings": 175,
+   "before_names_only": 30,
+   "before_other_words_only": 18,
+   "surplus": 0.082,
+   "p": 0.0482
+  },
+  "second, as_printed": {
+   "names": 1751,
+   "beginnings": 175,
+   "before_names_only": 27,
+   "before_other_words_only": 18,
+   "surplus": 0.128,
+   "p": 0.001
+  },
+  "second, six_entries_moved": {
+   "names": 1745,
+   "beginnings": 175,
+   "before_names_only": 23,
+   "before_other_words_only": 22,
+   "surplus": 0.082,
+   "p": 0.0355
+  },
+  "joined, as_printed": {
+   "names": 2053,
+   "beginnings": 175,
+   "before_names_only": 29,
+   "before_other_words_only": 16,
+   "surplus": 0.102,
+   "p": 0.0147
+  },
+  "joined, six_entries_moved": {
+   "names": 2047,
+   "beginnings": 175,
+   "before_names_only": 25,
+   "before_other_words_only": 20,
+   "surplus": 0.055,
+   "p": 0.1207
+  }
+ },
+ "real_names": {
+  "first list, KN against PY": {
+   "names": 870,
+   "samples": 8,
+   "mean_surplus": -0.007,
+   "highest_surplus": 0.051,
+   "p_below_0.01": 0
+  },
+  "first list, PY against KN": {
+   "names": 567,
+   "samples": 8,
+   "mean_surplus": 0.006,
+   "highest_surplus": 0.047,
+   "p_below_0.01": 0
+  },
+  "second list, Knossos against Pylos": {
+   "names": 795,
+   "samples": 8,
+   "mean_surplus": 0.026,
+   "highest_surplus": 0.067,
+   "p_below_0.01": 0
+  },
+  "second list, Pylos against Knossos": {
+   "names": 698,
+   "samples": 8,
+   "mean_surplus": -0.033,
+   "highest_surplus": 0.036,
+   "p_below_0.01": 0
+  }
+ },
+ "real_names_with_the_shared": {
+  "first list, KN against PY": {
+   "names": 1038,
+   "samples": 8,
+   "mean_surplus": 0.048,
+   "highest_surplus": 0.126,
+   "p_below_0.01": 1
+  },
+  "first list, PY against KN": {
+   "names": 735,
+   "samples": 8,
+   "mean_surplus": 0.068,
+   "highest_surplus": 0.14,
+   "p_below_0.01": 3
+  },
+  "second list, Knossos against Pylos": {
+   "names": 1013,
+   "samples": 8,
+   "mean_surplus": 0.065,
+   "highest_surplus": 0.138,
+   "p_below_0.01": 3
+  },
+  "second list, Pylos against Knossos": {
+   "names": 916,
+   "samples": 8,
+   "mean_surplus": 0.052,
+   "highest_surplus": 0.111,
+   "p_below_0.01": 1
+  }
+ },
+ "whole_names": {
+  "all_rules": {
+   "found": [
+    "DA-I-PI-TA",
+    "I-TA-JA",
+    "KI-DA-RO",
+    "PA-RA-NE",
+    "TA-NA-TI"
+   ],
+   "expected": 1.09,
+   "p": 0.0049
+  },
+  "the_first_rules": {
+   "found": [
+    "I-TA-JA",
+    "PA-RA-NE",
+    "TA-NA-TI"
+   ],
+   "expected": 0.97,
+   "p": 0.0737
+  }
+ },
+ "single_readings": {
+  "as_registered": {
+   "words": 11,
+   "expected": 5.19,
+   "p": 0.0161,
+   "label": "NOT_SHOWN"
+  },
+  "with A-TI-KA": {
+   "words": 12,
+   "expected": 5.28,
+   "p": 0.0073,
+   "label": "MORE"
+  },
+  "without PA-I-TO": {
+   "words": 10,
+   "expected": 5.1,
+   "p": 0.0336,
+   "label": "NOT_SHOWN"
+  },
+  "without SU-KI-RI-TA": {
+   "words": 10,
+   "expected": 5.19,
+   "p": 0.0369,
+   "label": "NOT_SHOWN"
+  }
+ },
+ "by_one_length": {
+  "languages": 106,
+  "3 signs": {
+   "words": 184,
+   "found": [
+    "A-RO-TE",
+    "DA-MA-TE",
+    "I-JA-TE",
+    "I-TA-JA",
+    "KI-DA-RO",
+    "PA-I-TO",
+    "PA-RA-NE",
+    "TA-NA-TI"
+   ],
+   "factor": 1.46,
+   "expected": 5.04,
+   "p": 0.13
+  },
+  "4 signs": {
+   "words": 96,
+   "found": [
+    "DA-I-PI-TA",
+    "SE-TO-I-JA",
+    "SU-KI-RI-TA"
+   ],
+   "factor": 2.5,
+   "expected": 0.16,
+   "p": 0.0006
+  }
+ },
+ "first_test": {
+  "linear_a": 0.363,
+  "words": 345,
+  "first list, names": [
+   37,
+   40
+  ],
+  "first list, other words": [
+   1,
+   40
+  ],
+  "first list, names, 5% of the signs misread": [
+   35,
+   40
+  ],
+  "first list, names, 10% of the signs misread": [
+   33,
+   40
+  ],
+  "first list, names, 20% of the signs misread": [
+   28,
+   40
+  ],
+  "first list, half names and half other words": [
+   17,
+   40
+  ],
+  "second list, names": [
+   36,
+   40
+  ],
+  "second list, other words": [
+   1,
+   40
+  ],
+  "second list, names, 5% of the signs misread": [
+   33,
+   40
+  ],
+  "second list, names, 10% of the signs misread": [
+   26,
+   40
+  ],
+  "second list, names, 20% of the signs misread": [
+   29,
+   40
+  ],
+  "second list, half names and half other words": [
+   17,
+   40
+  ]
+ },
+ "second_test": {
+  "pairs": 31,
+  "of_two_signs": 25,
+  "both_on_tablets": 20,
+  "p": 0.6,
+  "lb: a and o in pct of the pairs, two signs and more": [
+   22,
+   52
+  ],
+  "lb, the whole table: seen in pct of cases, by the test's line and by the pairs' own": [
+   96,
+   86
+  ],
+  "lb, a and o alone: seen in pct of cases, by the test's line and by the pairs' own": [
+   60,
+   38
+  ],
+  "lb2: a and o in pct of the pairs, two signs and more": [
+   23,
+   51
+  ],
+  "lb2, the whole table: seen in pct of cases, by the test's line and by the pairs' own": [
+   96,
+   87
+  ],
+  "lb2, a and o alone: seen in pct of cases, by the test's line and by the pairs' own": [
+   60,
+   39
+  ]
+ },
+ "favourite_last_vowel": {
+  "words": 230,
+  "linear_a": [
+   15.5,
+   "E"
+  ],
+  "languages": 99,
+  "as_much_or_more": 73,
+  "median_of_the_languages": 23.1,
+  "linear_a_by_the_ratio": [
+   2.7,
+   "E"
+  ],
+  "as_much_or_more_by_the_ratio": 21
+ }
+}

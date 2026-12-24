@@ -120,15 +120,21 @@ LABEL = {"¹⁄₂": F(1, 2), "1/2": F(1, 2), "¹⁄₃": F(1, 3), "¹⁄₄": F
          "³⁄₈": F(3, 8), "⅝": F(5, 8), "¹⁄₁₆": F(1, 16), "13/20": F(13, 20), "≈ ¹⁄₆": F(1, 6), "≈ ¹⁄₄": F(1, 4)}
 
 
+OLD_HOME = re.compile(r"[A-Z]:/OneDrive/Coding/LinA/")               # where the scripts up to R573 look for the project
+
+
 def _load(name: str, rel: str):
-    """A round's module, with what it prints at import kept off the screen."""
+    """A round's module, with what it prints at import kept off the screen. An old one names its files, and the folder
+    from which it imports, by a fixed path; its text is read with this checkout in the place of that folder (since R757;
+    before, the paper's script ran on one computer only)."""
     spec = importlib.util.spec_from_file_location(name, ROOT / rel)
     mod = importlib.util.module_from_spec(spec)
     sys.modules[name] = mod
     keep, sys.stdout = sys.stdout, io.TextIOWrapper(io.BytesIO(), encoding="utf-8")
     try:
         sys.path.insert(0, str(ROOT / "analysis"))
-        spec.loader.exec_module(mod)
+        text = OLD_HOME.sub(lambda _: ROOT.as_posix() + "/", (ROOT / rel).read_text(encoding="utf-8"))
+        exec(compile(text, str(ROOT / rel), "exec"), mod.__dict__)
     finally:
         sys.stdout = keep
     return mod

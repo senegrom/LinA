@@ -270,6 +270,9 @@ def results_lines(d: dict) -> list:
 
 
 def main() -> None:
+    if not LEXICA:
+        raise SystemExit("R754 needs the five dictionaries that data/provenance/corpus_sources.tsv names: "
+                         "set LINA_LEXICA to their folder")
     d = build()
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
     OUT_JSON.write_bytes((json.dumps(d, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))

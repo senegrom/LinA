@@ -2,19 +2,23 @@
   "round": "r700",
   "records": 1721,
   "stats": {
-    "name": 922,
-    "operator": 55,
-    "numeral": 1640,
-    "ddagger": 14,
-    "commodity": 574,
-    "opaque": 503,
-    "dagger": 54,
+    "adopted_correction": 1,
     "collation_note": 75,
-    "header_word": 30,
-    "toponym": 12,
+    "commodity": 566,
     "commodity_qualifier_hedge": 1,
-    "divine_title": 12,
-    "libation_slot": 73
+    "dagger": 54,
+    "ddagger": 14,
+    "formula_part": 73,
+    "group_with_goods": 28,
+    "header_word": 30,
+    "name": 768,
+    "note_of_edition_5.9": 64,
+    "numeral": 1640,
+    "opaque": 503,
+    "operator": 55,
+    "place": 7,
+    "sign_on_a_sealing": 839,
+    "word": 170
   },
   "genres": {
     "MIXED": 11,
@@ -37,10 +41,24 @@
     "OPEN": 10,
     "UNTESTABLE": 10
   },
+  "against_the_corrected_corpus": {
+    "a date there, none here": 105,
+    "another find place": 18,
+    "another kind of object": 20,
+    "another whole number": 25,
+    "as here": 1278,
+    "damage": 243,
+    "no text there": 12,
+    "text": 200
+  },
+  "at_a_break_there": {
+    "name": 235,
+    "word": 59
+  },
   "dagger_words": 40,
   "double_dagger_words": 8,
-  "output_bytes": 801676,
-  "edition": "5.8",
+  "output_bytes": 755702,
+  "edition": "5.9",
   "commodity_qualifier_hedges": [
     [
       "HT88",
@@ -48,10 +66,11 @@
       "KI-KI-NA"
     ]
   ],
-  "output_sha256": "f5cb9e60743a301c55b65567bb11508f1e60452c28f052d105498ea699bce098",
+  "output_sha256": "3d7fbc539015805d0f4803dc755431b94c6075259e1689113f1a3c85482bb2af",
   "input_hashes": {
     "edition4": "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
     "corpus": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+    "corpus_current": "67fd117cac23382e04a9eeb3ae0105598a2d462c541c3cf32c729d037d388d17",
     "r573_source": "f2fca45260d54b1cc4592faff734219ae80851194cb32efe2378ce84c86e0373",
     "r693_shared_formants": "c49ea2a608188e975c0ae21c5708bfd7be0cabbb64b9f04a8a5724774394236e",
     "r696_stem_equations": "de7471571b457c00fd4b44da55368eedb5b3d036b1fb5347db51f3301ede0f25",
@@ -65,19 +84,23 @@
     },
     "HT2": {
       "genre": "NAMED_ALLOC",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "HT3": {
       "genre": "LEDGER",
-      "lines": 14
+      "lines": 14,
+      "corrected_since": "damage"
     },
     "HT4": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT5": {
       "genre": "NAMED_ALLOC",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "HT6a": {
       "genre": "NAMED_ALLOC",
@@ -85,7 +108,8 @@
     },
     "HT6b": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "HT7a": {
       "genre": "MUSTER",
@@ -109,11 +133,13 @@
     },
     "HT9b": {
       "genre": "NAMED_ALLOC",
-      "lines": 12
+      "lines": 12,
+      "corrected_since": "damage"
     },
     "HT10a": {
       "genre": "NAMED_ALLOC",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "text"
     },
     "HT10b": {
       "genre": "LEDGER",
@@ -121,15 +147,18 @@
     },
     "HT11a": {
       "genre": "NAMED_ALLOC",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "HT11b": {
       "genre": "NAMED_ALLOC",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "HT12": {
       "genre": "NAMED_ALLOC",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "text"
     },
     "HT13": {
       "genre": "NAMED_ALLOC",
@@ -141,7 +170,8 @@
     },
     "HT15": {
       "genre": "MIXED",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "text"
     },
     "HT16": {
       "genre": "NAMED_ALLOC",
@@ -149,7 +179,8 @@
     },
     "HT17": {
       "genre": "NAMED_ALLOC",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "HT18": {
       "genre": "LEDGER",
@@ -161,7 +192,8 @@
     },
     "HT20": {
       "genre": "NAMED_ALLOC",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "HT21": {
       "genre": "LEDGER",
@@ -173,23 +205,28 @@
     },
     "HT23a": {
       "genre": "NAMED_ALLOC",
-      "lines": 14
+      "lines": 14,
+      "corrected_since": "text"
     },
     "HT23b": {
       "genre": "LEDGER",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "text"
     },
     "HT24a": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "HT24b": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "HT25a": {
       "genre": "LEDGER",
-      "lines": 12
+      "lines": 12,
+      "corrected_since": "damage"
     },
     "HT25b": {
       "genre": "NAMED_ALLOC",
@@ -201,19 +238,23 @@
     },
     "HT26b": {
       "genre": "NAMED_ALLOC",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "HT27a": {
       "genre": "NAMED_ALLOC",
-      "lines": 15
+      "lines": 15,
+      "corrected_since": "damage"
     },
     "HT27b": {
       "genre": "NAMED_ALLOC",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "damage"
     },
     "HT28a": {
       "genre": "NAMED_ALLOC",
-      "lines": 14
+      "lines": 14,
+      "corrected_since": "text"
     },
     "HT28b": {
       "genre": "NAMED_ALLOC",
@@ -221,7 +262,8 @@
     },
     "HT29": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "text"
     },
     "HT30": {
       "genre": "MIXED",
@@ -229,19 +271,23 @@
     },
     "HT31": {
       "genre": "NAMED_ALLOC",
-      "lines": 11
+      "lines": 11,
+      "corrected_since": "text"
     },
     "HT32": {
       "genre": "LEDGER",
-      "lines": 11
+      "lines": 11,
+      "corrected_since": "damage"
     },
     "HT33": {
       "genre": "LEDGER",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "text"
     },
     "HT34": {
       "genre": "MIXED",
-      "lines": 14
+      "lines": 14,
+      "corrected_since": "text"
     },
     "HT35": {
       "genre": "NAMED_ALLOC",
@@ -249,27 +295,33 @@
     },
     "HT36": {
       "genre": "NAMED_ALLOC",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "HT37": {
       "genre": "MIXED",
-      "lines": 11
+      "lines": 11,
+      "corrected_since": "text"
     },
     "HT38": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "text"
     },
     "HT39": {
       "genre": "NAMED_ALLOC",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "text"
     },
     "HT40": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT41a": {
       "genre": "NAMED_ALLOC",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "HT41b": {
       "genre": "UNCLASSIFIABLE",
@@ -277,7 +329,8 @@
     },
     "HT42+59": {
       "genre": "NAMED_ALLOC",
-      "lines": 11
+      "lines": 11,
+      "corrected_since": "damage"
     },
     "HT43": {
       "genre": "LEDGER",
@@ -289,39 +342,48 @@
     },
     "HT44b": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "HT45a": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT45b": {
       "genre": "LEDGER",
-      "lines": 11
+      "lines": 11,
+      "corrected_since": "text"
     },
     "HT46a": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "HT46b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "HT47a": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "HT47b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "HT49a": {
       "genre": "LEDGER",
-      "lines": 21
+      "lines": 21,
+      "corrected_since": "text"
     },
     "HT49b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "HT50a": {
       "genre": "LEDGER",
@@ -333,47 +395,58 @@
     },
     "HT51a": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "HT51b": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT52a": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT52b": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "HT53a": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "HT53b": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "HT54a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT54b": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT55a": {
       "genre": "MIXED",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "HT55b": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "HT56a": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT56b": {
       "genre": "LEDGER",
@@ -381,7 +454,8 @@
     },
     "HT57a": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT57b": {
       "genre": "LEDGER",
@@ -389,7 +463,8 @@
     },
     "HT58": {
       "genre": "NAMED_ALLOC",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "HT60": {
       "genre": "LEDGER",
@@ -397,19 +472,23 @@
     },
     "HT61": {
       "genre": "LEDGER",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "HT62+73": {
       "genre": "NAMED_ALLOC",
-      "lines": 21
+      "lines": 21,
+      "corrected_since": "text"
     },
     "HT63": {
       "genre": "NAMED_ALLOC",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "HT64": {
       "genre": "NAMED_ALLOC",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "text"
     },
     "HT65": {
       "genre": "LEDGER",
@@ -417,79 +496,98 @@
     },
     "HT66": {
       "genre": "MUSTER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "HT67": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "HT68": {
       "genre": "MUSTER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "HT69": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "HT70": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT72": {
       "genre": "MUSTER",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "HT74": {
       "genre": "TOTAL_ONLY",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "HT75": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "HT78": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT79+83": {
       "genre": "NAMED_ALLOC",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "text"
     },
     "HT80": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "HT81": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "HT82": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "HT84": {
       "genre": "MUSTER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "HT85a": {
       "genre": "NAMED_ALLOC",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "text"
     },
     "HT85b": {
       "genre": "LEDGER",
-      "lines": 12
+      "lines": 12,
+      "corrected_since": "damage"
     },
     "HT86a": {
       "genre": "NAMED_ALLOC",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "text"
     },
     "HT86b": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "HT87": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "HT88": {
       "genre": "MIXED",
@@ -513,11 +611,13 @@
     },
     "HT93a": {
       "genre": "NAMED_ALLOC",
-      "lines": 15
+      "lines": 15,
+      "corrected_since": "text"
     },
     "HT93b": {
       "genre": "ARREARS",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "HT94a": {
       "genre": "MUSTER",
@@ -525,7 +625,8 @@
     },
     "HT94b": {
       "genre": "MIXED",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "text"
     },
     "HT95a": {
       "genre": "NAMED_ALLOC",
@@ -533,11 +634,13 @@
     },
     "HT95b": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "text"
     },
     "HT96a": {
       "genre": "NAMED_ALLOC",
-      "lines": 11
+      "lines": 11,
+      "corrected_since": "text"
     },
     "HT96b": {
       "genre": "LEDGER",
@@ -545,15 +648,18 @@
     },
     "HT97a": {
       "genre": "NAMED_ALLOC",
-      "lines": 14
+      "lines": 14,
+      "corrected_since": "text"
     },
     "HT97b": {
       "genre": "TOTAL_ONLY",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "HT98a": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "HT98b": {
       "genre": "LEDGER",
@@ -565,7 +671,8 @@
     },
     "HT99b": {
       "genre": "NAMED_ALLOC",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "HT100": {
       "genre": "MUSTER",
@@ -573,7 +680,8 @@
     },
     "HT101": {
       "genre": "LEDGER",
-      "lines": 15
+      "lines": 15,
+      "corrected_since": "damage"
     },
     "HT102": {
       "genre": "NAMED_ALLOC",
@@ -581,7 +689,8 @@
     },
     "HT103": {
       "genre": "NAMED_ALLOC",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "HT104": {
       "genre": "LEDGER",
@@ -589,23 +698,28 @@
     },
     "HT105": {
       "genre": "MUSTER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "HT106": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "HT107": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "text"
     },
     "HT108": {
       "genre": "NAMED_ALLOC",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "text"
     },
     "HT109": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "HT110a": {
       "genre": "LEDGER",
@@ -613,19 +727,23 @@
     },
     "HT110b": {
       "genre": "LEDGER",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "damage"
     },
     "HT111a": {
       "genre": "NAMED_ALLOC",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "HT111b": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "HT112a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "HT112b": {
       "genre": "LEDGER",
@@ -633,11 +751,13 @@
     },
     "HT113": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "HT113ter": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "HT114a": {
       "genre": "LEDGER",
@@ -645,15 +765,18 @@
     },
     "HT114b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "HT115a": {
       "genre": "NAMED_ALLOC",
-      "lines": 11
+      "lines": 11,
+      "corrected_since": "text"
     },
     "HT115b": {
       "genre": "NAMED_ALLOC",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "HT116a": {
       "genre": "NAMED_ALLOC",
@@ -677,11 +800,13 @@
     },
     "HT119": {
       "genre": "NAMED_ALLOC",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "text"
     },
     "HT120": {
       "genre": "NAMED_ALLOC",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "HT121": {
       "genre": "LEDGER",
@@ -689,51 +814,63 @@
     },
     "HT122a": {
       "genre": "NAMED_ALLOC",
-      "lines": 19
+      "lines": 19,
+      "corrected_since": "text"
     },
     "HT122b": {
       "genre": "NAMED_ALLOC",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "HT123+124a": {
       "genre": "MIXED",
-      "lines": 16
+      "lines": 16,
+      "corrected_since": "damage"
     },
     "HT123+124b": {
       "genre": "MIXED",
-      "lines": 12
+      "lines": 12,
+      "corrected_since": "text"
     },
     "HT125a": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "HT125b": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "HT126a": {
       "genre": "LEDGER",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "text"
     },
     "HT126b": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "HT127a": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "HT127b": {
       "genre": "MUSTER",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "text"
     },
     "HT128a": {
       "genre": "NAMED_ALLOC",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "text"
     },
     "HT128b": {
       "genre": "MUSTER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "HT129": {
       "genre": "LEDGER",
@@ -741,19 +878,23 @@
     },
     "HT130": {
       "genre": "LEDGER",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "text"
     },
     "HT131a": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "HT131b": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "text"
     },
     "HT132": {
       "genre": "NAMED_ALLOC",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "text"
     },
     "HT133": {
       "genre": "LEDGER",
@@ -761,15 +902,18 @@
     },
     "HT135a": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "HT135b": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "HT136a": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "HT136b": {
       "genre": "UNCLASSIFIABLE",
@@ -777,19 +921,23 @@
     },
     "HT137": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT139": {
       "genre": "NAMED_ALLOC",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT140": {
       "genre": "NAMED_ALLOC",
-      "lines": 17
+      "lines": 17,
+      "corrected_since": "damage"
     },
     "HT141": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT142": {
       "genre": "UNCLASSIFIABLE",
@@ -797,23 +945,28 @@
     },
     "HT144": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "HT146": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT147": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "HT154.": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "HT154a": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "HT154b": {
       "genre": "UNCLASSIFIABLE",
@@ -821,7 +974,8 @@
     },
     "HT154c": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "HT154e": {
       "genre": "LEDGER",
@@ -833,7 +987,8 @@
     },
     "HT154ja": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "HT154jb": {
       "genre": "UNCLASSIFIABLE",
@@ -853,7 +1008,8 @@
     },
     "HT154n": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "HTW231a": {
       "genre": "UNCLASSIFIABLE",
@@ -869,15 +1025,18 @@
     },
     "HTW231d": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 0
+      "lines": 0,
+      "corrected_since": "text"
     },
     "HTW231e": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 0
+      "lines": 0,
+      "corrected_since": "text"
     },
     "HTW231f": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 0
+      "lines": 0,
+      "corrected_since": "text"
     },
     "HTWa1001": {
       "genre": "SEAL_WHO",
@@ -961,11 +1120,13 @@
     },
     "HTWa1021": {
       "genre": "SEAL_TAG",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "HTWa1021bis": {
       "genre": "SEAL_TAG",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "HTWa1022": {
       "genre": "SEAL_TAG",
@@ -3797,7 +3958,8 @@
     },
     "HTWa1733": {
       "genre": "SEAL_TAG",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "HTWa1734": {
       "genre": "SEAL_TAG",
@@ -4385,11 +4547,13 @@
     },
     "HTWc3016": {
       "genre": "SEAL_WHO",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "HTWc3017": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "HTWc3019": {
       "genre": "SEAL_WHAT",
@@ -4425,11 +4589,13 @@
     },
     "HTWeWc3020": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "HTZb158a": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "HTZb158b": {
       "genre": "LIBATION",
@@ -4437,19 +4603,23 @@
     },
     "HTZb159": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "HTZb160": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "HTZb161": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "HTZb162": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "HTZb162bis": {
       "genre": "LIBATION",
@@ -4457,11 +4627,13 @@
     },
     "HTZd155": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "HTZd157+156": {
       "genre": "LIBATION",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "text"
     },
     "HTZf163": {
       "genre": "LIBATION",
@@ -4501,19 +4673,23 @@
     },
     "KH1": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KH2": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "text"
     },
     "KH3": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH4": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "KH5": {
       "genre": "LEDGER",
@@ -4521,23 +4697,28 @@
     },
     "KH6": {
       "genre": "NAMED_ALLOC",
-      "lines": 18
+      "lines": 18,
+      "corrected_since": "text"
     },
     "KH7a": {
       "genre": "NAMED_ALLOC",
-      "lines": 13
+      "lines": 13,
+      "corrected_since": "text"
     },
     "KH7b": {
       "genre": "NAMED_ALLOC",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "KH8": {
       "genre": "MUSTER",
-      "lines": 12
+      "lines": 12,
+      "corrected_since": "text"
     },
     "KH9": {
       "genre": "NAMED_ALLOC",
-      "lines": 11
+      "lines": 11,
+      "corrected_since": "text"
     },
     "KH10": {
       "genre": "NAMED_ALLOC",
@@ -4545,7 +4726,8 @@
     },
     "KH11": {
       "genre": "LEDGER",
-      "lines": 13
+      "lines": 13,
+      "corrected_since": "text"
     },
     "KH12": {
       "genre": "LEDGER",
@@ -4553,11 +4735,13 @@
     },
     "KH13": {
       "genre": "NAMED_ALLOC",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "text"
     },
     "KH14": {
       "genre": "MUSTER",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "damage"
     },
     "KH15": {
       "genre": "LEDGER",
@@ -4565,39 +4749,48 @@
     },
     "KH16": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "KH17": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "KH18": {
       "genre": "LEDGER",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "damage"
     },
     "KH19": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "KH20": {
       "genre": "NAMED_ALLOC",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "KH21": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "KH22": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "KH23": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH24": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH25": {
       "genre": "MUSTER",
@@ -4613,11 +4806,13 @@
     },
     "KH28": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH29": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "KH30": {
       "genre": "LEDGER",
@@ -4625,15 +4820,18 @@
     },
     "KH31": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "KH32": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH33": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "KH34": {
       "genre": "LEDGER",
@@ -4645,11 +4843,13 @@
     },
     "KH36": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH37": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KH38": {
       "genre": "LEDGER",
@@ -4657,15 +4857,18 @@
     },
     "KH39": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH40": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH41": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH42": {
       "genre": "UNCLASSIFIABLE",
@@ -4673,7 +4876,8 @@
     },
     "KH43": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "KH44": {
       "genre": "UNCLASSIFIABLE",
@@ -4681,7 +4885,8 @@
     },
     "KH45": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH46": {
       "genre": "UNCLASSIFIABLE",
@@ -4689,27 +4894,33 @@
     },
     "KH47": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "KH49": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KH50": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "text"
     },
     "KH51": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KH52": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KH53": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH54": {
       "genre": "LEDGER",
@@ -4725,35 +4936,43 @@
     },
     "KH57": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "KH58": {
       "genre": "LEDGER",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "damage"
     },
     "KH59": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "KH60": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "KH61": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "KH62": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "KH63": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KH64": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KH65": {
       "genre": "UNCLASSIFIABLE",
@@ -4785,11 +5004,13 @@
     },
     "KH73": {
       "genre": "LEDGER",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "damage"
     },
     "KH74": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "KH75": {
       "genre": "LEDGER",
@@ -4797,7 +5018,8 @@
     },
     "KH76": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KH77": {
       "genre": "UNCLASSIFIABLE",
@@ -4809,11 +5031,13 @@
     },
     "KH79": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "KH79+89": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KH80": {
       "genre": "LEDGER",
@@ -4829,7 +5053,8 @@
     },
     "KH83": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "KH84": {
       "genre": "LEDGER",
@@ -4837,11 +5062,13 @@
     },
     "KH85": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "text"
     },
     "KH86": {
       "genre": "NAMED_ALLOC",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "KH87": {
       "genre": "LEDGER",
@@ -4853,15 +5080,18 @@
     },
     "KH90": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "text"
     },
     "KH91": {
       "genre": "LEDGER",
-      "lines": 12
+      "lines": 12,
+      "corrected_since": "text"
     },
     "KH92": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "KH93": {
       "genre": "UNCLASSIFIABLE",
@@ -4869,7 +5099,8 @@
     },
     "KH94": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "text"
     },
     "KH95": {
       "genre": "LEDGER",
@@ -4881,19 +5112,23 @@
     },
     "KH97a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "KH97b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH99": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KH100": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KH101": {
       "genre": "LEDGER",
@@ -4905,7 +5140,8 @@
     },
     "KH103": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "text"
     },
     "KH104": {
       "genre": "LEDGER",
@@ -4917,11 +5153,13 @@
     },
     "KHWa1001": {
       "genre": "SEAL_TAG",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KHWa1002": {
       "genre": "SEAL_TAG",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KHWa1003": {
       "genre": "SEAL_TAG",
@@ -5209,11 +5447,13 @@
     },
     "KHWc2054": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KHWc2055": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KHWc2056": {
       "genre": "SEAL_WHAT",
@@ -5245,7 +5485,8 @@
     },
     "KHWc2063": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KHWc2064": {
       "genre": "SEAL_WHAT",
@@ -5253,7 +5494,8 @@
     },
     "KHWc2065": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KHWc2066": {
       "genre": "SEAL_WHAT",
@@ -5293,15 +5535,18 @@
     },
     "KHWc2089": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KHWc2091": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KHWc2092": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KHWc2095": {
       "genre": "SEAL_WHAT",
@@ -5309,7 +5554,8 @@
     },
     "KHWc2096": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KHWc2097": {
       "genre": "SEAL_WHAT",
@@ -5393,7 +5639,8 @@
     },
     "KHWc2123": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KHWc2124": {
       "genre": "SEAL_WHAT",
@@ -5409,11 +5656,13 @@
     },
     "ZA1b": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "ZA4a": {
       "genre": "LEDGER",
-      "lines": 13
+      "lines": 13,
+      "corrected_since": "text"
     },
     "ZA4b": {
       "genre": "LEDGER",
@@ -5421,7 +5670,8 @@
     },
     "ZA5a": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "text"
     },
     "ZA5b": {
       "genre": "LEDGER",
@@ -5429,19 +5679,23 @@
     },
     "ZA6a": {
       "genre": "NAMED_ALLOC",
-      "lines": 15
+      "lines": 15,
+      "corrected_since": "text"
     },
     "ZA6b": {
       "genre": "NAMED_ALLOC",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "ZA7a": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "ZA7b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "ZA8": {
       "genre": "LEDGER",
@@ -5449,11 +5703,13 @@
     },
     "ZA9": {
       "genre": "NAMED_ALLOC",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "text"
     },
     "ZA10a": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "ZA10b": {
       "genre": "LEDGER",
@@ -5461,31 +5717,38 @@
     },
     "ZA11a": {
       "genre": "NAMED_ALLOC",
-      "lines": 11
+      "lines": 11,
+      "corrected_since": "damage"
     },
     "ZA11b": {
       "genre": "NAMED_ALLOC",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "ZA12a": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "ZA12b": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "ZA13": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "ZA14": {
       "genre": "NAMED_ALLOC",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "damage"
     },
     "ZA15a": {
       "genre": "LEDGER",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "text"
     },
     "ZA15b": {
       "genre": "LEDGER",
@@ -5493,7 +5756,8 @@
     },
     "ZA16": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "ZA17": {
       "genre": "UNCLASSIFIABLE",
@@ -5501,7 +5765,8 @@
     },
     "ZA18a": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "ZA18b": {
       "genre": "UNCLASSIFIABLE",
@@ -5509,27 +5774,33 @@
     },
     "ZA19": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "ZA20": {
       "genre": "LEDGER",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "damage"
     },
     "ZA21a": {
       "genre": "LEDGER",
-      "lines": 12
+      "lines": 12,
+      "corrected_since": "damage"
     },
     "ZA21b": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "ZA22": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "text"
     },
     "ZA23": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "ZA24a": {
       "genre": "UNCLASSIFIABLE",
@@ -5537,7 +5808,8 @@
     },
     "ZA24b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "ZA25": {
       "genre": "UNCLASSIFIABLE",
@@ -5545,15 +5817,18 @@
     },
     "ZA26a": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "text"
     },
     "ZA26b": {
       "genre": "LEDGER",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "ZA27": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "ZA28": {
       "genre": "LEDGER",
@@ -5561,7 +5836,8 @@
     },
     "ZA29": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "ZA30": {
       "genre": "UNCLASSIFIABLE",
@@ -5569,11 +5845,13 @@
     },
     "ZA31": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "ZA32": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "ZA33": {
       "genre": "UNCLASSIFIABLE",
@@ -5593,15 +5871,18 @@
     },
     "ZAWc2": {
       "genre": "SEAL_WHO",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "ZAZb3": {
       "genre": "LIBATION",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "ZAZb34": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "ZAZb39": {
       "genre": "UNCLASSIFIABLE",
@@ -5613,15 +5894,18 @@
     },
     "ZAZg35": {
       "genre": "LABEL_TAG",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PH1a": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "PH1b": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "PH2": {
       "genre": "LEDGER",
@@ -5629,11 +5913,13 @@
     },
     "PH3a": {
       "genre": "LEDGER",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "text"
     },
     "PH3b": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "PH6": {
       "genre": "UNCLASSIFIABLE",
@@ -5641,15 +5927,18 @@
     },
     "PH7a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "PH7b": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "damage"
     },
     "PH8a": {
       "genre": "MUSTER",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "text"
     },
     "PH8b": {
       "genre": "LEDGER",
@@ -5661,7 +5950,8 @@
     },
     "PH9b": {
       "genre": "LEDGER",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PH10": {
       "genre": "LABEL_TAG",
@@ -5673,7 +5963,8 @@
     },
     "PH12a": {
       "genre": "MUSTER",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PH12b": {
       "genre": "UNCLASSIFIABLE",
@@ -5685,7 +5976,8 @@
     },
     "PH13a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PH13b": {
       "genre": "UNCLASSIFIABLE",
@@ -5693,35 +5985,43 @@
     },
     "PH13c": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PH14a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PH14b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PH15a": {
       "genre": "LEDGER",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PH15b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PH16a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "PH16b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "PH17a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PH17b": {
       "genre": "UNCLASSIFIABLE",
@@ -5729,7 +6029,8 @@
     },
     "PH18a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "PH18b": {
       "genre": "UNCLASSIFIABLE",
@@ -5737,7 +6038,8 @@
     },
     "PH19": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "PH22a": {
       "genre": "UNCLASSIFIABLE",
@@ -5757,19 +6059,23 @@
     },
     "PH26": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PH27": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "PH28a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "PH28b": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "text"
     },
     "PH29a": {
       "genre": "UNCLASSIFIABLE",
@@ -5781,7 +6087,8 @@
     },
     "PH30": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "PH54": {
       "genre": "UNCLASSIFIABLE",
@@ -5789,11 +6096,13 @@
     },
     "PH(?)31a": {
       "genre": "NAMED_ALLOC",
-      "lines": 11
+      "lines": 11,
+      "corrected_since": "text"
     },
     "PH(?)31b": {
       "genre": "NAMED_ALLOC",
-      "lines": 12
+      "lines": 12,
+      "corrected_since": "text"
     },
     "PHWa32": {
       "genre": "SEAL_TAG",
@@ -5853,7 +6162,8 @@
     },
     "PHWc46": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PHWg45": {
       "genre": "UNCLASSIFIABLE",
@@ -5873,7 +6183,8 @@
     },
     "PHZb48": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PHZb<47>": {
       "genre": "LIBATION",
@@ -5893,35 +6204,43 @@
     },
     "KN2": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KN22a": {
       "genre": "LEDGER",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "KN22b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KN22c": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "KN28a": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "text"
     },
     "KN28b": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "KN32a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KN32b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "KN49": {
       "genre": "UNCLASSIFIABLE",
@@ -5929,7 +6248,8 @@
     },
     "KN54": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "KNWa50": {
       "genre": "SEAL_TAG",
@@ -5937,23 +6257,28 @@
     },
     "KNWa51": {
       "genre": "SEAL_TAG",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KNWb33": {
       "genre": "SEAL_WHO",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "KNWb50": {
       "genre": "SEAL_OTHER",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KNWb51": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KNWc3": {
       "genre": "SEAL_WHO",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KNWc23": {
       "genre": "SEAL_WHAT",
@@ -5965,43 +6290,53 @@
     },
     "KNWc29": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KNWc30": {
       "genre": "SEAL_WHO",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KNWc42": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KNWc43": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KNWc48": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KNZa10": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "KNZa17": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KNZa18": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KNZa19": {
       "genre": "LIBATION",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "KNZb4": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KNZb5": {
       "genre": "LIBATION",
@@ -6009,7 +6344,8 @@
     },
     "KNZb20": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KNZb34": {
       "genre": "LIBATION",
@@ -6017,7 +6353,8 @@
     },
     "KNZb35": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "KNZb40": {
       "genre": "LIBATION",
@@ -6053,15 +6390,18 @@
     },
     "KNZc6": {
       "genre": "LIBATION",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "KNZc7": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "KNZd46": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KNZe16": {
       "genre": "LIBATION",
@@ -6069,7 +6409,8 @@
     },
     "KNZe44": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KNZe45": {
       "genre": "LIBATION",
@@ -6081,7 +6422,8 @@
     },
     "KNZe56": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KNZf13": {
       "genre": "LIBATION",
@@ -6089,7 +6431,8 @@
     },
     "KNZf31": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KNZg55": {
       "genre": "LIBATION",
@@ -6101,7 +6444,8 @@
     },
     "KNZg57b": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 0
+      "lines": 0,
+      "corrected_since": "text"
     },
     "KNZg58": {
       "genre": "UNCLASSIFIABLE",
@@ -6117,71 +6461,88 @@
     },
     "PK1": {
       "genre": "LEDGER",
-      "lines": 19
+      "lines": 19,
+      "corrected_since": "text"
     },
     "PK3": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "PKZa4": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PKZa8": {
       "genre": "LIBATION",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "PKZa9": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "PKZa10": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PKZa11": {
       "genre": "LIBATION",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "PKZa12": {
       "genre": "LIBATION",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "PKZa14": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "PKZa15": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PKZa16": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "PKZa17": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PKZa18": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PKZa20": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PKZa27": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "PKZa28": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PKZb19": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PKZb21": {
       "genre": "LIBATION",
@@ -6189,7 +6550,8 @@
     },
     "PKZb23": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PKZb24": {
       "genre": "LIBATION",
@@ -6205,19 +6567,23 @@
     },
     "PKZb?": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "PKZc13": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PKZg22": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "MA1a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "MA1b": {
       "genre": "UNCLASSIFIABLE",
@@ -6229,27 +6595,33 @@
     },
     "MA2a": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "MA2b": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "damage"
     },
     "MA2c": {
       "genre": "LEDGER",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "MA4a": {
       "genre": "LEDGER",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "MA4b": {
       "genre": "LEDGER",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "MA6a": {
       "genre": "LEDGER",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "MA6b": {
       "genre": "UNCLASSIFIABLE",
@@ -6257,7 +6629,8 @@
     },
     "MA6c": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "MA6d": {
       "genre": "UNCLASSIFIABLE",
@@ -6269,11 +6642,13 @@
     },
     "MA10a": {
       "genre": "LEDGER",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "MA10b": {
       "genre": "LEDGER",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "text"
     },
     "MA10c": {
       "genre": "LEDGER",
@@ -6293,7 +6668,8 @@
     },
     "MAZb8": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "MAZb15": {
       "genre": "LIBATION",
@@ -6305,7 +6681,8 @@
     },
     "THEZb1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "THEZb2": {
       "genre": "LIBATION",
@@ -6317,7 +6694,8 @@
     },
     "THEZb4": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "THEZb5": {
       "genre": "LIBATION",
@@ -6333,11 +6711,13 @@
     },
     "THEZb13": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "THEZb15": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "THEZg5": {
       "genre": "LIBATION",
@@ -6353,7 +6733,8 @@
     },
     "THEfr.1": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "THEfr.2": {
       "genre": "UNCLASSIFIABLE",
@@ -6365,11 +6746,13 @@
     },
     "THEtab.4": {
       "genre": "LEDGER",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "THEtab.5": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "THEtab.6": {
       "genre": "LEDGER",
@@ -6377,19 +6760,23 @@
     },
     "IOZa2": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "IOZa3": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "IOZa4": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "IOZa5": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "IOZa6": {
       "genre": "LIBATION",
@@ -6397,39 +6784,48 @@
     },
     "IOZa7": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "IOZa8": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "IOZa9": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "IOZa11": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "IOZa12": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "IOZa13": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "IOZa14": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "IOZa15": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "IOZa16": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "IOZa<1>": {
       "genre": "LIBATION",
@@ -6437,7 +6833,8 @@
     },
     "IOZb10": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "ARGZg1": {
       "genre": "LIBATION",
@@ -6445,39 +6842,48 @@
     },
     "ARKH1a": {
       "genre": "LEDGER",
-      "lines": 10
+      "lines": 10,
+      "corrected_since": "damage"
     },
     "ARKH1b": {
       "genre": "LEDGER",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "text"
     },
     "ARKH2": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "ARKH3a": {
       "genre": "NAMED_ALLOC",
-      "lines": 12
+      "lines": 12,
+      "corrected_since": "text"
     },
     "ARKH3b": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "ARKH4a": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "ARKH4b": {
       "genre": "LEDGER",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "damage"
     },
     "ARKH5": {
       "genre": "NAMED_ALLOC",
-      "lines": 6
+      "lines": 6,
+      "corrected_since": "damage"
     },
     "ARKH6": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "ARKH7": {
       "genre": "LEDGER",
@@ -6497,15 +6903,18 @@
     },
     "ARZf2": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PE1": {
       "genre": "NAMED_ALLOC",
-      "lines": 5
+      "lines": 5,
+      "corrected_since": "text"
     },
     "PE2": {
       "genre": "LEDGER",
-      "lines": 9
+      "lines": 9,
+      "corrected_since": "damage"
     },
     "PETSWc": {
       "genre": "UNCLASSIFIABLE",
@@ -6513,23 +6922,28 @@
     },
     "PEWs": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PEWy5": {
       "genre": "LEDGER",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PEZb": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PEZb3": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PEZb7": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "PEZb8": {
       "genre": "LIBATION",
@@ -6537,27 +6951,33 @@
     },
     "PEZc4": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PEZg5": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PEZg6": {
       "genre": "LIBATION",
-      "lines": 4
+      "lines": 4,
+      "corrected_since": "text"
     },
     "SYZa1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "SYZa2": {
       "genre": "LIBATION",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "SYZa3": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "SYZa4": {
       "genre": "LIBATION",
@@ -6565,7 +6985,8 @@
     },
     "SYZa5": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "SYZa6": {
       "genre": "LIBATION",
@@ -6573,7 +6994,8 @@
     },
     "SYZa8": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "SYZa9": {
       "genre": "LIBATION",
@@ -6585,19 +7007,23 @@
     },
     "SYZa11": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "SYZa12": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "SYZb7": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KE1": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "damage"
     },
     "KE6": {
       "genre": "UNCLASSIFIABLE",
@@ -6621,19 +7047,23 @@
     },
     "KEZb6": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "KEZb7": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "TY2": {
       "genre": "MUSTER",
-      "lines": 14
+      "lines": 14,
+      "corrected_since": "text"
     },
     "TY3a": {
       "genre": "NAMED_ALLOC",
-      "lines": 21
+      "lines": 21,
+      "corrected_since": "text"
     },
     "TY3b": {
       "genre": "NAMED_ALLOC",
@@ -6649,15 +7079,18 @@
     },
     "TYZg1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "GO2r": {
       "genre": "LEDGER",
-      "lines": 8
+      "lines": 8,
+      "corrected_since": "damage"
     },
     "GO2v": {
       "genre": "LEDGER",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "damage"
     },
     "GOWc1a": {
       "genre": "SEAL_WHO",
@@ -6669,7 +7102,8 @@
     },
     "GOWc3": {
       "genre": "SEAL_WHAT",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "CR(?)Zf1": {
       "genre": "LIBATION",
@@ -6689,7 +7123,8 @@
     },
     "MILZb1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "MILZb2": {
       "genre": "LIBATION",
@@ -6705,7 +7140,8 @@
     },
     "PYR1": {
       "genre": "LEDGER",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PYR2": {
       "genre": "UNCLASSIFIABLE",
@@ -6713,11 +7149,13 @@
     },
     "PYRWc4": {
       "genre": "SEAL_WHO",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PYRZb5": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "ANZb1": {
       "genre": "LIBATION",
@@ -6725,7 +7163,8 @@
     },
     "DRAZg1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "INZb1": {
       "genre": "LIBATION",
@@ -6737,15 +7176,18 @@
     },
     "APZa2": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "APZa<3>": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "MI2": {
       "genre": "UNCLASSIFIABLE",
-      "lines": 7
+      "lines": 7,
+      "corrected_since": "text"
     },
     "MIZb1": {
       "genre": "LIBATION",
@@ -6769,11 +7211,13 @@
     },
     "MYZf1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "MYZf2": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "MYZg1": {
       "genre": "LIBATION",
@@ -6781,7 +7225,8 @@
     },
     "PSIZa1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PSIZa2": {
       "genre": "UNCLASSIFIABLE",
@@ -6789,11 +7234,13 @@
     },
     "PSZa2": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "VRYZa1": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "damage"
     },
     "VRYZb2": {
       "genre": "LIBATION",
@@ -6821,7 +7268,8 @@
     },
     "LACHZa1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "LAZb1(bis)": {
       "genre": "LIBATION",
@@ -6837,7 +7285,8 @@
     },
     "SAMWa1": {
       "genre": "SEAL_WHO",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "SAMWe4": {
       "genre": "UNCLASSIFIABLE",
@@ -6865,7 +7314,8 @@
     },
     "FOZc1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "HSZg1": {
       "genre": "LIBATION",
@@ -6877,11 +7327,13 @@
     },
     "KAMZb1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "KANZa1": {
       "genre": "LIBATION",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "KAZf1": {
       "genre": "LIBATION",
@@ -6893,7 +7345,8 @@
     },
     "NEZa1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "PA1": {
       "genre": "UNCLASSIFIABLE",
@@ -6901,11 +7354,13 @@
     },
     "PLZf1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "PRZa1": {
       "genre": "LIBATION",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "SEZf1": {
       "genre": "LIBATION",
@@ -6913,15 +7368,18 @@
     },
     "SIZg1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "text"
     },
     "SKZb1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "SKOZc1": {
       "genre": "LIBATION",
-      "lines": 2
+      "lines": 2,
+      "corrected_since": "text"
     },
     "TELZb1": {
       "genre": "LIBATION",
@@ -6929,19 +7387,23 @@
     },
     "TIZb1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "TRAZb1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     },
     "TLZa1": {
       "genre": "LIBATION",
-      "lines": 3
+      "lines": 3,
+      "corrected_since": "text"
     },
     "TRYZb1": {
       "genre": "LIBATION",
-      "lines": 1
+      "lines": 1,
+      "corrected_since": "damage"
     }
   }
 }

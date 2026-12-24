@@ -1,0 +1,40 @@
+"""The design, the script and the result of the registered rounds R751 and R753 are the ones that were stored: the first
+two in the commits 86db499 and 0110dfa, before the runs, the results after them. (The tests of R744, R745 and R748 hold
+their own files.) A round may not change what it was registered with, and its result is not made again on a later
+corpus."""
+import hashlib
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+HELD = {
+    "docs/R751_WORDS_IN_BOTH_SCRIPTS_REGISTRATION.md":
+        "0dc48160e9bc65001782d46c31bab544eab7611dd8370520f7bbc7f6046618d9",
+    "analysis/r751_words_in_both_scripts.py":
+        "fc945d04ef48fb068ddb610eae347661e8e2748b45ebd53088f99a42d7963d95",
+    "reports/r751/words_in_both_scripts.json":
+        "587ccf4c4f304c47b46b848474f58be07ea55a1053a5d2d5d0b1104e8e94d525",
+    "analysis/r751_words_in_both_scripts_results.txt":
+        "47faf802f5e227becb3d2848b061df2ae90626ee8cd89a6e3b396dfe0ea3980e",
+    "docs/R753_TOTALS_WITHOUT_THE_WORD_REGISTRATION.md":
+        "aedfe7f8b1dca207375354bf5574a72e8d5f276a9246653c25f44b4aa8e6a0c4",
+    "analysis/r753_totals_without_the_word.py":
+        "714066834ff2751bd998ded0ffdfadc10cad0635a1469dec457cd17959fce590",
+    "reports/r753/totals_without_the_word.json":
+        "c81953e34b6ab4987e118927d014a9ee2c59951acdc305c07224b9b05b4de5fe",
+    "analysis/r753_totals_without_the_word_results.txt":
+        "3182dd352c234ceba30fbee98a1625e393db24b570ea41a05abd70c591aee99e",
+}
+
+
+class RegisteredFiles(unittest.TestCase):
+    def test_they_are_the_stored_ones(self):
+        """The hash is that of the text with line ends LF, so that a checkout with other line ends passes."""
+        for rel, want in HELD.items():
+            with self.subTest(file=rel):
+                text = (ROOT / rel).read_bytes().replace(b"\r\n", b"\n")
+                self.assertEqual(hashlib.sha256(text).hexdigest(), want)
+
+
+if __name__ == "__main__":
+    unittest.main()

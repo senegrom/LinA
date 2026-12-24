@@ -13,7 +13,8 @@ checks:
 * machine-specific absolute paths.
 
 Machine-specific paths in the frozen legacy set of ``analysis/`` are summarised
-in one LEGACY_ABSOLUTE_PATHS note, not emitted one-by-one.  The frozen legacy set
+in one LEGACY_ABSOLUTE_PATHS note, not emitted one-by-one; ``tools/run_here.py`` runs
+such a script from a checkout at any place.  The frozen legacy set
 is the scripts directly in ``analysis/`` numbered r573 or lower (R573 was the
 archive's newest round when this audit was added, in ae2761d) and the unnumbered
 archive scripts pinned by content in ``LEGACY_UNNUMBERED_SHA256``.  A machine
@@ -67,6 +68,8 @@ MACHINE_PATH_PATTERNS = (WINDOWS_ABS_RE, POSIX_HOME_RE, POSIX_DRIVE_RE)
 
 CANONICAL_PATHS = (
     "README.md",
+    "PAPER.md",
+    "START_HERE.md",
     "STATE.md",
     "FINDINGS.md",
     "PAPER_admin_system.md",
@@ -77,6 +80,7 @@ CANONICAL_PATHS = (
     "docs/REPOSITORY_GUIDE.md",
     "docs/CORPUS_PROVENANCE.md",
     "docs/DECIPHERMENT_ROADMAP.md",
+    "data/corpus_current/linear_a_current.json",
     "data/lineara.xyz/inscriptions.json",
     "data/provenance/corpus_sources.tsv",
     "tools/repo_audit.py",
@@ -365,7 +369,10 @@ def _iter_markdown_files(root: Path) -> Iterable[Path]:
     for path in root.rglob("*.md"):
         if excluded.intersection(path.parts):
             continue
-        if path.is_file():
+        # A symbolic link is another name of a page and no page of its own.  On GitHub the
+        # unit tests run beside a folder of links to the checkout's entries (repo-audit.yml),
+        # which lacks the hidden ones, so that a link to .github/ would look broken from it.
+        if path.is_file() and not path.is_symlink():
             yield path
 
 
@@ -529,7 +536,10 @@ def audit_absolute_paths(root: Path) -> list[Finding]:
                 (
                     f"{legacy_hits} machine-specific path occurrence(s) in "
                     f"{legacy_files} frozen archive script(s); preserve the "
-                    f"record. Rule: {LEGACY_PATH_RULE}; a machine path in any "
+                    "record. They run only where the checkout lies under that path; "
+                    "started from another checkout on that machine they read that "
+                    "one and write into it. tools/run_here.py runs them in their own "
+                    f"checkout. Rule: {LEGACY_PATH_RULE}; a machine path in any "
                     "other analysis script is a MACHINE_SPECIFIC_PATH warning"
                 ),
             )

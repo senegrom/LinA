@@ -10,6 +10,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -62,6 +63,8 @@ class RepoAuditTests(unittest.TestCase):
             root = Path(tmp)
             required_files = (
                 "README.md",
+                "PAPER.md",
+                "START_HERE.md",
                 "STATE.md",
                 "FINDINGS.md",
                 "PAPER_admin_system.md",
@@ -71,6 +74,7 @@ class RepoAuditTests(unittest.TestCase):
                 "docs/REPOSITORY_GUIDE.md",
                 "docs/CORPUS_PROVENANCE.md",
                 "docs/DECIPHERMENT_ROADMAP.md",
+                "data/corpus_current/linear_a_current.json",
                 "data/lineara.xyz/inscriptions.json",
                 "data/provenance/corpus_sources.tsv",
                 "tools/repo_audit.py",
@@ -187,6 +191,26 @@ class RepoAuditTests(unittest.TestCase):
                 (analysis / partner).exists(), f"{name} is paired now; drop its exception"
             )
 
+    def test_current_tree_has_its_entry_points_and_no_broken_link(self) -> None:
+        # The audit on GitHub checks both as well (.github/workflows/repo-audit.yml).
+        self.assertEqual(repo_audit.audit_canonical_paths(ROOT), [])
+        needed = {"PAPER.md", "START_HERE.md", "data/corpus_current/linear_a_current.json"}
+        self.assertLessEqual(needed, set(repo_audit.CANONICAL_PATHS))
+        broken = repo_audit.audit_markdown_links(ROOT)
+        self.assertEqual([(item.path, item.line, item.detail) for item in broken], [])
+
+    def test_a_symbolic_link_to_a_page_is_not_a_page(self) -> None:
+        # is_symlink() is played, since Windows makes symbolic links only with a privilege.
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            page = root / "links" / "README.md"
+            page.parent.mkdir()
+            page.write_text("[x](.hidden/x.yml)\n", encoding="utf-8")
+            broken = repo_audit.audit_markdown_links(root)
+            self.assertEqual([item.path for item in broken], ["links/README.md"])
+            with mock.patch.object(Path, "is_symlink", lambda path: path.name == page.name):
+                self.assertEqual(repo_audit.audit_markdown_links(root), [])
+
     def test_current_tree_has_no_machine_path_warning(self) -> None:
         # Every machine path in the tree is in analysis/'s frozen legacy set or in a
         # run transcript under experiments/*/runs/, so the path audit gives notes only.
@@ -197,6 +221,7 @@ class RepoAuditTests(unittest.TestCase):
         legacy = [item for item in findings if item.code == "LEGACY_ABSOLUTE_PATHS"]
         self.assertEqual(len(legacy), 1)
         self.assertIn("Rule: " + repo_audit.LEGACY_PATH_RULE, legacy[0].detail)
+        self.assertIn("tools/run_here.py runs them in their own checkout", legacy[0].detail)
         # The frozen set is pinned (LEGACY_PATH_SET_SHA256 above): a machine path added
         # to a legacy script, a legacy script rewritten, a new script given an old
         # round number, or a legacy script removed changes the set, also where the two

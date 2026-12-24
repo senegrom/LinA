@@ -25,16 +25,26 @@ jobs:
           # R719 and R721 read the commits their audits and registrations are pinned to (git show / ls-tree).
           fetch-depth: 0
       - uses: actions/setup-python@v7
+        id: python
         with:
           # The interpreter the committed outputs were made with: R668, R669, R680 and the rounds that rebuild them
           # record "python": "3.14.5" in their reports, and their tests compare rebuilt reports byte for byte. Move
           # this pin together with the outputs when the local interpreter changes.
           python-version: "3.14.5"
+      - name: The paper's numbers
+        # PAPER.md, section 7, says that its script needs Python and nothing else. So it runs here before anything is
+        # installed and before the folder of links below is made, and it has to give the committed numbers.
+        run: |
+          python analysis/r750_short_paper_numbers.py > /dev/null
+          git diff --exit-code -- reports/r750 analysis/r750_short_paper_numbers_results.txt
       - name: Dependencies
-        # The versions in the programme's environment (D:/PyEnv/p14): R686 and the sign reader import numpy, the
+        id: dependencies
+        if: ${{ !cancelled() && steps.python.outcome == 'success' }}
+        # The versions with which the committed outputs were made: R686 and the sign reader import numpy, the
         # sign reader's dataset tools Pillow.
         run: python -m pip install numpy==2.4.6 pillow==13.0.0
       - name: Unit tests
+        if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
         # Archive scripts (and the registered rounds that run them unchanged: R718, R724, R726) name the
         # programme's checkout as E:/OneDrive/Coding/LinA. On Linux that is a path relative to the working
         # directory, so a directory of links to the checkout's top-level entries makes it resolve while the tests
@@ -50,8 +60,7 @@ jobs:
           exit $status
       - name: Structural audit
         if: ${{ !cancelled() }}
-        # Link checking is initially advisory because historical/generated
-        # surfaces may contain pre-existing local-link exceptions.
         # --strict: any audit warning fails the build (0 warnings since b4b71a5;
-        # explained archive exceptions live in PAIRING_EXCEPTIONS).
-        run: python tools/repo_audit.py --no-links --strict
+        # explained archive exceptions live in PAIRING_EXCEPTIONS). A broken local
+        # link in a Markdown file is an error.
+        run: python tools/repo_audit.py --strict

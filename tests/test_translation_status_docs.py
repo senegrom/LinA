@@ -1,4 +1,5 @@
 import csv
+import re
 import unittest
 from pathlib import Path
 
@@ -89,7 +90,7 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
 
     def test_current_reader_surfaces_separate_r684_interface_and_companions(self):
         for relative_path in (
-            "README.md",
+            "docs/HISTORY.md",
             "STATE.md",
             "START_HERE.md",
             "analysis/README.md",
@@ -141,7 +142,7 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
                 relative_path,
             )
 
-        for relative_path in ("README.md", "STATE.md"):
+        for relative_path in ("docs/HISTORY.md", "STATE.md"):
             text = (ROOT / relative_path).read_text(encoding="utf-8")
             self.assertIn(
                 "r682_semantic_frame_v3_onomastic.schema.json",
@@ -243,6 +244,72 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
             "never same-language identity",
             rows["davis_ch_la_pairs"]["claim_unlock"],
         )
+
+
+# The front page since 2026-12-24 (R757). The long one had grown past the paper that it introduces, and tests like the
+# ones above, which ask for old names and labels, had kept it from being cut. Its text is now docs/HISTORY.md.
+HEADLINE = "**The accounts can be followed; most words cannot be read.**"
+ROUND_NUMBER = re.compile(r"\b[Rr]\d{3}\b")
+LINK_TO_THE_PAPER = re.compile(r"\]\(PAPER\.md\)|href=\"PAPER\.md\"")
+# The pages that a reader is meant to open next, and the two bibliographies.
+NEED_NO_LINK = {
+    "README.md", "PAPER.md", "STATE.md", "FINDINGS.md", "ABSTRACT.md", "START_HERE.md",
+    "bibliography.md", "bibliography_complete.md",
+}
+# Later rounds hold these two by the hash of their bytes (R654's generator; R678 to R686), so that they cannot take a
+# note. docs/TRANSLATION_EDITIONS.md says instead what in them has been withdrawn.
+HELD_BY_THEIR_BYTES = {"CORPUS_TRANSLATION.md", "CORPUS_TRANSLATION_R573.md"}
+
+
+class FrontPageTests(unittest.TestCase):
+    def test_the_front_page_is_short_and_leads_to_the_paper(self):
+        text = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertLessEqual(len(text.splitlines()), 130)
+        first_screen, table, _ = text.partition("\n|")
+        self.assertTrue(table, "the front page has no table")
+        self.assertIn(HEADLINE, first_screen)
+        self.assertRegex(first_screen, LINK_TO_THE_PAPER)
+        self.assertEqual(ROUND_NUMBER.findall(first_screen), [])
+
+    def test_the_front_page_has_the_numbers_of_the_paper(self):
+        """The old page answered the paper's questions with other numbers. Each number in figures of the first screen
+        stands in the paper, and so do the sentences that have theirs in words."""
+        page, paper = ((ROOT / name).read_text(encoding="utf-8") for name in ("README.md", "PAPER.md"))
+        first_screen = page.partition("\n|")[0]
+        numbers = lambda text: set(re.findall(r"\d+(?:,\d{3})*%?", text))
+        self.assertGreater(len(numbers(first_screen)), 5)
+        self.assertEqual(sorted(numbers(first_screen) - numbers(paper)), [])
+        for sentence in (
+            "thirteen of these totals agree with the sum within one unit",
+            "have a damaged list",
+            "in about four of ten rows with a number",
+            "at the beginning of a word in 146 of 214 places",
+        ):
+            for name, text in (("README.md", first_screen), ("PAPER.md", paper)):
+                self.assertIn(sentence, text.lower(), name)
+
+    def test_every_page_at_the_top_leads_to_the_paper(self):
+        """Who comes to one of these pages from a search engine sees within fifteen lines where today's account is."""
+        pages = {p.name for p in ROOT.iterdir() if p.suffix in (".md", ".html")}
+        self.assertLessEqual(NEED_NO_LINK | HELD_BY_THEIR_BYTES, pages)
+        without = [
+            name for name in sorted(pages - NEED_NO_LINK - HELD_BY_THEIR_BYTES)
+            if not LINK_TO_THE_PAPER.search(
+                "\n".join((ROOT / name).read_text(encoding="utf-8").splitlines()[:15]))
+        ]
+        self.assertEqual(without, [], "no link to PAPER.md within the first 15 lines")
+
+    def test_the_pages_that_can_take_no_note_are_described(self):
+        """The two pages held by their bytes in the map of editions; the old front page as the record that it is."""
+        editions = (ROOT / "docs/TRANSLATION_EDITIONS.md").read_text(encoding="utf-8")
+        for name in sorted(HELD_BY_THEIR_BYTES):
+            self.assertIn(f"`../{name}`", editions, name)
+        self.assertRegex(editions, r"withdrawn")
+        history = (ROOT / "docs/HISTORY.md").read_text(encoding="utf-8")
+        head = "\n".join(history.splitlines()[:15])
+        self.assertIn("This is a record, not the current account.", head)
+        self.assertIn("](../PAPER.md)", head)
+        self.assertIn("](docs/HISTORY.md)", (ROOT / "README.md").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

@@ -1,11 +1,22 @@
 # Contributing analyses and corrections
 
+**You have found a mistake?** [Open an issue](https://github.com/senegrom/LinA/issues):
+name the record or the sentence and, if you can, the page of the edition. What
+holds today is told in [`PAPER.md`](PAPER.md). The rest of this page is for new
+analyses; they read the corrected corpus, `data/corpus_current/`.
+
 The project is designed to make attractive false readings difficult to promote.
 A new contribution should improve either the evidence base, the reproducibility
 of an existing result, or a preregistered test. It should not merely add another
 unbounded list of possible cognates.
 
 ## New scientific round checklist
+
+If the round tests a main claim, store its design first, as a document of its own in
+`docs/` (such as
+[`R753`](docs/R753_TOTALS_WITHOUT_THE_WORD_REGISTRATION.md)), with the script and its
+test. If the maintainer agrees, the registration is pushed, alone, before the run: only
+then does its date not rest on our own word. After the run it is not changed.
 
 Before inspecting the primary outcome, record in the script header:
 
@@ -24,10 +35,15 @@ Before inspecting the primary outcome, record in the script header:
 Then provide:
 
 1. `analysis/rNNN_name.py` using only declared inputs and repo-relative paths;
-2. `analysis/rNNN_name_results.txt` containing the complete deterministic run;
+2. `analysis/rNNN_name_results.txt` containing the complete deterministic run (the
+   same under every `PYTHONHASHSEED`: sort what comes from a set before you draw);
 3. optional secondary artefacts under `reports/rNNN/`;
 4. assertions that reproduce all inherited anchor totals; and
 5. a concise update to current-state prose only if the preregistered gate passes.
+
+The numbers of `PAPER.md` are made by `analysis/r750_short_paper_numbers.py`, and
+`tests/test_r750_short_paper.py` holds the text to them: a new number goes into the
+script first.
 
 ## Statistical discipline
 
@@ -71,8 +87,9 @@ speculative.
 ### Affiliation claims
 
 The descriptive-vs-affiliation firewall is absolute. A proposed word reading
-cannot update the language-family posterior unless a separately preregistered,
-multi-item comparative test passes the regular-correspondence and holdout gates.
+is no evidence for a language family unless a separately preregistered,
+multi-item comparative test passes the regular-correspondence and holdout gates,
+and the same test finds a relationship that is known (R718).
 
 ## Data provenance and rights
 
@@ -93,6 +110,14 @@ or tooling. Run:
 python -m unittest discover -s tests -v
 python tools/repo_audit.py
 ```
+
+What the suite needs is said in [`START_HERE.md`](START_HERE.md) ("Maintained
+commands"). Start a script numbered r573 or lower only through
+`python tools/run_here.py <script>`: started directly on the maintainer's computer
+it reads and overwrites the first checkout, also from a second one. The rounds that
+start such scripts in further processes (R711 to R713, R742's examination, R745 and
+those that adopted corrections of the corpus) do the same even through this tool:
+start them only in the first checkout.
 
 Notes about legacy paths or old round exceptions may remain. New errors,
 warnings and machine-specific paths should not.

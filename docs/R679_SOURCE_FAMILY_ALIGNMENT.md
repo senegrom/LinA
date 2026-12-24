@@ -1,5 +1,12 @@
 # R679: source-family and alignment-apparatus calibration
 
+> **Added on 2026-12-24 (R757).** The table of this round says what R677's 157
+> "substitutions" are: 54 are only marks of doubt, 48 hang on two signs that
+> our table of codes does not translate (PA₃ and ZU), seven are word divisions,
+> and 48 have other signs or another number of signs. Without the first 109 the
+> layers agree in 733 of 781 slots, 94%, where R677 gives 80%. All of it was
+> made on the uncorrected text. What holds today: [`PAPER.md`](../PAPER.md).
+
 R679 is a deterministic, outcome-inspected exploratory audit of the R664
 alignment and the R677 review queue. It does not decipher Linear A, adjudicate
 an epigraphic reading, or change R678. The physical artefact is the unit of

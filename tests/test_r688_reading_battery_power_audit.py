@@ -1,5 +1,7 @@
-"""Structural checks for the committed R688 outputs (no regeneration)."""
+"""Structural checks for the committed R688 outputs (no regeneration); the paper's five of 66 are counted again."""
+import importlib.util
 import json
+import sys
 import unittest
 from pathlib import Path
 
@@ -60,6 +62,8 @@ class R688Outputs(unittest.TestCase):
             self.assertEqual(summary["passes"], summary["classes"]["PASS"])
             self.assertAlmostEqual(summary["testable_fraction"], testable / n)
             self.assertIn(f"{summary['passes']} of {testable} substantively testable", summary["headline"])
+            self.assertEqual(sum(r["class"] in ("SUBSTANTIVE_FAIL", "PASS") and r["n_syl"] == r["comparand_n_syl"]
+                                 for r in rows), summary["testable_with_same_length_comparand"], battery)
         for r in self.census:
             self.assertTrue(r["deciding_gate"].strip(), r)
             if r["class"] == "MATCH_BUT_GATED":
@@ -67,6 +71,29 @@ class R688Outputs(unittest.TestCase):
                 self.assertTrue(r["failed_gates"], r)
             if r["class"] in {"SUBSTANTIVE_FAIL", "PASS"}:
                 self.assertNotEqual(r["comparand"], "", r)
+
+    def test_a_testable_case_against_its_comparand(self):
+        """PAPER.md: of 66 cases only five could have passed at all, those whose word has as many syllables as the word
+        it is held against. Counted from the lengths in the committed rows, and by the script's own summary of them."""
+        spec = importlib.util.spec_from_file_location(
+            "r688_test", ROOT / "analysis" / "r688_reading_battery_power_audit.py")
+        mod = importlib.util.module_from_spec(spec)
+        sys.modules["r688_test"] = mod
+        spec.loader.exec_module(mod)
+        rows, could = self.data["census_rows"], {}
+        cut = lambda table: [[str(r[k]) for k in ("battery", "candidate", "class", "n_syl", "comparand_n_syl")]
+                             for r in table]
+        self.assertEqual(cut(rows), cut(self.census))
+        for r in rows:
+            if r["comparand"]:
+                self.assertEqual(r["comparand_length_mismatch"], r["n_syl"] != r["comparand_n_syl"], r["candidate"])
+        for battery in DENOMINATORS:
+            mine = [r for r in rows if r["battery"] == battery]
+            could[battery] = sum(r["class"] in ("SUBSTANTIVE_FAIL", "PASS") and r["n_syl"] == r["comparand_n_syl"]
+                                 for r in mine)
+            self.assertEqual(mod.census_summary(mine), self.data["census"][battery], battery)
+        self.assertEqual(could, {"r508": 4, "r518": 1, "r519": 0})
+        self.assertEqual(sum(r["category"] != "CONTROL" for r in rows), 66)
 
     def test_power_curves(self):
         for battery in DENOMINATORS:

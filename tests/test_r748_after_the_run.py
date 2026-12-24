@@ -92,7 +92,7 @@ class AfterTheRun(unittest.TestCase):
             "STATE, R748": entry("R748"), "FINDINGS": findings, "section 44": self.section,
             "section 8.1": cut(reevaluation, "*Corrected on 2026-12-22 (R748, §44).*", "### 8.2"),
             "analysis/README": cut(flat("analysis/README.md"), "R701 replaces R693's defective", "R705 asks"),
-            "README": cut(flat("README.md"), "calibrated the onomastic bridge", "built a current corpus"),
+            "README": cut(flat("docs/HISTORY.md"), "calibrated the onomastic bridge", "built a current corpus"),
             "the edition": cut(flat("CORPUS_TRANSLATION_2026_09.md"), "- **†** marks a name-slot word", "- **")}
         n = self.numbers()
         for name, text in {**passages, "STATE, R704": entry("R704")}.items():

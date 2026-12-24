@@ -1,5 +1,7 @@
 # Corpus translation comparison
 
+> **An older tool (August 2026), made from the uncorrected text. The English of its third column is free: apart from the words for totals, the signs for goods and, with doubt, a few names of places nothing in it is a reading. The newest reading edition is [`CORPUS_TRANSLATION_2026_09.md`](CORPUS_TRANSLATION_2026_09.md); what holds today is told in [`PAPER.md`](PAPER.md).**
+
 The three-column R573 / consensus / interpretive browser is a deterministic
 rebuild product rather than a committed shell with missing sidecars.
 

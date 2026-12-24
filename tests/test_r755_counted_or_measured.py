@@ -19,7 +19,7 @@ class CountedOrMeasured(unittest.TestCase):
         spec.loader.exec_module(cls.m)
         cls.r750 = cls.m._load("t755_r750", "analysis/r750_short_paper_numbers.py")
         cls.r490 = cls.r750.r747._load("t755_r490", "analysis/r490_decipherment_scorecard.py")
-        cls.layer = json.loads(cls.r750.r747.CURRENT.read_text(encoding="utf-8"))
+        cls.layer = cls.r750.prepared(json.loads(cls.r750.r747.CURRENT.read_text(encoding="utf-8")), cls.r490)
         cls.signs = cls.r750.Signs(cls.layer, cls.r490)
 
     def table(self, text: str, support="Tablet") -> list:
@@ -37,13 +37,13 @@ class CountedOrMeasured(unittest.TestCase):
         self.assertEqual(report["with_a_known_sign"], paper["a_known_sign_in_the_row"] + paper["in_the_heading_alone"])
         # the sentences of the documents
         known, left = report["known_case"], report["rest"]
-        self.assertEqual((known["MEASURED"]["with_a_fraction"], known["COUNTED"]["with_a_fraction"]), (177, 4))
-        self.assertEqual((left["rows"], left["with_a_fraction"], left["of_these_could_be_counted"]), (886, 199, 37))
-        self.assertEqual(left["within_the_limits_of_the_rate"], [10, 92])
+        self.assertEqual((known["MEASURED"]["with_a_fraction"], known["COUNTED"]["with_a_fraction"]), (172, 4))
+        self.assertEqual((left["rows"], left["with_a_fraction"], left["of_these_could_be_counted"]), (861, 196, 36))
+        self.assertEqual(left["within_the_limits_of_the_rate"], [10, 90])
         several = report["with_people"]
-        self.assertEqual((len(several), sum(bool(x["elsewhere"]) for x in several.values())), (17, 8))
+        self.assertEqual((len(several), sum(bool(x["elsewhere"]) for x in several.values())), (16, 7))
         self.assertEqual(max(n for x in several.values() for _, n, _ in x["people"]), 82)
-        self.assertEqual(sum(all(where == "heading" for *_, where in x["people"]) for x in several.values()), 10)
+        self.assertEqual(sum(all(where == "heading" for *_, where in x["people"]) for x in several.values()), 9)
 
     def test_the_kinds(self):
         kind = self.m.kind_of
@@ -51,7 +51,10 @@ class CountedOrMeasured(unittest.TestCase):
                          [("COUNTED", "people"), ("COUNTED", "animals"), ("COUNTED", "animals"), ("COUNTED", "cloth")])
         self.assertEqual([kind(s)[1] for s in ("GRA", "OLE+DI", "VINb", "*131B", "NI", "OLIV", "CYP+E")],
                          ["grain", "oil", "wine", "wine", "figs", "olives", "spices"])
-        self.assertEqual([kind(s)[0] for s in ("*415-VS-SU-PU", "NIX", "GRAIN", "*304")], ["OTHER"] * 4)
+        self.assertEqual([kind(s)[0] for s in ("*415-VS-SU-PU", "NIX", "GRAIN", "*304", "DA-RE")], ["OTHER"] * 5)
+        # goods in a later place of a compound, the first that is one
+        self.assertEqual([kind(s)[1] for s in ("I+GRA+PA", "SA+VIN", "*348+CYP", "*306+VIR+*307", "QI", "AU", "MU")],
+                         ["grain", "wine", "spices", "people", "animals", "animals", "animals"])
 
     def test_the_fractions(self):
         has = self.m.has_a_fraction
@@ -64,9 +67,13 @@ class CountedOrMeasured(unittest.TestCase):
     def test_the_rows(self):
         got = self.table("A-DU / VIR+KA / KA-RA 5 / TA-NA GRA 3 ¹⁄₂ / DI-DE 1 / KU-RO 9 ¹⁄₂ / DU-RA 2 ¹⁄₂ / — / "
                          "SA-RU 1")
-        people = lambda part, fraction: (part, "COUNTED", "people", fraction)
-        self.assertEqual([r[1:] for r in got], [people(0, False), (0, "MEASURED", "grain", True), people(0, False),
-                                                people(1, True), people(2, False)])
+        # the grain ends the heading; so would the total and the ruled line, each of which opens a new list
+        none = lambda part, fraction: (part, None, "", fraction)
+        self.assertEqual([r[1:] for r in got], [(0, "COUNTED", "people", False), (0, "MEASURED", "grain", True),
+                                                none(0, False), none(1, True), none(2, False)])
+        for total in ("KU-RO", "PO-TO-KU-RO"):
+            self.assertEqual([r[1:3] for r in self.table(f"VIR+KA / KA-RA 5 / {total} 5 / VIR+KA / DI-DE 2")],
+                             [(0, "COUNTED"), (1, "COUNTED")], total)
         # a heading that names nothing known takes the last one away, as in R750
         self.assertEqual([r[2] for r in self.table("VIR+KA / KA-RA 5 / A-DU / TA-NA 3")], ["COUNTED", None])
         self.assertEqual(self.table("KA-RA 5", support="Nodule"), [])

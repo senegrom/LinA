@@ -5,6 +5,9 @@ R658 shows that most clean-core numbered signs are already codepoint-mapped.
 This round asks which mapped signs are mobile components of many different
 strings and which are support-restricted label bases.  The classification is
 an explicit descriptive gate, not a phonetic decipherment.
+
+Since R757 (2026-12-24) the page begins with a note on what became of these signs
+(NOTE).  The results file and the reports did not change.
 """
 from __future__ import annotations
 
@@ -23,6 +26,11 @@ MANUAL_MARKER = "<!-- manual sections below are preserved by r659 -->"
 OUT_PRED = ROOT / "reports/r659/P39_numbered_sign_ecology_prediction.json"
 OUT_RESULTS = ROOT / "analysis/r659_numbered_sign_ecology_priority_results.txt"
 
+# What became of these signs; written at the head of the page.
+NOTE = (
+    "> **Rounds R658 and R659 (August 2026), counted on the uncorrected text. Three ways to the sounds "
+    "of these signs have been tried since; none led to one (R752; [`PAPER.md`](PAPER.md), section 5).**"
+)
 EXPECTED_HIGH_BURDEN = {"*118", "*301", "*306", "*314", "*333", "*47", "*805"}
 
 
@@ -167,6 +175,8 @@ def write_outputs(result: dict[str, Any]) -> None:
 
     md = [
         "# NUMBERED-SIGN PRIORITY — R658/R659",
+        "",
+        NOTE,
         "",
         "The clean frontier is not blocked uniformly. R620 already codepoint-maps ",
         "48 of its 55 numbered sign IDs. The first priority is therefore value and ",

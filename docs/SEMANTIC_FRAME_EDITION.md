@@ -1,5 +1,13 @@
 # R665 semantic-frame edition
 
+> **A record of August 2026, not for use (added on 2026-12-24, R757).** This
+> edition was made from the uncorrected text, and its pattern for numbers cuts
+> a fraction that stands alone into two whole numbers (½ into 1 and 2): 146 of
+> the 342 fractions. The later editions of the series, up to R684, have both
+> faults too. "Current" on this page means August 2026. New work starts from
+> `data/corpus_current/linear_a_current.json`; what holds today is told in
+> [`PAPER.md`](../PAPER.md).
+
 > **Historical interface.** This page documents the frozen R665 first edition.
 > The current claim-safe interface is
 > [R684 typed opaque frontier](R684_TYPED_OPAQUE_FRONTIER.md), validated by its

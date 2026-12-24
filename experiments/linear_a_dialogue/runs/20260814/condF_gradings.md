@@ -1,5 +1,13 @@
 # Condition F grading — composition under constraints (run record, firewalled)
 
+> **Superseding audit status (2026-08-24): inference QUARANTINED.** The scores
+> below stay as a record. Do not cite “word acquisition certified”, “the
+> channel opened”, “language-like event” or “production is established”: no
+> competing simple rule was fixed beforehand, and the meanings of the invented
+> words were not varied between runs. Nothing here shows a channel to speakers
+> of Linear A. See `../../CLAIM_AUDIT.md`. (This note was missing here until
+> 2026-12-24, R757.)
+
 External replies via the user, 2026-08-14; graded mechanically against the
 `synthetic/INVERSE_KEY.md` constraints. Full verdict table:
 `condF_graded_full.txt`; raw replies: `condF_raw_replies.txt`.

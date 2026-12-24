@@ -6,10 +6,12 @@ publicly distributed frontmatter/concordance PDF (École française
 d'Athènes catalogue download) with its exact URL and hash, so the source
 is refetchable and verifiable without being redistributed here.
 
-Policy (repository-wide): edition text, apparatus, and plates are never
-committed — not even from publicly distributed samples. Extracted text
-products (page dumps, heading lists) live outside git; the committed
-outputs are limited to the source manifest and factual
+Policy (repository-wide): no edition is copied. Readings are quoted
+briefly, with the page, where a correction rests on them; plates, page
+dumps and whole apparatuses are never committed, not even from publicly
+distributed samples. For this edition, which we do not have, the
+extracted text products (page dumps, heading lists) live outside git, and
+the committed outputs are limited to the source manifest and factual
 siglum-to-artefact mappings with page citations
 (`reports/rila_s1_private/`, `data/provenance/rila_s1_crosswalk.tsv`).
 Any full-edition or secondary transcription consulted later must be

@@ -1,5 +1,13 @@
 # Evidence-first semantic-frame edition v3 schema
 
+> **A record of August 2026, not for use (added on 2026-12-24, R757).** The
+> editions that follow this contract were made from the uncorrected text, and
+> the pattern for numbers that they have from R665 cuts a fraction that stands
+> alone into two whole numbers (½ into 1 and 2): 146 of the 342 fractions.
+> "Current" on this page means August 2026. New work starts from
+> `data/corpus_current/linear_a_current.json`; what holds today is told in
+> [`PAPER.md`](../PAPER.md).
+
 > **Current base contract.** R681 v3 remains the reversible semantic-frame base.
 > The current translation-facing interface is the
 > [R684 typed opaque frontier](R684_TYPED_OPAQUE_FRONTIER.md), validated by its

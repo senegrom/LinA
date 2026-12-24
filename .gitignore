@@ -46,8 +46,9 @@ experiments/linear_a_dialogue/MESSAGE_PURE.txt
 experiments/linear_a_dialogue/MESSAGE_INDEXED.txt
 
 # 3D models and RTI captures are never committed: INSCRIBE and other restricted sources stay local, and so do their
-# renders, crops and every model trained on them; code and statistics derived from INSCRIBE may be committed to this
-# private repository, marked INSCRIBE-derived (see tools/signreader/README.md, "Data")
+# renders, crops and every model trained on them. Code and statistics derived from INSCRIBE were committed while this
+# repository was private (until 2026-12-22), marked INSCRIBE-derived (see tools/signreader/README.md, "Data"); new ones
+# only after the owner of the repository has agreed.
 *.nxz
 *.nxs
 *.ply

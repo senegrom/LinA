@@ -1,8 +1,17 @@
 # R684: typed evidence for the opaque frontier
 
-> **Current semantic edition/interface.** R684 remains the current reversible
-> semantic-frame endpoint. R683 is the standalone orthographic companion. The
-> later site-conditioned companion is
+> **Known faults (added on 2026-12-24, R757).** 146 of the 342 fractions stand
+> in this edition as two whole numbers (½ as 1 and 2), and the text is the
+> uncorrected one. In the corrected corpus 28 of the 93 signs and words below
+> do not stand so: 14 are broken, two are gone and twelve read otherwise
+> ([`CLEAN_CORE.md`](../CLEAN_CORE.md)). Of the 15 signs that R669 searched
+> only `*301` stood in enough words to pass. Kept as a record; not for use. New
+> work starts from `data/corpus_current/linear_a_current.json`; what holds
+> today is told in [`PAPER.md`](../PAPER.md).
+
+> **The last semantic edition/interface of the series (August 2026).** R684 is
+> the reversible semantic-frame endpoint. R683 is the standalone orthographic
+> companion. The later site-conditioned companion is
 > [`R685 site-conditioned support recalibration`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
 > validated by its closed
 > [`report schema`](schemas/r685_site_conditioned_support_recalibration.schema.json).

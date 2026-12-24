@@ -1,13 +1,16 @@
 # Bibliography and Resources
 
+The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear A. `PAPER.md` marks those of its works that were not at hand; Karnava 2016, Perna 1994 and Schrijver 2014 are known here only through others. A longer reading list by subjects is [`bibliography_complete.md`](bibliography_complete.md). (Checked on 23 December 2026, corrected on 24 December 2026, R757.)
+
 ## Primary Corpora
 
-- **Godart, L. and Olivier, J.-P.** *Recueil des inscriptions en linéaire A* (GORILA). Études Crétoises, tome XXI. École Française d'Athènes, 5 vols., 1976–1985. Supplement 2011–.
+- **Godart, L. and Olivier, J.-P.** *Recueil des inscriptions en linéaire A* (GORILA). Études Crétoises, tome XXI. École Française d'Athènes, 5 vols., 1976–1985.
   - Vol. 1 (1976): Tablets published before 1970
   - Vol. 2 (1979): Nodules, sealings, roundels published before 1970
-  - Vol. 3 (1981): Tablets, nodules, roundels 1975–1976
+  - Vol. 3 (1976): Tablets, nodules, roundels published in 1975 and 1976
   - Vol. 4 (1982): Other documents
-  - Vol. 5 (1985): Addenda, corrigenda, concordances, index
+  - Vol. 5 (1985): Addenda, corrigenda, concordances, index, plates of the signs
+- **Del Freo, M. and Zurbach, J.** *Recueil des inscriptions en linéaire A. Supplément 1*. Études Crétoises 21.6. École Française d'Athènes, 2024. ISBN 978-2-86958-642-0. (107 further documents, found since 1985 and published by the end of 2023, after the publisher. It was not at hand and has not been used.)
 - **Olivier, J.-P. and Godart, L.** *Corpus Hieroglyphicarum Inscriptionum Cretae* (CHIC). Études Crétoises 31. Paris, 1996.
 - **Evans, A.J.** *Scripta Minoa I*. Oxford, 1909.
 - **Evans, A.J.** *Scripta Minoa II*. Ed. J.L. Myres. Oxford, 1952.
@@ -22,52 +25,86 @@
 ## Key Monographs and Edited Volumes
 
 - **Salgarella, E.** *Aegean Linear Script(s): Rethinking the Relationship Between Linear A and Linear B*. Cambridge University Press, 2020.
-- **Salgarella, E.** *Writing in Bronze Age Crete: 'Minoan' Linear A*. Cambridge Elements in Ancient Languages, 2024.
-- **Salgarella, E. and Petrakis, V.** (eds.) *ASASA(RAME) Vol. 1. The Wor(l)ds of Linear A: Interdisciplinary Approaches to Documents and Inscriptions of a Cretan Bronze Age Script*. *Athens University Review of Archaeology* supplement, published online 2026. [Official open volume](https://epub.lib.uoa.gr/index.php/aura/article/view/2642).
+- **Salgarella, E.** *Writing in Bronze Age Crete: 'Minoan' Linear A*. Cambridge Elements in Writing in the Ancient World. Cambridge University Press, 2025. DOI 10.1017/9781009520041.
+- **Salgarella, E. and Petrakis, V.** (eds.) *The Wor(l)ds of Linear A: Interdisciplinary Approaches to Documents and Inscriptions of a Cretan Bronze Age Script*. ASASA(RAME) 1, *Athens University Review of Archaeology* (AURA) Supplement 15. Athens, 2025 (online January 2026). ISBN 978-618-5740-14-6. [Official open volume](https://epub.lib.uoa.gr/index.php/aura/article/view/2642).
+- **Civitillo, M., Ferrara, S. and Meissner, T.** (eds.) *Cretan Hieroglyphic*. Cambridge University Press, 2024. DOI 10.1017/9781009490122. (Open access.)
 - **Davis, B.** *Minoan Stone Vessels with Linear A Inscriptions*. Aegaeum 36. Peeters, 2014.
+- **Davis, B.** *The Undeciphered Aegean Scripts: Linguistic Investigations into the Languages They Encode*. Cambridge University Press, 2026. DOI 10.1017/9781009562331. (With chapters on the sounds, the affixes and the word order of Linear A. It was not at hand.)
+- **Montecchi, B.** *Contare a Haghia Triada. Le tavolette in lineare A, i documenti sigillati e il sistema economico-amministrativo nel TM IB*. Incunabula Graeca 107. CNR Edizioni, Rome, 2019. (On the tablets and sealed documents of the main site; open access.)
+- **Schoep, I.** *The Administration of Neopalatial Crete: A Critical Assessment of the Linear A Tablets and their Role in the Administrative Process*. Minos Supplement 17. Salamanca, 2002.
+- **Hallager, E.** *The Minoan Roundel and Other Sealed Documents in the Neopalatial Linear A Administration*. 2 vols. Aegaeum 14. Liège, 1996.
+- **Corazza, M.** *Computational Methods Applied to Undeciphered Scripts from the Aegean and Cyprus: Linear A and Cypro-Minoan*. PhD thesis, Bologna, 2023. DOI 10.48676/unibo/amsdottorato/10975. (Chapter 4 is the work of 2021 on the fraction signs; open access.)
 - **Packard, D.W.** *Minoan Linear A*. University of California Press, 1974. (Statistical tests of Ventris's sound values on Linear A; five times as many parallels with the words of the Knossos tablets as by shuffled values, as Steele and Meißner 2017 report.)
-- **Steele, P.M. and Meißner, T.** "From Linear B to Linear A: The problem of the backward projection of sound values." In P.M. Steele (ed.), *Understanding Relations Between Scripts: The Aegean Writing Systems*. Oxbow, 2017, chapter 6. [Deposited version](https://www.repository.cam.ac.uk/handle/1810/265228).
+- **Steele, P.M. and Meißner, T.** "From Linear B to Linear A: The problem of the backward projection of sound values." In P.M. Steele (ed.), *Understanding Relations Between Scripts: The Aegean Writing Systems*. Oxbow, 2017, chapter 6 (pp. 93–110). [Deposited version](https://www.repository.cam.ac.uk/handle/1810/265228).
 - **Gordon, C.H.** *Evidence for the Minoan Language*. Ventnor Publishers, 1966.
 - **Gordon, C.H.** *Forgotten Scripts*. 1968; revised and enlarged 1982.
-- **La Marle, H.** *Reading Linear A: Script, Morphology and Glossary of the Minoan Language*. Geuthner, Paris, 2005.
+- **La Marle, H.** *Reading Linear A: Script, Morphology and Glossary of the Minoan Language*. Geuthner, Paris, 2010.
 - **Owens, G.A.** *Kritika Daidalika*. 1997.
 - **Aartun, K.** *Die Minoische Schrift: Sprache und Texte*. 2 vols. Harrassowitz, 1992 and 1997.
 - **Van Soesbergen, P.G.** *The Decipherment of Minoan Linear A, Volume I: Hurrians and Hurrian in Minoan Crete*. 6 parts. 2022.
 - **Duhoux, Y.** *Le disque de Phaestos*. 1977.
+- **Duhoux, Y.** "Une analyse linguistique du linéaire A." In Y. Duhoux (ed.), *Études minoennes I: le linéaire A*. Peeters, Louvain-la-Neuve, 1978, pp. 65–129.
 - **Duhoux, Y. and Palaima, T.G. and Bennet, J.** (eds.) *Problems in Decipherment*. 1989.
-- **Duhoux, Y.** (co-ed.) *A Companion to Linear B*. Vols. 1–3.
-- **Ferrara, S. and Valerio, M.** (eds.) *Paths Into Script Formation in the Ancient Mediterranean*. SMEA NS, Suppl. 1.
+- **Duhoux, Y. and Morpurgo Davies, A.** (eds.) *A Companion to Linear B: Mycenaean Greek Texts and Their World*. 3 vols. Peeters, 2008–2014.
+- **Ferrara, S. and Valério, M.** (eds.) *Paths Into Script Formation in the Ancient Mediterranean*. SMEA NS, Suppl. 1. Rome, 2018.
 
-## Key Journal Articles
+## Key Articles and Chapters
 
 - **Davis, B.** "Syntax in Linear A: The Word-Order of the 'Libation Formula'." *Kadmos* 52 (2013), pp. 35–52. DOI 10.1515/kadmos-2013-0003.
 - **Davis, B.** "The Phaistos Disk: A New Way of Viewing the Language Behind the Script." *Oxford Journal of Archaeology* 37(4) (2018), pp. 373–410.
-- **Corazza, M., Ferrara, S., Montecchi, B., Tamburini, F. and Valerio, M.** "The mathematical values of fraction signs in the Linear A script." *Journal of Archaeological Science* 125 (2021), 105214 (online 2020). DOI 10.1016/j.jas.2020.105214.
+- **Davis, B.** "Investigations into the Language(s) Behind Cretan Hieroglyphic and Linear A." In *Cretan Hieroglyphic* (as above, 2024), pp. 165–190. DOI 10.1017/9781009490122.010.
+- **Davis, B.** "Recent Linguistics-Based Advances in the Study of Linear A." In *The Wor(l)ds of Linear A* (as above, 2025), pp. 43–60. (Older records of this project call it Davis 2026.)
+- **Corazza, M., Ferrara, S., Montecchi, B., Tamburini, F. and Valério, M.** "The mathematical values of fraction signs in the Linear A script." *Journal of Archaeological Science* 125 (2021), 105214 (online 2020). DOI 10.1016/j.jas.2020.105214.
 - **Bennett, E.L. Jr.** "Fractional quantities in Minoan bookkeeping." *American Journal of Archaeology* 54 (1950), pp. 204–222.
-- **Weingarten, J.** "Seal-use in LM IB Ayia Triada: A Minoan Elite in Action. I. Administrative considerations." *Kadmos* 26 (1987), pp. 1–43.
+- **Weingarten, J.** "Seal-use at LM IB Ayia Triada: A Minoan Elite in Action. I. Administrative considerations." *Kadmos* 26 (1987), pp. 1–43. DOI 10.1515/kadmos-1987-0102.
 - **Montecchi, B.** "Classification, Use, and Function of Hanging Nodules in the Neopalatial Administrative Practices (Minoan Crete)." *Archäologischer Anzeiger* 2017/1, pp. 1–18.
-- **Dellert, J. et al.** "NorthEuraLex: a wide-coverage lexical database of Northern Eurasia." *Language Resources and Evaluation* 54 (2020), pp. 273–301. (The lists of R748.)
+- **Dellert, J. et al.** "NorthEuraLex: a wide-coverage lexical database of Northern Eurasia." *Language Resources and Evaluation* 54 (2020), pp. 273–301. (The word lists of the other languages with which the paper compares Linear A.)
 - **Duhoux, Y.** "Pre-Hellenic Language(s) of Crete." *Journal of Indo-European Studies* 26 (1998), pp. 1–39.
-- **Duhoux, Y.** "How Not to Decipher the Phaistos Disc: A Review." *American Journal of Archaeology* 104 (2000).
-- **Rendsburg, G.A.** "Someone Will Succeed in Deciphering Minoan: Cyrus H. Gordon and Minoan Linear A." *Biblical Archaeologist* 59 (1996).
-- **Rendsburg, G.A.** "On Jan Best's 'Decipherment' of Minoan Linear A." *JANES* (Journal of the Ancient Near Eastern Society).
-- **Revesz, P.Z.** "Minoan Cryptanalysis: Computational Approaches to Deciphering Linear A." *Information* 15(2):73 (2024). MDPI.
-- **Revesz, P.Z.** "Establishing the West-Ugric Language Family with Minoan, Hattic and Hungarian by a Decipherment of Linear A." *WSEAS Transactions on Information Science and Applications* (2017).
+- **Duhoux, Y.** "How Not to Decipher the Phaistos Disc: A Review." *American Journal of Archaeology* 104 (2000), pp. 597–600.
+- **Rendsburg, G.A.** "Someone Will Succeed in Deciphering Minoan: Cyrus H. Gordon and Minoan Linear A." *Biblical Archaeologist* 59 (1996), pp. 36–43.
+- **Rendsburg, G.A.** "On Jan Best's 'Decipherment' of Minoan Linear A." *JANES* (Journal of the Ancient Near Eastern Society) 14 (1982), pp. 79–87.
+- **Nepal, A. and Perono Cacciafoco, F.** "Minoan Cryptanalysis: Computational Approaches to Deciphering Linear A and Assessing Its Connections with Language Families from the Mediterranean and the Black Sea Areas." *Information* 15(2):73 (2024). DOI 10.3390/info15020073.
+- **Revesz, P.Z.** "Establishing the West-Ugric Language Family with Minoan, Hattic and Hungarian by a Decipherment of Linear A." *WSEAS Transactions on Information Science and Applications* 14 (2017), pp. 306–335.
 - **Luo, J., Cao, Y. and Barzilay, R.** "Neural Decipherment via Minimum-Cost Flow: From Ugaritic to Linear B." *Proceedings of ACL* (2019). arXiv:1906.06718.
-- **Gordon, C.H.** "The Semitic Language of Minoan Crete." *Current Trends in Linguistics* (1970). Benjamins.
-- **Palmer, L.R.** "Luvian and Linear A." *Transactions of the Philological Society* (1958).
+- **Gordon, C.H.** "The Semitic Language of Minoan Crete." In Y.L. Arbeitman and A.R. Bomhard (eds.), *Bono Homini Donum*. Benjamins, Amsterdam, 1981, pp. 761–782. DOI 10.1075/cilt.16.47gor.
+- **Palmer, L.R.** "Luvian and Linear A." *Transactions of the Philological Society* 57 (1958), pp. 75–100.
 - **Ventris, M.** "Introducing the Minoan Language." *American Journal of Archaeology* 44 (1940), pp. 494–520.
+- **Anastasiadou, M.** "Names on Roundels? The 'Special' Case of Neopalatial Roundels with Incised Numerals on the Faces." In *The Wor(l)ds of Linear A* (as above, 2025), pp. 35–42.
+- **Duhoux, Y.** "Un inventaire linéaire A de vases: la tablette HT 31." *Minos* 35–36 (2000–2001), pp. 31–62. [Open copy](https://revistas.usal.es/dos/index.php/0544-3733/article/view/16424).
+- **Firth, R.J.** "Further statistical analysis of the personal names used on Crete during the late Bronze Age." *Minos* 39 (2016), pp. 379–400.
+- **Godart, L.** "Du linéaire A au linéaire B." In *Aux origines de l'hellénisme: la Crète et la Grèce. Hommage à Henri van Effenterre*. Paris, 1984, pp. 121–128.
+- **Duhoux, Y.** "Minoan Language or Languages?" In B. Davis and R. Laffineur (eds.), *Νεώτερος. Studies in Bronze Age Aegean Art and Archaeology in Honor of Professor John G. Younger*. Aegaeum 44. Leuven and Liège, 2020, pp. 15–21.
+- **Hallager, E.** "Four inscribed hanging nodules in the Heraklion Museum." *Proceedings of the Danish Institute at Athens* 1 (1995), pp. 9–20.
+- **Karnava, A.** "On sacred vocabulary and religious dedications: the Minoan 'libation formula'." In E. Alram-Stern et al. (eds.), *Metaphysis*. Aegaeum 39. Peeters, 2016, pp. 345–355.
+- **Palaima, T.G.** "Seal-users and script-users / nodules and tablets at LM IB Hagia Triada." In P. Ferioli et al. (eds.), *Archives before Writing*. Turin, 1994, pp. 307–330.
+- **Palmer, R.** "Linear A commodities: a comparison of resources." In R. Laffineur and W.-D. Niemeier (eds.), *Politeia*. Aegaeum 12. Liège, 1995, pp. 133–155.
+- **Perna, M.** "The Roundel in Linear A from Zakro Wc 2 (HM 84)." *Kadmos* 33 (1994), pp. 29–37. DOI 10.1515/kadm.1994.33.1.29.
+- **Pope, M.** "The *cretulae* and the Linear A accounting system." *Annual of the British School at Athens* 55 (1960), pp. 200–210. DOI 10.1017/S006824540001337X.
+- **Schoep, I.** "Tablets and Territories? Reconstructing Late Minoan IB Political Geography through Undeciphered Documents." *American Journal of Archaeology* 103 (1999), pp. 201–221.
+- **Schoep, I.** "The Impact of the Chronological Framework on the Study of Minoan and Mycenaean Writing and Sealing Practices." In *The Wor(l)ds of Linear A* (as above, 2025), pp. 137–150.
+- **Bennett, E.L. Jr.** "Linear A fractional retractation." *Kadmos* 19 (1980), pp. 12–23. DOI 10.1515/kadmos-1980-0104.
+- **Killen, J.T.** "The Minoan documents." *Bulletin of the Institute of Classical Studies* 16 (1969), pp. 162–165.
+- **Hooker, J.T.** "Problems and methods in the decipherment of Linear A." *Journal of the Royal Asiatic Society* 107 (1975), pp. 164–172. DOI 10.1017/S0035869X0013285X.
+- **Schrijver, P.** "Fractions and food rations in Linear A." *Kadmos* 53 (2014), pp. 1–44. DOI 10.1515/kadmos-2014-0001.
+
+## Preprints and Discussions of 2026
+
+- **Bourdeau, D.** Issue 15 at [github.com/mwenge/lineara.xyz](https://github.com/mwenge/lineara.xyz/issues/15) (October 2026), on the seals and the signs of the nodules of Haghia Triada.
+- **di Mino, T.** *Ya Diktu: Grammar of the Minoan Peak Sanctuary Libation Formula*. Preprint, version 2.7 (December 2026). DOI 10.5281/zenodo.24841119. Programs and word lists: [github.com/plasma-ai/kaphtor](https://github.com/plasma-ai/kaphtor).
+- **Gurdzhi, D.F.** *Erasures, not errors: arithmetic discrepancies in Linear A accounting tablets track scribal corrections*. Draft (June 2026), in the deposit *Erasures, not errors: machine-checked arithmetic and the correction record of the Linear A accounting tablets* (version 1.0, July 2026). DOI 10.5281/zenodo.21115703.
+- **Tsirkas, C.** *Auditing the Unread*. Version 0.9.a (August 2026). DOI 10.5281/zenodo.21809415.
+- **Zolden.** *Structure without Reading: a Reproducible Statistical Framework for Linear A*. Preprint, version 1.8 (July 2026), at [github.com/Zolden/DecipherLinearA](https://github.com/Zolden/DecipherLinearA), which also has its lists of words and names in Linear B that this project uses, and in the deposit by Zolden and Claude (Anthropic), *Linear A: a reproducible statistical framework* (version 1.5). DOI 10.5281/zenodo.21262274.
 
 ## Digital Resources
 
 | Resource | URL | Description |
 |----------|-----|-------------|
-| **SigLA** (Signs of Linear A) | [sigla.phis.me](https://sigla.phis.me/) | Open-access palaeographic database of 3,000+ individual signs from 400+ inscriptions. Created by E. Salgarella (Cambridge) and S. Castellan (INRIA Rennes), launched 2020. JSON database, web interface in OCaml→JS. |
-| **lineara.xyz** | [lineara.xyz](https://lineara.xyz/) | 1,800+ inscriptions with interactive word filtering, regex search, scribal analysis, frequency analysis. Related: linearb.xyz. |
+| **SigLA** (Signs of Linear A) | [sigla.phis.me](https://sigla.phis.me/) | Open-access palaeographic database: some 5,000 signs on nearly 800 drawings (2026). Created by E. Salgarella (Cambridge) and S. Castellan (INRIA Rennes), launched 2020. JSON database, web interface in OCaml→JS. |
+| **lineara.xyz** (*Linear A Explorer*, edited by R. Hogan) | [lineara.xyz](https://lineara.xyz/) | The digital corpus that this project uses: 1,721 records, roughly one for each inscribed side or piece, with word filtering, search and counts. Data at [github.com/mwenge/lineara.xyz](https://github.com/mwenge/lineara.xyz); the text goes back to G. Douros's table of the inscriptions. By the same: *Linear B Explorer*, linearb.xyz. |
 | **INSCRIBE Linear A models** | [inscribercproject.com/Linear_A.php](https://www.inscribercproject.com/Linear_A.php) | Interactive 3D model catalogue from the University of Bologna ERC INSCRIBE project; scientific non-profit access, with model datasets all rights reserved. |
 | **pa-i-to Linear A Epigraphic Project** | [paitoproject.it](https://www.paitoproject.it/the-pa-i-to-linear-a-epigraphic-project/) | RTI, 3D, vector-drawing, and palaeographic programme for the Phaistos corpus and related collections; 2D+/3D datasets rights-restricted. |
 | **Mnamon** | [mnamon.sns.it](https://mnamon.sns.it/index.php?page=Scrittura&id=19&lang=en) | Comprehensive reference pages on Linear A with sign lists, examples, bibliography. Scuola Normale Superiore, Pisa. |
-| **John Younger's Linear A Texts** | [academia.edu](https://www.academia.edu/) (multiple PDFs) | Complete transliterations in phonetic transcription, based on GORILA. Checked by J.-P. Olivier. Maintained since March 1994. Previously at University of Kansas servers. |
+| **John Younger's Linear A Texts & Inscriptions in Phonetic Transcription & Commentary** | [archived state of December 2023](https://web.archive.org/web/20231222205430/https://www.people.ku.edu/~jyounger/LinearA/); files since 2024 at [academia.edu](https://kansas.academia.edu/JYounger) | All texts in phonetic transcription, based on GORILA and checked by J.-P. Olivier; first finished in March 1994. The pages at the University of Kansas went offline in early 2024. |
 | **Unicode Linear A block** | U+10600–U+1077F | 341 assigned characters (Unicode 7.0+, June 2014) |
 
 ## General References Consulted
@@ -91,9 +128,9 @@
 | **Alice Kober** (1906–1950) | Brooklyn College | Structural analysis methodology; "Kober's Triplets" |
 | **Michael Ventris** (1922–1956) | Independent | Deciphered Linear B (1952) |
 | **John Chadwick** (1920–1998) | Cambridge | Co-published Linear B decipherment |
-| **Emmett L. Bennett Jr.** (1918–2011) | Cincinnati | Sign numbering system; metrical system |
+| **Emmett L. Bennett Jr.** (1918–2011) | Yale; Texas; Wisconsin–Madison | Sign numbering system; metrical system |
 | **Louis Godart** (b. 1945) | Accademia dei Lincei | GORILA corpus co-author |
-| **Jean-Pierre Olivier** (d. 2019) | CNRS / École Française d'Athènes | GORILA corpus co-author; CHIC co-author |
+| **Jean-Pierre Olivier** (1939–2020) | CNRS / École Française d'Athènes | GORILA corpus co-author; CHIC co-author |
 | **Cyrus Gordon** (1908–2001) | Brandeis / NYU | Semitic hypothesis |
 | **Leonard Palmer** (1906–1984) | Oxford | Luwian hypothesis |
 | **Yves Duhoux** | UCLouvain | Methodological standards; Phaistos Disc |
@@ -102,7 +139,7 @@
 | **John Younger** | University of Kansas | Online corpus; critiques of decipherment attempts |
 | **Ester Salgarella** | Cambridge (St John's College) | SigLA database; script relationship analysis |
 | **Silvia Ferrara** | University of Bologna | Writing systems; fraction signs |
-| **Miguel Valerio** | Barcelona | Fraction signs; Diktaian Master reading |
+| **Miguel Valério** | Barcelona | Fraction signs; Diktaian Master reading |
 | **Peter Revesz** | University of Nebraska-Lincoln | Computational approaches |
 | **Giulio Mauro Facchetti** | — | Tyrsenian hypothesis |
 | **Peter G. van Soesbergen** | — | Hurrian hypothesis |

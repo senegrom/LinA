@@ -1,5 +1,18 @@
 # R683: orthography-preserving onomastic-selectivity calibration
 
+> **Added on 2026-12-24 (R757).** R644 and R683 asked about names of persons
+> alone; the names of places stand on the other side of their tests. On the
+> corrected corpus eleven words of three or more signs are written alike in
+> both scripts. Three of them are names of places (PA-I-TO, SE-TO-I-JA,
+> SU-KI-RI-TA), although place-like words are 45 of the 1,835 compared (p =
+> 0.002, counted afterwards). For names of persons nothing is shown. Six of the
+> other eight stand in the slots of names, but two of the rules behind those
+> slots were written after *da-i-pi-ta* and *ki-da-ro* had been found missing
+> (Zolden 2026); by the rules before that it is four of eight, about as many as
+> chance gives. The verdict below is written into the script and not computed.
+> "Current" on this page means August 2026, and the text is the uncorrected
+> one. What holds today: [`PAPER.md`](../PAPER.md).
+
 R683 asks whether the exact Linear A/Linear B homographs exposed by R682 are
 selectively concentrated in Linear B name slots. It is a standalone calibration
 report, not a new semantic-frame overlay. The current semantic edition/interface

@@ -1,5 +1,7 @@
 # Astra: review, lexical candidates, and research proposals
 
+> **A review of September 2026, whose author the file does not name, kept as it was written. It was answered in [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md), sections 6 and 43. Of its proposals, none of which had been carried out when it was written, the control asked for under A07 was run as R701 and R704, and A09, A11 and A12 were taken up by R747. What holds today: [`PAPER.md`](PAPER.md).**
+
 Date: 2026-09-05. Original review: `e41ddba7f44d0b32ba4387ca81f08488f5d52297` (through R699). Branch base: `9d1eef78cc1e1f39462eeb89914f9ebf55b02d98` (including R700).
 
 ## Scope and status

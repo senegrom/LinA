@@ -1,5 +1,10 @@
 # R681 semantic-frame v3 contract
 
+> **A record of August 2026 (added on 2026-12-24, R757).** The edition that it
+> describes was made from the uncorrected text, and 146 of its 342 fractions
+> stand as two whole numbers. "Current" on this page means August 2026. What
+> holds today is told in [`PAPER.md`](../PAPER.md).
+
 R681 exposes checked R679 alignment-apparatus results in an evidence-first
 interface while preserving the final R680 display-span provenance overlay.
 R679 science is loaded from its pinned JSON and two TSVs; it is not rerun.

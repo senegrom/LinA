@@ -5,6 +5,12 @@ to the checkout.
 
 ## Structural and corpus tools
 
+- `run_here.py` — runs a script or a test from a checkout at any place. The
+  scripts up to r573 name their files by a folder on the author's disk; the
+  runner reads them with the folder of this checkout in its place and changes
+  no script. Started without it from a second checkout on the author's own
+  computer, such a script reads the first checkout and writes into it. (The
+  runner's own text names the later rounds that it does not help.)
 - `repo_audit.py` — entry points, script/result pairing, duplicate round ids,
   Markdown links, and machine-specific paths.
 - `corpus_delta.py` — exact JSON/TSV corpus comparison, changed records and
@@ -14,9 +20,13 @@ to the checkout.
   public lineara.xyz JavaScript without executing JavaScript.
 - `build_corpus_exports.py` — repo-relative replacement for the deleted
   workstation-specific export scripts; regenerates the compact TSV and merged
-  JSON views.
+  JSON views from the text before our corrections. For a table of the corrected
+  texts give it `--inscriptions data/corpus_current/linear_a_current.json`, and
+  with `--tsv` and `--merged` two files of your own.
 
 ```bash
+python tools/run_here.py analysis/r527_arithmetic_error_typology.py
+python tools/run_here.py -m unittest tests.test_r724_theonym_positive_control
 python tools/repo_audit.py
 python tools/repo_audit.py --strict
 python tools/build_corpus_exports.py
@@ -63,5 +73,6 @@ that ran `r617`–`r621` and committed their outputs to `master`
 (`.github/workflows/research-rounds.yml`) was removed in a1661ca (2026-08-13).
 Run the sequence locally, review the changes, and commit accepted outputs by
 hand; the full command list is in `START_HERE.md` ("Maintained commands"). The
-only workflow left, `repo-audit.yml`, runs the unit tests and the structural
-audit.
+only workflow left, `repo-audit.yml`, makes the numbers of `PAPER.md` again and
+compares them with the committed ones, runs the unit tests, and runs the
+structural audit with its check of the links.

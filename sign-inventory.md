@@ -1,5 +1,7 @@
 # Linear A Sign Inventory
 
+> **A working table of April 2026, used by some rounds (R486, R488, R505). It is no edition of the sign list; for signs see GORILA V or SigLA, for what holds today [`PAPER.md`](PAPER.md).** On 24 December 2026 (R757) it was corrected where the corpus contradicted it.
+
 ## Syllabary Grid
 
 Phonetic values are provisional — derived from Linear B correspondences and the homomorphy-homophony principle. Signs marked with `?` have less certain values.
@@ -10,7 +12,7 @@ Phonetic values are provisional — derived from Linear B correspondences and th
 |-----------|-----|-----|-----|-----|-----|
 | — (vowel) | a (*08) | e (*38) | i (*28) | o (*61) | u (*10) |
 | d- | da (*01) | de (*45) | di (*07) | — | du (*51) |
-| j- | ja (*57) | je (*46) | — | — | — |
+| j- | ja (*57) | je (*46) | — | — | ju (*65) |
 | k- | ka (*77) | ke (*44) | ki (*67) | ko (*70) | ku (*81) |
 | m- | ma (*80) | me (*13) | mi (*73) | — | mu (*23) |
 | n- | na (*06) | ne (*24) | ni (*30) | — | nu (*55) |
@@ -20,7 +22,7 @@ Phonetic values are provisional — derived from Linear B correspondences and th
 | s- | sa (*31) | se (*09) | si (*41) | — | su (*58) |
 | t- | ta (*59) | te (*04) | ti (*37) | to (*05) | tu (*69) |
 | w- | wa (*54) | — | wi (*40) | — | — |
-| z- | za (*17) | ze (*74) | — | zo (*20) | — |
+| z- | za (*17) | ze (*74) | — | zo (*20) | zu (*79) |
 
 ### Supplementary/Rare Syllabograms
 
@@ -29,7 +31,7 @@ Phonetic values are provisional — derived from Linear B correspondences and th
 | *22 | pi₂ | Variant of pi |
 | *29 | pu₂ | Variant of pu; appears in the libation formula |
 | *48 | nwa | Complex onset |
-| *56 | pa₂ | Variant of pa |
+| *56 | pa₃ | Variant of pa |
 | *66 | ta₂ / tya | Palatalised t |
 | *76 | ra₂ / rya | Palatalised r |
 | *85 | au | Diphthong |
@@ -37,7 +39,7 @@ Phonetic values are provisional — derived from Linear B correspondences and th
 
 ### Signs Absent from Linear A (present in Linear B only)
 
-AB 12, 14, 15, 18, 19, 25, 32, 33, 35, 36, 42, 43, 48, 52, 62, 63, 64, 68, 71, 72, 75, 83, 84, 85.
+AB 12, 14, 15, 18, 19, 25, 32, 33, 35, 36, 42, 43, 52, 62, 63, 64, 68, 71, 72, 75, 83, 84.
 
 ---
 
@@ -47,21 +49,20 @@ AB 12, 14, 15, 18, 19, 25, 32, 33, 35, 36, 42, 43, 48, 52, 62, 63, 64, 68, 71, 7
 
 | Sign No. | Latin Name | Meaning |
 |----------|-----------|---------|
-| AB 100 | VIR | Person / man |
+| A 100/102 | VIR | Person (Linear B's man and woman in one) |
 | AB 21 | OVIS (also QI) | Sheep (variants for ewe/ram) |
 | AB 22 | CAP (also PI₂) | Goat |
 | AB 23 | BOS (also MU) | Cattle / bovine |
-| — | SUS | Pig |
+| AB 85 | SUS (also AU) | Pig |
 
 ### Dry Commodities
 
 | Sign No. | Latin Name | Meaning |
 |----------|-----------|---------|
 | AB 120 (*120) | GRA | Wheat / grain |
-| AB 121 (*121) | — | Barley |
-| *151 | NI | Figs |
-| *172 | — | Olives |
-| — | CYP | Cyperus |
+| AB 30 (*30) | NI | Figs |
+| AB 122 (*122) | OLIV | Olives |
+| A 303 | CYP | Cyperus (disputed: others take it for a second grain) |
 
 ### Liquid Commodities
 
@@ -76,7 +77,7 @@ AB 12, 14, 15, 18, 19, 25, 32, 33, 35, 36, 42, 43, 48, 52, 62, 63, 64, 68, 71, 7
 |----------|-----------|---------|
 | — | TELA | Cloth |
 | — | GAL | Helmet |
-| *118 | — | Weight (~31.2 kg) |
+| *118 | — | In Linear B the talent, the largest weight (about 29 kg); for Linear A assumed |
 | A400–A418 | VAS series | 18+ vessel ideograms |
 
 ~80% of Linear A's logograms are unique to the script and have no Linear B parallel.
@@ -100,12 +101,13 @@ The system is purely **decimal**. Arithmetic operations are straightforward.
 
 ### Simple Unit Fractions
 
-Values determined by Corazza, Ferrara, Montecchi, Tamburini, and Valerio (2020).
+Values proposed by Corazza, Ferrara, Montecchi, Tamburini and Valério (2021); they take J, E and F as known. A total bears out J (HT 104), the numbers on a wall at Haghia Triada E and F (HT Zd 157+156).
 
 | Sign | Value | Decimal |
 |------|-------|---------|
 | J | 1/2 | 0.500 |
 | E | 1/4 | 0.250 |
+| B | 1/5 | 0.200 |
 | D | 1/6 | 0.167 |
 | F | 1/8 | 0.125 |
 | K | 1/10 | 0.100 |
@@ -125,11 +127,11 @@ Values determined by Corazza, Ferrara, Montecchi, Tamburini, and Valerio (2020).
 
 ### Properties of the System
 
-- Total simple fraction signs: ~17
+- Total simple fraction signs: ~17 by the count of Corazza and others; 16 different ones in this project's corpus
 - Total compound fraction signs: ~30
-- **Base-60 framework**: capable of representing most values of the type n/60
+- **Base-60 framework** (by these proposed values): capable of representing most values of the type n/60
 - Lowest fraction: **1/60**
-- Direct proof for F = 1/8 comes from tablet **HT 8**
+- For E = 1/4 and F = 1/8 the best evidence is the wall graffito HT Zd 157+156 (M. Pope 1960)
 - Awareness of sexagesimal principles also found in Mesopotamian metrology
 
 ---
@@ -142,7 +144,7 @@ Certain syllabograms appear in isolation in administrative documents, indicating
 |------|-----------------|----------|
 | **ku-ro** (*81-*02) | "Total" | Appears at end of number lists; sums verify |
 | **po-to-ku-ro** | "Grand total" | Sums across multiple sections |
-| **ki-ro** | "Deficit" / "owed" | Context of unreceived commodities |
+| **ki-ro** | "Deficit" / "owed" | The usual reading; the sums of three tablets fit it and do not prove it |
 
 ---
 
@@ -152,23 +154,24 @@ Certain syllabograms appear in isolation in administrative documents, indicating
 
 | Code | Site | Code | Site |
 |------|------|------|------|
-| HT | Hagia Triada | PK | Palaikastro / Petsophas |
+| HT | Hagia Triada | PK | Palaikastro |
 | KH | Khania (Chania) | PE | Petras |
-| KN | Knossos | PY | Myrtos Pyrgos |
+| KN | Knossos | PYR | Myrtos Pyrgos |
 | PH | Phaistos | TY | Tylissos |
-| ZA | Zakros | TH | Thera |
+| ZA | Zakros | THE | Thera |
 | MA | Malia | SY | Kato Syme |
-| AR | Archanes / Arkalochori | PR | Prasa |
-| GO | Gournia | AP | Apodoulou |
-| IO | Mount Iouktas | CR | Crete (unspecified) |
-| KE | Kea | MI | Miletus |
+| AR | Arkalochori | PR | Prassa |
+| ARKH | Archanes | AP | Apodoulou |
+| GO | Gournia | CR | Crete (unspecified) |
+| IO | Mount Iouktas | MI | Melos |
+| KE | Kea | MIL | Miletus |
 
 ### Object/Material Type Codes
 
 | Code | Type |
 |------|------|
 | *(number only)* | Clay tablet |
-| Wa | Noduli |
+| Wa | Nodules |
 | Wb | Sealings |
 | Wc | Roundels |
 | Za | Stone vessels (libation tables, etc.) |

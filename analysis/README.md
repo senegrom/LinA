@@ -4,6 +4,12 @@ This directory is the project's experiment ledger. Historical `rNNN_*`
 filenames are stable scientific addresses used by prose, outputs,
 visualisations, and git history. Do not mass-renumber or move them.
 
+The work was done and reviewed by runs of Claude, an AI system made by Anthropic:
+"the lead" is the run that carried out a round, "an independent reviewer" another
+run of the same system, "the user" the owner of the project, who decides. (Who or
+what made most rounds of August 2026, `r617` to `r686`, their commits do not say.)
+No specialist has checked it.
+
 ## Numbering state
 
 - Historical scientific analysis: `r001`–`r573`.
@@ -12,7 +18,7 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r756` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r757` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -36,21 +42,28 @@ standard library.
 
 ## Current endpoint
 
+What holds today is told in [`../PAPER.md`](../PAPER.md). The rounds up to `r709` read the uncorrected
+text; new work reads `data/corpus_current/`.
+
+The verdict labels of R629, R633, R635, R638, R642, R644, R645, R648, R650, R651, R656 to R661, R663,
+R670, R674, R679, R682, R683 and R685 are, wholly or in part, written into the scripts and not computed.
+Cite these rounds by their numbers.
+
 | Round | Role |
 |---|---|
 | `r490` | READ / FUNCTION / OPAQUE baseline machinery |
 | `r503`–`r519` | Direct propose-and-falsify programme; class hypotheses can pass, specific readings do not |
 | `r547` | Damage and survivorship audit |
-| `r559` | Formula/name/number capstone and open residue |
+| `r559` | Formula/name/number capstone and open residue (the capstone is withdrawn: `r747`) |
 | `r563` | 35 pre-registered predictions for genuinely new evidence |
-| `r572` | Current coverage scorecard |
-| `r573` | Current whole-corpus function-level rendering engine |
+| `r572` | Coverage scorecard v3 (its tier FUNCTION is read again by `r747`) |
+| `r573` | Function-level rendering engine of the editions of July and August 2026 |
 | `r617` | Public external corpus delta and frozen-prediction scoring |
 | `r618` | KN Zg 58 fraction-constraint identifiability |
 | `r619` | KN Zg 57 iconographic broad-class transfer |
 | `r620` | Sign/allograph/codepoint layer |
 | `r621` | Recurrence-gated lexical/function follow-up queue |
-| `r623`/`r624` | Literature audit (Davis 2026): class-level replication, lexical failure, terminal `-JE` screen |
+| `r623`/`r624` | Literature audit (B. Davis 2025): the order of the formula comes out again, the readings are neither supported nor refuted (`r757`); terminal `-JE` screen |
 | `r625`–`r628` | `-JE` robustness + negative paradigm/productivity/formula-gap gates |
 | `r629` | FC-H text-only named tests; exact-trigger status corrected by `r632` |
 | `r630` | Compiled-edition adjudication: HT119 reported as GORILA-edition-anchored through the external compilation; pending errata pre-declared; P36 blindness amendment |
@@ -67,49 +80,47 @@ standard library.
 | `r641` | SigLA dating cross-check: 99.3% era agreement; strata and P31 conditionality intact |
 | `r642` | Cretan Hieroglyphic circularity audit: literal `KU-RO` lookup is not independent phonetic evidence |
 | `r643` | Raw-codepoint CH administrative-position screen, scored: 0 corrected candidates; held-out group has 2 corpus attestations but only 1 numeral-rich-screen attestation, still unscoreable |
-| `r644` | LB name-slot homograph screen: no inventory-wide personal-name enrichment detected; toponym channel re-finds the LB-visible anchors + A-KA-TA; 4 new candidates at candidate tier; P37 registered |
-| `r645` | Candidate dossiers: TA-NA-TI and KI-DA-RO strengthen, DA-I-PI-TA holds, A-KA-TA ambiguous; PA-I-TO control shows LA slots cannot separate person from place |
-| `r646` | Residue quality-typed: 76/210 source-contested, 38 damage-on-record; CLEAN hard core 93 tokens ≈ 1.77% of everything written |
+| `r644` | LB name-slot homograph screen: no inventory-wide personal-name enrichment detected; toponym channel re-finds the LB-visible anchors + A-KA-TA; 4 new candidates at candidate tier; P37 registered. It asked about names of persons alone: three of the eleven words shared on the corrected corpus are names of places (`r757`) |
+| `r645` | Candidate dossiers: TA-NA-TI and KI-DA-RO strengthen, DA-I-PI-TA holds, A-KA-TA ambiguous; PA-I-TO control shows LA slots cannot separate person from place. On the corrected corpus one of the four places of TA-NA-TI and one of the two of KI-DA-RO are broken, and how often a word stands in the accounts does not say whether it is the word in Linear B: no candidate is stronger than the others (`r757`) |
+| `r646` | Residue quality-typed: 76/210 source-contested, 38 damage-on-record; CLEAN hard core 93 tokens ≈ 1.77% of everything written. "Clean" is wrong for 20 of them, which the corpus itself marks as broken in its glyph field (`r757`) |
 | `r647` | Five SigLA extraction gaps closed with zero new conflicts; KN 49 gains a SigLA MM IIA dating; all 2026 SigLA documents reconciled |
 | `r648` | R643 role-identifiability audit: semantic operator labels are not identified by the positional score formulae; held-out context is a three-way tie |
-| `r649` | Preregistered raw-codepoint replacement using seven atomic observable position profiles; pending generated raw tables |
+| `r649` | Preregistered raw-codepoint replacement using seven atomic observable position profiles; never run |
 | `r650` | Sign 031 materiality audit: five apparent families, but no support-matched securely ordered bare/+031 paradigm; suffix not identified |
-| `r651` | Davis 2024 pair-overlap audit: CH→LA 32/60 reproduces, but the fixed-inventory null establishes non-random transfer rather than same-language identity |
+| `r651` | Davis 2024 pair-overlap audit: CH→LA 32/60 reproduces. The pairs of signs agree more than chance allows, which does not tell one language from a shared script |
 | `r727` | Davis 2024 against known answers: Greek in Linear B reaches his z ≥ 2 bar against Linear A in 20–36% of 60-pair samples, so the control does not decide (UNRELIABLE); CH→LA sits above 93–98% of them (CH_LA_INTERMEDIATE); the degree-preserving null is underpowered by its registered gate (DEGREE_NULL_UNPOWERED) |
 | `r652` | Master correction queue + live-prediction register (reports/queue/); stroke-edit typology for the five pending numerals |
 | `r653` | CORPUS_TRANSLATION.md edition 4: one adopted edition-anchored correction (HT119 67→68) + source-trust annotation layer (203 records); folds the r654 consensus decision into the readable flagship |
 | `r654` | Consensus-edition branch merged as apparatus (three surfaces; 1 adopted change = the edition-4 HT119 adoption; 0 grade moves); merge review + repairs in `reports/r654/`; blob packaging removed — sources committed plain, hashes preserved; interpretive revision 1 neutralizes the legacy ≈-gloss family (88 entries, 26 records) |
-| `r655` | CLEAN_CORE.md: the 93 clean tokens of the opaque residue on one page; finding — 84/93 bear `*NNN` signs, 0
-multi-sign word candidates (palaeography, not a bilingual); the "uncatalogued"/"hapax" descriptions are corrected by
-`r656`/`r658` |
-| `r656` | Recurrence correction: r559's flag is frequency ≥ 3, so "open" ≠ hapax; 93 clean-core occurrences = 85 exact types (77 hapax, 8 frequency-2) |
+| `r655` | CLEAN_CORE.md: the 93 clean tokens of the opaque residue on one page; finding — 84/93 bear `*NNN` signs, 0 multi-sign word candidates (palaeography, not a bilingual); the "uncatalogued"/"hapax" descriptions are corrected by `r656`/`r658`; since `r757` the script writes the note of corrections at the head of the page |
+| `r656` | Recurrence correction: r559's flag is frequency ≥ 3, so "open" ≠ hapax; 93 clean-core occurrences = 85 exact types (77 hapax, 8 frequency-2). Of the seven repeats on another object five are left in the corrected corpus (`r757`) |
 | `r657` | Historical global-pairing result for seven independent repeats: exact 6/7, broad 7/7, tail 45/135,135 = 1/3,003. R685 supersedes its inferential interpretation because this null does not preserve site/support dependence; all types remain OPAQUE and P38 remains live. |
 | `r658` | Sign-catalogue audit: the frontier is unvalued, not uncatalogued — r620 maps 48/55 sign IDs and 86/93 occurrences; 77/84 tokens fully mapped; seven true crosswalk gaps |
 | `r659` | Numbered-sign ecology and priority ranking for the mapped high-burden signs; P39 |
-| `r660` | Logography-index sensitivity: r530's 0.4492 spans 0.486–0.525 under transparent alternatives; the support gradient is stable, the point estimate is not |
+| `r660` | Logography-index sensitivity: by what one takes the 183 mixed words for, r530's index lies anywhere from 0.449 to 0.525 on the baseline; the support gradient is stable |
 | `r661` | Full-corpus deployment modes for the seven priority signs (mobile compositional / initial base / support-restricted); P40 |
 | `r662` | Historical global held-out sign-deployment classifier (balanced accuracy 0.918, permutation p = 0.0001): the statistic separates its 57/9 control inventories, not a target-specific replication. Its generator/feature ledger is absent; the historical `*118` syllabogram-control-like description is not a sound value and is not robustly promoted by R686. |
-| `r663` | Historical `*118` dossier: DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (terminal-stem p = 0.99; repeated-form p = 0.085); R686 later limits the current deployment interpretation to fail-closed abstention; P41/P42 |
+| `r663` | Historical `*118` dossier: DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (terminal-stem p = 0.99; repeated-form p = 0.085); R686 later limits the current deployment interpretation to fail-closed abstention; P41/P42. The round did not consider that the sign is Linear B's talent (`r757`) |
 | `r664` | Direct multi-source critical alignment: full SigLA Marshal decode, physical-artifact crosswalk, separate sign/boundary/lineation events; its then-unresolved 802/5,144-vs-772/4,942 snapshot result is retained as frozen history and resolved at class level by `r675` |
 | `r665` | Rebuild-only semantic-frame edition: diplomatic tokens, inherited function rendering, five confidence axes, disabled lexical and attachment hypotheses; canonical translation untouched |
-| `r666` | Section-scope audit of all 391 *Further entry for* lines: entity carry 0/76; commodity carry 31/81 and no better than null; no promotion |
+| `r666` | Section-scope audit of all 391 *Further entry for* lines: entity carry 0/76; commodity carry 31/81 and no better than null; no promotion. The test could not have found a carry-over, since it hides a name or sign that the scribe wrote because it changed (`r757`) |
 | `r667` | Target-masked role calibration: negligible effect-size gains, TOTAL_OPERATOR recall 0, all 93 clean-core targets ABSTAIN |
 | `r668` | Linear B positive control for masked one-terminal-edit value recovery: 38/40 held-out top-1, 38/38 selective accuracy; exact overlap diagnostic-only |
-| `r669` | Frozen deployment to all 22 eligible Linear A numbered signs × 61 values: zero provisional candidates after object/form holdout and global Holm control |
-| `r670` | Sign-blind structural-domain robustness: clay LOSO control passes; frozen vessel/sealing transfer fails; degree-preserving CH↔LA test abstains because committed aggregates lack pair/domain metadata |
+| `r669` | Frozen deployment to all 22 eligible Linear A numbered signs × 61 values: zero provisional candidates after object/form holdout and global Holm control. Only `*301` could have passed: the rule asks for support from 16 words, and the other 21 signs stand in 2 to 14 usable ones (`r757`) |
+| `r670` | Sign-blind structural-domain robustness: clay LOSO control passes; the transfer to sealings fails; that to vessels was not tested: 24 of the 37 "vessels" with a number are the tablets of Zakros, which the digital text calls stone vessels, and the 13 others are fewer than the 20 that the round asks for (`r757`); degree-preserving CH↔LA test abstains because committed aggregates lack pair/domain metadata |
 | `r674` | Lexical-provenance audit: 849 legacy non-`NONE` lexical-semantic lines, zero typed lexical references; no lexical claim is promoted |
 | `r675` | SigLA snapshot mismatch audit: the tracked 772-document/4,942-attestation payload is fully traversed; the absent historical 802/5,144 generated snapshot is superseded and its exact record-level delta is unreconstructable |
 | `r676` | Transcription-confidence calibration: content-only comparison finds zero overstatements; 80 combined line-local `HIGH` labels become `MEDIUM` because their sign content agrees but lineation differs |
-| `r677` | Cross-witness structural-invariance gate: (611 exact + 13 boundary-preserving) / 781 = 0.799; 157 substitutions enter a review-only queue, so the gate fails and semantics do not change |
+| `r677` | Cross-witness structural-invariance gate: (611 exact + 13 boundary-preserving) / 781 = 0.799; 157 substitutions enter a review-only queue, so the gate fails and semantics do not change. Only 48 of the 157 have other signs; the rest are marks of doubt, codes and word divisions (`r679`) |
 | `r678` | Historical six-axis evidence-first semantic-frame v2: its legacy physical-placement construct is `HIGH`/`MEDIUM`/`NONE` = 343/829/2,741; clears all 849 unsupported lexical semantics with no promotion or canonical rewrite |
 | `r679` | Source-family and alignment-apparatus calibration: the aligned computational layers are dependent, with 0 independent epigraphic witnesses directly inspected; strict encoded ordinal lineation—not direct physical placement—is 192/980/2,741 HIGH/MEDIUM/NONE; all 157 review rows remain review-only |
 | `r680` | Typed display-to-diplomatic provenance: 897 slots on 849 lines receive exact span links; status 91 exact / 3 boundary / 48 variant / 662 baseline-only / 93 no token-level comparison; lexical evidence remains empty |
 | `r681` | Semantic-frame v3: activates encoded ordinal lineation, preserves the R678 placement construct only as legacy provenance, attaches 157 transcription/apparatus-review annotations, and reverses exactly through R680 to R678 |
 | `r682` | Typed onomastic provenance: 29 references on 19 exact token spans / 11 surfaces under the controlling R644 null; zero new person/place resolutions, optional bundles disabled, imported anchors upstream-status-only, and no lexical or entity-class claim promoted |
-| `r683` | Standalone onomastic-selectivity calibration: total homographs 13 versus permutation mean 2.438690 (`p=0.000019999800`), but union/both name selectivity remains undetected (`p=0.115698843012` / `0.141268587314`); the source-specific split is non-robust, 12 refs occupy 11 artifacts, and cross-site validation is 0/6 |
-| `r684` | Current semantic edition/interface: overlays R682 directly with typed evidence and blockers at all 93 clean-frontier occurrences (85 types / 84 artifacts); every target remains OPAQUE/ABSTAIN and semantic mutations are zero |
+| `r683` | Standalone onomastic-selectivity calibration: total homographs 13 versus permutation mean 2.438690 (`p=0.000019999800`), but union/both name selectivity remains undetected (`p=0.115698843012` / `0.141268587314`); the source-specific split is non-robust, 12 refs occupy 11 artifacts, and cross-site validation is 0/6. The names of places count as other words here, as in `r644` (`r757`) |
+| `r684` | The last semantic edition/interface of the series, made from the uncorrected text; 146 of its 342 fractions stand as two whole numbers (`r757`). It overlays R682 directly with typed evidence and blockers at all 93 clean-frontier occurrences (85 types / 84 artifacts); every target remains OPAQUE/ABSTAIN and semantic mutations are zero |
 | `r685` | Standalone post-discovery site-conditioned calibration of R657: primary exact-site-pair-stratum exact/broad/joint tails 3/15 = 0.2; named sensitivities 9/1575 = 1/175, 15/1575 = 1/105, and 15/105 = 1/7; no minimum-p selection, combination, edition field, or promotion |
-| `r686` | Latest standalone post-discovery artifact/site deployment-transport audit: the primary method control passes (minimum BA 0.887804878049; 0/100,000; add-one p 0.000009999900; Wilson upper 0.000038413113), but the strict 42=39/3 non-HT support panel fails named-logogram recall at 1/3. Status `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`; all seven targets remain reported, five linked R684 refs remain OPAQUE/ABSTAIN, and no class/value/function/reading/translation is promoted. |
+| `r686` | Latest standalone post-discovery artifact/site deployment-transport audit: the primary method control passes (minimum BA 0.887804878049; 0/100,000; add-one p 0.000009999900; Wilson upper 0.000038413113), but the strict 42=39/3 non-HT support panel fails named-logogram recall at 1/3 (it took the tablets of Zakros for stone vessels and says nothing of `*118`: `r757`). Status `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`; all seven targets remain reported, five linked R684 refs remain OPAQUE/ABSTAIN, and no class/value/function/reading/translation is promoted. |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). R648–R651 produce
 no promotion and are summarized in
@@ -117,7 +128,7 @@ no promotion and are summarized in
 R679's source ancestry, dependence diagnostic, review queue, and claim ceiling
 are documented in
 [`../docs/R679_SOURCE_FAMILY_ALIGNMENT.md`](../docs/R679_SOURCE_FAMILY_ALIGNMENT.md).
-The current claim-safe semantic edition/interface is R684, documented in
+The last claim-safe semantic edition/interface of August 2026 is R684, documented in
 [`../docs/R684_TYPED_OPAQUE_FRONTIER.md`](../docs/R684_TYPED_OPAQUE_FRONTIER.md)
 and validated by its closed
 [`R684 schema`](../docs/schemas/r684_semantic_frame_v3_frontier.schema.json).
@@ -168,11 +179,14 @@ once the operator words are removed, and R695 closes the register
 sub-inventory lead after variant collapsing and length matching. R696–R699
 take the onomastic bridge further and find where it stops: stem-level name
 equations were called chance (R696, FDR 0.77; by made-up words that copy the
-tested ones, so that whole words do recur after all: R750), masked-sign recovery through
+tested ones, so that the whole words had to be counted anew: R750, R757), masked-sign recovery through
 agreeing Linear B names fails its control (R697), document-conditioned
 variation is indeterminate on this corpus (R698), and a Knossos-versus-
-mainland gradient is not detectable (R699) — the bridge carries name-forming
-elements and some whole words, but no signs. R700 generates the Reading Edition
+mainland gradient is not detectable (R699). So no sign gets a sound in this way.
+Whether the words begin like the names in Linear B is open (R757: the result
+hangs on a few entries of the lists, and the test does not recognise names that
+are new to it); the whole words written alike are a hint and no more (three by the
+first rules of the lists, p = 0.07). R700 generates the Reading Edition
 (`CORPUS_TRANSLATION_2026_09.md`): a plain-English, calibrated reading of
 every inscription over edition 4, carrying the R692/R696 onomastic marks.
 R701 replaces R693's defective surrogate sampler (Astra review, A07) with a
@@ -209,8 +223,9 @@ controls of R706 show why: that bias is Greek common vocabulary. They also
 show that R692 Q6's contrast holds names against names (Greek names carry the
 closed-ending signature at Linear A's size in 30/30 subsets; Linear A
 name-slot words do not). R707 applies that rule to R690 and R687. Greek names
-alternate final vowels in a structured way (p = 0.0004; detectable at Linear
-A's size 98.5% of the time), Linear A's alternations stay flat, and the
+alternate final vowels in a structured way (p = 0.0004; a table as uneven would be seen at Linear A's size in about
+nine of ten cases, the preference for a and o alone in four to six of ten: R757;
+R707 had 98.5%), Linear A's alternations stay flat, and the
 consonant-series benchmark is the same for names (R690_GENRE_ROBUST). R708
 collates R703's lead against the printed edition (GORILA I 134–135, 154–155).
 HT 95b's damaged line holds one illegible sign without a quantity, so the
@@ -1367,8 +1382,7 @@ C13 is read with the words that hold a lost sign set aside (171 tokens, 3.7%), w
 the repository: where the folder of R712's sandbox lies inside it, as each cache does by default, the sandbox cannot
 make the folder for a source's writes, and the source fails at its first write (found in the review after the run;
 shown on a made-up repository and, with the real R572, in a copy of this one; not tried in the repository itself), and
-a capture that R742 makes there is kept though its run failed. By the user's answer of 2026-12-19 the sandbox stays as
-it is, with this note. `r745_after_the_run.py` was written after the first review of the round's documents, rewritten
+a capture that R742 makes there is kept though its run failed. By the user's answer of 2026-12-19 the sandbox stays as it is, with this note. Nor does it hold in a second checkout on the same machine: the old scripts name the first checkout by its fixed path, so that they read its uncorrected corpus in place of the corpus under test and write their results into it, and the manifest shows no error (tried with a stand-in on 2026-12-24). Start R712, R713, R716, R745 and the adoption rounds only from the checkout that lies under that path. `r745_after_the_run.py` was written after the first review of the round's documents, rewritten
 after the second and mended after the third and the fourth; nothing in it has a weight. Its part A lists, from the
 registered report, bases that moved without a change of status (C06's 23 pairs for 77; the two openers of C20; C21's
 bridging names; the pairs of C22's test H3; the per-test words of C29) and two distances to a line. Its part B takes
@@ -1705,17 +1719,19 @@ their seal) and writes `reports/r749/seals_of_the_nodules.json` and its results 
 where the page is at hand.
 
 `r750_short_paper_numbers.py` (post hoc) makes the numbers of the short paper, `PAPER.md`, and the sentences that carry
-them: on the current corpus with the functions of the source rounds (R462, R490, R527, R547, R687, R696, R747), and
-else from the committed reports of R688, R696, R711, R724, R744, R745, R747, R748 and R749. It counts for the first
+them: on the current corpus with the functions of the source rounds (R462, R490, R527, R547, R687, R696, R747,
+R753), and else from the committed reports of R688, R696, R711, R724, R744, R747 to R749, R751, R753 to R755 and R757. It counts for the first
 time how many tokens of R747's class part are the six common signs on sealings, how many totals agree by the plain list
-and what chance gives for the same lists, how often a word stands before the sign for goods by a plain rule, how many
-counted rows have a known sign for what is counted, R687's pairs with each sign keeping the number of its pairs, where
-R691 had let a sign be paired with itself, and the words written alike in both scripts, whole, where R696's surrogates
-had copied the beginnings of the tested words. It writes `reports/r750/short_paper_numbers.json` and its results text
-in under half a minute. `tests/test_r750_short_paper.py` makes the report again, tries each count on small inputs, and
-holds the paper to the sentences in both directions; it also holds README, ABSTRACT, FINDINGS and STATE to the headline
-that the user decided on 2026-12-22, and README and the paper to have no number for a language family. (`r543_…py`,
-which is not used here, stops on the current corpus since R746 wrote Arkhanes for Arkhalkhori.)
+and how many if they are exchanged among the lists, how often a word stands before the sign for goods by a plain rule,
+how many counted rows have a known sign for what is counted, R687's pairs with each sign keeping the number of its
+pairs, where R691 had let a sign be paired with itself, and the words written alike in both scripts, whole, where
+R696's surrogates had copied the beginnings of the tested words. It writes `reports/r750/short_paper_numbers.json` and
+its results text in some minutes. (Corrected by R757: it had not seen a word beside a break, and its chance level for
+the totals was made of the hits themselves; the head of the script says what else changed.)
+`tests/test_r750_short_paper.py` makes the report again, tries each count on small inputs, and holds the paper to the
+sentences in both directions; it also holds README, ABSTRACT, FINDINGS and STATE to the headline that the user decided
+on 2026-12-22, and README and the paper to have no number for a language family. (`r543_…py`, which is not used here,
+stops on the current corpus since R746 wrote Arkhanes for Arkhalkhori.)
 
 `r751_words_in_both_scripts.py` (registered: `../docs/R751_WORDS_IN_BOTH_SCRIPTS_REGISTRATION.md`) asks whether Linear
 A's words stand in Linear B more often than their signs alone would give. It needs `LINA_NORTHEURALEX` (R748's two
@@ -1744,6 +1760,21 @@ safely a fraction tells on the known rows that something was measured. It takes 
 `r756_shares_at_khania.py` (post hoc, an observation) lists the places where a count is followed by an amount of a
 measured thing, and asks whether the share of one is the same in several of them. It does not test the values of the
 fraction signs.
+
+`r757_names_and_endings_again.py` (post hoc) counts again what the short paper says of names and endings: R748's lean by
+the list of names, with six entries that name no person put to the other words, and with three names added that one list
+has missed; the same test on real names of Linear B; R750's words that are written like names, by the first rules of the
+lists; R751's count with one reading changed; what the two tests of the endings see in Linear B's names and in its other
+words, also if some signs are misread; and how much the last vowel stands out in Linear A and in 99 other languages (this
+part needs `LINA_NORTHEURALEX` and is otherwise taken from the report). It runs some ten minutes and writes
+`reports/r757/names_and_endings_again.json` and its results text. The table `reports/r757/held_against_the_print.tsv`
+lists the pages of the printed edition that the corpus was held against. Since this round R750, R755 and R756 read the
+corpus through R750's `prepared()`, for which a word beside a break is the word.
+
+`r757_counts_behind_the_notes.py` (post hoc) makes the counts that stand in the notes of 24 December 2026 in the older
+documents and in no other round: animals, the formula's find places, Khania's roundels, \*118 and wool, what is left of
+R646's clean tokens, the fractions that R665's pattern cuts in two, R547's comparison with the breaks taken off, the words
+in -JE, the nodules by place, and the kinds of signs. Its test holds the documents to them. It takes some seconds.
 
 ## Cretan Hieroglyphic legacy guard
 

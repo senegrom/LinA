@@ -7,9 +7,9 @@ something. People, animals and pieces of cloth come in whole numbers; grain, oil
 measured, and their numbers often have a fraction (R431). So a fraction gives a measured thing away, also where no
 sign stands. How safely, is seen on the rows whose goods are known; how often, on the others.
 
-The rows and the known signs are those of R750's counted_rows(): every row with a number on a tablet or bar, without
-those that begin with KU-RO or PO-TO-KU-RO; the sign stands in the row, or in the heading just above it. The first
-known sign of the row (else of the heading) gives the kind:
+The rows and the known signs are those of R750's counted(): every row with a number on a tablet or bar, without totals
+and what goes on with them; the sign stands in the row, or in a whole heading above it. The first known sign of the row
+(else the heading's) gives the kind, by its first part that is one:
   COUNTED    people, animals, cloth
   MEASURED   grain, oil, wine, figs, olives, cyperus and the other spices
   OTHER      drawn vessels (they stand for what they hold as well as for themselves) and all other known signs
@@ -27,6 +27,10 @@ a word is not the name of one of the people that are counted. It may name a plac
 charge, or be a word for the entry itself, as A-DU seems to be, which heads lists of every kind and is left out, like
 the words of the accounts themselves.
 
+Corrected on 2026-12-24 (R757): the corpus is read by R750's prepared(), so that a total beside a break is a total and
+a number is told by its glyphs; and a heading has to be whole. Before, five broken totals stood among the rows, HT 85a's
+66 people as a row of its own, and 51 rows had their goods from a heading that breaks off or from one long past.
+
 Usage: r755_counted_or_measured.py     (standard library only; some seconds)
 """
 from __future__ import annotations
@@ -43,7 +47,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT_JSON = ROOT / "reports" / "r755" / "counted_or_measured.json"
 OUT_RESULTS = ROOT / "analysis" / "r755_counted_or_measured_results.txt"
 KINDS = {
-    "COUNTED": {"people": r"VIR|MUL", "animals": r"\*2[1-3][FM]|OVIS|CAP[mf]?|BOS[mf]?|SUS", "cloth": r"TELA?"},
+    "COUNTED": {"people": r"VIR|MUL", "animals": r"\*2[1-3][FM]|QI|MU|AU|OVIS|CAP[mf]?|BOS[mf]?|SUS",
+                "cloth": r"TELA?"},
     "MEASURED": {"grain": r"GRA|FAR", "oil": r"OLE", "wine": r"VIN[ab]?|\*131[BC]?", "figs": r"NI|FI[CG]",
                  "olives": r"\*?OLIV", "spices": r"CYP|AROM|CROC"}}
 PATTERNS = [(kind, name, re.compile(f"(?:{p})(?:\\+.*)?")) for kind, names in KINDS.items()
@@ -60,7 +65,10 @@ def _load(name: str, rel: str):
 
 
 def kind_of(sign: str) -> tuple:
-    return next(((kind, name) for kind, name, p in PATTERNS if p.fullmatch(sign)), ("OTHER", "other signs"))
+    """The kind and the name of the goods, by the sign or by the first of the later parts of a '+' that is one."""
+    parts = [sign, *sign.split("+")[1:]] if "-" not in sign else [sign]
+    return next(((kind, name) for part in parts for kind, name, p in PATTERNS if p.fullmatch(part)),
+                ("OTHER", "other signs"))
 
 
 def has_a_fraction(row: list) -> bool:
@@ -74,7 +82,8 @@ def table(layer: dict, r490, r750, signs) -> list:
     for rid, rec in layer.items():
         if rec["support"] not in r750.TABLETS:
             continue
-        heading, part, broken = None, 0, [[]]
+        said = {i: sign for i, _, sign, _ in r750.counted(rec, r490, signs)}
+        part, broken, i = 0, [[]], -1
         for t in rec["transliteratedWords"]:                       # rows(), but the ruled lines are kept
             if t == "\n":
                 broken.append([])
@@ -85,14 +94,11 @@ def table(layer: dict, r490, r750, signs) -> list:
             part += "—" in tokens
             if not row:
                 continue
-            sign = next((t for t in row if signs.known(t)), None)
-            if not any(map(r490.is_numeral, row)):
-                heading = sign
-            elif row[0] in ("KU-RO", "PO-TO-KU-RO"):
+            i += 1
+            if row[0] in ("KU-RO", "PO-TO-KU-RO"):
                 part += 1
-            else:
-                named = sign or heading
-                kind, name = kind_of(named) if named else (None, "")
+            elif i in said:
+                kind, name = kind_of(said[i]) if said[i] else (None, "")
                 out.append((rid, part, kind, name, has_a_fraction(row)))
     return out
 
@@ -136,27 +142,22 @@ def with_people(layer: dict, r490, r750, signs, r527) -> dict:
     the heading above it."""
     people, rows = collections.defaultdict(list), collections.defaultdict(set)
     for rid, rec in layer.items():
-        heading = None
-        for row in r750.rows(rec, r490) if rec["support"] in r750.TABLETS else []:
-            sign = next((t for t in row if signs.known(t)), None)
-            if not any(map(r490.is_numeral, row)):
-                heading = sign
-            elif row[0] not in ("KU-RO", "PO-TO-KU-RO"):
-                number, _, _ = r527.parse_quantity(row, "full")
-                several = (sign or heading) and kind_of(sign or heading)[1] == "people" and number is not None and (
-                    number >= 2 and number == int(number))
-                for w in row:
-                    if signs.word(w) and w != "A-DU":
-                        rows[w].add(rid)
-                        if several:
-                            people[w].append([rid, int(number), "row" if sign else "heading"])
+        for _, row, sign, where in r750.counted(rec, r490, signs) if rec["support"] in r750.TABLETS else []:
+            number, _, _ = r527.parse_quantity(row, "full")
+            several = sign and kind_of(sign)[1] == "people" and number is not None and (
+                number >= 2 and number == int(number))
+            for w in row:
+                if signs.word(w) and w != "A-DU":
+                    rows[w].add(rid)
+                    if several:
+                        people[w].append([rid, int(number), where])
     return {w: {"people": x, "elsewhere": sorted(rows[w] - {rid for rid, *_ in x})} for w, x in sorted(people.items())}
 
 
 def build() -> dict:
     r750 = _load("r750_for_r755", "analysis/r750_short_paper_numbers.py")
     r490 = r750.r747._load("r755_r490", "analysis/r490_decipherment_scorecard.py")
-    layer = json.loads(r750.r747.CURRENT.read_text(encoding="utf-8"))
+    layer = r750.prepared(json.loads(r750.r747.CURRENT.read_text(encoding="utf-8")), r490)
     signs = r750.Signs(layer, r490)
     rows, by_r750 = table(layer, r490, r750, signs), r750.counted_rows(layer, r490, signs)
     known, r527 = known_case(rows), _load("r527_for_r755", "analysis/r527_arithmetic_error_typology.py")

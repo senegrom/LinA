@@ -1,5 +1,7 @@
 # CLEAN CORE RECURRENCE — R656 correction and audit
 
+> **Counted in August 2026 on the uncorrected text.** Two of the seven repeats on independent objects do not hold in the corrected corpus: ARKH Zc 8 and FO Zc 1 are one object entered twice, and `PU2` is a piece of a word at both places. Five are left. Four of these come from one site each, with neighbouring numbers, so that their keeping to one kind of support says little (R685). What holds today: [`PAPER.md`](PAPER.md).
+
 R655's 93 entries are **token occurrences**, not 93 corpus-hapax types. 
 The registered R559 recurrence gate activates only at frequency three, so 
 the open-and-opaque stream permits types occurring once or twice.

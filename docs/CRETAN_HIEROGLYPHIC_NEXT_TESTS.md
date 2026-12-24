@@ -11,6 +11,9 @@ or final, immediately pre/post numeral, and isolated-sign-group document. The
 `KU-RO`-annotated group is held out. A pass may name only the observable
 profile.
 
+*Never run (noted on 2026-12-24, R757): R649 stands as
+PREREGISTERED_NOT_SCORED.*
+
 ## 2. Degree-preserving cross-script null
 
 Reanalyse the 2024 CH↔Linear A pair-overlap result while preserving each sign's

@@ -402,6 +402,8 @@ def suggestion_training_corpus(
 
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
+    if not args.candidate.is_file():
+        raise SystemExit(f"R620: {args.candidate} is missing; START_HERE.md has the download")
     corpus = json.loads(args.corpus.read_text(encoding="utf-8"))
     if not isinstance(corpus, dict):
         raise ValueError("corpus must be a JSON object")

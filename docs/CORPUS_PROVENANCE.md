@@ -1,5 +1,10 @@
 # Corpus provenance and identifier policy
 
+The work on the corpus was done and reviewed by runs of Claude, an AI system
+made by Anthropic: "the lead" is the run that carried out a round, "the
+reviewer" another run of the same system, "the user" the owner of the project,
+who decided where the text says so. No specialist has checked it.
+
 ## Computational baseline and current corpus
 
 The frozen baseline is
@@ -222,12 +227,12 @@ Tzachili 2006, and Pelon's pages 575-582 (no page image; of pp. 575-576 the kept
 HTML has the text, as said above). For the first (SMEA 37, 1996, 7-46) the
 publisher's archive, the journal's old site `smea.isma.cnr.it`, was asked on
 2026-11-29: each of five requests was answered with an expired certificate, and
-the certificate check was not bypassed (a fetch with the check switched off was
-refused by the session's permission check and not retried). The Wayback
+the certificate check was not bypassed (a fetch without the check was refused and
+not repeated). The Wayback
 Machine's index of that host (prefix queries: 1,798 addresses, 388 of them PDF
 files; the queries for its `www.` name failed) has two files with the first
 author's name, both of other articles, and none with the second author's name,
-"Petras" or the year in its address. By the fetch agent's report the institute's
+"Petras" or the year in its address. By the notes of that search the institute's
 page on the journal links no volume of the old series, and the new series' site
 answered 403. Nothing was downloaded; the record is
 `smea_1996/lookup_log_2026-11-29.txt` under the round's inputs. The errata
@@ -375,6 +380,18 @@ Protonotariou-Deilaki 1990, for ARG Zg 1; and Macdonald and Schoep 1992 and Scho
 files the committed reports stand, and the test that needs Younger's page skips. R746's adoption writes its test layers
 into `data/intake/local/r746_layers`, as R743's does, and its run caches are under `LINA_R746_RUNS`.
 
+The rounds since, R747 to R757, changed no record of the corpus. Some of them
+read word lists or texts from elsewhere, through an environment variable; none
+of these is committed, and without them the committed reports stand and the
+tests that need them skip. R748, R751 and R757 read the words of other
+languages in NorthEuraLex 0.9 (`LINA_NORTHEURALEX`), R754 five word lists of
+T. di Mino's kaphtor (`LINA_LEXICA`), R749 Younger's page of 2023
+(`LINA_R736_INPUTS`), and R747 the digital texts of linearb.xyz
+(`LINA_LINEARB_JS`). For R757 36 sides were held against the printed page
+(`reports/r757/held_against_the_print.tsv`). The addresses, terms and hashes of
+all sources stand in the register,
+[`corpus_sources.tsv`](../data/provenance/corpus_sources.tsv).
+
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
 crosswalk.
@@ -441,10 +458,12 @@ source changes through named downstream tests before considering promotion.
   seven published-drawing checks, two static photograph/facsimile checks, and
   zero direct 3D visual checks.
 - **Current SigLA correction witness.** `r636` rechecked the current public
-  database and drawings under CC BY-NC-SA 4.0. It commits no database or image,
-  only source hashes and factual mappings. The resulting overlay identifies 18
-  exact AB21/AB22 family-level corrections across 14 documents; M/F suffixes
-  are retained because SigLA adjudicates the family, not those variants.
+  database and drawings under CC BY-NC-SA 4.0. The round itself added no
+  database or image, only source hashes and factual mappings (SigLA's own file
+  has been in [`data/sigla/`](../data/sigla/README.md) since May 2026). The
+  resulting overlay identifies 18 exact AB21/AB22 family-level corrections
+  across 14 documents; M/F suffixes are retained because SigLA adjudicates the
+  family, not those variants.
 - **R664 direct source-critical witness.** The repository's committed
   `data/sigla/database.js` is now decoded as its actual OCaml-Marshal payload,
   rather than estimated from strings. It yields **772 map documents and 4,942
@@ -601,7 +620,8 @@ panels, while R679 exposure sensitivity excludes all **111** queue-represented
 records before reapplying eligibility. R686's primary method control passes
 (minimum balanced accuracy **0.887804878049**; **0/100000**; add-one
 **p = 0.000009999900**; Wilson upper **0.000038413113**), but the strict
-42-control support panel fails named-logogram recall at **1/3**. Status is
+42-control support panel fails named-logogram recall at **1/3** (it took the
+tablets of Zakros for stone vessels and says nothing of `*118`: R757). Status is
 `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`; R662's historical `*118`
 description is not robustly promoted/current, no sign class/value/reading/
 function/translation is promoted, and five R684 refs remain
@@ -673,6 +693,36 @@ The 107-document edition statement cannot be compared arithmetically with the
 1,721 database-record count: the two sources use different units and
 segmentation rules. Only the artefact-level crosswalk can determine additions,
 joins, splits, aliases, and doubtful texts.
+
+## Montecchi 2019: a source that has not been collated
+
+B. Montecchi, *Contare a Haghia Triada. Le tavolette in lineare A, i documenti
+sigillati e il sistema economico-amministrativo nel TM IB* (Incunabula Graeca
+107, Rome 2019; in the archive of the CNR under CC BY-NC-ND 2.5), treats the
+tablets and the sealed documents of Haghia Triada at length. Beside the
+editions it rests on an examination of 22 tablets (HT 1, 18, 20, 21, 27, 38,
+42[+]59, 94, 95, 97, 100, 104, 109, 115, 116, 119, 120, 123 and 130 at
+Heraklion, HT 29, 114 and 118 in Rome) and of many sealings (p. 3, n. 13). The
+corpus has been held against it in single places only. These differences are
+known:
+
+- **HT 53** (pp. 130–132). The book prints for the first time the drawing that
+  F. Halbherr made in 1903, just after the tablet, as Halbherr noted beside it, had
+  almost dissolved in the washing. The drawing shows more than the edition
+  could read, and most lines of the new transcription differ from the records
+  HT 53a and 53b.
+- **HT 97a .3 and HT 120 .6** (pp. 328–329): PA-I-NE for PA-I-TO on the first;
+  on the second the last sign may be TO or NA.
+- **HT 123a .4 and .5** (pp. 147–148): KI-RO 2 X where the record has X alone;
+  and 4 X for 4 A, which the edition's apparatus gives too (this one is an open
+  variant of the record).
+- **HT Wa 1562–1576** (p. 279): the sign on these fifteen nodules, KU in the
+  edition, may be SI.
+- **ZA Zb 3** (p. 109, n. 429): 22 units of wine and not 32, the highest stroke
+  being probably a crack in the clay.
+
+None of this is adopted. Whether a round is made of the book is for the user to
+decide (`docs/REEVALUATION_2026_09.md`, section 46, lead 16).
 
 ## KN Zg 57 and KN Zg 58
 

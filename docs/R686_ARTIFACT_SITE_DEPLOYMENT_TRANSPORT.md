@@ -1,5 +1,14 @@
 # R686: artifact/site-conditioned deployment transport
 
+> **A record of August 2026 (added on 2026-12-24, R757).** It was made from the
+> uncorrected text and took the 44 tablets of Zakros for stone vessels, as the
+> digital text has them. So the table of supports below is wrong (24 of the 26
+> places of `*118` are on tablets), and the panel that failed compared tablets
+> partly with tablets. With the right supports `*118` stands on two other
+> objects outside Haghia Triada, where the round asks for five: that panel can
+> say nothing of it (counted afterwards). "Current" on this page means August
+> 2026. What holds today is told in [`PAPER.md`](../PAPER.md).
+
 > **Standalone post-discovery falsification audit.** R686 is not a semantic
 > edition, an edition overlay, a decipherment, or a sign-class assignment.
 > [`R684`](R684_TYPED_OPAQUE_FRONTIER.md) remains the current semantic

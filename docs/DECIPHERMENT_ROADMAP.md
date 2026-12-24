@@ -1,12 +1,19 @@
 # Decipherment programme after r573
 
+> **The programme of August 2026, kept as its record.** What holds today is told in
+> [`PAPER.md`](../PAPER.md). All rounds on this page read the text as it stood before our
+> corrections; new work reads `data/corpus_current/`. Some sentences that later rounds have
+> corrected are marked; for the others see [`START_HERE.md`](../START_HERE.md), "The record", and
+> the end of [`FINDINGS.md`](../FINDINGS.md).
+
 ## Strategic conclusion
 
 The project has already run broad language-family, etymological, and phonetic
 proposal batteries on the frozen 1,721-record corpus. Structural and class-level
 hypotheses sometimes survive controlled nulls; specific lexical readings of
-opaque forms have not. Repeating unconstrained cognate searches would increase
-the look-elsewhere problem faster than it increases information.
+opaque forms have not (most of those tried could not have: R688). Repeating
+unconstrained cognate searches would increase the look-elsewhere problem faster
+than it increases information.
 
 The next programme therefore used **new or revised evidence under a frozen
 model**. Its first phase is `r617`–`r621`; registered formula/morphology controls
@@ -32,26 +39,26 @@ the candidates.
 | `r619` | KN Zg 57 iconographic adjunct hypotheses tested out-of-sample against frozen corpus compounds | PA→vessel and KA→textile are underpowered. RU→vessel is strongly enriched at token level but occurs on only **one distinct vessel base**, so it remains a clustered follow-up lead rather than a semantic reading. |
 | `r620` | Empirical transliteration ↔ Unicode-codepoint crosswalk, ambiguity flags, and manual KN Zg 57/58 observations | **267 rows / 260 labels / 262 codepoints**; seven one-to-many label mappings and five many-to-one codepoint mappings are retained rather than collapsed. Nine of ten KN Zg 57b glyphs receive provisional suggestions from training data that excludes all KN Zg 57/58 records. |
 | `r621` | Recurrence-threshold queue and six-gate lexical promotion audit | **0 evidence increases / 0 threshold crossings / 0 function retests / 0 READ candidates / 0 promotions.** |
-| `r623`–`r624` | Direct audit of the 2026 offering-formula and terminal `-JE` proposals | Formula order is real (16 documents / 50 comparisons / 0 inversions); `-JE` is an unnamed non-counted edge/relational candidate, not a named case or reading. |
-| `r625`–`r628` | Source robustness, deletion grammar, morphology/productivity, isolated-label, and formula-gap controls | No general paradigm, productive affix, gap token, or isolated-label meaning passes all registered gates; global held-out productivity is 0/100. |
+| `r623`–`r624` | Direct audit of the 2026 offering-formula and terminal `-JE` proposals | Formula order is real (16 documents / 50 comparisons / 0 inversions); `-JE` is an unnamed non-counted edge/relational candidate, not a named case or reading. (On the corrected corpus five words end in `-JE`, each once: too little for an ending, R757.) |
+| `r625`–`r628` | Source robustness, deletion grammar, morphology/productivity, isolated-label, and formula-gap controls | No general paradigm, productive affix, gap token, or isolated-label meaning passes all registered gates; global held-out productivity is 0/100. (The gates would have missed Greek endings too: R688, R723.) |
 | `r629` | Text-only FC-H named tests plus P36 registration | Useful measurements (17/26 closure, 6 upward edits, stable raw order), but the provisional P12/P34 `SUPPORT` labels are reclassified by r632 because r629 omitted metadata effects and the exact event thresholds did not fire. |
-| `r630` | Compiled-edition correction adjudication and P36 blindness amendment | HT119 is reported as GORILA-edition-anchored through the external compilation; five corrections remain unadjudicated in-repo; the known HT27a counter-instance is pre-declared and excluded from future blind P36 scoring. |
+| `r630` | Compiled-edition correction adjudication and P36 blindness amendment | HT119 is reported as GORILA-edition-anchored through the external compilation; five corrections remain unadjudicated in-repo (since then all six have been found in the printed edition: R715 to R731); the known HT27a counter-instance is pre-declared and excluded from future blind P36 scoring. |
 | `r631` | June 2026 SigLA Theran face/physical-object reconciliation | 7 face records / 6 objects / 1 exact object / 5 conflicts / 1 split object; source overlay only. |
-| `r632` | Exact downstream sensitivity plus P12/P33/P34 adjudication | All three registered triggers remain unmet. P12 moves 16/26 to 17/27 inside its bound; P33 remains 4/4; P34 archive order and scale remain stable. |
-| `r633` | Direct audit of 31 named hypotheses in *The Wor(l)ds of Linear A* | 60/70 cited forms reproduce; only 6/7 central-root forms literally contain `I-*301`; VSO/acrophony are not identified; the four-site roundel `A-` result is exploratory and post-selected. |
+| `r632` | Exact downstream sensitivity plus P12/P33/P34 adjudication | All three registered triggers remain unmet. P12 moves 16/26 to 17/27 inside its bound (16 of 27 on the corrected corpus, 59%, below it: R757); P33 remains 4/4; P34 archive order and scale remain stable. |
+| `r633` | Direct audit of 31 named hypotheses in *The Wor(l)ds of Linear A* | 60/70 cited forms reproduce; only 6/7 central-root forms literally contain `I-*301`; VSO/acrophony are not identified. The four-site roundel `A-` result is no lead: `A-` is no commoner on roundels than elsewhere (4 of 61 first words against 77 of 499), and its p of 1.9e-6 was circular (corrected on 2026-12-24, R757). |
 | `r634` | Rights-aware drawing/static-image/3D evidence audit | 7 drawing checks, 2 static checks, 2 3D metadata checks, 0 direct 3D checks/autopsies; no protected asset redistribution. |
 | `r635` | SigLA 2026 remainder reconciliation and correction queue | 4 exact / 8 conflicts / 1 label-scheme-open / 5 extraction gaps; baseline unchanged. |
 | `r636` | Current-source correction and recent-results audit | 18 exact AB21/AB22 family corrections across 14 documents; KH101 resolved in favour of the populated record; 1,378-row damage sidecar; no lexical, phonetic, grammatical, or affiliation promotion. |
-| `r664`–`r670` | Source-critical alignment, typed semantic frame, scope/role controls, and known-script/domain-transfer tests | Witness differences are explicit; cross-line carry, masked role prediction, Linear-A sound transfer, and vessel/sealing domain transfer do not pass their promotion gates. R665 remains a frozen first-edition interface. |
+| `r664`–`r670` | Source-critical alignment, typed semantic frame, scope/role controls, and known-script/domain-transfer tests | Witness differences are explicit; cross-line carry, masked role prediction, Linear-A sound transfer, and the transfer to sealings do not pass their promotion gates. (The carry-over could not have been found by this test, of the 22 numbered signs only `*301` could have passed, and the transfer to vessels was not tested, since most of them are the tablets of Zakros: R757.) R665 remains a frozen first-edition interface. |
 | `r674`–`r678` | Detailed provenance, snapshot, confidence, and cross-witness alignment followed by the historical v2 interface | 849 legacy lexical-axis lines have 0 typed lexical references; R675 resolves the committed 772/4,942 SigLA payload as complete and the absent 802/5,144 declaration as a superseded snapshot; 80 exact-sign cases have differing lineation; the strong R677 invariance gate fails and yields a 157-slot review queue. R678 performs no promotion or canonical rewrite. |
 | `r679` | Source-family dependence, queue-nuisance, and encoded-lineation calibration | The three aligned computational layers are dependent rather than independent epigraphic witnesses; 0 independent witnesses were directly inspected. All 157 queue rows remain review-only, and strict encoded ordinal lineation is 192/980/2,741 HIGH/MEDIUM/NONE. |
 | `r680` | Typed display-to-diplomatic span provenance | Exactly 897 slots on 849 lines receive typed span links: 91 exact / 3 boundary / 48 variant / 662 baseline-only / 93 without token-level comparison. Lexical evidence remains empty. |
 | `r681` | Evidence-first semantic-frame v3 migration | Encoded ordinal lineation becomes active; the R678 placement construct is retained only as legacy provenance; 157 transcription/apparatus-review annotations and all R680 references are preserved under exact reversal gates. |
 | `r682` | Typed onomastic-provenance overlay under the R644 null | 29 references cover 19 exact token spans / 11 surfaces; zero new person/place resolutions, optional bundles disabled, imported anchors upstream-status-only, and no reading or lexical meaning promoted. |
-| `r683` | Standalone orthography-preserving onomastic-selectivity calibration | Total homographs are 13 versus null mean 2.438690 (`p=0.000019999800`), but union/both name selectivity is not detected (`p=0.115698843012` / `0.141268587314`); source split is non-robust, 12 refs occupy 11 artifacts, and cross-site validation is 0/6. R683 is a companion, not an edition; R684 is now current. |
-| `r684` | Typed opaque-frontier semantic interface | R684 overlays directly on R682 and resolves all 93 clean-frontier occurrences to exact loci (85 types / 84 artifacts). Evidence channels and next-evidence blockers stay typed; every target remains OPAQUE/ABSTAIN and semantic mutations are zero. R684 is the current semantic edition/interface; R683 remains a standalone companion. |
+| `r683` | Standalone orthography-preserving onomastic-selectivity calibration | Total homographs are 13 versus null mean 2.438690 (`p=0.000019999800`), but union/both name selectivity is not detected (`p=0.115698843012` / `0.141268587314`); source split is non-robust, 12 refs occupy 11 artifacts, and cross-site validation is 0/6. R683 is a companion, not an edition. |
+| `r684` | Typed opaque-frontier semantic interface | R684 overlays directly on R682 and resolves all 93 clean-frontier occurrences to exact loci (85 types / 84 artifacts). Evidence channels and next-evidence blockers stay typed; every target remains OPAQUE/ABSTAIN and semantic mutations are zero. R684 is the last semantic edition/interface of the series, made from the uncorrected text; R683 remains a standalone companion. |
 | `r685` | Standalone post-discovery site-conditioned recalibration of R657 | Primary exact-site-pair-stratum exact/broad/joint tails are 3/15 = 0.2. Named sensitivities are 9/1575 = 1/175, 15/1575 = 1/105, and 15/105 = 1/7; none is selected or combined. Status is `SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`; legacy R657 1/3003 is historical arithmetic only. |
-| `r686` | Standalone post-discovery artifact/site deployment-transport audit of R662's historical `*118` description | Primary method control passes (minimum balanced accuracy 0.887804878049; 0/100000; add-one p = 0.000009999900; Wilson upper 0.000038413113), but the strict 42-control support panel fails named-logogram recall at 1/3. Status is `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`; no class, value, reading, function, or translation is promoted, and five R684 refs remain opaque/abstain. |
+| `r686` | Standalone post-discovery artifact/site deployment-transport audit of R662's historical `*118` description | Primary method control passes (minimum balanced accuracy 0.887804878049; 0/100000; add-one p = 0.000009999900; Wilson upper 0.000038413113), but the strict 42-control support panel fails named-logogram recall at 1/3 (it took the tablets of Zakros for stone vessels and says nothing of `*118`: R757). Status is `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`; no class, value, reading, function, or translation is promoted, and five R684 refs remain opaque/abstain. |
 
 ## r617 — authoritative corpus delta and frozen predictions
 
@@ -158,7 +165,8 @@ performs zero automatic READ promotions.
 
 The fixed offering-formula family order survives, while successor, deletion,
 gap, and segmentation tests block turning that order into a sentence-level
-translation. Terminal `-JE` has a reproducible edge/non-counted distribution,
+translation. Terminal `-JE` has a reproducible edge/non-counted distribution
+(on the corrected corpus five words, each once: R757),
 but Thera sensitivity, underdotted-source loss, corrected triplet tests, and
 held-out productivity all prevent a named case or general inflection claim.
 The two parallel controlled batches are summarised in
@@ -177,7 +185,8 @@ not a deletion of the earlier ledger.
 
 R630 records HT119 as GORILA-edition-anchored through the external
 compilation, leaves the other five corrections unresolved at the available
-in-repo image/sign resolution,
+in-repo image/sign resolution (all six have been found in the printed edition
+since: R715 to R731, places in `data/corpus_current/changelog.tsv`),
 and pre-declares an HT27a correction that would move its residual away from
 closure. Those source findings and the append-only P36 blindness amendment are
 retained unchanged.
@@ -193,7 +202,8 @@ fires.
 The 2026 AURA volume is then audited claim by claim. Shared sequences and the
 formula skeleton reproduce; VSO, verbhood, Hattic likeness, and acrophonic
 commodity initials lack independent semantic controls. The roundel `A-` pattern
-is retained as an explicitly post-selected lead. Finally, R634 grades drawings,
+was retained as an explicitly post-selected lead; it is none (see the table).
+Finally, R634 grades drawings,
 static edition images, model metadata, and direct 3D inspection as distinct
 evidence surfaces and records zero direct 3D autopsies. Full batch summary:
 `reports/batches/R631_R634_SOURCE_AND_2026_AUDIT.md`.
@@ -225,9 +235,11 @@ the frozen baseline or canonical edition:
 5. **require a known-script positive control** (`r668`): a narrow procedure
    passes held-out Linear B while keeping exact overlap diagnostic-only;
 6. **freeze before touching Linear A** (`r669`): all 22 eligible numbered signs
-   abstain under object/form-disjoint validation and familywise correction;
+   abstain under object/form-disjoint validation and familywise correction (only
+   `*301` had words enough to pass);
 7. **test domain transfer rather than extrapolating it** (`r670`): the
-   sign-blind clay source control passes, vessel/sealing transfer fails, and the
+   sign-blind clay source control passes, the transfer to sealings fails, that
+   to vessels was not tested (R757), and the
    stronger CH↔LA test abstains because the committed aggregate lacks exact
    pairs and object/material/site metadata;
 8. **audit lexical provenance before showing English labels** (`r674`): all
@@ -287,7 +299,8 @@ the frozen baseline or canonical edition:
     accuracy 0.887804878049; 0/100000; add-one p = 0.000009999900; Wilson
     upper 0.000038413113) from the target claim. The strict non-HT
     Tablet-versus-non-Tablet panel has 42 controls (39 syllabograms + 3 named
-    logograms) and fails named-logogram recall at 1/3, so
+    logograms) and fails named-logogram recall at 1/3 (but it took the tablets of
+    Zakros for stone vessels: R757), so
     `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN` controls. R662's historical
     `*118` deployment description is not robustly promoted/current; no sign
     class, value, reading, function, or translation moves, and the five R684
@@ -295,7 +308,8 @@ the frozen baseline or canonical edition:
 
 This sequence narrows the next legitimate translation gain to new evidence,
 not a more expressive paraphraser. The R665 and R678 rebuilds remain frozen
-historical interfaces. The current interface is the R684 overlay documented in
+historical interfaces. The last interface of the series is the R684 overlay,
+made from the uncorrected text and documented in
 [`R684_TYPED_OPAQUE_FRONTIER.md`](R684_TYPED_OPAQUE_FRONTIER.md), validated by
 the closed
 [`R684 schema`](schemas/r684_semantic_frame_v3_frontier.schema.json). It
@@ -325,7 +339,8 @@ translation or rewrites that canonical file.
 2. the full sign-by-sign publication of KN Zg 57 and KN Zg 58;
 3. authorised direct manipulation or measurements from the INSCRIBE/pa-i-to
    3D and RTI surfaces, especially KH6, IOZa2, and contested Theran forms;
-4. a held-out roundel sample capable of testing the four-site `A-` pattern;
+4. new roundels, for prediction P37 on words that begin with `A-` (the present
+   ones speak against it);
 5. genuinely new multi-entry archives capable of firing the quantitative r563
    triggers at adequate power; and
 6. an independent semantic anchor (ideally a bilingual) capable of breaking

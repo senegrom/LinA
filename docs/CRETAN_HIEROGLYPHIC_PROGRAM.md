@@ -127,6 +127,15 @@ to construct the digital source.
   eligible context scores equally in all three registered roles and remains
   below recurrence and cross-site gates. No function, sound value or READ is
   promoted.
+- **r648–r651, r727** (added on 2026-12-24, R757): B. Davis (2024) argues from
+  neighbouring signs that Cretan Hieroglyphic writes the same language as Linear
+  A. r651 finds that the pairs of signs agree more than chance allows, which does
+  not tell one language from a shared script. r727 tried Davis's test on a
+  known case: Greek in Linear B passes it against Linear A in 20 to 36% of samples,
+  though seldom as clearly as Cretan Hieroglyphic does, so that the test does not
+  decide. r648 shows that the scores of r643 cannot name a role. r650 could not
+  identify sign 031 as a suffix. r649, the replacement for r643, was registered
+  and never run. So far the programme decides nothing about the language.
 
 The explicit corpus-versus-screen reconciliation is recorded in
 `reports/r643/heldout_scope_reconciliation.json`. No result from this programme
