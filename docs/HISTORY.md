@@ -23,6 +23,7 @@ What was found wrong in it, or withdrawn, by the review of 23 December 2026 (R75
 | Sums at Haghia Triada: grain first by far, then figs, oil and wine | Vessels and people had been left out. The largest number of all, 3,000, stands beside a vessel, and people come to more than figs, oil or wine. The paper ranks no sums |
 | A word stands before the goods in 109 of 110 rows | In 112 of 113: the signs for sheep, pigs and wool had not been known as such |
 | 35 falsifiable predictions for future finds | Written in June 2026 on the uncorrected corpus and not kept up; at least four of them need a remark ([`START_HERE.md`](../START_HERE.md), "The predictions of June 2026") |
+| All code and analysis are under the MIT License | The code is; the text of the licence is now in [`LICENSE`](../LICENSE). No licence has been chosen for our texts and the corrected corpus |
 | Python 3.12 or later, nothing to install, any script; seven rounds depend on the string hash | See "How to run it" on the front page. At least sixteen rounds depend on it |
 | The "particularly load-bearing sources" | Twelve of them served the thesis on the language that was retired. The works that the results rest on are listed at the end of the paper. J. Younger's pages have been offline since February 2024 |
 

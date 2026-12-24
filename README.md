@@ -50,7 +50,7 @@ The works that the paper rests on are listed at its end. The texts come from the
 
 ## License and contact
 
-**License**: All code and analysis in this repository is released under the **MIT License**. The data of others are not ours to license and keep their own terms:
+**License**: The code in this repository (scripts, tools and tests) is released under the [MIT License](LICENSE). No licence has been chosen for our texts and the corrected corpus. The data of others are not ours to license and keep their own terms:
 
 - SigLA's database (`data/sigla/`) and the tables made from it (also in `data/external/zolden/` and `reports/`): E. Salgarella and S. Castellan, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), which excludes commercial use.
 - The texts of lineara.xyz (`data/lineara.xyz/`, and `data/corpus_current/`, which corrects them): the main data file disclaims copyright, the repository names no licence.
@@ -59,4 +59,4 @@ The works that the paper rests on are listed at its end. The texts come from the
 
 **Contact**: Issues, corrections, and counter-evidence are welcomed via [GitHub Issues](https://github.com/senegrom/LinA/issues). The project is **adversarial-friendly**: if you can falsify a claim, please try.
 
-**Author**: Georg Heise (georg.heise@gresearch.co.uk).
+**Author**: Georg Heise.

@@ -4,7 +4,7 @@ from __future__ import annotations
 from fractions import Fraction
 from pathlib import Path
 
-OUT = Path("C:/Users/carlg/AppData/Local/Temp/claude/E--OneDrive-Coding-LinA/"
+OUT = Path("C:/Users/<user>/AppData/Local/Temp/claude/E--OneDrive-Coding-LinA/"
            "f089560e-98e8-4f06-a3f1-dc1bb959c888/scratchpad/stage2_graded.txt")
 
 DIV = "\U00010101"

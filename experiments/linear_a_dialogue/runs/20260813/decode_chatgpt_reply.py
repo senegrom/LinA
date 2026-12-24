@@ -14,7 +14,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-SCRATCH = Path("C:/Users/carlg/AppData/Local/Temp/claude/E--OneDrive-Coding-LinA/"
+SCRATCH = Path("C:/Users/<user>/AppData/Local/Temp/claude/E--OneDrive-Coding-LinA/"
                "f089560e-98e8-4f06-a3f1-dc1bb959c888/scratchpad")
 REPO = Path("E:/OneDrive/Coding/LinA")
 OUT = SCRATCH / "chatgpt_decoded.txt"
