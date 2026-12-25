@@ -1088,6 +1088,7 @@ def committed() -> dict:
     sums = report("r747/headline_claims_reread.json")["written_sums"][HT]["with_its_gaps_closed"]
     r757, r758 = report("r757/names_and_endings_again.json"), report("r758/clear_readings_alone.json")
     r759, r762 = report("r759/known_cases_in_linear_b.json"), report("r762/montecchi_as_witness.json")
+    r760, seen_in_b = report("r760/words_of_one_tablet.json"), report("r760/known_cases.json")
     print_ = (ROOT / "reports" / "r757" / "held_against_the_print.tsv").read_text(encoding="utf-8").split("\n")
     pages = [line.split("\t") for line in print_ if line and line[0] != "#"][1:]
     on_seals = collections.Counter(s for t in SIX for s, n in r749["table"][t].items() for _ in range(n))
@@ -1135,6 +1136,10 @@ def committed() -> dict:
                                                                                    "lists_of_ones")],
                               "large_amounts_came_in": {q: v["p"] for q, v in r759["directions"][
                                   "large_amounts_came_in"].items()}},
+        "one_tablet": {"label": r760["decides"]["label"], **{q: r760["decides"]["last"][q] for q in (
+            "alike", "pairs", "expected", "p")},
+                       "missed_in_samples": {q: seen_in_b["samples"][q]["NOT_FOUND"] for q in ("Knossos", "Pylos")},
+                       "mycenae_and_thebes": seen_in_b["whole_archives"]["Mycenae and Thebes"]["label"]},
         "montecchi": {"people_and_animals": r762["people_and_animals"]["by_the_book"]["people_and_animals"],
                       "sums": {q: v for q, v in r762["sums"].items() if q.startswith(("HT 100", "HT 116", "HT 93",
                                                                                       "HT 123", "HT 131"))},
@@ -1569,6 +1574,11 @@ def sentences(d: dict) -> list:
          "R757"),
         ("4", say("So the words in the accounts do not end as the names in Linear B do",
                   ends["labels"] == ["ORTHOGRAPHIC_VARIATION_FAVOURED", "Q6_GENRE_ROBUST"]), "R690, R706"),
+        ("4", say(f"{k['one_tablet']['alike']} of {k['one_tablet']['pairs']} pairs of words share the last sign, and "
+                  f"chance gives {k['one_tablet']['expected']:.0f} (p = {k['one_tablet']['p']:.2f}).† (Lists of "
+                  "Knossos and Pylos cut to the same sizes show it in more than nine of ten samples, those of Mycenae "
+                  "and Thebes do not.)", k["one_tablet"]["label"] == k["one_tablet"]["mycenae_and_thebes"] == "NOT_FOUND"
+                  and max(k["one_tablet"]["missed_in_samples"].values()) < 0.1), "R760"),
         ("4", say(f"a quarter of those with three or more signs ({d['last_vowels']['linear_a_e'][0]} of "
                   f"{d['last_vowels']['linear_a_e'][1]}) end in a sign that is read with *e*, which has only "
                   f"{d['last_vowels']['linear_a_e'][3]}% of the other places in them.†",

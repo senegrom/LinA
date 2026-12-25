@@ -7224,6 +7224,45 @@ made before later losses (26): a witness of its own for the doubtful numbers of 
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 
+## 57. Do the words of one tablet end alike? (R760)
+
+A list of Linear B often holds one kind of word, or words in one case: nine towns with *-de*, "to"; smiths; the men of
+one trade. So two words of one tablet share their last sign more often than chance gives: at Knossos 266 of 2,389 pairs
+for 124 expected, at Pylos 315 of 2,965 for 162 (p = 0.0002 each). If the endings of Linear A went with the lists in
+the same way, that would be the first sign of grammar, or of classes of words, and it can be counted without sounds and
+without meanings. The question came up on the way to another one (§55, point 2).
+`docs/R760_WORDS_OF_ONE_TABLET_DESIGN.md` has the rule and the known cases in full.
+
+**The count.** 104 tablets have 352 words that stand alone in a row with a number. Two different words of one tablet
+are a pair; pairs that may be one word in two spellings are left out. For the level of chance the last signs are dealt
+anew among the words of one find place and one length.
+
+**The outcome: NOT_FOUND.** 35 of 933 pairs share the last sign, 30.6 expected (p = 0.53). The first sign (44 of 937
+for 38.4) and the last but one (21 of 935 for 24.5) show nothing either. Nor do the words of three signs and more alone
+(18 of 432 for 19.3), the clear readings alone (32 of 746 for 26.3), or Haghia Triada and the other places apart. On 17
+of 64 tablets two words end alike, and chance gives 17.2.
+
+**What the known cases say of it.** Lists of Linear B cut to the sizes of Linear A's, with endings made as rare, are
+found in 93 of 100 samples of Knossos and in 99 of Pylos; if only half of the lists have any likeness, in 43 and 63. A
+middle sample has 1.9 times as many like pairs as chance gives, Linear A 1.1 times. So a likeness as strong as at
+Knossos and Pylos is not there. But Mycenae and Thebes, whose words have endings like those of Pylos, do not show it
+either (32 of 635 pairs for 34), and lists of persons alone do not, at any place. So the outcome does not speak against
+endings. It fits lists that name persons, one by one, and it fits a language that does not mark the use of a word in a
+list by its end.
+
+**An accident, and why this is no registered test.** The rule, the program, the known cases and the sentences for every
+outcome were finished as a registration, after an independent review had mended the first form in nine points. Then a
+trial of the tests, with copies of the program that had been broken on purpose, started the count on Linear A. Nobody
+saw a number, but from the tests that passed beside it one could infer that the label is not the full one. Nothing was
+changed after that. The count was made with the program as it stood, and it is reported as counted afterwards. For the
+next registration the lesson is that a trial of the tests gets a made-up corpus and never the real one.
+
+**Left out.** Thirteen tablets on which somebody had noted or remembered like or unlike endings before, among them HT
+104, whose three words all end in -TI (B. Montecchi 2019, 203). With them it is 47 of 1,181 pairs for 36.3 expected (p
+= 0.05), which shows why they had to be left out: what has been noticed is not a sample.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

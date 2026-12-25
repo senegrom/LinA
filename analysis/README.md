@@ -1785,6 +1785,10 @@ reads its report.
 a row without a sign counts, whether the amounts tell the direction, what lists of ones name, which food stands first.
 It reads four tables of labelled cases in `reports/r759/` and nothing of Linear A.
 
+`r760_words_of_one_tablet.py` (post hoc) asks whether two words of one tablet share their last sign more often than chance
+gives, with the lists of Linear B as the known case. These lists are made by `r760_linear_b_lists.py` from a local copy of
+linearb.xyz (`LINA_LINEARB_JS`) and are not in the repository; without them the count on Linear A runs all the same.
+
 `r762_montecchi_as_witness.py` (post hoc) counts what the readings of B. Montecchi's book of 2019 (`reports/r762/`) would
 change in the numbers of the short paper. It changes no record. It takes some seconds.
 
