@@ -1789,6 +1789,12 @@ It reads four tables of labelled cases in `reports/r759/` and nothing of Linear 
 gives, with the lists of Linear B as the known case. These lists are made by `r760_linear_b_lists.py` from a local copy of
 linearb.xyz (`LINA_LINEARB_JS`) and are not in the repository; without them the count on Linear A runs all the same.
 
+`r761_words_and_towns.py` (registered; pinned) holds the words of Linear A's accounts against the names of Cretan places on
+the tablets of Knossos and against Greek words and names. Its one run was made on 2026-12-25; without `--registered` it
+counts nothing. `r761_linear_b_lists.py` makes its lists from a local copy of linearb.xyz, and `--known-case` needs
+NorthEuraLex as well. `r761_after_the_run.py` (post hoc) deals the sounds of the signs anew and counts what the registered
+run leaves out; it takes half a minute.
+
 `r762_montecchi_as_witness.py` (post hoc) counts what the readings of B. Montecchi's book of 2019 (`reports/r762/`) would
 change in the numbers of the short paper. It changes no record. It takes some seconds.
 

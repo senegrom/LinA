@@ -588,6 +588,8 @@ class ShortPaper(unittest.TestCase):
                  ("committed/tried_on_linear_b/the_good_goes_on", [100, 143], "in half of the cases"),
                  ("committed/one_tablet/missed_in_samples/Pylos", 0.3, "in more than nine of ten samples"),
                  ("committed/one_tablet/label", "ENDINGS_GO_WITH_THE_LIST", "of 933 pairs of words"),
+                 ("committed/places_of_crete/all_sounds/as_near_as_it_is", 3, "trials comes as near"),
+                 ("committed/places_of_crete/the_last_sign_alone", 300, "as unlike as unrelated languages"),
                  ("committed/tried_on_linear_b/large_amounts_came_in/Pylos", 0.004, "fails at Pylos"),
                  ("committed/montecchi/sums/HT 131, PO-TO-KU-RO/book", "300", "it has 400 or more"),
                  ("committed/montecchi/sums/HT 100, the entries without KI, and KU-RO", ["96", "97"],

@@ -1089,6 +1089,8 @@ def committed() -> dict:
     r757, r758 = report("r757/names_and_endings_again.json"), report("r758/clear_readings_alone.json")
     r759, r762 = report("r759/known_cases_in_linear_b.json"), report("r762/montecchi_as_witness.json")
     r760, seen_in_b = report("r760/words_of_one_tablet.json"), report("r760/known_cases.json")
+    r761, after = report("r761/words_and_towns.json"), report("r761/after_the_run.json")
+    dealt = after["sounds_dealt_anew"]
     print_ = (ROOT / "reports" / "r757" / "held_against_the_print.tsv").read_text(encoding="utf-8").split("\n")
     pages = [line.split("\t") for line in print_ if line and line[0] != "#"][1:]
     on_seals = collections.Counter(s for t in SIX for s, n in r749["table"][t].items() for _ in range(n))
@@ -1140,6 +1142,10 @@ def committed() -> dict:
             "alike", "pairs", "expected", "p")},
                        "missed_in_samples": {q: seen_in_b["samples"][q]["NOT_FOUND"] for q in ("Knossos", "Pylos")},
                        "mycenae_and_thebes": seen_in_b["whole_archives"]["Mycenae and Thebes"]["label"]},
+        "places_of_crete": {"sentence": r761["sentence"], "all_sounds": dealt["all sounds"],
+                            "vowels": dealt["the vowels, inside each row of one consonant"],
+                            "end_in_o": after["left_out"]["end_in_o"],
+                            "the_last_sign_alone": after["left_out"]["the_last_sign_alone"]["towns"]},
         "montecchi": {"people_and_animals": r762["people_and_animals"]["by_the_book"]["people_and_animals"],
                       "sums": {q: v for q, v in r762["sums"].items() if q.startswith(("HT 100", "HT 116", "HT 93",
                                                                                       "HT 123", "HT 131"))},
@@ -1515,6 +1521,17 @@ def sentences(d: dict) -> list:
                   sum(y[0] for y in five["by_length"].values()) == five["linear_a"] and apart["4 signs"]["p"] < 0.01
                   and apart["3 signs"]["p"] > 0.05 and apart["4 signs"]["found"] == sorted(k["four_signs_in_both"])),
          "R751, R757"),
+        ("4", k["places_of_crete"]["sentence"], "R761"),
+        ("4", say(f"none of {k['places_of_crete']['all_sounds']['deals']:,} trials comes as near, and if only the "
+                  "vowels are dealt anew inside each row of one consonant, one in 700 "
+                  f"(p = {k['places_of_crete']['vowels']['p']:.4f}).†",
+                  k["places_of_crete"]["all_sounds"]["as_near_as_it_is"] == 0
+                  and 650 <= 1 / k["places_of_crete"]["vowels"]["p"] <= 750), "R761"),
+        ("4", say("In the last sign the two lists are as unlike as unrelated languages: "
+                  "{} of {} places end in *-o*, and {} of {} words.†".format(
+                      *k["places_of_crete"]["end_in_o"]["names of the places"],
+                      *k["places_of_crete"]["end_in_o"]["words of the accounts"]),
+                  k["places_of_crete"]["the_last_sign_alone"] > 2000), "R761"),
         ("4", say("With A-TI-KA, on a roundel from Zakros whose division into words is disputed, or SA-MA-DA, which "
                   "Montecchi thinks possible on HT 88, it would be "
                   f"{word(single['with A-TI-KA']['words'])} (p = {single['with A-TI-KA']['p']:.3f} and "
@@ -1577,7 +1594,8 @@ def sentences(d: dict) -> list:
         ("4", say(f"{k['one_tablet']['alike']} of {k['one_tablet']['pairs']} pairs of words share the last sign, and "
                   f"chance gives {k['one_tablet']['expected']:.0f} (p = {k['one_tablet']['p']:.2f}).† (Lists of "
                   "Knossos and Pylos cut to the same sizes show it in more than nine of ten samples, those of Mycenae "
-                  "and Thebes do not.)", k["one_tablet"]["label"] == k["one_tablet"]["mycenae_and_thebes"] == "NOT_FOUND"
+                  "and Thebes do not.)",
+                  k["one_tablet"]["label"] == k["one_tablet"]["mycenae_and_thebes"] == "NOT_FOUND"
                   and max(k["one_tablet"]["missed_in_samples"].values()) < 0.1), "R760"),
         ("4", say(f"a quarter of those with three or more signs ({d['last_vowels']['linear_a_e'][0]} of "
                   f"{d['last_vowels']['linear_a_e'][1]}) end in a sign that is read with *e*, which has only "

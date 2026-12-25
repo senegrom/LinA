@@ -1,7 +1,7 @@
-"""The design, the script and the result of the registered rounds R751 and R753 are the ones that were stored: the first
-two in the commits 86db499 and 0110dfa, before the runs, the results after them. (The tests of R744, R745 and R748 hold
-their own files.) A round may not change what it was registered with, and its result is not made again on a later
-corpus."""
+"""The design, the script and the result of the registered rounds R751, R753 and R761 are the ones that were stored:
+the first two in the commits 86db499, 0110dfa and 3689db6, before the runs, the results after them. (The tests of R744,
+R745 and R748 hold their own files.) A round may not change what it was registered with, and its result is not made
+again on a later corpus."""
 import hashlib
 import unittest
 from pathlib import Path
@@ -24,6 +24,22 @@ HELD = {
         "c81953e34b6ab4987e118927d014a9ee2c59951acdc305c07224b9b05b4de5fe",
     "analysis/r753_totals_without_the_word_results.txt":
         "3182dd352c234ceba30fbee98a1625e393db24b570ea41a05abd70c591aee99e",
+    "docs/R761_WORDS_AND_TOWNS_REGISTRATION.md":
+        "7991cec8dc3ace8bfecc0ef888c105ef5e26c5d864bab149a938fa4fe4cae30f",
+    "analysis/r761_words_and_towns.py":
+        "ae27677c010e310765955def3ab60205d40a927425b4f1dd498c8c7580e76550",
+    "analysis/r761_linear_b_lists.py":
+        "922b976e06e49e37031d606f33358a9dcb9de6f860883ec1f22eea839c7521e1",
+    "reports/r761/towns_of_crete.tsv":
+        "2175d06b30434c6ea45f64adffc6abe666a304d95273e0c8107135d16c1206c9",
+    "reports/r761/linear_b_lists.tsv":
+        "f3f81aeb17ba809b6040106c310927145c4b4c86e679c996f0ea991773f0a9d5",
+    "reports/r761/known_cases.json":
+        "93241bb0c06cb44b187352f2ce93f0bf45f901e1e346d995317bbd3576f18646",
+    "reports/r761/words_and_towns.json":
+        "2b8c69982f0a52e6c22a2094c0cd94bd21f73b76abc1a4566940e450a90e5f03",
+    "analysis/r761_words_and_towns_results.txt":
+        "382ee69cd5451f8b434ae64c3acadb8ffc715aaac110c4dc816b58124f29b98b",
 }
 
 

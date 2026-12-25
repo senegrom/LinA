@@ -7263,6 +7263,76 @@ next registration the lesson is that a trial of the tests gets a made-up corpus 
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 
+## 58. The words of the accounts and the names of Cretan places (R761, registered)
+
+The tablets of Knossos are in Greek, but most of the Cretan places that they name (*pa-i-to*, *tu-ri-so*, *ru-ki-to*)
+have names that are not Greek. If Linear B's sounds hold for Linear A, and if these names come from its language or one
+like it, the words of the accounts should use consonants and vowels as these names do, at the beginning of words and
+inside them, and not as Greek does. R. J. Firth has asked something near it of the names of persons at Knossos (2016);
+nobody whose work was at hand has held the places against Linear A as two lists. The question came out of §46, lead 14;
+a design with nine mends of one reviewer and 21 points of another became `docs/R761_WORDS_AND_TOWNS_REGISTRATION.md`.
+
+**The registration came first, and in public.** The design, the program, its tables, its test and the sentence for
+every outcome were fixed by commit 3689db6. The registration was then published alone (branch `registrations`, 376359e,
+25 December 2026, 05:09 UTC), and after that the count was made, once. It is the first round of this project whose
+design others could see before its result.
+
+**The count.** 382 words of the accounts, without their last sign, 77 names of places, 466 Greek words of the accounts
+of Linear B, 99 names of persons at Pylos that are Greek beyond doubt. The distance of two lists is 0 if they cannot be
+told apart; two lists of one language lie at about 250, of unrelated ones at about 2,200.
+
+| the words of Linear A's accounts and | distance | line |
+|---|---:|---|
+| the names of Cretan places | **37** | 600 or less |
+| Greek words | 1,448 | 900 or more |
+| Greek names | 1,712 | 900 or more |
+
+The label is ONE_KIND_WITH_THE_TOWNS. The nearest single list of 105 other languages lies at 749 from the places.
+Haghia Triada alone lies at 58, the words found only elsewhere at 453, the clear readings alone at 18; the places of
+Pylos lie at 1,995 from Linear A's words, the Greek names of Knossos at 1,954. The lead had expected this label with
+little confidence.
+
+**The review after the run** tried to explain it away. It counted again with a program of its own (39, 1,456 and
+1,714). `analysis/r761_after_the_run.py` makes the numbers used here once more; all were asked for after the outcome
+was known.
+
+- *The list of places* does not carry it: without any one of them the distance is -10 to 81.
+- *The script* does not. The twenty commonest signs of Linear A in equal shares lie at 2,729, and Linear A's own words
+  on stone and metal at 782 (the review's counts).
+- *The sounds do.* If the sounds of Linear B are dealt anew among the 55 signs, none of 100,000 trials comes as near.
+  If only the vowels are dealt anew inside each row of one consonant, 145 of 100,000 do (p = 0.0015); if only the
+  consonants, none. So the likeness speaks for the sounds as a set, the vowels with them. The registered sentence says
+  that it "does not show that the vowels are read rightly"; that was written for the line of 600, which vowels dealt
+  anew pass in 87 of 100 trials, and holds for each single one: *i* and *o/u* could be exchanged without harm.
+
+**What the number does not say.**
+
+- 37 is not "nearer than one language". It means that the two lists cannot be told apart: of random divisions of all
+  459 words 35 in 100 lie as far from each other. If words and places are drawn again, 95% lie between 0 and about 480
+  (the review).
+- The line of 600 is coarse. Sounds dealt among ten signs about equally common pass it in 77 of 100 trials (9 of
+  100,000 come as near as 37). The weight lies on the number and on the trials, not on the label.
+- *What is left out.* With *o* apart from *u* the distance is 283 (Greek words 2,430, names 2,825). By the last sign
+  alone the two lists lie at 2,343, as far as unrelated languages: 43 of 79 places end in *-o*, and 14 of 354 words,
+  perhaps because Greek scribes gave the names Greek endings.
+- *Two unlike parts.* The words of Haghia Triada and those found only elsewhere lie at 609 from each other, and at 149
+  if a plain vowel at the beginning is taken off. The gap is that beginning, as Firth has it (2016, 393–394).
+
+**What it says.** Read with Linear B's sounds and without the last sign, the words of the accounts use consonants and
+vowels in the same shares as the names of Cretan places, and Greek is far away. That supports the sounds as a set, and
+the old view that these places have their names from the language of the accounts or from one built like it. It names
+no language, does not exclude a close relative or some admixture, and does not show that the words are names of places.
+
+**What was near it before.** Firth (2016, 399, table B2) finds the Cretan places 0.5% Greek, held against shepherds
+whose names are not Greek. B. Davis calls such names "most likely Minoan" (2024, 182). D. W. Packard (1974, after
+Steele and Meißner 2017) tried nine false decipherments among signs about equally common against words of Linear B.
+
+**What could follow.** Are the accounts near pre-Greek names in general, or near Cretan ones only? Later names of
+Cretan towns and pre-Greek names of the mainland, from printed lists in Greek letters and spelled as Linear B would,
+could tell it, and with them *o* could be held apart from *u*.
+
+*Nothing here gives a value to a single sign or a meaning to a word.*
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

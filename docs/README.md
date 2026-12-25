@@ -14,7 +14,8 @@ mention see [`../STATE.md`](../STATE.md) and [`../FINDINGS.md`](../FINDINGS.md).
   synopsis on computed quantities;
   [`R748`](R748_OTHER_LANGUAGES_CONTROL_REGISTRATION.md), other languages as a
   control; [`R751`](R751_WORDS_IN_BOTH_SCRIPTS_REGISTRATION.md), words in both
-  scripts; [`R753`](R753_TOTALS_WITHOUT_THE_WORD_REGISTRATION.md), totals without the
+  scripts; [`R761`](R761_WORDS_AND_TOWNS_REGISTRATION.md), the words of the accounts beside the names of
+  Cretan places; [`R753`](R753_TOTALS_WITHOUT_THE_WORD_REGISTRATION.md), totals without the
   word KU-RO. The designs of R721, R723, R724 (the names of gods) and R726 stand at
   the heads of their scripts in `../analysis/`.
 - [`HISTORY.md`](HISTORY.md): the long front page as it stood until 23 December

@@ -9,7 +9,7 @@ Linear A is a script of Minoan Crete, in use from about 1800 to 1450 BC. It has 
 - **Accounts.** KU-RO means "total". At Haghia Triada it closes 23 lists that can be added up on one side; thirteen of these totals agree with the sum within one unit, where 2% would if they were exchanged among the lists, and eight of the other ten have a damaged list. (Five more totals, for several goods or for a list on the other side, can be checked and agree within one unit, two of them on a tablet from Zakros.) What is counted is known in about four of ten rows with a number.
 - **Words.** Two are understood, the words for totals. Three names of places may be recognised, none of them for certain. Another 455 words can be sounded out, roughly, and not understood.
 - **Sounds.** Most signs are read with the sounds of the like signs in Linear B. One of the reasons lies in Linear A itself: the signs that are plain vowels in Linear B stand at the beginning of a word in 146 of 214 places, the other signs in 448 of 1,722, as is to be expected of vowels (Zolden had counted this before us).
-- **Language.** Unknown. The words in the accounts do not end as the names in Linear B do, which take Greek endings. Whether they begin like these names is open.
+- **Language.** Unknown. But for the last sign the words in the accounts are built like the names of Cretan places on the tablets of Knossos, and not like Greek; the design of this test was published before it ran. They do not end as the names in Linear B do, which take Greek endings. Whether they begin like these names is open.
 
 | If you want | go to |
 |---|---|
