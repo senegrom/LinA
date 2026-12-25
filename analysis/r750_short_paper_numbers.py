@@ -1086,7 +1086,7 @@ def committed() -> dict:
     early, late, greek = r744["early"], r744["late"], r748["languages"]["ell"]["result"]["samples"]
     could = [v["testable_with_same_length_comparand"] for v in r688["census"].values()]
     sums = report("r747/headline_claims_reread.json")["written_sums"][HT]["with_its_gaps_closed"]
-    r757 = report("r757/names_and_endings_again.json")
+    r757, r758 = report("r757/names_and_endings_again.json"), report("r758/clear_readings_alone.json")
     print_ = (ROOT / "reports" / "r757" / "held_against_the_print.tsv").read_text(encoding="utf-8").split("\n")
     pages = [line.split("\t") for line in print_ if line and line[0] != "#"][1:]
     on_seals = collections.Counter(s for t in SIX for s, n in r749["table"][t].items() for _ in range(n))
@@ -1127,6 +1127,8 @@ def committed() -> dict:
         "held_against_the_print": {"sides": sum(len(r[1].split("; ")) for r in pages if " to " not in r[1]),
                                    "breaks_not_marked": sum(int(r[3]) for r in pages),
                                    "totals": " ".join(line[2:] for line in print_ if line[:1] == "#")},
+        "clear": {q: r758[q] for q in ("in_print", "share", "counts_all", "counts_clear")}
+        | {"lists": r758["totals"]["with_a_marked_entry"]},
         "places_in_linear_b": sorted(PLACES & linear_b("lexicon")),
         "names_of_vessels": report("r754/names_of_vessels.json")["loose"],
         "four_signs_in_both": sorted(t for t in r751["current"]["met"]["whole"] if t.count("-") == 3),
@@ -1167,6 +1169,25 @@ def say(words: str, holds: bool) -> str:
     return words if holds else f"NOT SO ANY MORE: {words}"
 
 
+def the_same(clear: dict) -> bool:
+    """R758: without what is marked as doubtful the main results stay as they are: the share that can be followed, the
+    word before the goods, the words of account by place, the measured goods, the vowels, the tablets that share
+    words."""
+    share, old, new = clear["share"], clear["counts_all"], clear["counts_clear"]
+    rate = lambda x: x[0] / x[1]
+    near = lambda *key: abs(rate(at(old, key)) - rate(at(new, key))) < 0.05
+    at = lambda x, key: at(x[key[0]], key[1:]) if key else x
+    return (round(share["all"]["can_be_followed"][1]) == round(share["clear"]["can_be_followed"][1])
+            and all(x[1] - x[0] == 1 for x in (old["word_before_goods"], new["word_before_goods"]))
+            and near("words_of_account", "haghia_triada") and near("words_of_account", "elsewhere")
+            and new["words_of_account"]["expected_elsewhere"] > 10 * new["words_of_account"]["elsewhere"][0]
+            and near("fractions", "measured_goods") and near("fractions", "people_and_animals")
+            and near("vowels_first", "vowels") and near("vowels_first", "all_others")
+            and near("last_vowel_e") and all(near("goods_order", x) for x in ("grain before oil", "CYP before figs",
+                                                                              "figs before wine"))
+            and len(old["pairs_of_tablets_with_three_words"]) == len(new["pairs_of_tablets_with_three_words"]))
+
+
 def sentences(d: dict) -> list:
     """[(where in the paper, words that stand in it, their source)], in the order of the paper."""
     c, t, x, o, r, q = (d[k] for k in ("corpus", "totals", "examples", "offices", "order", "fraction_signs"))
@@ -1201,6 +1222,7 @@ def sentences(d: dict) -> list:
     a_and_o = [n for y in ("lb", "lb2") for n in second[
         f"{y}, a and o alone: seen in pct of cases, by the test's line and by the pairs' own"]]
     mended = lists["first, six_entries_moved and three missed names added"]
+    doubted = k["clear"]["lists"]
     ones, sides, between = d["lists_of_ones"], u["by_support"], r["in_the_text_between_two_numbers"]
     bare = [d["bare_vowels"][k_] for k_ in ("haghia_triada", "elsewhere")]
     return [
@@ -1220,6 +1242,8 @@ def sentences(d: dict) -> list:
                   held["breaks_not_marked"] == 11 and all(y in held["totals"] for y in (
                       "signs misread 0 of 551", "differ 2 of 189", "printed breaks 84, of which 11"))),
          "R757 (reports/r757/held_against_the_print.tsv)"),
+        ("1", say("but the main results are the same without all that J. Younger marks.†", the_same(k["clear"])),
+         "R758"),
         ("1", f"comes to {u['everything_written']:,} items: numbers, single signs and words", "R747, R757"),
         ("1", f"Another {c['damaged_and_left_out']:,} items stand beside a break or hold a lost sign and are left out",
          "R750, R757"),
@@ -1242,13 +1266,15 @@ def sentences(d: dict) -> list:
                   and plain[1:] == [t["agree_with_the_list"], t["agree_with_the_list_exactly"]]), "R527, R757"),
         ("2", "had counted the sums before us, with ten of 28 exact", "Gurdzhi 2026"),
         ("2", say(f"Of the {word(t['with_a_list'] - t['agree_with_the_list'])} that do not agree "
-                  f"{word(len(t['damaged_lists_that_do_not']))} have a damaged list.†",
+                  f"{word(len(t['damaged_lists_that_do_not']))} have a damaged list, and {word(doubted['do_not'][0])} "
+                  f"an entry that the edition marks as doubtful, as {word(doubted['agree'][0])} of the "
+                  f"{word(doubted['agree'][1])} others have (p = {doubted['p']:.3f}).†",
                   len(t["damaged_lists_that_do_not"]) + len(whole["disagree"])
-                  == t["with_a_list"] - t["agree_with_the_list"]), "R753, R757"),
-        ("2", say("on HT 110 two whole entries make 21, and the total is 100 or more",
+                  == t["with_a_list"] - t["agree_with_the_list"] == doubted["do_not"][1]), "R753, R757, R758"),
+        ("2", say("on HT 110 two entries make 21, and the total is 100 or more",
                   x["HT 110 a, entries and KU-RO"] == ["20", "1", "100"] and x["HT 110 a, a break after the 100"]),
          "R757"),
-        ("2", say(f"In the other two the list is whole. On HT 118 the entries make {add(x['HT 118, names'])}, and the "
+        ("2", say(f"In two the list is whole. On HT 118 the entries make {add(x['HT 118, names'])}, and the "
                   f"total is {x['HT 118, KU-RO and KI after it'][0]} (see below); on HT 127 the total is too large by "
                   f"{x['HT 127 b, the total less what stands above it']}", whole["disagree"] == ["HT118", "HT127b"]),
          "R753, R757"),
@@ -1266,6 +1292,9 @@ def sentences(d: dict) -> list:
                   f"{' '.join(x['HT 122, after the first KU-RO'])} that stands after the first of them",
                   int(x["HT 122, PO-TO-KU-RO"])
                   == sum(map(int, x["HT 122, KU-RO"] + x["HT 122, after the first KU-RO"]))), "R750"),
+        ("2", say("In the edition the 7 is doubtful, and a break follows it.",
+                  k["clear"]["in_print"]["PO-TO-KU-RO on HT 122"] == ["97", "units"]),
+         "R758 (reports/r758/doubtful_numerals_in_print.tsv)"),
         ("2", say(f"HT 34 has {x['HT 34, before KI-RO'][0]}, {x['HT 34, before KI-RO'][1]} and then KI-RO with "
                   f"{x['HT 34, KI-RO']}",
                   int(x["HT 34, before KI-RO"][0]) - int(x["HT 34, before KI-RO"][1]) == int(x["HT 34, KI-RO"])),
@@ -1308,9 +1337,6 @@ def sentences(d: dict) -> list:
         ("2", say(f"Of the {unnamed['rows']} rows without a known sign {unnamed['with_a_fraction']} have a fraction, "
                   "and most of these probably hold something measured.†",
                   unnamed["of_these_could_be_counted"] < unnamed["with_a_fraction"] / 3), "R755, R757"),
-        ("2", say("The largest number of all, 3,000, stands beside a vessel on HT 31",
-                  d["sums"]["largest_number"] == [3000, "HT31", "*815-PA-TA-QE"]
-                  and d["sums"]["largest_number_beside_a_vessel"]), "R747, R757"),
         ("2", say("On four tablets of Haghia Triada small amounts of CYP, figs and, where the sign is preserved, wine "
                   "follow the total of a list of people, on two of them after the word SA-RA₂.†",
                   sorted(d["people_and_food"]["followed_by_food"]) == ["HT100", "HT27a", "HT89", "HT94a"]

@@ -58,7 +58,7 @@ notes stay theirs.
 
 - **Doubtful signs.** The editors put a dot under a sign that is hard to read, and J. Younger underlines it: in
   Younger's tables about one number and one word or sign in five. This file does not carry these marks, so that a doubtful sign
-  looks like a clear one. PA-I-TO, for instance, has a doubtful last sign on both of its tablets (HT 97a and HT 120).
+  looks like a clear one. (R758 makes the main counts without them.) PA-I-TO, for instance, has a doubtful last sign on both of its tablets (HT 97a and HT 120).
   `data/external/zolden/underdots.tsv` lists 717 such places.
 - **Breaks.** On 36 sides that were held against the printed page no sign is misread and two of 189 whole numbers
   differ, but 11 of the 84 printed breaks are not marked (R757, `reports/r757/held_against_the_print.tsv`).

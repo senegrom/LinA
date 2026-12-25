@@ -6981,6 +6981,69 @@ reports of R744, R748, R751 and R753.
 
 **Leads.** Those that the second reviewers let stand have been added to the list in §46.
 
+## 54. The main results on clear readings alone (R758)
+
+Under a sign or a number that is hard to make out the editors put a dot, and J. Younger underlines mostly the same ones
+in the transcription, about one word or number in five. The corrected corpus does not have these marks, so that a
+doubtful sign counted in `PAPER.md` like a clear one, as the paper said. This round sets all that is marked aside and
+makes the main counts again. It is post hoc: the counts had been seen in a first draft.
+
+**The marks.** Zolden has collected Younger's, 453 words and signs and 264 numbers
+(`data/external/zolden/underdots.tsv`). All but 14 find their place in the corpus. Many of them stand beside a break
+and had been left out before. Of the 3,932 undamaged items 324 are marked: 16% of the words that are not read, 10% of
+the numbers, 5% of the signs for goods and people. The list is not complete: in SE-TO-I-JA the edition has two dots
+that it lacks.
+
+| | all | without what is marked |
+|---|---:|---:|
+| what can be followed | 1,842 of 3,932 (47%) | 1,681 of 3,608 (47%) |
+| the same without the numbers | 563 of 2,653 (21%) | 532 of 2,459 (22%) |
+| the word before the goods | 112 of 113 | 81 of 82 |
+| the same outside Haghia Triada | 36 of 36 | 20 of 20 |
+| grain before oil | 20 of 23 | 18 of 21 |
+| CYP before figs | 19 of 21 | 13 of 15 |
+| figs before wine | 16 of 19 | 14 of 16 |
+| sides at Haghia Triada with a word of account | 53 of 182 | 47 of 166 |
+| such sides elsewhere, and how many would be expected | 2 of 183; 36 | 2 of 163; 36 |
+| rows of measured goods with a fraction | 172 of 459 | 155 of 375 |
+| rows of people and animals with a fraction | 4 of 93 | 2 of 76 |
+| plain vowels at the beginning of a word | 146 of 214 | 119 of 171 |
+| the other signs | 448 of 1,722 | 378 of 1,411 |
+| longer words that end in a sign with *e* | 63 of 253 | 56 of 219 |
+| pairs of tablets that share three words or more | 6 | 6 |
+
+There are fewer rows, and the shares stay. Of the eleven words that both scripts write alike (§47) ten stand somewhere
+without a mark; PA-I-TO does not, on either of its tablets.
+
+**The totals.** If KU-RO is the word for the total, and the totals that do not agree come from strokes that are lost or
+misread, then the doubtful numbers should stand in the lists that do not agree. For these 23 lists the marks were read
+from the pages of the edition itself (GORILA I, with the corrections in volume V) by another run of the same AI system,
+which was not told what for (`reports/r758/doubtful_numerals_in_print.tsv`). Eight of the ten lists that do not agree
+have an entry with a dotted number, and two of the thirteen that agree (exact, p = 0.0032); counted by entries it is 10
+of 62 and 2 of 77 (p = 0.0053). With Younger's marks it is eight and one (p = 0.0007), since Younger does not mark the
+18 on HT 13. In seven of the eight the total is larger than the sum, as it should be if strokes were lost. Where every
+number is clear, the entries and the total, eight of the ten lists agree. The other two are HT 118, whose entries stand
+in two series, and the back of HT 123+124, which is damaged.
+
+What limits this:
+
+- Seven of the eight lists are among the damaged ones of §53. In part this says the same once more: where the clay is
+  bad, the sums are off.
+- An editor may have doubted a number because it does not fit the total. Then the two are not independent.
+- A doubtful number need not be what is wrong. On HT 127 it is the 72, and the total is right if the erased 14 is
+  counted (§53). On HT 102 the sum is too large by 10, and one of the two tens among the entries, the one after WI, is
+  dotted: without it the total would be exact, but it is seen only because one looks for it. (B. Montecchi has
+  explained HT 13, HT 102 and HT 127 in an article of 2009, after note 387 of the same author's book; it was not at
+  hand.)
+- On HT 110 the 20 that `PAPER.md` had called whole is dotted; the total, 100 or more, is out of its reach all the
+  same.
+
+**PO-TO-KU-RO.** HT 122 is the only tablet that bears out "grand total" (31 + 65 + 1 = 97). In the edition the 7 is
+dotted, and volume V (74) adds a break after it, as the corpus has recorded among its open variants (R734). `PAPER.md`
+now says so.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

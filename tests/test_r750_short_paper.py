@@ -24,8 +24,9 @@ CITED = re.compile(r"\b([A-Z][a-zß]+)(?: and (?:others|[A-Z][a-zß]+))? \(?((?:
 MONTHS = {"September", "October", "December"}
 # what looks like a count in the paper's text and is none: tablets, signs, rounds, dates, works, sections
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
-                      r"|22 December|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 757|[Ss]ection \d"
+                      r"|22 December|of 25 December"
+                      r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 758|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -121,7 +122,7 @@ class ShortPaper(unittest.TestCase):
             self.assertTrue(list((ROOT / "analysis").glob(f"r{n}_*.py")), n)
         self.assertGreater(len(sources), 80)
         self.assertEqual([x for x in sources if not re.fullmatch(
-            r"R\d{3}(, R\d{3})*( \(reports/r757/[a-z_]+\.tsv\))?"
+            r"R\d{3}(, R\d{3})*( \(reports/r75[78]/[a-z_]+\.tsv\))?"
             r"|(Steele and Meißner|Anastasiadou|Gurdzhi|Zolden) 20\d\d",
             x)], [])
         for path in re.findall(r"`([\w/]+(?:\.(?:py|txt|md)|/))`", self.paper):
@@ -585,7 +586,10 @@ class ShortPaper(unittest.TestCase):
                  ("examples/PO-TO-KU-RO stands on", ["HT 122"], "Two words are understood"),
                  ("examples/the forms of JA-DI-KI-TU", ["PKZa8"], "the forms of JA-DI-KI-TU"),
                  ("order/in_the_text_between_two_numbers/goods before a word in one row", 5, "If the text is cut"),
-                 ("totals/whole_lists/disagree", ["HT118"], "In the other two the list is whole"),
+                 ("totals/whole_lists/disagree", ["HT118"], "In two the list is whole"),
+                 ("committed/clear/lists/do_not", [8, 9], "Of the ten that do not agree"),
+                 ("committed/clear/in_print/PO-TO-KU-RO on HT 122", ["97", "tens"], "In the edition the 7 is doubtful"),
+                 ("committed/clear/counts_clear/word_before_goods", [70, 82], "but the main results are the same"),
                  ("committed/again/first_test/second list, other words", [9, 40], "among as many"),
                  ("committed/places_in_linear_b", ["PA-I-TO"], "names of places"),
                  ("lists_of_ones/lists", [], "such lists with five entries"),

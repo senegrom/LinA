@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r757` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r758` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1775,6 +1775,11 @@ corpus through R750's `prepared()`, for which a word beside a break is the word.
 documents and in no other round: animals, the formula's find places, Khania's roundels, \*118 and wool, what is left of
 R646's clean tokens, the fractions that R665's pattern cuts in two, R547's comparison with the breaks taken off, the words
 in -JE, the nodules by place, and the kinds of signs. Its test holds the documents to them. It takes some seconds.
+
+`r758_clear_readings_alone.py` (post hoc) makes the main counts of the short paper again without what J. Younger marks
+as doubtful (`data/external/zolden/underdots.tsv`), and asks whether the lists whose total is off are those with a
+number that the printed edition doubts (`reports/r758/doubtful_numerals_in_print.tsv`). It takes some seconds. R750
+reads its report.
 
 ## Cretan Hieroglyphic legacy guard
 
