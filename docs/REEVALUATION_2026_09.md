@@ -7113,6 +7113,117 @@ six such lists, with nine of the 86 rows.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 
+## 56. A book on Haghia Triada as a witness for the corpus (R762)
+
+B. Montecchi's *Contare a Haghia Triada* (Incunabula Graeca 107, Rome 2019, in Italian, open access) goes through all
+tablets and sealed documents of Haghia Triada. The author had 22 of the tablets and some 220 sealings and other pieces
+in hand for it (p. 3). So it is a witness of its own for our corpus, and we had used it at single places only (§46,
+lead 16). On 25 December 2026 ten runs of the same AI system read it whole but for the bibliography (pp. 1–376 and
+417–431), two for each of five parts. The first wrote down where the book reads, doubts or confirms something, what
+the author takes each document to be for, and which documents are put together. The second held every entry against
+the page and against our record, and read a part of the pages before it saw the first one's tables. It corrected
+something in 56 of 292 readings, mostly the basis or the wording, and added 43; none had been made up. The tables were
+then put together (`reports/r762/`): 315 readings, 104 purposes, 89 groups. Of twenty rows drawn at random from them
+eighteen are right by the page images; one gave numbers that the book does not state, and one was too broad. Both were
+put right. No specialist has checked it. The round is post hoc, and it changes no record of the corpus.
+
+**What the book says of our text.**
+
+| | readings |
+|---|---:|
+| A: the edition and the book agree against our record or our count | 24 |
+| B: the book alone, after seeing the object | 16 |
+| C: the book alone, without that | 79 |
+| D: a doubt or a break that our record does not show | 76 |
+| E: the book confirms our record | 87 |
+| F: a matter of convention, or a slip of the book | 33 |
+
+The table says little of how good either text is, since agreement was noted only by the way. The sides that the book
+prints in full say more: on 27 of them (HT 53 is left out, which follows a drawing of 1903) 491 signs, words and
+numbers of ours can be compared, and the book differs in 21 places; in six of these the edition is on its side. And
+its list of contents (55–63) names no goods that our text lacks but cloth and, with a question mark, oil on HT 107,
+wine on HT 94a and cattle on HT 34. The readings that matter most:
+
+- *Numbers.* On HT 94a the edition corrects its 14½, which we still have, to 11 and ½ of CYP in its volume V. The book
+  agrees, and before the 11 the author makes out the sign for people (176–177). On HT 131 PO-TO-KU-RO has 400 or more,
+  and 52½ stands on the next line, so that our 452½ is no number of the tablet (123–124; so the edition in one of its
+  two copies). HT 27a has 355 and not 335 (175; so the edition). On HT 116 a stroke of the oil is a crack, seen under
+  the microscope: the oil makes the 17 of its total, and the barley makes 109 where the total has 100 and a break
+  (128). On HT 100 three strokes are left of a 6; with it, and with KI 2 taken for what is missing, the entries make
+  the 97 of KU-RO (177–178).
+- *What is counted.* The loom sign WA is cloth on HT 16, HT 20 and HT Wc 3019 (201–202). The edition lists it as a
+  sign for goods (GORILA V, 222); our program had missed it. The list of ones on PH(?) 31 has a pig beside the sheep
+  and goats (182–183; so GORILA I, 319). In six places on tablets the man sign does not say what is counted: on HT 11a
+  and HT 93a it is part of a word (21; so GORILA V, 272), as on the roundel KH Wc 2100, on HT 28a, HT 62+73, HT 93a
+  and HT 102 it names who gives or gets wine or barley (117, 161, 164).
+- *Words that are none.* \*86-KA (HT 11b) and \*188-\*308 (HT 123) are joined in our text only (230, 284). E-\*301 on
+  a nodule takes a fraction for a syllable, and DA KA, I RA₂ and SI KA are two signs side by side (280–281; §45).
+- *Names.* PA-I-NE for PA-I-TO on HT 97, and PA-I-NA or PA-I-TO on HT 120 (328–329; known since §53). SA-MA-RO on HT
+  88 may be SA-MA-DA, Linear B's *sa-ma-da* (173). On the nodulus HT We 1019 (our HTWa1019) the author now leans to
+  ]NU-TA-NE for PA-TA-NE (239–240).
+- *HT 53.* By F. Halbherr's drawing of 1903, when more of it was left, the tablet has olives, SA-RO, 60 and not 40,
+  and \*301 with 18. On its back the author reads KU-RO, as the edition did before its volume V made KU-RE of it
+  (131–132).
+
+**What changes in our numbers.** `analysis/r762_montecchi_as_witness.py` puts the readings into the text, in memory
+only, and counts again with the programs of `PAPER.md`.
+
+| | now | by the book | pages |
+|---|---:|---:|---|
+| people and animals: rows with a fraction | 4 of 93 | 3 of 89 | 21, 117, 161, 164, 176, 182 |
+| the same if the hook on HT 20 is a fraction and no goat | | 2 of 88 | 185 |
+| cloth on tablets: rows with a fraction | 0 of 2 | 2 of 4 | 201–202 |
+| rows with a known sign, all readings at once | 612 of 1,473 | 604 of 1,482 | |
+| roundels with a sign for goods (HT Wc 3019 in, KH Wc 2100 out) | 52 of 137 | 52 of 137 | 21, 232 |
+| plain vowels at the beginning of a word, without E-\*301 | 146 of 214 | 145 of 213 | 280 |
+| the same without the pairs of signs on nodules | | 144 of 212 | 280–281 |
+| sides of Haghia Triada with a word of account (HT 53) | 53 of 182 | 54 of 182 | 131–132 |
+| lists closed by KU-RO whose total agrees | 13 of 23 | 14 of 24 | 175, 177–178 |
+| the same without HT 11a and 110a, begun on another tablet | | 14 of 22 | 143, 209 |
+| the same with the ten that HT 102 has lost in a gap | | 15 of 22 | 117 |
+| words written alike in both scripts, with SA-MA-DA | 11 (p = 0.016) | 12 (p = 0.005) | 173 |
+
+With all readings at once 1,848 of 3,958 items can be followed (47%, as now), the word stands before the goods in 113
+of 114 rows, and 174 of 463 rows of measured goods have a fraction. No main result turns.
+
+Two sums do not fit what `PAPER.md` says. It has five totals for several goods, or of a list on the other side, and
+all agree within a unit. On the back of HT 93 the author restores KU-RO before 165 + H, and the front makes 161 3/8 +
+H (116–117; one number is lost there). And beside the three tablets that fit KI-RO as "missing" stands one that does
+not: on HT 123 the entries after KI-RO make 4 1/2 + 2X (2 1/2 + 2X by our text), and the KI-RO at the foot has 6 and a
+break, "non è congruente" (148).
+
+**The two buildings.** By the book's lists of documents (34, 71–73) A-DU stands on none of the 77 tablets of the villa
+and on seven of the 61 of the Casa del Lebete (84), and there is as much text from the one as from the other. We
+counted KU-RO 10 and 17, SA-RA₂ 6 and 12, TE 17 and 5. All of this was seen before it was counted. The author does not
+find the differences "particolarmente significative" and warns of so small a sample (84–85).
+
+**In or out.** The author names three criteria (108): the word KI-RO, which belongs to dues; likeness to tablets of
+Linear B whose purpose is known; and, where both are lacking, very high numbers as a possible sign of goods that came
+in. So barley and what stands with KI-RO came in, scented oil and \*303 went out (205). The author is sure of the
+direction ("certa", "sicuramente") only on HT 118, HT 123 and for the wine of HT 30, each time by KI-RO (121, 138,
+151), and for the figs that follow the lists of people (145). Linear B gives some support to the first criterion and
+the third (§55, point 5): a rest is written in 8 of 23 matters that came in and in 1 of 33 that went out, and amounts
+above 7.5 units stand in 11 of 26 and in 1 of 33. But about half of what the book lets go out rests on small amounts,
+which p. 108 does not name, and small amounts say nothing in Linear B. Nor does the book always agree with itself: the
+wine lists of the villa were collected by p. 205 and rather went out by p. 138. The direction is a proposal that the
+paper should name. It is no evidence for a test.
+
+**Seen before us.** That the 50 on HT 12 is nearly the sum of the other numbers (153), and that 31, 65 and 1 make the
+97 of PO-TO-KU-RO (166), which we had credited to J. Younger alone; that a word on two roundels with two seals is
+hardly the name of the seal's owner (231); that HT 11a, like HT 110a, goes on from another tablet (143, 209); that the
+goods follow a fixed order (122–123, 142, 145).
+
+**Where the book is not to be followed.** Its transcriptions have slips (129, 155, 177), p. 339 calls the barley of HT
+86, 92 and 95 \*303, and p. 124 still has the 6 that p. 128 corrects. The register has them in class F.
+
+**What is open.** The readings of class A could go into the corpus as a step of the layer, or into the programs. KU-RO
+or KU-RE on HT 53b, and the hook on HT 20 and HT 64, need a look at the drawings and photographs. Does KI beside a
+number always say what is missing, as on HT 100 and 118? Halbherr's notebooks have drawings of 114 tablets and pieces,
+made before later losses (26): a witness of its own for the doubtful numbers of §54. And an article of the author of
+2009 explains HT 13, 102 and 127 (92 n. 387); it was not at hand.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

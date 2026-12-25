@@ -6,7 +6,7 @@ mention see [`../STATE.md`](../STATE.md) and [`../FINDINGS.md`](../FINDINGS.md).
 ## The record
 
 - [`REEVALUATION_2026_09.md`](REEVALUATION_2026_09.md): the record of the rounds
-  R687 to R759, in numbered sections; the latest stand at its end.
+  R687 to R762, in numbered sections; the latest stand at its end.
 - Designs that were fixed before a run and are not changed after it:
   [`R733`](R733_R525_NOTATION_REGISTRATION.md), the order of the entries read again;
   [`R744`](R744_COMMODITY_MIX_BY_DATE_REGISTRATION.md), early and late tablets;
