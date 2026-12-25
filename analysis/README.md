@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r758` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r759` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1780,6 +1780,10 @@ in -JE, the nodules by place, and the kinds of signs. Its test holds the documen
 as doubtful (`data/external/zolden/underdots.tsv`), and asks whether the lists whose total is off are those with a
 number that the printed edition doubts (`reports/r758/doubtful_numerals_in_print.tsv`). It takes some seconds. R750
 reads its report.
+
+`r759_known_cases_in_linear_b.py` (post hoc) counts on Linear B what five open questions about Linear A would need: what
+a row without a sign counts, whether the amounts tell the direction, what lists of ones name, which food stands first.
+It reads four tables of labelled cases in `reports/r759/` and nothing of Linear A.
 
 ## Cretan Hieroglyphic legacy guard
 

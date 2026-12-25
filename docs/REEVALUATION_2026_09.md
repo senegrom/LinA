@@ -6457,6 +6457,10 @@ Linear B's lists of people with grain and figs, where the answer is known.
     reviewer's count, p about 0.01; R. J. Firth had compared the names in 2016). Khania and the jars have some 45 words
     that neither has, too few for a test; first the measure that needs the fewest names has to be found, on samples of
     Knossos.
+    *Added on 2026-12-25 (R759):* counted again twice. For the names of persons it comes out: none of the 106
+    languages is nearer. For all words it hangs on the list that is taken (0 to 23 are nearer). And it is no
+    evidence for a Minoan origin of these names: the names of Thebes and Mycenae pass the same test, and common
+    Greek words of Pylos explain the names of Knossos better than any of the 106 languages.
 15. *One language?* The paper takes Linear A to be one; Y. Duhoux (2020) thinks of several. By their signs, their pairs
     of signs and their last signs the words of Haghia Triada and those of the other tablets are nearly as alike as two
     samples of one language, and far more alike than Linear A and Linear B; only the first signs differ (a reviewer's
@@ -7041,6 +7045,71 @@ What limits this:
 **PO-TO-KU-RO.** HT 122 is the only tablet that bears out "grand total" (31 + 65 + 1 = 97). In the edition the 7 is
 dotted, and volume V (74) adds a break after it, as the corpus has recorded among its open variants (R734). `PAPER.md`
 now says so.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
+## 55. Five questions that Linear A cannot answer yet, tried on Linear B (R759)
+
+A test on Linear A says something only if it finds the answer where it is known. So five open questions of `PAPER.md`
+were first tried on the archives of Linear B, at the size that Linear A has. Each was worked out by a separate run of
+the same AI system, which was not to look at the deciding quantity on Linear A, and which chose its rules on one
+archive (mostly Knossos) and tried them on another (mostly Pylos). None of the five can be answered with the data there
+are. That is recorded here, with the measurement that shows it, so that nobody has to try the same again. The round is
+post hoc and counts nothing on Linear A but sizes. Its numbers come from four tables of labelled cases
+(`reports/r759/`); the labels were given by eye, by one reader for each table, and no specialist has checked them.
+
+**1. How far does a sign for goods reach?** In Linear A 861 of 1,473 rows with a number have no known sign, in the row
+or in a heading. B. Montecchi (2019, 108) takes it that such a row goes on with the sign above it. Counted strictly, 86
+rows stand below a row with a known sign and nothing else between; if the rule held, 47% of the rows would say what
+they count, and not 42%. In Linear B it holds for half of such rows. 388 rows without a sign stand directly below one
+with a sign; without the fixed formula "women, girls, boys" the good goes on in 70 of 143 that are clear. In 32 a word
+names another thing, in 20 something else is counted and nothing says so (a smith, after his bronze), in 13 the list
+goes back to an earlier good. The step down makes no difference. After a heading it goes on in 13 of 126. Two witnesses
+for Linear A, the size of the numbers and the same word on another tablet, are too weak: with six such words on five
+tablets p cannot fall below 1/60. Linear B cannot tell either whether a sign in a heading holds for the rows below,
+since it has one such list only; the 88 rows that the paper reads by their heading rest on the usual assumption.
+
+**2. Does the ending of a word go with its place in the entry?** It would be the first sign of grammar. The rule chosen
+at Knossos (words in rows of measured goods against words in counted rows) finds a dependence there in 68% of the
+samples of Linear A's size, and at Pylos in none. Size is not what is missing: if the case of the words is known, 36 to
+96 words against 256 are enough. But the place in the entry does not tell the case: rows of measured goods have
+receivers in the dative in one series and smiths in the nominative in the next.
+
+**3. Is \*303 a second grain or a spice?** Linear B has two grains. Given the one, eight simple rules were asked to
+find the other. Only one does: in a list of foods a grain stands first (barley in 7 of 7 lists at Knossos, 5 of 5 at
+Pylos and 4 of 4 at Thebes whose beginning is whole). But that says "early in the order" and not "grain": without
+barley figs head the lists of Knossos, and for spices there are too few lists to try it. What is known of \*303 (it
+stands first, seldom beside \*120, on tablets with counted people) leans to a grain, by about six to one, or two to one
+if barley is the model; the signs joined to it, D and E, speak for a spice. That is a leaning and no result.
+
+**4. What do the words in the accounts name?** A rule that learns from the use of the words in three archives (numbers,
+signs, company, place) and is tried on the fourth misses the share of persons against places by 0.26 to 0.39; saying
+"one half" every time misses by 0.24. A narrower test (do most words say who, and not what?) seemed to work, and was
+then tried on tablets that no step had used: it found next to nothing. The business sets the numbers and not the kind
+of word. One thing holds. **A list of ones names persons:** of five entries or more in which at most one in ten has
+another number than 1 or a sign for goods other than people, 25 of the 26 in Linear B name persons, with 334 of 352
+words. Of the 77 lists of persons 25 are such lists, of the 64 others 1. So the old view that the lists of ones at
+Haghia Triada name persons has a measure now.
+
+**5. Did the goods come in or go out?** I. Schoep (2002) takes small amounts for allocations and large ones for
+contributions. 59 matters of Linear B whose own words, or common consent, tell the direction were labelled with the
+numbers masked. At Knossos a line at 2.45 units is right for 9 of the 11 that came in and all 7 that went out (p =
+0.002). At Pylos the same line is right for 7 of the 14 and 9 of the 16, as good as guessing (p = 0.37). That equal
+amounts are given out does no better there (3 of 14 and 13 of 16). Governors give small equal weights of bronze, and
+wine goes out to nine towns in amounts of 20 to 100. B. Montecchi (2019, 108) goes by the word KI-RO first, and by
+numbers only where nothing else helps and only if they are very high, as a possible sign of goods that came in. Both
+have some support in Linear B. The middle one of the amounts is above 7.5 units (a line set after they had been seen)
+in 11 of 26 matters that came in and in 1 of 33 that went out; smaller ones say nothing. And a rest is written ("owed",
+"missing") in 8 of 23 matters that came in and in 1 of 33 that went out (p = 0.002). If KI-RO means a rest, as is
+thought, its lists are more likely dues than issues.
+
+**What can be used.** Three things, each with a dagger: the lists of ones; the warning that a small amount does not
+tell the direction; the warning that a sign for goods holds for a row below it in one of two cases. **What came up on
+the way** are two better questions, whose rules are fixed before anything is counted on Linear A: do the words of one
+tablet end alike (R760), and are the words of the accounts built like the names of Cretan towns (R761)?
+
+**Left to count.** Where KU-RO adds up a row with a sign and a row without one, both count the same thing. Linear A has
+six such lists, with nine of the 86 rows.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 

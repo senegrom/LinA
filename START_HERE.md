@@ -28,7 +28,7 @@ made them.) No specialist has checked the work.
   external-evidence and controlled follow-up work `r617`–`r686` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Reevaluation and follow-up rounds:** `r687`–`r691` are the September 2026
-  reevaluation, and `r692`–`r758` are its follow-up rounds (`r722` was never
+  reevaluation, and `r692`–`r759` are its follow-up rounds (`r722` was never
   used). Each round is documented in
   [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
