@@ -3,7 +3,7 @@
 **You have found a mistake?** [Open an issue](https://github.com/senegrom/LinA/issues):
 name the record or the sentence and, if you can, the page of the edition. What
 holds today is told in [`PAPER.md`](PAPER.md). The rest of this page is for new
-analyses; they read the corrected corpus, `data/corpus_current/`.
+analyses; they read the corrected corpus, `data/corpus_2026_12_25/`.
 
 The project is designed to make attractive false readings difficult to promote.
 A new contribution should improve either the evidence base, the reproducibility

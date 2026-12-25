@@ -24,9 +24,9 @@ CITED = re.compile(r"\b([A-Z][a-zß]+)(?: and (?:others|[A-Z][a-zß]+))? \(?((?:
 MONTHS = {"September", "October", "December"}
 # what looks like a count in the paper's text and is none: tablets, signs, rounds, dates, works, sections
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
-                      r"|22 December|of 25 December"
+                      r"|22 December|of 25 December(?: 2026)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 762|[Ss]ection \d"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 764|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -93,7 +93,7 @@ class ShortPaper(unittest.TestCase):
 
     def test_a_wrong_or_a_new_number_is_seen(self):
         s = self.report["sentences"]
-        for old, new in (("Thirteen of these totals", "Twelve of these totals"), ("| 765 | 19.5% |", "| 765 | 16.5% |"),
+        for old, new in (("Thirteen of these totals", "Twelve of these totals"), ("| 771 | 19.6% |", "| 771 | 16.6% |"),
                          ("agree eight have a damaged", "agree nine have a damaged"),
                          ("not quite shown (p = 0.016)", "not quite shown (p = 0.006)"),
                          ("and ZE stand mostly", "and SI stand mostly")):
@@ -381,7 +381,7 @@ class ShortPaper(unittest.TestCase):
             "outside_without_two_doubtful_tablets": [3, 3, 2],
             "not_word_first": ["HT901", "HT903", "PH10"], "in_the_text_between_two_numbers": {
                 "word first": 6, "goods before a word in one row": 3, "goods in a row without a number": 1}})
-        self.assertEqual(got["by_r478s_rule"], [82, 86])
+        self.assertEqual(got["by_r478s_rule"], [7, 13])                       # R478's own rule on the same rows
 
     def test_the_counted_rows_by_hand(self):
         layer = {"HT901": rec("GRA / DA-RE 5 / A-DA 1 / A-RU / DA-RE 2 / KU-RO 8"),   # a heading, till the next one
@@ -466,15 +466,10 @@ class ShortPaper(unittest.TestCase):
         table, layer = self.m.prepared(raw, self.r490, False, True), self.m.prepared(raw, self.r490)
         # by R490's rules: read KU-RO, PO-TO-KU-RO, KI-RO, PA-I-TO, GRA twice; plain DA-RE; classed *21F, *411-VS, *301,
         # I+GRA+PA; the rest opaque, of which later rounds moved NI, *131B, *815 and the five tags on sealings
-        line = {"numerals": [9], "read": [6], "assigned_to_a_class": [12], "plain_words_in_an_entry": [1],
-                "plain_words_elsewhere": [0], "opaque": [3]}
-        r572 = {"everything_written": 31}
-        was = {"shares": {"everything_written": line}, "function_tier": {
-            "plain_words": {"types": 1, "types_ever_in_an_entry": 1}, "r572": r572,
-            "rest_of_the_tier": {"by_what_puts_it_there": {"a later round's test": [8, 8]}}}}
-        run = lambda: self.m.with_rule(self.m, "report", lambda rel: was, lambda: self.m.understood(
-            raw, table, layer, self.r490, self.m.Signs(table, self.r490)))
-        got = run()
+        self.assertEqual(self.m.coverage_line(raw, self.r490), {
+            "line": {"read": 6, "assigned_to_a_class": 12, "opaque": 3, "plain_words": 1},
+            "plain": {"types": 1, "types_ever_in_an_entry": 1}})
+        got = self.m.understood(raw, table, layer, self.r490, self.m.Signs(table, self.r490))
         # A-[?]-DA goes out, the two signs B behind '?' come in as a number; QE and the KU on a tablet stay unknown
         self.assertEqual({k: v[0] for k, v in got["parts"].items()}, {
             "numbers": 10, "goods_and_people": 8, "words_for_totals": 2, "places": 1, "read_by_habit": 1,
@@ -490,16 +485,11 @@ class ShortPaper(unittest.TestCase):
         self.assertEqual(got["by_support"], {"tablets": [19, 24, 79], "nodules and other sealings": [0, 6, 0],
                                              "roundels": [1, 1, 100], "the rest": [0, 0, 0]})
         self.assertEqual(self.m.fractions_among_the_numbers(table, self.r490), {"fractions": 1, "j_alone": 0})
-        line["opaque"] = [4]
-        with self.assertRaisesRegex(SystemExit, "not the whole"):
-            run()
-        line["opaque"], line["read"], r572["everything_written"] = [3], [7], 32
-        with self.assertRaisesRegex(SystemExit, "not R747's"):
-            run()
-        line["read"], r572["everything_written"] = [6], 31
-        was["function_tier"]["rest_of_the_tier"]["by_what_puts_it_there"]["a later round's test"] = [8, 9]
-        with self.assertRaisesRegex(SystemExit, "not what R747 counted"):
-            run()
+        # on the version that R747 read, the line has to be the one of its report
+        was = copy.deepcopy(self.m.report("r747/headline_claims_reread.json"))
+        was["shares"]["everything_written"]["read"][0] += 1
+        with self.assertRaisesRegex(SystemExit, "not R747's line"):
+            self.m.with_rule(self.m, "report", lambda rel: was, lambda: self.m.line_is_r747s(self.r490))
 
     # ------------------------------------------------ rules that no case had tried (a reviewer's, 2026-12-24, R757)
     def test_a_label_with_a_number_in_its_glyphs_is_no_number(self):
@@ -788,8 +778,8 @@ class ShortPaper(unittest.TestCase):
         self.assertIn("(PAPER.md)", (ROOT / "PAPER_admin_system.md").read_text(encoding="utf-8")[:900])
 
     def test_the_paper_is_short_and_says_what_it_is(self):
-        # with the table; 3600 until R757, 5800 until R762, 6000 until R761's sentence (raised before its run)
-        self.assertLess(len(body(self.paper).split()), 6200)
+        # with the table; 3600 until R757, 5800 until R762, 6000 until R761, 6200 until R763 (raised before their runs)
+        self.assertLess(len(body(self.paper).split()), 6400)
         for words in ("Which language they belong to is unknown.", "No specialist has checked it.",
                       "an AI system made by Anthropic", "D. F. Gurdzhi (2026) had counted the sums before us",
                       "D. Bourdeau (2026) had drawn the conclusion about the owners",

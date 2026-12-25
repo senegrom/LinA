@@ -4,7 +4,10 @@
 `analysis/r710_current_corpus.py` regenerates it byte for byte from the frozen baseline
 (`data/lineara.xyz/inscriptions.json`) and the committed overlays. It never replaces the baseline:
 - every round up to R709 stays reproducible on the baseline;
-- **new work should read this file**.
+- the rounds R710 to R762 read this file, and the tests that were registered on it stay on it.
+
+**A newer version** of 25 December 2026 stands beside it, [`data/corpus_2026_12_25/`](../corpus_2026_12_25/README.md), with 26
+corrections (R764). New work should read that one. This one is not changed any more.
 
 The work on the corpus was done and reviewed by runs of Claude, an AI system made by Anthropic: "the lead" is the run
 that carried out a round, "the reviewer" another run of the same system, "the user" the owner of the project, who

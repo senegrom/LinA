@@ -79,7 +79,8 @@ class TheReport(unittest.TestCase):
         self.assertEqual(self.m.OUT_RESULTS.read_text(encoding="utf-8"), self.m.text(self.new))
 
     def test_the_whole_corpus_gives_the_papers_numbers(self):
-        paper = json.loads((ROOT / "reports/r750/short_paper_numbers.json").read_text(encoding="utf-8"))
+        paper = json.loads((ROOT / "reports/r750/short_paper_numbers.json").read_text(encoding="utf-8"))[
+            "on_the_version_before"]                                   # the paper counts on a newer version since R764
         all_ = self.new["counts_all"]
         self.assertEqual(self.new["share"]["all"]["items"], paper["understood"]["everything_written"])
         self.assertEqual(self.new["share"]["all"]["can_be_followed"][0], paper["understood"]["can_be_followed"][0])

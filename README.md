@@ -7,13 +7,13 @@ Linear A is a script of Minoan Crete, in use from about 1800 to 1450 BC. It has 
 **Start with [the paper](PAPER.md).** It is short and needs no previous knowledge. Much in it others had seen before us, and it says who. In brief:
 
 - **Accounts.** KU-RO means "total". At Haghia Triada it closes 23 lists that can be added up on one side; thirteen of these totals agree with the sum within one unit, where 2% would if they were exchanged among the lists, and eight of the other ten have a damaged list. (Five more totals, for several goods or for a list on the other side, can be checked and agree within one unit, two of them on a tablet from Zakros.) What is counted is known in about four of ten rows with a number.
-- **Words.** Two are understood, the words for totals. Three names of places may be recognised, none of them for certain. Another 455 words can be sounded out, roughly, and not understood.
-- **Sounds.** Most signs are read with the sounds of the like signs in Linear B. One of the reasons lies in Linear A itself: the signs that are plain vowels in Linear B stand at the beginning of a word in 146 of 214 places, the other signs in 448 of 1,722, as is to be expected of vowels (Zolden had counted this before us).
+- **Words.** Two are understood, the words for totals. Three names of places may be recognised, none of them for certain. Another 454 words can be sounded out, roughly, and not understood.
+- **Sounds.** Most signs are read with the sounds of the like signs in Linear B. One of the reasons lies in Linear A itself: the signs that are plain vowels in Linear B stand at the beginning of a word in 145 of 214 places, the other signs in 445 of 1,714, as is to be expected of vowels (Zolden had counted this before us).
 - **Language.** Unknown. But for the last sign the words in the accounts are built like the names of Cretan places on the tablets of Knossos, and not like Greek; the design of this test was published before it ran. They do not end as the names in Linear B do, which take Greek endings. Whether they begin like these names is open.
 
 | If you want | go to |
 |---|---|
-| the corrected texts | [`data/corpus_current/`](data/corpus_current/README.md) |
+| the corrected texts | [`data/corpus_2026_12_25/`](data/corpus_2026_12_25/README.md) |
 | every text in English, as far as it goes | the [reading edition](CORPUS_TRANSLATION_2026_09.md), still made from the uncorrected texts |
 | to check the paper's numbers | `python analysis/r750_short_paper_numbers.py` (Python 3.14, nothing else to install, some minutes) |
 | what we claimed and withdrew | the end of [`FINDINGS.md`](FINDINGS.md) |
@@ -23,9 +23,9 @@ Linear A is a script of Minoan Crete, in use from about 1800 to 1450 BC. It has 
 
 ## What is where
 
-- [`data/corpus_current/`](data/corpus_current/README.md) has the texts of the paper. `data/lineara.xyz/inscriptions.json` and `data/linear_a_corpus.tsv` hold the same records before our corrections.
+- [`data/corpus_2026_12_25/`](data/corpus_2026_12_25/README.md) has the texts of the paper, and [`data/corpus_current/`](data/corpus_current/README.md) the version before it, on which the tests ran that were fixed beforehand. `data/lineara.xyz/inscriptions.json` and `data/linear_a_corpus.tsv` hold the same records before our corrections.
 - `data/external/`, `data/sigla/` and `data/lineara2-inscriptions/` are the work of others: lists of words and names in Linear B; the database of SigLA; a data set of December 2021 by the maker of lineara.xyz (sign by sign, with the certainty of each reading), which is no independent witness.
-- [`analysis/`](analysis/README.md) has the scripts, with what they print beside them, and `reports/` the numbers of the rounds since r617. The rounds of work are numbered to 762; that is the last number and not a count.
+- [`analysis/`](analysis/README.md) has the scripts, with what they print beside them, and `reports/` the numbers of the rounds since r617. The rounds of work are numbered to 764; that is the last number and not a count.
 - [`docs/`](docs/README.md) has the record of the rounds since September 2026, the designs that were fixed before a run, and guides. [`docs/HISTORY.md`](docs/HISTORY.md) is this page as it stood until 23 December 2026.
 - [`START_HERE.md`](START_HERE.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md) are for those who want to work with the repository; `tools/` and `tests/` have the programs for that.
 
@@ -53,7 +53,7 @@ The works that the paper rests on are listed at its end. The texts come from the
 **License**: The code in this repository (scripts, tools and tests) is released under the [MIT License](LICENSE). Our own texts, and our corrections and notes in the corpus, are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use them as you like and name the source, as above. This does not cover quotations from the printed editions, nor the corrected corpus as a whole, which also rests on the work of others. The data of others are not ours to license and keep their own terms:
 
 - SigLA's database (`data/sigla/`) and the tables made from it (also in `data/external/zolden/` and `reports/`): E. Salgarella and S. Castellan, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), which excludes commercial use.
-- The texts of lineara.xyz (`data/lineara.xyz/`, and `data/corpus_current/`, which corrects them): the main data file disclaims copyright, the repository names no licence.
+- The texts of lineara.xyz (`data/lineara.xyz/`, and `data/corpus_current/` and `data/corpus_2026_12_25/`, which correct them): the main data file disclaims copyright, the repository names no licence.
 - Nine pictures made from the 3D models of the INSCRIBE project ([`data/inscribe_pictures/`](data/inscribe_pictures/README.md)): the project reserves all rights in its models, so the licences of this repository do not cover them.
 - Zolden's lists (`data/external/zolden/`): made from published editions and given for research; the code around them is under the MIT License.
 - All sources with their terms: [`data/provenance/corpus_sources.tsv`](data/provenance/corpus_sources.tsv).

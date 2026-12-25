@@ -94,6 +94,7 @@ import math
 import random
 import re
 import sys
+import types
 from fractions import Fraction
 from pathlib import Path
 
@@ -141,6 +142,9 @@ def _load(name: str, rel: str):
 
 r747 = _load("r750_r747", "analysis/r747_headline_claims_reread.py")
 LOST = r747.LACUNA
+# the corpus that the paper counts in, and the version before it, on which the registered tests and the long trials ran
+BEFORE = r747.CURRENT
+CORPUS = ROOT / "data" / "corpus_2026_12_25" / "linear_a_2026_12_25.json"
 
 
 def report(rel: str) -> dict:
@@ -476,7 +480,7 @@ def between_numbers(rec: dict, r490) -> list:
     return [x for x in out if x]
 
 
-def order(layer: dict, r490, signs: Signs) -> dict:
+def order(layer: dict, r490, signs: Signs, corpus_: dict | None = None) -> dict:
     """The rows of the tablets, undamaged, that hold a word and a sign for goods."""
     first, odd, runs = collections.defaultdict(collections.Counter), [], collections.Counter()
     sure = collections.defaultdict(collections.Counter)                          # elsewhere, without the two set aside
@@ -500,13 +504,14 @@ def order(layer: dict, r490, signs: Signs) -> dict:
                     sure[rec["site"]][before] += 1
                 odd += [] if before else [rid]
     both = lambda sites: [sum(first[s][True] for s in sites), sum(sum(first[s].values()) for s in sites)]
-    by_r478 = report("r747/headline_claims_reread.json")["template"]["raw"]["by_pair"]
+    r478 = _load("r750_r478", "analysis/r478_admin_entry_template.py")
+    by_r478 = r747.template(corpus_ or layer, r478)["raw"]["by_pair"]
     return {"word_first": both(list(first)), "outside_haghia_triada": both([s for s in first if s != HT]),
             "sites_outside": {s: sum(c.values()) for s, c in sorted(first.items()) if s != HT}, "not_word_first": odd,
             "outside_without_two_doubtful_tablets": [sum(c[True] for c in sure.values()),
                                                      sum(sum(c.values()) for c in sure.values()), len(sure)],
             "in_the_text_between_two_numbers": dict(runs),
-            "by_r478s_rule": [by_r478["PN COM"], by_r478["PN COM"] + by_r478["COM PN"]]}
+            "by_r478s_rule": [by_r478.get("PN COM", 0), by_r478.get("PN COM", 0) + by_r478.get("COM PN", 0)]}
 
 
 def counted(rec: dict, r490, signs: Signs) -> list:
@@ -662,17 +667,38 @@ def sealings(layer: dict, r490, signs: Signs) -> dict:
             "with_a_number": {"roundels": written(("Roundel",)), "sides_of_tablets": written(TABLETS)}}
 
 
+def coverage_line(raw: dict, r490) -> dict:
+    """R747's line on a corpus: how many tokens R490's rules read, give to a class or leave opaque, with what later
+    rounds moved into a class; the plain words apart."""
+    x = r747.tiers(raw, r490)
+    plain = r747.plain_words(x, r490)
+    of = lambda tier: sum(n for t, n in x["occ"].items() if x["tier"][t][0] == tier)
+    moved = sum(x["tier"][t][0] == "OPAQUE" and (r490.norm(t) in LATER or t in SIX and bool(W_REGISTER.match(rid)))
+                for rid, _, t in x["slots"])
+    words = sum(x["occ"][t] for t in plain)
+    ever = {t for rid, i, t in x["slots"] if t in plain and r747.in_an_entry(raw[rid]["transliteratedWords"], i, r490)}
+    return {"line": {"read": of("READ"), "assigned_to_a_class": of("FUNCTION") - words + moved,
+                     "opaque": of("OPAQUE") - moved, "plain_words": words},
+            "plain": {"types": len(plain), "types_ever_in_an_entry": len(ever)}}
+
+
+def line_is_r747s(r490) -> None:
+    """On the version that R747 read, the line is the one of its report."""
+    was = report("r747/headline_claims_reread.json")
+    all_, plain = was["shares"]["everything_written"], was["function_tier"]["plain_words"]
+    want = {k: all_[k][0] for k in ("read", "assigned_to_a_class", "opaque")}
+    want["plain_words"] = all_["plain_words_in_an_entry"][0] + all_["plain_words_elsewhere"][0]
+    got = coverage_line(json.loads(BEFORE.read_text(encoding="utf-8")), r490)
+    if got != {"line": want, "plain": {k: plain[k] for k in ("types", "types_ever_in_an_entry")}}:
+        raise SystemExit(f"R750: not R747's line on R747's corpus: {got}")
+
+
 def understood(raw: dict, table: dict, layer: dict, r490, signs: Signs) -> dict:
-    """The paper's table. It starts from R747's line, which is on the corpus as it stands (`raw`), and carries over what
+    """The paper's table. It starts from R747's line, on the corpus as it stands (`raw`), and carries over what
     prepared() changes: what stands beside a break or holds a lost or unread sign goes out, and what is a number by its
     glyphs goes to the numbers. (`table` has the breaks marked at every item, `layer` as the rows are read.)
     Then the signs for goods, animals, people and vessels leave the parts in which R490's rules have them."""
-    was = report("r747/headline_claims_reread.json")
-    all_, plain = was["shares"]["everything_written"], was["function_tier"]["plain_words"]
-    line = {k: all_[k][0] for k in ("numerals", "read", "assigned_to_a_class", "opaque")}
-    line["plain_words"] = all_["plain_words_in_an_entry"][0] + all_["plain_words_elsewhere"][0]
-    if sum(line.values()) != was["function_tier"]["r572"]["everything_written"]:
-        raise SystemExit("R750: the parts are not the whole")
+    line, plain = (coverage_line(raw, r490)[k] for k in ("line", "plain"))
     x = r747.tiers(raw, r490)
     if {t for t in SIX if x["tier"][t][0] == "FUNCTION"} != {"*301"}:
         raise SystemExit("R750: of the six signs R490's rules do not class *301 alone")
@@ -680,10 +706,6 @@ def understood(raw: dict, table: dict, layer: dict, r490, signs: Signs) -> dict:
     six = sum(t in SIX for rid, rec in table.items() if W_REGISTER.match(rid) for t in tokens(rec, r490))
     part_of = {"READ": "read", "FUNCTION": "assigned_to_a_class", "OPAQUE": "opaque"}
     later = lambda rid, t: x["tier"][t][0] == "OPAQUE" and (r490.norm(t) in LATER or t in SIX and W_REGISTER.match(rid))
-    moved = collections.Counter(t for rid, _, t in x["slots"] if later(rid, t))
-    if [len(moved), sum(moved.values())] != was["function_tier"]["rest_of_the_tier"]["by_what_puts_it_there"][
-            "a later round's test"]:
-        raise SystemExit("R750: what later rounds moved is not what R747 counted")
     gone, known, vessels, counted_words = collections.Counter(), collections.Counter(), 0, set()
     as_read, plain_names = collections.Counter(), r747.plain_words(x, r490)
     for rid, i, t in x["slots"]:
@@ -948,7 +970,7 @@ def dealt_anew(edges: list, labels: dict, rng: random.Random, sets: int) -> dict
 def sounds(r687) -> dict:
     """R687's first test on the current corpus and its control on Linear B, with R687's own seeds and order of calls;
     the same with the signs of the grid alone; and with each sign's number of pairs kept."""
-    _, counts, sites = with_rule(r687, "CORPUS", r747.CURRENT, r687.load_la)
+    _, counts, sites = with_rule(r687, "CORPUS", CORPUS, r687.load_la)
     out = {}
     for name, count, where, plain, step in (("linear_a", counts, sites, r687.LA_PLAIN_RE, 0),
                                             ("linear_b", r687.load_lb(), None, r687.LB_PLAIN_RE, 3)):
@@ -1004,7 +1026,7 @@ def written_alike(words: set, other: set, values: dict, rng: random.Random, sets
 
 def alike(r687) -> dict:
     long = lambda ts: {t for t in ts if t.count("-") >= 2}
-    words = long(with_rule(r687, "CORPUS", r747.CURRENT, r687.load_la)[1])
+    words = long(with_rule(r687, "CORPUS", CORPUS, r687.load_la)[1])
     values = r687.plain_values(sorted({s for t in words for s in t.split("-")}), r687.LA_PLAIN_RE)
     out = written_alike(words, long(linear_b("lexicon")), values, random.Random(r687.SEED), 2000)
     rest = written_alike(words - PLACES, long(linear_b("lexicon")), values, random.Random(r687.SEED), 2000)
@@ -1022,7 +1044,7 @@ def whole_names(r696, sets: int = 300) -> dict:
     r692 = r696.r692
     lexicon, in_slots = r692.load_lb()
     names = r696.build_index(sorted(in_slots & set(lexicon)))
-    entries = {t for rec in with_rule(r692, "CORPUS", r747.CURRENT, r692.load_la_layout) for t in rec["entries"]}
+    entries = {t for rec in with_rule(r692, "CORPUS", CORPUS, r692.load_la_layout) for t in rec["entries"]}
     words = [t for t in map(r692.signs_of, sorted(entries)) if len(t) >= 3 and all(map(r696.is_plain, t))]
     match = lambda ts: [t for t in ts if r696.stem_matches(t, names)]
     whole = lambda ts: [t for t in ts if any(kind == "FULL" for *_, kind in r696.stem_matches(t, names))]
@@ -1063,7 +1085,18 @@ def formula_pairs(layer: dict, baseline: dict, r462) -> dict:
 
 
 # ------------------------------------------------------------------------------------------------ the committed values
-def committed() -> dict:
+def counted_or_measured(layer: dict, r490, signs: Signs) -> dict:
+    """R755's counts, made on this corpus with R755's functions."""
+    r755 = _load("r750_r755", "analysis/r755_counted_or_measured.py")
+    r527 = _load("r750_r527_again", "analysis/r527_arithmetic_error_typology.py")
+    me = types.SimpleNamespace(**globals())                          # what R755 asks of this program
+    rows_ = r755.table(layer, r490, me, signs)
+    known = r755.known_case(rows_)
+    return {"rows": len(rows_), "known_case": known, "rest": r755.rest(rows_, known),
+            "with_people": r755.with_people(layer, r490, me, signs, r527)}
+
+
+def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r711 = report("r711/current_corpus_reruns.json")["rows"]
     moved = {r["round"]: {k: v for k, _, v in r["moved_p_or_power"]} for r in r711}
     label = {r["round"]: r["labels_current"][0] for r in r711}
@@ -1085,7 +1118,8 @@ def committed() -> dict:
     again = {k: r748["r704_again"][f"the {k} corpus"] for k in ("current", "baseline")}
     early, late, greek = r744["early"], r744["late"], r748["languages"]["ell"]["result"]["samples"]
     could = [v["testable_with_same_length_comparand"] for v in r688["census"].values()]
-    sums = report("r747/headline_claims_reread.json")["written_sums"][HT]["with_its_gaps_closed"]
+    r475 = _load("r750_r475", "analysis/r475_numeral_scale_economy.py")
+    sums = r747.written_sums(raw, r475, r490)[HT]["with_its_gaps_closed"]
     r757, r758 = report("r757/names_and_endings_again.json"), report("r758/clear_readings_alone.json")
     r759, r762 = report("r759/known_cases_in_linear_b.json"), report("r762/montecchi_as_witness.json")
     r760, seen_in_b = report("r760/words_of_one_tablet.json"), report("r760/known_cases.json")
@@ -1131,6 +1165,7 @@ def committed() -> dict:
         "held_against_the_print": {"sides": sum(len(r[1].split("; ")) for r in pages if " to " not in r[1]),
                                    "breaks_not_marked": sum(int(r[3]) for r in pages),
                                    "totals": " ".join(line[2:] for line in print_ if line[:1] == "#")},
+        "corrections_of_the_version": report("r764/corpus_2026_12_25.json")["change_log"]["changes"],
         "clear": {q: r758[q] for q in ("in_print", "share", "counts_all", "counts_clear")}
         | {"lists": r758["totals"]["with_a_marked_entry"]},
         "tried_on_linear_b": {"the_good_goes_on": r759["reach"]["the_good_goes_on"],
@@ -1154,7 +1189,7 @@ def committed() -> dict:
         "names_of_vessels": report("r754/names_of_vessels.json")["loose"],
         "four_signs_in_both": sorted(t for t in r751["current"]["met"]["whole"] if t.count("-") == 3),
         "without_the_word": report("r753/totals_without_the_word.json"),
-        "counted_or_measured": report("r755/counted_or_measured.json"),
+        "counted_or_measured": counted_or_measured(layer, r490, signs),
         "own_syllables_give": {"words_alike": alike, "names_of_the_accounts": report("r751/after_the_run.json")[
             "names_of_either_list"]["times_ratio"]},
         "seals_shared": {"*301 with ZE": round(lap("*301", "ZE"), 2),
@@ -1652,6 +1687,7 @@ def sentences(d: dict) -> list:
          "R744"),
         ("5", "We found no dates, and amounts come back on other tablets no more often than chance would explain",
          "R520, R522"),
+        ("7", f"That version has {k['corrections_of_the_version']} corrections more than the one before it", "R764"),
         ("Works cited", f"(the lists of the {names['languages']}, the {last['languages']} and the {five['languages']} "
                         "languages)", "R748, R751, R757"),
     ]
@@ -1674,24 +1710,41 @@ def where_the_search_looks(raw: dict, r753, r527) -> int:
                for x, which, number, *_ in r753.heads_and_ends(masked))
 
 
+def on_the_version_before(baseline: dict, r490, r527, r547, r753) -> dict:
+    """The main counts once more on the corpus as it was before 25 December 2026: what the rounds up to R762 have."""
+    raw = json.loads(BEFORE.read_text(encoding="utf-8"))
+    table, layer = prepared(raw, r490, accounts=False, breaks=True), prepared(raw, r490)
+    signs = Signs(layer, r490)
+    some = lambda d, *keys: {k: d[k] for k in keys}
+    whole = {x["document"] for x in r753.lists(r753.faces(raw, r527))[1]}
+    return {"corpus": corpus(table, baseline, r490, raw), "understood": understood(raw, table, layer, r490, signs),
+            "order": some(order(layer, r490, signs, raw), "word_first", "outside_haghia_triada"),
+            "offices": some(offices(layer, r490, r547, raw), "haghia_triada", "elsewhere"),
+            "totals": totals(layer, r527, r547, r490, raw, whole),
+            "counted_rows": counted_rows(layer, r490, signs), "last_vowels": last_vowels(raw),
+            "vowels_first": {"all": some(vowels_first(raw, 100)["all"], "vowels", "all_others")},
+            "sealings": sealings(layer, r490, signs)}
+
+
 def build() -> dict:
-    raw = json.loads(r747.CURRENT.read_text(encoding="utf-8"))
+    raw = json.loads(CORPUS.read_text(encoding="utf-8"))
     baseline = json.loads(r747.BASELINE.read_text(encoding="utf-8"))
     load = lambda n, stem: r747._load(f"r750_{n}", f"analysis/{stem}.py")
     r490 = load("r490", "r490_decipherment_scorecard")
     r527, r547 = load("r527", "r527_arithmetic_error_typology"), load("r547", "r547_damage_survivorship_audit")
     r462, r687 = load("r462", "r462_libation_pericope_template"), load("r687", "r687_grid_consistency_minimal_pairs")
     r696, r753 = load("r696", "r696_onomastic_stem_equations"), load("r753", "r753_totals_without_the_word")
+    line_is_r747s(r490)
     table, layer = prepared(raw, r490, accounts=False, breaks=True), prepared(raw, r490)
     signs = Signs(layer, r490)
     whole = {x["document"] for x in r753.lists(r753.faces(raw, r527))[1]}
     seal = sealings(layer, r490, signs)
     d = {"round": "r750", "post_hoc": True,
-         "layer_sha256": hashlib.sha256(r747.CURRENT.read_bytes().replace(b"\r\n", b"\n")).hexdigest(),
+         "layer_sha256": hashlib.sha256(CORPUS.read_bytes().replace(b"\r\n", b"\n")).hexdigest(),
          "corpus": corpus(table, baseline, r490, raw), "totals": totals(layer, r527, r547, r490, raw, whole),
          "totals_by_one_plain_rule": plain_totals(layer, r527, r490),
          "totals_where_the_search_looks": where_the_search_looks(raw, r753, r527),
-         "examples": examples(layer, r527, r490, signs), "order": order(layer, r490, signs),
+         "examples": examples(layer, r527, r490, signs), "order": order(layer, r490, signs, raw),
          "rows_with_all_three_pct": all_three(layer, r490, signs), "goods_order": goods_order(layer, r490, signs),
          "lists_of_ones": lists_of_ones(layer, r490), "people_and_food": people_and_food(layer, r490, signs),
          "counted_rows": counted_rows(layer, r490, signs), "sums": sums(layer, r490, r527, signs),
@@ -1700,7 +1753,9 @@ def build() -> dict:
          "understood": understood(raw, table, layer, r490, signs),
          "fractions_among_the_numbers": fractions_among_the_numbers(table, r490), "sounds": sounds(r687),
          "vowels_first": vowels_first(raw), "last_vowels": last_vowels(raw), "written_alike": alike(r687),
-         "whole_names": whole_names(r696), "formula": formula(raw, baseline, r462), "committed": committed()}
+         "whole_names": whole_names(r696), "formula": formula(raw, baseline, r462),
+         "on_the_version_before": on_the_version_before(baseline, r490, r527, r547, r753),
+         "committed": committed(raw, layer, r490, signs)}
     return {**d, "sentences": [{"section": a, "words": b, "source": c} for a, b, c in sentences(d)]}
 
 

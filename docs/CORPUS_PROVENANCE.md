@@ -21,7 +21,13 @@ That is the SHA-256 of the same bytes with a final newline, which R665 pins as
 the normalized JSON hash. The baseline has not changed since it was committed
 (80353c7). It stays the reference snapshot: the analyses up to R709 ran on it.
 
-The current corpus,
+The newest version of the corrected corpus is
+[`data/corpus_2026_12_25/`](../data/corpus_2026_12_25/README.md) (R764): the one
+described next, with 26 corrections where the printed edition and B. Montecchi's
+book of 2019 agree against our text. New work should read it. The version before
+it stays as it is, since registered tests were made on it.
+
+The current corpus of the rounds R710 to R762,
 [`data/corpus_current/linear_a_current.json`](../data/corpus_current/linear_a_current.json),
 is the baseline with every adopted correction applied. It is derived:
 `analysis/r710_current_corpus.py` (R710) regenerates it byte for byte from the
@@ -30,8 +36,7 @@ R734, R735, R737, R738, R740, R741, R742, R743 and R746 added the correction
 classes E, F, G, G2, T, G3, G4, G5, G6, G7, G8, G9, G10, G11, G12 and G13, and
 R731 and R732 revised class H. Each of them regenerated R711 (the verdict
 rounds), R712 (the synopsis
-claims) and R713 on the new layer. New work should read the current corpus, but
-some rounds since R710 read the frozen baseline. R715 lists errata of the
+claims) and R713 on the new layer. Some rounds since R710 read the frozen baseline. R715 lists errata of the
 baseline itself. R718 and R723–R726 read it through the earlier instruments they
 re-run, and R720 and R721 take scribe and site from it.
 [`data/corpus_current/README.md`](../data/corpus_current/README.md) lists the

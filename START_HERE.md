@@ -8,9 +8,11 @@ which order, the maintained commands, and the record of the rounds
 was withdrawn. The long paper of June 2026,
 [`PAPER_admin_system.md`](PAPER_admin_system.md), is a record.
 
-**Which texts to use.** New work reads the corrected corpus,
-`data/corpus_current/linear_a_current.json` (see its
-[README](data/corpus_current/README.md)). `data/lineara.xyz/inscriptions.json`
+**Which texts to use.** New work reads the corrected corpus of 25 December 2026,
+`data/corpus_2026_12_25/linear_a_2026_12_25.json` (see its
+[README](data/corpus_2026_12_25/README.md)). The version before it,
+`data/corpus_current/linear_a_current.json`, is kept unchanged for the tests
+that were made on it (see its [README](data/corpus_current/README.md)). `data/lineara.xyz/inscriptions.json`
 and `data/linear_a_corpus.tsv` hold the same 1,721 records before our
 corrections. The rounds before `r710` were made on them (`r711` and `r712` ran
 many of these again on the corrected text), and so were the editions in English.
@@ -28,7 +30,7 @@ made them.) No specialist has checked the work.
   external-evidence and controlled follow-up work `r617`–`r686` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Reevaluation and follow-up rounds:** `r687`–`r691` are the September 2026
-  reevaluation, and `r692`–`r762` are its follow-up rounds (`r722` was never
+  reevaluation, and `r692`–`r764` are its follow-up rounds (`r722` was never
   used). Each round is documented in
   [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,

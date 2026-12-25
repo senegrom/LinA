@@ -283,7 +283,7 @@ class FrontPageTests(unittest.TestCase):
             "thirteen of these totals agree with the sum within one unit",
             "have a damaged list",
             "in about four of ten rows with a number",
-            "at the beginning of a word in 146 of 214 places",
+            "at the beginning of a word in 145 of 214 places",
         ):
             for name, text in (("README.md", first_screen), ("PAPER.md", paper)):
                 self.assertIn(sentence, text.lower(), name)

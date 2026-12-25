@@ -7333,6 +7333,51 @@ could tell it, and with them *o* could be held apart from *u*.
 
 *Nothing here gives a value to a single sign or a meaning to a word.*
 
+## 59. The corpus of 25 December 2026 (R764)
+
+In R762 (§56) the printed edition and B. Montecchi's book agreed in 24 rows against our record or our count. On 25
+December 2026 it was decided on the user's side to correct them at once, as a new, dated version beside the old one,
+and to leave the old one unchanged for the tests that had been registered on it. If the supplement to the edition of
+2024 can be had, it becomes the next version.
+
+**How.** Each of the 24 places was looked at again on the printed page (GORILA I to V). `data/corpus_2026_12_25/` has
+26 changes in 24 of the 1,721 records, a change log with the source of each, and a README.
+`analysis/r764_corpus_2026_12_25.py` makes the new file from the old one and the log. Two rows change nothing: the back
+of HT 21 has a graffito and no text, and PH 11 has at least four rows of strokes where we have one, but the edition
+does not count them.
+
+**What was wrong,** in short: a word that is two signs (\*86 KA on HT 11, \*188 \*308 on HT 123, four pairs on nodules,
+two of which take a fraction for a syllable); a sign for people that is a part of a word (HT 11a, HT 93a, KH Wc 2100);
+the loom sign, which is cloth (HT 16, HT 20, HT Wc 3019); three numbers (HT 27a 355 for 335, HT 43 6 for 5, HT 94a 11
+and ½ for 14½) and one that is two (HT 131b); three signs for wine and one vessel with their full names; a pig written
+like a word (PH(?) 31); two dates; and one sign with the wrong number (ZA 15a). Where the edition has it both ways the
+log says so.
+
+**What moves.** The counts of `PAPER.md` are made on the new version since this round. No main result turns.
+
+| | before | now |
+|---|---:|---:|
+| what can be followed | 1,842 of 3,932 (47%) | 1,846 of 3,937 (47%) |
+| the word before the goods | 112 of 113 | 113 of 114 |
+| the same outside Haghia Triada | 36 of 36 | 37 of 37 |
+| rows of people and animals with a fraction | 4 of 93 | 4 of 92 |
+| rows of measured goods with a fraction | 172 of 459 | 173 of 460 |
+| plain vowels at the beginning of a word | 146 of 214 | 145 of 214 |
+| the other signs | 448 of 1,722 | 445 of 1,714 |
+| longer words that end in a sign with *e* | 63 of 253 | 62 of 252 |
+| lists closed by KU-RO whose total agrees | 13 of 23 | 13 of 23 |
+
+The older documents (`STATE.md`, `FINDINGS.md`, the sections above) keep the numbers of the version on which they were
+counted.
+
+**Which test used which.** On the version before: the tests fixed beforehand (R724, R733, R744, R745, R748, R751, R753,
+R761, some of them on still earlier states of it), the counts beside them (R758, R760, R762 and what followed R761) and
+the long trials of R757. On the new version: every count that `analysis/r750_short_paper_numbers.py` makes itself, with
+R755's counts of rows and R747's of signs and words, which it repeats. Before the switch the program was rebuilt so
+that it needs no number of an earlier report for these, and gave the same output as before on the old version.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

@@ -130,7 +130,8 @@ class ReadingEditionTests(unittest.TestCase):
             self.assertEqual(mark and (mark.group(1) or "text"), how or None, rid)
             self.assertEqual("and here too" in reading.split("\n", 1)[0], rid == "HT119")
         self.assertEqual((count["text"] + count["damage"], count["damage"]), (443, 243))
-        paper = load(ROOT / "reports" / "r750" / "short_paper_numbers.json")["corpus"]
+        # the edition speaks of the corrected corpus as it was before 25 December 2026 (R764)
+        paper = load(ROOT / "reports" / "r750" / "short_paper_numbers.json")["on_the_version_before"]["corpus"]
         self.assertEqual((paper["text_corrected"], paper["by_marks_of_damage_alone"]), (443, 243))
         self.assertIn("reads 443 of the 1,721 records otherwise, 243 of them only by a break or a lost sign", self.head)
 
@@ -256,7 +257,7 @@ class ReadingEditionTests(unittest.TestCase):
                          {"HT27b", "HT140", "HTW231c", "HT62+73", "IOZa2", "APZa2"})
 
     def test_the_numbers_of_the_preface_are_the_papers(self):
-        paper = load(ROOT / "reports" / "r750" / "short_paper_numbers.json")
+        paper = load(ROOT / "reports" / "r750" / "short_paper_numbers.json")["on_the_version_before"]
         t, u = paper["totals"], paper["understood"]
         self.assertEqual((t["with_a_list"], t["agree_with_the_list"], t["agree_with_the_list_exactly"],
                           len(t["damaged_lists_that_do_not"])), (23, 13, 9, 8))

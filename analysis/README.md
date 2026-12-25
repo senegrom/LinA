@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r762` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r764` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1797,6 +1797,10 @@ run leaves out; it takes half a minute.
 
 `r762_montecchi_as_witness.py` (post hoc) counts what the readings of B. Montecchi's book of 2019 (`reports/r762/`) would
 change in the numbers of the short paper. It changes no record. It takes some seconds.
+
+`r764_corpus_2026_12_25.py` makes the corpus version of 25 December 2026 (`data/corpus_2026_12_25/`) from the one before
+it and its change log. Since this round `r750_short_paper_numbers.py` counts on the new version; the other rounds stay on
+the one that they used.
 
 ## Cretan Hieroglyphic legacy guard
 
