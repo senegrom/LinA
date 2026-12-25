@@ -6,13 +6,15 @@ it. The fields, the tokens and the marks are the same in both, and the older REA
 
 **Why.** In round R762 (`docs/REEVALUATION_2026_09.md`, section 56) the corpus was held against B. Montecchi's book
 *Contare a Haghia Triada* (Rome 2019). In 24 rows of the register (`reports/r762/montecchi_2019_readings.tsv`, class A)
-the printed edition and the book agree against our record or our count. The edition is GORILA: L. Godart and J.-P.
-Olivier, *Recueil des inscriptions en linéaire A*, with the corrigenda in its volume V.
+the printed edition and the book agree against our record or our count. (In three the edition has it both ways, see
+below.) The edition is GORILA: L. Godart and J.-P. Olivier, *Recueil des inscriptions en linéaire A*, with the
+corrigenda in its volume V.
 
-**How.** For each row the printed page was looked at again (R764, by a run of Claude, an AI system made by Anthropic; no
-specialist has checked it), and what it shows went into the change log. `analysis/r764_corpus_2026_12_25.py` makes the
-new file from the older one and the change log, and a test makes it again byte for byte. Its sha256, with line ends LF,
-is `0267c034c34b6fbc376af305d82f40dba05f58b5eeabb826441539bd9c38bc85`.
+**How.** For each row the printed page was looked at again (R764, by a run of Claude, an AI system made by Anthropic;
+no specialist has checked it), and what it shows went into the change log. A second run read the places blind and
+agrees. `analysis/r764_corpus_2026_12_25.py` makes the new file from the older one and the change log, and a test makes
+it again byte for byte. Its sha256, with line ends LF, is
+`0267c034c34b6fbc376af305d82f40dba05f58b5eeabb826441539bd9c38bc85`.
 A changed record has one field more, `corrected_2026_12_25`: the numbers of its rows in the change log.
 
 **The change log**, `changelog.tsv`, has one row for each change in one record. The cells `fields`, `before` and `after`
@@ -52,11 +54,15 @@ strokes stands for at least four, which the edition draws but neither transcribe
   change log say which of the new readings the edition doubts. Three breaks that the edition prints beside a changed
   place, and that our record lacks, are only noted (rows 8, 10 and 13).
 - **Where the edition has it both ways,** the notes say so: its table still has 452 on HT131b (row 15) and the two
-  parts of the sign on PYR1 in two columns (row 27), and its index takes the signs over the pig for a word (row 23).
+  parts of the sign on PYR1 in two columns (row 27); volume I sets the signs for wine on HT27b apart, which the later
+  index joins (rows 7 to 9); and the index takes the signs over the pig for a word (row 23), as those over the vessels
+  of HT31, which stand here with `-`.
+- **HT45b, third line:** A 510 (doubtful) in the edition's index, A 509 in the file; for the next version.
+- **HT131b:** the 52 ½ at the head of a line is the end of a total; our programs take it for an entry.
 - **The same signs elsewhere.** The loom sign by itself keeps the label `WA` on KHWc2124, ZAZg34 and ARGZg1, and the man
   sign the label `VIR+[?]` in the groups of signs on HT72, HT128b and PEZb7. None of the 24 rows is about them.
 - **What the book alone reads** (classes B to D of the register) is not in the text.
-- **The field `r710`** still has the notes to the older version. The changes settle its open variants at the places of
+- **The field `r710`** still has the notes to the older version. The changes settle its open variants at
   rows 6 to 11, 13 and 17, and its resolved variant on HT131b speaks of the older number.
 - **The supplement of 2024** to the edition (M. Del Freo and J. Zurbach) was not at hand. What it corrects would be the
   next version.

@@ -7367,6 +7367,14 @@ log says so.
 | longer words that end in a sign with *e* | 63 of 253 | 62 of 252 |
 | lists closed by KU-RO whose total agrees | 13 of 23 | 13 of 23 |
 
+**A second reading.** Another run of Claude read the 24 places in the edition before it had seen the change log, and
+agrees with all of them; with programs of its own it found each number of the table again and the records that move it.
+In three records the edition has it both ways (HT 27b, HT 131b, PYR 1), and the log now says so. Two things follow for
+the counts. Cloth, which R755 had put with people and animals as something counted in pieces, has a fraction in two of
+its four rows, so that the paper now leaves it out of both groups. And the 52½ at the head of a line of HT 131b, the
+end of a total, is taken for an entry of its own: one of the 861 rows without a known sign and of the 194 among them
+with a fraction. HT 45b.3, where the edition's index has another sign than its page, is left for the next version.
+
 The older documents (`STATE.md`, `FINDINGS.md`, the sections above) keep the numbers of the version on which they were
 counted.
 

@@ -1409,6 +1409,8 @@ def sentences(d: dict) -> list:
                   f"({measured['with_a_fraction']} of "
                   f"{measured['rows']}).†", live[1] / live[0] < 0.06 < 0.3 < measured["with_a_fraction"]
                   / measured["rows"]), "R431, R755, R757"),
+        ("2", say("Cloth is in neither group: two of its four rows have a fraction",
+                  kinds["COUNTED"]["goods"]["cloth"] == [4, 2]), "R755, R764"),
         ("2", say(f"Of the {unnamed['rows']} rows without a known sign {unnamed['with_a_fraction']} have a fraction, "
                   "and most of these probably hold something measured.†",
                   unnamed["of_these_could_be_counted"] < unnamed["with_a_fraction"] / 3), "R755, R757"),
