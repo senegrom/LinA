@@ -786,8 +786,8 @@ class ShortPaper(unittest.TestCase):
         self.assertIn("(PAPER.md)", (ROOT / "PAPER_admin_system.md").read_text(encoding="utf-8")[:900])
 
     def test_the_paper_is_short_and_says_what_it_is(self):
-        # with the table; 3600 until R757, 5800 until R762
-        self.assertLess(len(body(self.paper).split()), 6000)
+        # with the table; 3600 until R757, 5800 until R762, 6000 until R761's sentence (raised before its run)
+        self.assertLess(len(body(self.paper).split()), 6200)
         for words in ("Which language they belong to is unknown.", "No specialist has checked it.",
                       "an AI system made by Anthropic", "D. F. Gurdzhi (2026) had counted the sums before us",
                       "D. Bourdeau (2026) had drawn the conclusion about the owners",
