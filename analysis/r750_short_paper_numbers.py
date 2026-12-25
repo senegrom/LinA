@@ -1087,6 +1087,7 @@ def committed() -> dict:
     could = [v["testable_with_same_length_comparand"] for v in r688["census"].values()]
     sums = report("r747/headline_claims_reread.json")["written_sums"][HT]["with_its_gaps_closed"]
     r757, r758 = report("r757/names_and_endings_again.json"), report("r758/clear_readings_alone.json")
+    r759, r762 = report("r759/known_cases_in_linear_b.json"), report("r762/montecchi_as_witness.json")
     print_ = (ROOT / "reports" / "r757" / "held_against_the_print.tsv").read_text(encoding="utf-8").split("\n")
     pages = [line.split("\t") for line in print_ if line and line[0] != "#"][1:]
     on_seals = collections.Counter(s for t in SIX for s, n in r749["table"][t].items() for _ in range(n))
@@ -1129,6 +1130,15 @@ def committed() -> dict:
                                    "totals": " ".join(line[2:] for line in print_ if line[:1] == "#")},
         "clear": {q: r758[q] for q in ("in_print", "share", "counts_all", "counts_clear")}
         | {"lists": r758["totals"]["with_a_marked_entry"]},
+        "tried_on_linear_b": {"the_good_goes_on": r759["reach"]["the_good_goes_on"],
+                              "lists_of_ones": [r759["lists_of_ones"][q] for q in ("of_these_name_persons",
+                                                                                   "lists_of_ones")],
+                              "large_amounts_came_in": {q: v["p"] for q, v in r759["directions"][
+                                  "large_amounts_came_in"].items()}},
+        "montecchi": {"people_and_animals": r762["people_and_animals"]["by_the_book"]["people_and_animals"],
+                      "sums": {q: v for q, v in r762["sums"].items() if q.startswith(("HT 100", "HT 116", "HT 93",
+                                                                                      "HT 123", "HT 131"))},
+                      "with_sa_ma_da": r762["words_written_alike"]["with SA-MA-DA for SA-MA-RO"]},
         "places_in_linear_b": sorted(PLACES & linear_b("lexicon")),
         "names_of_vessels": report("r754/names_of_vessels.json")["loose"],
         "four_signs_in_both": sorted(t for t in r751["current"]["met"]["whole"] if t.count("-") == 3),
@@ -1258,9 +1268,9 @@ def sentences(d: dict) -> list:
         ("2", say(f"On the back of tablet HT 9 seven entries have the numbers {listed(e9)}. After them stands KU-RO "
                   f"with {x['HT 9 b, KU-RO']}, which is their sum",
                   len(e9) == 7 and add(e9) == Fraction(x["HT 9 b, KU-RO"])), "R750, R757"),
-        ("2", say(f"{t['with_a_list']} times it closes a list that can be added up, always at Haghia Triada "
-                  f"({plain[0]} times by another rule for damaged lists, with the same outcome). "
-                  f"{word(t['agree_with_the_list']).capitalize()} of these totals agree with the sum within one unit, "
+        ("2", say(f"{t['with_a_list']} times it closes a list that can be added up, always at Haghia Triada"
+                  f". {word(t['agree_with_the_list']).capitalize()} of these totals agree with the sum within one "
+                  "unit, "
                   f"{word(t['agree_with_the_list_exactly'])} of them exactly; if the totals are exchanged among the "
                   f"lists, {t['the_totals_exchanged_pct']:.0f}% agree.†", t["with_a_list_at"] == [HT]
                   and plain[1:] == [t["agree_with_the_list"], t["agree_with_the_list_exactly"]]), "R527, R757"),
@@ -1280,6 +1290,18 @@ def sentences(d: dict) -> list:
          "R753, R757"),
         ("2", say("On HT 123+124 the olives make 93½, as the total says", x["HT 123+124 a, olives and their total"]
                   == ["187/2", "187/2"]), "R757"),
+        ("2", say("a third has 100 and a break where the entries make 109. The back of HT 93 may have the total of its "
+                  "front (Montecchi), but 3⅝ too much; one entry is lost",
+                  k["montecchi"]["sums"]["HT 116, the barley of the front, and of the total, which breaks off"]
+                  == ["109", "100"] and k["montecchi"]["sums"]["HT 93, all entries of the front, and the number on the "
+                                                               "back"] == ["161 3/8 + H", "165 + H"]), "R762"),
+        ("2", say("On HT 131 it has 400 or more",
+                  k["montecchi"]["sums"]["HT 131, PO-TO-KU-RO"]["book"].startswith("400 and a break")), "R762"),
+        ("2", say("On HT 123 the numbers after KI-RO do not make the last one; on HT 100 the entries make the total if "
+                  "KI with 2 is left out and a broken number is six (Montecchi)",
+                  k["montecchi"]["sums"]["HT 100, the entries without KI, and KU-RO"] == ["97", "97"]
+                  and k["montecchi"]["sums"]["HT 123, the entries under KI-RO, and the KI-RO at the foot"]["book"]
+                  == ["4 1/2 + 2X", "6 and a break"]), "R762"),
         ("2", say("On HT 116 one sum is exact; a second is off by one",
                   add(x["HT 116 a, entries"]["*304"]) == add(x["HT 116 b, totals"]["*304"])
                   and add(x["HT 116 a, entries"]["OLE"]) - add(x["HT 116 b, totals"]["OLE"]) == 1), "R757"),
@@ -1287,7 +1309,8 @@ def sentences(d: dict) -> list:
                   "and 17", add(x["ZA 15 a, entries"][:5]) == Fraction(157, 2)
                   and add([*x["ZA 15 a, entries"][5:], x["ZA 15 b, before and after KU-RO"][0]]) == 17
                   and x["ZA 15 b, before and after KU-RO"][1:] == ["78", "17"]), "R757"),
-        ("2", say(f"On HT 122 it has {x['HT 122, PO-TO-KU-RO']}, which, as J. Younger reckoned, is the totals "
+        ("2", say(f"On HT 122 it has {x['HT 122, PO-TO-KU-RO']}, which, as J. Younger and Montecchi reckoned, is the "
+                  f"totals "
                   f"{x['HT 122, KU-RO'][0]} and {x['HT 122, KU-RO'][1]} and the "
                   f"{' '.join(x['HT 122, after the first KU-RO'])} that stands after the first of them",
                   int(x["HT 122, PO-TO-KU-RO"])
@@ -1314,7 +1337,7 @@ def sentences(d: dict) -> list:
          "R757"),
         ("2", say(f"In {hidden['design']['lists']} whole lists we could test {t1['cases']} first or last numbers. "
                   f"{word(t1['fit']).capitalize()} is the sum of the others but for a small fraction, on HT 12, as J. "
-                  f"Younger had noted; chance alone gives {t1['expected']} (p = {t1['p']:.2f})",
+                  f"Younger and Montecchi had noted; chance alone gives {t1['expected']} (p = {t1['p']:.2f})",
                   [y["document"] for y in t1["found"]] == ["HT12"]), "R753"),
         ("2", say("So no such habit is shown", t1["label"] == "NOT_SHOWN"), "R753"),
         ("2", say("10 and 5 head its two lists, and the entries make 9½ (E. L. Bennett 1980) and, without the last "
@@ -1327,11 +1350,17 @@ def sentences(d: dict) -> list:
         ("2", say("In about four of ten rows with a number a known sign, CYP among them, stands in the row or in the "
                   "heading over it",
                   37 <= rows_["pct"] <= 43), "R750, R757"),
+        ("2", say("in Linear B it does so in half of the cases.†",
+                  0.45 < k["tried_on_linear_b"]["the_good_goes_on"][0] / k["tried_on_linear_b"]["the_good_goes_on"][1]
+                  < 0.55), "R759"),
         ("2", say("In about one of seven stands a sign that is not understood, such as \\*304 or DI; the others have "
                   "only a word or the bare number, or a broken sign", 13.5 <= rows_["a_sign_not_understood_pct"] <= 15.5
                   and rows_["before_the_number_in_the_others"]["a sign of the syllabary"] > 50), "R757"),
         ("2", say(f"people and animals nearly always come in whole numbers ({live[1]} of {live[0]} rows have a "
-                  f"fraction), grain, oil, wine, figs, olives and CYP do not ({measured['with_a_fraction']} of "
+                  f"fraction, {k['montecchi']['people_and_animals'][0]} of "
+                  f"{k['montecchi']['people_and_animals'][1]} by Montecchi's readings), grain, "
+                  "oil, wine, figs, olives and CYP do not "
+                  f"({measured['with_a_fraction']} of "
                   f"{measured['rows']}).†", live[1] / live[0] < 0.06 < 0.3 < measured["with_a_fraction"]
                   / measured["rows"]), "R431, R755, R757"),
         ("2", say(f"Of the {unnamed['rows']} rows without a known sign {unnamed['with_a_fraction']} have a fraction, "
@@ -1347,10 +1376,6 @@ def sentences(d: dict) -> list:
                   "no broken word (KU-RO, KI-RO and SA-RA₂ not counted as words), and outside Haghia Triada in all "
                   f"{far[1]} ({sure[1]}, at {word(sure[2])} sites, without PH(?) 31 and PH 10).†",
                   sure[0] == sure[1] and far[0] == far[1] and r["not_word_first"] == ["HT88"]), "R750, R757"),
-        ("2", say(f"If the text is cut only at the numbers, it is {between['word first']} of "
-                  f"{sum(between.values())}, and in {word(between['goods in a row without a number'])} of the "
-                  f"other {word(sum(between.values()) - between['word first'])} the sign for the goods stands in a "
-                  "heading or an entry without a number.†", between["goods before a word in one row"] == 1), "R757"),
         ("2", say("the exception, HT 88, where a word follows the sign for figs",
                   r["not_word_first"] == ["HT88"] and x["HT 88, after the sign for figs"] == ["KI-KI-NA"]), "R750"),
         ("2", say(f"grain stands before oil on {goods['grain before oil'][0]} of the {goods['grain before oil'][1]} "
@@ -1400,7 +1425,7 @@ def sentences(d: dict) -> list:
                   "and PH(?) 31, whose find place is not known and which Schoep, Younger and Montecchi give to Haghia "
                   "Triada", o["elsewhere_which"] == ["PH(?)31a", "ZA15b"]),
          "R547, R750, R757"),
-        ("2", say("there would be some 35, or 33 if sides of equal length are compared.†",
+        ("2", say("there would be some 35.†",
                   34.5 <= o["expected_elsewhere"] <= 35.5
                   and round(o["expected_by_the_length_of_the_side"]) == 33), "R547, R757"),
         ("2", say(f"{o['elsewhere_of_the_same_date'][1]} of the sides from elsewhere carry the same label of date as "
@@ -1485,8 +1510,10 @@ def sentences(d: dict) -> list:
                   sum(y[0] for y in five["by_length"].values()) == five["linear_a"] and apart["4 signs"]["p"] < 0.01
                   and apart["3 signs"]["p"] > 0.05 and apart["4 signs"]["found"] == sorted(k["four_signs_in_both"])),
          "R751, R757"),
-        ("4", say("With A-TI-KA, on a roundel from Zakros whose division into words is disputed, it would be "
-                  f"{word(single['with A-TI-KA']['words'])} (p = {single['with A-TI-KA']['p']:.3f}); without PA-I-TO, "
+        ("4", say("With A-TI-KA, on a roundel from Zakros whose division into words is disputed, or SA-MA-DA, which "
+                  "Montecchi thinks possible on HT 88, it would be "
+                  f"{word(single['with A-TI-KA']['words'])} (p = {single['with A-TI-KA']['p']:.3f} and "
+                  f"{k['montecchi']['with_sa_ma_da']['p']:.3f}); without PA-I-TO, "
                   f"whose last sign is doubtful, {word(single['without PA-I-TO']['words'])} "
                   f"(p = {single['without PA-I-TO']['p']:.2f});†",
                   single["as_registered"]["words"] == five["linear_a"]),
@@ -1578,6 +1605,12 @@ def sentences(d: dict) -> list:
                   all(where == "heading" for *_, where in y["people"]) for y in several.values()))
               + " of these by the heading of the list), so that none is simply the name of the one person counted.†",
          "R755, R757"),
+        ("5", f"in Linear B {k['tried_on_linear_b']['lists_of_ones'][0]} of "
+              f"{k['tried_on_linear_b']['lists_of_ones'][1]} such lists name persons.†", "R759"),
+        ("5", say("But in Linear B small amounts do not tell the direction: a line that works at Knossos fails at "
+                  "Pylos.†",
+                  k["tried_on_linear_b"]["large_amounts_came_in"]["Knossos"] < 0.01
+                  and k["tried_on_linear_b"]["large_amounts_came_in"]["Pylos"] > 0.1), "R759"),
         ("5", say(f"At Haghia Triada there are {word(ones['at_haghia_triada'])} such lists with five entries or more, "
                   f"and KU-RO closes {word(len(ones['closed_with_the_number_of_the_entries']))} of them with the "
                   "number of the entries: those under KI-RO, for Montecchi lists of missing people.†",

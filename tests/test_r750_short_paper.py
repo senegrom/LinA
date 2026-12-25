@@ -585,7 +585,11 @@ class ShortPaper(unittest.TestCase):
                  ("examples/KA-PA at the head of", 3, "KA-PA, which heads"),
                  ("examples/PO-TO-KU-RO stands on", ["HT 122"], "Two words are understood"),
                  ("examples/the forms of JA-DI-KI-TU", ["PKZa8"], "the forms of JA-DI-KI-TU"),
-                 ("order/in_the_text_between_two_numbers/goods before a word in one row", 5, "If the text is cut"),
+                 ("committed/tried_on_linear_b/the_good_goes_on", [100, 143], "in half of the cases"),
+                 ("committed/tried_on_linear_b/large_amounts_came_in/Pylos", 0.004, "fails at Pylos"),
+                 ("committed/montecchi/sums/HT 131, PO-TO-KU-RO/book", "300", "it has 400 or more"),
+                 ("committed/montecchi/sums/HT 100, the entries without KI, and KU-RO", ["96", "97"],
+                  "a broken number is six"),
                  ("totals/whole_lists/disagree", ["HT118"], "In two the list is whole"),
                  ("committed/clear/lists/do_not", [8, 9], "Of the ten that do not agree"),
                  ("committed/clear/in_print/PO-TO-KU-RO on HT 122", ["97", "tens"], "In the edition the 7 is doubtful"),
@@ -780,7 +784,8 @@ class ShortPaper(unittest.TestCase):
         self.assertIn("(PAPER.md)", (ROOT / "PAPER_admin_system.md").read_text(encoding="utf-8")[:900])
 
     def test_the_paper_is_short_and_says_what_it_is(self):
-        self.assertLess(len(body(self.paper).split()), 5800)         # the table with it; 3600 until R757
+        # with the table; 3600 until R757, 5800 until R762
+        self.assertLess(len(body(self.paper).split()), 6000)
         for words in ("Which language they belong to is unknown.", "No specialist has checked it.",
                       "an AI system made by Anthropic", "D. F. Gurdzhi (2026) had counted the sums before us",
                       "D. Bourdeau (2026) had drawn the conclusion about the owners",
