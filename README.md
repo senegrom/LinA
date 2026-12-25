@@ -9,7 +9,7 @@ Linear A is a script of Minoan Crete, in use from about 1800 to 1450 BC. It has 
 - **Accounts.** KU-RO means "total". At Haghia Triada it closes 23 lists that can be added up on one side; thirteen of these totals agree with the sum within one unit, where 2% would if they were exchanged among the lists, and eight of the other ten have a damaged list. (Five more totals, for several goods or for a list on the other side, can be checked and agree within one unit, two of them on a tablet from Zakros.) What is counted is known in about four of ten rows with a number.
 - **Words.** Two are understood, the words for totals. Three names of places may be recognised, none of them for certain. Another 454 words can be sounded out, roughly, and not understood.
 - **Sounds.** Most signs are read with the sounds of the like signs in Linear B. One of the reasons lies in Linear A itself: the signs that are plain vowels in Linear B stand at the beginning of a word in 145 of 214 places, the other signs in 445 of 1,714, as is to be expected of vowels (Zolden had counted this before us).
-- **Language.** Unknown. But for the last sign the words in the accounts are built like the names of Cretan places on the tablets of Knossos, and not like Greek; the design of this test was published before it ran. They do not end as the names in Linear B do, which take Greek endings. Whether they begin like these names is open.
+- **Language.** Unknown. But for the last sign the words in the accounts are built like the names of Cretan places on the tablets of Knossos, and not like Greek; the design of this test was published before it ran. (These names in turn are nearer to later Cretan ones than to those of mainland Greece; western Asia Minor may be as near.) The words do not end as the names in Linear B do, which take Greek endings. Whether they begin like these names is open.
 
 | If you want | go to |
 |---|---|
@@ -46,7 +46,7 @@ The whole test suite, `python -m unittest discover -s tests`, needs a full clone
 
 If you use this work, please cite the short paper: Heise, G. (2026). *Linear A: what holds today*. Working paper, github.com/senegrom/LinA, PAPER.md.
 
-The works that the paper rests on are listed at its end. The texts come from the edition of L. Godart and J.-P. Olivier (1976–1985) in the digital form of lineara.xyz (R. Hogan), corrected from the printed volumes, from first editions and from J. Younger's transcriptions (web pages, last state of 2023, offline since February 2024 but [archived](https://web.archive.org/web/20231222205430/https://www.people.ku.edu/~jyounger/LinearA/)). SigLA (E. Salgarella and S. Castellan, sigla.phis.me) was held beside them. The lists of words and names in Linear B are Zolden's (github.com/Zolden/DecipherLinearA), the words of other languages those of NorthEuraLex 0.9 (J. Dellert and others). Further reading: [`bibliography_complete.md`](bibliography_complete.md).
+The works that the paper rests on are listed at its end. The texts come from the edition of L. Godart and J.-P. Olivier (1976–1985) in the digital form of lineara.xyz (R. Hogan), corrected from the printed volumes, from first editions and from J. Younger's transcriptions (web pages, last state of 2023, offline since February 2024 but [archived](https://web.archive.org/web/20231222205430/https://www.people.ku.edu/~jyounger/LinearA/)). SigLA (E. Salgarella and S. Castellan, sigla.phis.me) was held beside them. The lists of words and names in Linear B are Zolden's (github.com/Zolden/DecipherLinearA), the words of other languages those of NorthEuraLex 0.9 (J. Dellert and others), the old names of places those of the gazetteer Pleiades. Further reading: [`bibliography_complete.md`](bibliography_complete.md).
 
 ## License and contact
 
@@ -55,6 +55,7 @@ The works that the paper rests on are listed at its end. The texts come from the
 - SigLA's database (`data/sigla/`) and the tables made from it (also in `data/external/zolden/` and `reports/`): E. Salgarella and S. Castellan, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), which excludes commercial use.
 - The texts of lineara.xyz (`data/lineara.xyz/`, and `data/corpus_current/` and `data/corpus_2026_12_25/`, which correct them): the main data file disclaims copyright, the repository names no licence.
 - Nine pictures made from the 3D models of the INSCRIBE project ([`data/inscribe_pictures/`](data/inscribe_pictures/README.md)): the project reserves all rights in its models, so the licences of this repository do not cover them.
+- The old names of places in `reports/r763/`: made from the gazetteer Pleiades (pleiades.stoa.org), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 - Zolden's lists (`data/external/zolden/`): made from published editions and given for research; the code around them is under the MIT License.
 - All sources with their terms: [`data/provenance/corpus_sources.tsv`](data/provenance/corpus_sources.tsv).
 

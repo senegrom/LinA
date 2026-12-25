@@ -7329,7 +7329,8 @@ Steele and Meißner 2017) tried nine false decipherments among signs about equal
 
 **What could follow.** Are the accounts near pre-Greek names in general, or near Cretan ones only? Later names of
 Cretan towns and pre-Greek names of the mainland, from printed lists in Greek letters and spelled as Linear B would,
-could tell it, and with them *o* could be held apart from *u*.
+could tell it, and with them *o* could be held apart from *u*. *(Added the same day: tried on Linear B as R763, §60.
+With the lists there are, a count on Linear A could not tell it.)*
 
 *Nothing here gives a value to a single sign or a meaning to a word.*
 
@@ -7383,6 +7384,86 @@ R761, some of them on still earlier states of it), the counts beside them (R758,
 the long trials of R757. On the new version: every count that `analysis/r750_short_paper_numbers.py` makes itself, with
 R755's counts of rows and R747's of signs and words, which it repeats. Before the switch the program was rebuilt so
 that it needs no number of an earlier report for these, and gave the same output as before on the old version.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
+## 60. Are the Cretan places of the Knossos tablets of a Cretan make? (R763)
+
+The words of the accounts are built like the names of 77 Cretan places on the tablets of Knossos (§58). Is that make
+Cretan, or that of old place names all round the Aegean? A count of the words against place names in Greek and Roman
+sources, by region, was designed, tried on Linear B, and not made. This section says why, and what the trials show.
+
+**Why no count on Linear A.** *It would often be silent.* Made-up lists of 382 words of the make of later Crete are
+recognised in 94 of 100 cases, but in 30 to 74 if they differ from the later names as much as the lists of names on the
+tablets do (the make of the mainland: 96, and 10 to 21); 80 were wanted. *Its outcome can be foreseen.* Of made-up
+lists of the make of the 77 places, about as near to them as the words of the accounts are, 99 of 100 lie nearer to
+Crete than to the mainland. So no person and no program has held the words of Linear A against these names, and with
+better lists the count can still be made blind. (Its program was started once, to see it refuse, and did so before it
+opened the corpus.) All that follows was counted afterwards (`analysis/r763_places_by_region.py`).
+
+**The lists** (`reports/r763/`) come from the gazetteer Pleiades (CC BY 3.0): settlements, islands, mountains, rivers
+and capes with names of 750 BC to AD 300. Each place has one name, the first that a list of 151 groups of elements does
+not take for plainly Greek or Latin, written as a scribe of Linear B would (81% of the signs come out right in 52 names
+known from both). There are eight groups of regions: Crete (143 names); the mainland (901: Peloponnese, Central Greece
+with Thessaly and Euboea, the north-west with the Ionian islands); the Aegean islands; Macedonia and Thrace; the west
+coast of Asia Minor, Troad to Lydia; its south-west, Caria to Pisidia; Sicily; Phoenicia and Palestine.
+
+**The count** is R761's distance with one addition. The Greek alphabet has no letters for *j* and *q*; *w* was lost,
+*q* had become *p* or *t*. So in every list *w* and *j* count as plain vowels, *q* as *t* before *e* and *i*, else as
+*p*. This came in after a first count had failed. The size hangs on it, the order does not: without it the first two
+rows have 638 and 1,576 (p = 0.0004), 1,159 and 2,291 (p = 0.001). For *p* the names of the two lists are dealt anew.
+
+| list of the tablets | names | later Crete | mainland | p | west coast of Asia Minor |
+|---|---:|---:|---:|---:|---|
+| Cretan places, Knossos | 77 | **78** | 549 | 0.0003 | 243 (p = 0.11) |
+| those without a later counterpart | 56 | **235** | 747 | 0.0009 | 324 (p = 0.28) |
+| names of persons, Knossos, not surely Greek | 530 | **198** | 452 | 0.014 | 235 (p = 0.40) |
+| places of Pylos | 122 | 721 | **578** | 0.12 | 693 |
+| Greek words of the accounts | 466 | 756 | **346** | 0.0009 | 466 |
+
+**What holds.** The Cretan places at Knossos are nearer to the later names of Crete than to those of the mainland. The
+review found this too with lists that it made anew from the gazetteer: 193 and 596 without a filter for Greek names, 88
+and 515 with its own. It does not come from the same places in another spelling: without all look-alikes 26 of the 56
+are left, at 460 and 1,369 (p = 0.002). The difference lies mostly in the vowels (by consonants alone p is 0.08): the
+77 have few signs with *e*. Part of it can be the dialect of the later writers, whose eta often stands for an old long
+*a*: if every eta of the mainland's names were an *a*, 549 would be 380 (p = 0.014). And its size is loose: if places
+and names are drawn again, 95% of the differences lie between 34 and 895. **It does not say**
+
+- *that only Crete is so near.* The west coast of Asia Minor may be, and for the 56 also Macedonia with Thrace (p =
+  0.13) and Phoenicia (0.23). Of 1,795 areas of 143 neighbouring names outside Crete none is as near to the 77 (nearest
+  155), though 54 are to the 56; and of 16 that do not overlap one is, along the Maeander (102; Crete's names with
+  coordinates 112), as chance gives it in half of all cases. The mainland is the easiest rival;
+- *that the pre-Greek names of the mainland have another make.* The places of Pylos lie as far from the later names
+  there (578), and among these the count hardly tells Greek ones from others: those taken out as Greek lie at 88 from
+  the rest, in Crete at 554. The 54 names in *-nth-*, *-ss-*, *-tt-* (with the islands) lie at 1,045 from the 77, but
+  at 579 (p = 0.018) if the eta of 15 of them (Hymettos, Brilessos) was an *a*;
+- *that Pylos leans to the mainland.* Only its 44 plainly Greek places do (937, Crete 1,343; marked by eye); the other
+  78 tie (569 and 590);
+- *that what is near is not Greek.* Modern Greek nouns lie at 160 from later Crete, nearer than 105 other languages.
+
+**What cannot be decided, and what could decide it.** Whether the 77 are nearer to Crete than to the south-west of Asia
+Minor, the lands of Lycian, Carian and other relatives of Luwian. They are (482 to the south-west, p = 0.004), but only
+by *d* against *t*: with the two in one row the south-west is nearer (80; Crete 105). In Greek writing 14% of its names
+begin with *t* and 1% with *d*; of the 77 it is 7 and 13%. Whether the *d* of Linear A is that sound nobody knows. What
+would help: Luwian words from a printed glossary instead of names, on R761's own scale; more Cretan names, from
+treaties and boundary texts; Bronze Age names of Arzawa and Lukka from print, *t* and *d* in one row.
+
+**Could a count find more places in Linear A?** Three words of Linear A are written like Cretan places at Knossos, and
+others have been added by eye. The lists would allow a count instead: do later names of Cretan places stand among the
+words more often than names of the same make whose signs are dealt anew? Of 110 later names of Cretan places with three
+or four signs 50 stand, but for the last sign, among 1,533 words of Knossos, where chance gives 37 (p = 0.002). But of
+712 names of the mainland 252 do so too (chance 205), since words and names of one language are alike, and the Cretan
+names stand as often among those of the other archives (48). In samples of 252 words of Knossos, as many as the
+accounts of Linear A have with three signs or more, the count finds the Cretan names in 12 of 100 cases at p < 0.01. So
+this was not tried on Linear A either (`analysis/r763_later_names_in_the_words.py`).
+
+**Weak spots.** The filter lets more Greek names pass on the mainland (36% of a sample, by the reviewer's eye) than in
+Crete (24%). In some 20 Latin forms *ae* and *oe* are read as two vowels. Places without coordinates come in for seven
+regions only. One compiler of the Barrington Atlas has 140 of Crete's names. No specialist has checked the lists.
+
+**Who asked before.** That these places are hardly Greek R. J. Firth had found (§58). E. L. Brown (1990, after Davis
+2025, 45) looked for Luwian in Cretan place names. That names in *-nth-* and *-ss-* are older than Greek is an old view
+(P. Kretschmer 1896, not at hand). Whole lists by region we have not found compared. (Our rounds: R466, R509, R699.)
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 

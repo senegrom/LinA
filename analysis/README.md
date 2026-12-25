@@ -1798,6 +1798,11 @@ run leaves out; it takes half a minute.
 `r762_montecchi_as_witness.py` (post hoc) counts what the readings of B. Montecchi's book of 2019 (`reports/r762/`) would
 change in the numbers of the short paper. It changes no record. It takes some seconds.
 
+`r763_places_by_region.py` (post hoc) holds the Cretan places of the Knossos tablets against old names of places by region; it
+takes some minutes and reads no word of Linear A. `r763_lists_by_region.py` makes the lists from the gazetteer Pleiades
+(`LINA_PLEIADES`). `r763_later_names_in_the_words.py` tries on Linear B whether a count could find later names of Cretan
+places among the words of an archive; it could not at Linear A's size.
+
 `r764_corpus_2026_12_25.py` makes the corpus version of 25 December 2026 (`data/corpus_2026_12_25/`) from the one before
 it and its change log. Since this round `r750_short_paper_numbers.py` counts on the new version; the other rounds stay on
 the one that they used.

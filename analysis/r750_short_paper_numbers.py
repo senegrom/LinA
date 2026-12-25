@@ -1124,6 +1124,9 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r759, r762 = report("r759/known_cases_in_linear_b.json"), report("r762/montecchi_as_witness.json")
     r760, seen_in_b = report("r760/words_of_one_tablet.json"), report("r760/known_cases.json")
     r761, after = report("r761/words_and_towns.json"), report("r761/after_the_run.json")
+    regions = report("r763/places_by_region.json")
+    r763 = regions["known_cases"]
+    trials = [v["right"] for q, v in regions["for_linear_a"].items() if q.startswith("Crete: moved")]
     dealt = after["sounds_dealt_anew"]
     print_ = (ROOT / "reports" / "r757" / "held_against_the_print.tsv").read_text(encoding="utf-8").split("\n")
     pages = [line.split("\t") for line in print_ if line and line[0] != "#"][1:]
@@ -1181,6 +1184,10 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
                             "vowels": dealt["the vowels, inside each row of one consonant"],
                             "end_in_o": after["left_out"]["end_in_o"],
                             "the_last_sign_alone": after["left_out"]["the_last_sign_alone"]["towns"]},
+        "places_by_region": [{"names": r763[q]["names"], "distance": r763[q]["distance"],
+                              "p": r763[q]["p, rather Crete than"]}
+                             for q in ("places of Crete at Knossos", "places without a later counterpart")],
+        "lists_as_short_recognised": [min(trials), max(trials)],
         "montecchi": {"people_and_animals": r762["people_and_animals"]["by_the_book"]["people_and_animals"],
                       "sums": {q: v for q, v in r762["sums"].items() if q.startswith(("HT 100", "HT 116", "HT 93",
                                                                                       "HT 123", "HT 131"))},
@@ -1569,6 +1576,18 @@ def sentences(d: dict) -> list:
                       *k["places_of_crete"]["end_in_o"]["names of the places"],
                       *k["places_of_crete"]["end_in_o"]["words of the accounts"]),
                   k["places_of_crete"]["the_last_sign_alone"] > 2000), "R761"),
+        ("4", say("in trials lists as short as theirs were recognised in {} to {} of 100 cases only.†".format(
+                      *k["lists_as_short_recognised"]), k["lists_as_short_recognised"][1] < 80), "R763"),
+        ("4", say("The names of the {} places are nearer to those of Cretan places in Greek and Roman sources than to "
+                  "those of mainland Greece (distance {} against {}, p = {:.4f}; the {} without a later counterpart {} "
+                  "against {}, p = {:.4f}).†".format(*(v for x in k["places_by_region"] for v in (
+                      x["names"], x["distance"]["Crete"], x["distance"]["mainland of Greece"],
+                      x["p"]["mainland of Greece"]))),
+                  all(x["p"]["mainland of Greece"] < 0.01 for x in k["places_by_region"])), "R763"),
+        ("4", say("and names of western Asia Minor may be as near ({}, p = {:.2f}).†".format(
+                      k["places_by_region"][0]["distance"]["west coast of Asia Minor"],
+                      k["places_by_region"][0]["p"]["west coast of Asia Minor"]),
+                  k["places_by_region"][0]["p"]["west coast of Asia Minor"] > 0.05), "R763"),
         ("4", say("With A-TI-KA, on a roundel from Zakros whose division into words is disputed, or SA-MA-DA, which "
                   "Montecchi thinks possible on HT 88, it would be "
                   f"{word(single['with A-TI-KA']['words'])} (p = {single['with A-TI-KA']['p']:.3f} and "
