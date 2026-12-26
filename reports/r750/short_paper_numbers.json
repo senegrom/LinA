@@ -1578,6 +1578,9 @@
    "totals": "Pages of the printed editions that a reviewer (another run of the same AI system) held against the corrected corpus on 2026-12-23; a second one read some of them again and others. Totals of the first: 36 inscribed sides, 526 items: signs misread 0 of 551; whole numbers that differ 2 of 189 (HT 27a, HT 113); fractions that differ 0 of 52; signs wrongly joined 2 of 285; printed breaks 84, of which 11 are not marked in the layer."
   },
   "corrections_of_the_version": 26,
+  "corrected_since_it_was_held_against_the_print": [
+   "HT27a"
+  ],
   "clear": {
    "in_print": {
     "doubtful_numerals": 35,
@@ -1883,6 +1886,11 @@
     "Knossos": 0.072,
     "Pylos": 0.012
    },
+   "missed_in_lists_of_persons": [
+    0.992,
+    1.0,
+    0.984
+   ],
    "mycenae_and_thebes": "NOT_FOUND"
   },
   "places_of_crete": {
@@ -1911,6 +1919,24 @@
      79
     ]
    },
+   "places_that_count": 77,
+   "with_o_apart_from_u": 283,
+   "languages": 105,
+   "usual_distances": {
+    "one language": [
+     274,
+     248
+    ],
+    "related": [
+     1613,
+     1300
+    ],
+    "unrelated": [
+     2181,
+     2152
+    ]
+   },
+   "persons_at_knossos": 63,
    "the_last_sign_alone": 2343
   },
   "places_by_region": [
@@ -1959,10 +1985,20 @@
     }
    }
   ],
-  "lists_as_short_recognised": [
-   30,
-   74
-  ],
+  "trial_lists_recognised": {
+   "Crete": [
+    30,
+    74
+   ],
+   "mainland of Greece": [
+    10,
+    21
+   ]
+  },
+  "with_a_for_eta": {
+   "mainland of Greece": 380,
+   "p": 0.0143
+  },
   "montecchi": {
    "people_and_animals": [
     3,
@@ -3051,12 +3087,12 @@
   },
   {
    "section": "1",
-   "words": "Of 551 signs none is misread and two of 189 whole numbers differ, but 11 of 84 breaks are not marked",
+   "words": "Of 551 signs none was misread and two of 189 whole numbers differed (one is corrected now), but 11 of 84 breaks are not marked",
    "source": "R757 (reports/r757/held_against_the_print.tsv)"
   },
   {
    "section": "1",
-   "words": "but the main results are the same without all that J. Younger marks.†",
+   "words": "but the main results are the same without the 324 items that J. Younger marks.†",
    "source": "R758"
   },
   {
@@ -3101,7 +3137,7 @@
   },
   {
    "section": "2",
-   "words": "Of the ten that do not agree eight have a damaged list, and eight an entry that the edition marks as doubtful, as two of the thirteen others have (p = 0.003).†",
+   "words": "Of the ten that do not agree eight have a damaged list, and eight an entry that the edition marks as doubtful, as two of the thirteen others have (p = 0.003; but an editor may doubt a number because the sum is off).†",
    "source": "R753, R757, R758"
   },
   {
@@ -3121,7 +3157,7 @@
   },
   {
    "section": "2",
-   "words": "a third has 100 and a break where the entries make 109. The back of HT 93 may have the total of its front (Montecchi), but 3⅝ too much; one entry is lost",
+   "words": "a third has 100 and a break where the entries make 109",
    "source": "R762"
   },
   {
@@ -3131,7 +3167,7 @@
   },
   {
    "section": "2",
-   "words": "On HT 123 the numbers after KI-RO do not make the last one; on HT 100 the entries make the total if KI with 2 is left out and a broken number is six (Montecchi)",
+   "words": "On HT 123 the numbers after KI-RO do not make the last one, which is damaged",
    "source": "R762"
   },
   {
@@ -3186,7 +3222,7 @@
   },
   {
    "section": "2",
-   "words": "10 and 5 head its two lists, and the entries make 9½ (E. L. Bennett 1980) and, without the last one, 5 (Montecchi 2019)",
+   "words": "HT 8, which gave us the idea (E. L. Bennett 1980; Montecchi 2019), is not among them",
    "source": "R753, R757"
   },
   {
@@ -3216,7 +3252,7 @@
   },
   {
    "section": "2",
-   "words": "Cloth is in neither group: two of its four rows have a fraction",
+   "words": "Cloth is in neither group, since two of its four rows have a fraction.†",
    "source": "R755, R764"
   },
   {
@@ -3456,17 +3492,32 @@
   },
   {
    "section": "4",
+   "words": "Two lists of one language lie at about 250, of related ones at 1,300 to 1,600, of unrelated ones at about 2,200",
+   "source": "R761"
+  },
+  {
+   "section": "4",
+   "words": "With *o* apart from *u* the distance is 283.†",
+   "source": "R761"
+  },
+  {
+   "section": "4",
+   "words": "the names of persons at Knossos that are not surely Greek are built like these places too (distance 63)",
+   "source": "R761"
+  },
+  {
+   "section": "4",
    "words": "none of 100,000 trials comes as near, and if only the vowels are dealt anew inside each row of one consonant, one in 700 (p = 0.0015).†",
    "source": "R761"
   },
   {
    "section": "4",
-   "words": "In the last sign the two lists are as unlike as unrelated languages: 43 of 79 places end in *-o*, and 14 of 354 words.†",
+   "words": "In the last sign the two lists are as unlike as unrelated languages: 43 of 79 places end in *-o* (two more are counted here), and 14 of 354 words.†",
    "source": "R761"
   },
   {
    "section": "4",
-   "words": "in trials lists as short as theirs were recognised in 30 to 74 of 100 cases only.†",
+   "words": "trial lists of their size, as unlike these as the lists on the tablets are, were recognised in 30 to 74 of 100 cases if they were of Cretan make, and in 10 to 21 if of the mainland's.†",
    "source": "R763"
   },
   {
@@ -3476,7 +3527,12 @@
   },
   {
    "section": "4",
-   "words": "and names of western Asia Minor may be as near (243, p = 0.11).†",
+   "words": "with *a* for every eta of the mainland p is 0.014.†",
+   "source": "R763"
+  },
+  {
+   "section": "4",
+   "words": "Names of the west coast of Asia Minor may be as near (243, p = 0.11).†",
    "source": "R763"
   },
   {
@@ -3556,12 +3612,12 @@
   },
   {
    "section": "4",
-   "words": "So the words in the accounts do not end as the names in Linear B do",
+   "words": "So the words in the accounts do not end as the names of persons in Linear B do",
    "source": "R690, R706"
   },
   {
    "section": "4",
-   "words": "35 of 933 pairs of words share the last sign, and chance gives 31 (p = 0.53).† (Lists of Knossos and Pylos cut to the same sizes show it in more than nine of ten samples, those of Mycenae and Thebes do not.)",
+   "words": "35 of 933 pairs of words share the last sign, and chance gives 31 (p = 0.53).† (Lists of Knossos and Pylos cut to the same sizes show it in more than nine of ten samples. Those of Mycenae and Thebes do not, nor do lists of persons alone, so that this does not speak against endings.)",
    "source": "R760"
   },
   {
@@ -3671,8 +3727,8 @@
   },
   {
    "section": "Works cited",
-   "words": "(the lists of the 92, the 99 and the 106 languages)",
-   "source": "R748, R751, R757"
+   "words": "(the lists of the 92, the 99, the 105 and the 106 languages)",
+   "source": "R748, R751, R757, R761"
   }
  ]
 }

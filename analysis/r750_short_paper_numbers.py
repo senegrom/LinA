@@ -1126,7 +1126,13 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r761, after = report("r761/words_and_towns.json"), report("r761/after_the_run.json")
     regions = report("r763/places_by_region.json")
     r763 = regions["known_cases"]
-    trials = [v["right"] for q, v in regions["for_linear_a"].items() if q.startswith("Crete: moved")]
+    trials = {region: [v["right"] for q, v in regions["for_linear_a"].items() if q.startswith(f"{region}: moved")]
+              for region in ("Crete", "mainland of Greece")}
+    known = report("r761/known_cases.json")
+    pairs, as_it_is = known["languages"]["pairs"], known["languages"]["changed"]["as it is"]
+    usual = {"one language": [v["middle"][0] for v in as_it_is.values()],
+             "related": [v["same family"]["middle"] for v in pairs.values()],
+             "unrelated": [v["other family"]["middle"] for v in pairs.values()]}
     dealt = after["sounds_dealt_anew"]
     print_ = (ROOT / "reports" / "r757" / "held_against_the_print.tsv").read_text(encoding="utf-8").split("\n")
     pages = [line.split("\t") for line in print_ if line and line[0] != "#"][1:]
@@ -1169,6 +1175,8 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
                                    "breaks_not_marked": sum(int(r[3]) for r in pages),
                                    "totals": " ".join(line[2:] for line in print_ if line[:1] == "#")},
         "corrections_of_the_version": report("r764/corpus_2026_12_25.json")["change_log"]["changes"],
+        "corrected_since_it_was_held_against_the_print": [
+            q for q in ("HT27a", "HT113") if q in report("r764/corpus_2026_12_25.json")["changed_records"]],
         "clear": {q: r758[q] for q in ("in_print", "share", "counts_all", "counts_clear")}
         | {"lists": r758["totals"]["with_a_marked_entry"]},
         "tried_on_linear_b": {"the_good_goes_on": r759["reach"]["the_good_goes_on"],
@@ -1179,15 +1187,21 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
         "one_tablet": {"label": r760["decides"]["label"], **{q: r760["decides"]["last"][q] for q in (
             "alike", "pairs", "expected", "p")},
                        "missed_in_samples": {q: seen_in_b["samples"][q]["NOT_FOUND"] for q in ("Knossos", "Pylos")},
+                       "missed_in_lists_of_persons": [v["NOT_FOUND"] for q, v in seen_in_b["samples"].items()
+                                                      if q.endswith("names of persons only")],
                        "mycenae_and_thebes": seen_in_b["whole_archives"]["Mycenae and Thebes"]["label"]},
         "places_of_crete": {"sentence": r761["sentence"], "all_sounds": dealt["all sounds"],
                             "vowels": dealt["the vowels, inside each row of one consonant"],
-                            "end_in_o": after["left_out"]["end_in_o"],
+                            "end_in_o": after["left_out"]["end_in_o"], "places_that_count": after["places"],
+                            "with_o_apart_from_u": after["left_out"]["with_o_apart_from_u"]["towns"],
+                            "languages": known["against_the_towns"]["languages"], "usual_distances": usual,
+                            "persons_at_knossos": known["linear_b"]["whole"]["names of Knossos, the others"]["towns"],
                             "the_last_sign_alone": after["left_out"]["the_last_sign_alone"]["towns"]},
         "places_by_region": [{"names": r763[q]["names"], "distance": r763[q]["distance"],
                               "p": r763[q]["p, rather Crete than"]}
                              for q in ("places of Crete at Knossos", "places without a later counterpart")],
-        "lists_as_short_recognised": [min(trials), max(trials)],
+        "trial_lists_recognised": {q: [min(v), max(v)] for q, v in trials.items()},
+        "with_a_for_eta": regions["later_dialect"]["places of Crete at Knossos"],
         "montecchi": {"people_and_animals": r762["people_and_animals"]["by_the_book"]["people_and_animals"],
                       "sums": {q: v for q, v in r762["sums"].items() if q.startswith(("HT 100", "HT 116", "HT 93",
                                                                                       "HT 123", "HT 131"))},
@@ -1273,6 +1287,8 @@ def sentences(d: dict) -> list:
     hidden, rows_ = k["without_the_word"], d["counted_rows"]
     kinds, unnamed = k["counted_or_measured"]["known_case"], k["counted_or_measured"]["rest"]
     live = [sum(kinds["COUNTED"]["goods"][n][i] for n in ("people", "animals")) for i in (0, 1)]
+    marked, scale = (k["clear"]["share"]["all"]["items"] - k["clear"]["share"]["clear"]["items"],
+                     k["places_of_crete"]["usual_distances"])
     measured = kinds["MEASURED"]
     several = k["counted_or_measured"]["with_people"]
     t1, covered = hidden["current"]["T1"], hidden["design"]["controls"]["the_word_taken_for_any_other"]
@@ -1300,13 +1316,14 @@ def sentences(d: dict) -> list:
               f"{c['with_text']:,} of them something can be made out", "R750, R757"),
         ("1", say("We held 36 sides of tablets against the printed page", held["sides"] == 36),
          "R757 (reports/r757/held_against_the_print.tsv)"),
-        ("1", say("Of 551 signs none is misread and two of 189 whole numbers differ, but 11 of 84 breaks are not "
-                  "marked",
-                  held["breaks_not_marked"] == 11 and all(y in held["totals"] for y in (
-                      "signs misread 0 of 551", "differ 2 of 189", "printed breaks 84, of which 11"))),
+        ("1", say("Of 551 signs none was misread and two of 189 whole numbers differed (one is corrected now), but 11 "
+                  "of 84 breaks are not marked",
+                  held["breaks_not_marked"] == 11 and k["corrected_since_it_was_held_against_the_print"] == ["HT27a"]
+                  and all(y in held["totals"] for y in (
+                      "signs misread 0 of 551", "differ 2 of 189 (HT 27a, HT 113)", "printed breaks 84, of which 11"))),
          "R757 (reports/r757/held_against_the_print.tsv)"),
-        ("1", say("but the main results are the same without all that J. Younger marks.†", the_same(k["clear"])),
-         "R758"),
+        ("1", say(f"but the main results are the same without the {marked} items that J. Younger marks.†",
+                  the_same(k["clear"])), "R758"),
         ("1", f"comes to {u['everything_written']:,} items: numbers, single signs and words", "R747, R757"),
         ("1", f"Another {c['damaged_and_left_out']:,} items stand beside a break or hold a lost sign and are left out",
          "R750, R757"),
@@ -1331,7 +1348,8 @@ def sentences(d: dict) -> list:
         ("2", say(f"Of the {word(t['with_a_list'] - t['agree_with_the_list'])} that do not agree "
                   f"{word(len(t['damaged_lists_that_do_not']))} have a damaged list, and {word(doubted['do_not'][0])} "
                   f"an entry that the edition marks as doubtful, as {word(doubted['agree'][0])} of the "
-                  f"{word(doubted['agree'][1])} others have (p = {doubted['p']:.3f}).†",
+                  f"{word(doubted['agree'][1])} others have (p = {doubted['p']:.3f}; but an editor may doubt a "
+                  "number because the sum is off).†",
                   len(t["damaged_lists_that_do_not"]) + len(whole["disagree"])
                   == t["with_a_list"] - t["agree_with_the_list"] == doubted["do_not"][1]), "R753, R757, R758"),
         ("2", say("on HT 110 two entries make 21, and the total is 100 or more",
@@ -1343,17 +1361,13 @@ def sentences(d: dict) -> list:
          "R753, R757"),
         ("2", say("On HT 123+124 the olives make 93½, as the total says", x["HT 123+124 a, olives and their total"]
                   == ["187/2", "187/2"]), "R757"),
-        ("2", say("a third has 100 and a break where the entries make 109. The back of HT 93 may have the total of its "
-                  "front (Montecchi), but 3⅝ too much; one entry is lost",
+        ("2", say("a third has 100 and a break where the entries make 109",
                   k["montecchi"]["sums"]["HT 116, the barley of the front, and of the total, which breaks off"]
-                  == ["109", "100"] and k["montecchi"]["sums"]["HT 93, all entries of the front, and the number on the "
-                                                               "back"] == ["161 3/8 + H", "165 + H"]), "R762"),
+                  == ["109", "100"]), "R762"),
         ("2", say("On HT 131 it has 400 or more",
                   k["montecchi"]["sums"]["HT 131, PO-TO-KU-RO"]["book"].startswith("400 and a break")), "R762"),
-        ("2", say("On HT 123 the numbers after KI-RO do not make the last one; on HT 100 the entries make the total if "
-                  "KI with 2 is left out and a broken number is six (Montecchi)",
-                  k["montecchi"]["sums"]["HT 100, the entries without KI, and KU-RO"] == ["97", "97"]
-                  and k["montecchi"]["sums"]["HT 123, the entries under KI-RO, and the KI-RO at the foot"]["book"]
+        ("2", say("On HT 123 the numbers after KI-RO do not make the last one, which is damaged",
+                  k["montecchi"]["sums"]["HT 123, the entries under KI-RO, and the KI-RO at the foot"]["book"]
                   == ["4 1/2 + 2X", "6 and a break"]), "R762"),
         ("2", say("On HT 116 one sum is exact; a second is off by one",
                   add(x["HT 116 a, entries"]["*304"]) == add(x["HT 116 b, totals"]["*304"])
@@ -1393,9 +1407,10 @@ def sentences(d: dict) -> list:
                   f"Younger and Montecchi had noted; chance alone gives {t1['expected']} (p = {t1['p']:.2f})",
                   [y["document"] for y in t1["found"]] == ["HT12"]), "R753"),
         ("2", say("So no such habit is shown", t1["label"] == "NOT_SHOWN"), "R753"),
-        ("2", say("10 and 5 head its two lists, and the entries make 9½ (E. L. Bennett 1980) and, without the last "
-                  "one, 5 (Montecchi 2019)", x["HT 8, the head of each list and what its entries make, the second "
-                                        "without its last"] == [["10", "19/2"], ["5", "5"]]), "R753, R757"),
+        ("2", say("HT 8, which gave us the idea (E. L. Bennett 1980; Montecchi 2019), is not among them",
+                  "HT8" not in [y["document"] for y in t1["found"]]
+                  and x["HT 8, the head of each list and what its entries make, the second without its last"]
+                  == [["10", "19/2"], ["5", "5"]]), "R753, R757"),
         ("2", say(f"with the word covered it finds {word(covered['fit'])} of the "
                   f"{word(d['totals_where_the_search_looks'])} totals of KU-RO that stand where it looks",
                   covered["p"] < 0.01), "R753, R757"),
@@ -1416,7 +1431,7 @@ def sentences(d: dict) -> list:
                   f"({measured['with_a_fraction']} of "
                   f"{measured['rows']}).†", live[1] / live[0] < 0.06 < 0.3 < measured["with_a_fraction"]
                   / measured["rows"]), "R431, R755, R757"),
-        ("2", say("Cloth is in neither group: two of its four rows have a fraction",
+        ("2", say("Cloth is in neither group, since two of its four rows have a fraction.†",
                   kinds["COUNTED"]["goods"]["cloth"] == [4, 2]), "R755, R764"),
         ("2", say(f"Of the {unnamed['rows']} rows without a known sign {unnamed['with_a_fraction']} have a fraction, "
                   "and most of these probably hold something measured.†",
@@ -1566,25 +1581,39 @@ def sentences(d: dict) -> list:
                   and apart["3 signs"]["p"] > 0.05 and apart["4 signs"]["found"] == sorted(k["four_signs_in_both"])),
          "R751, R757"),
         ("4", k["places_of_crete"]["sentence"], "R761"),
+        ("4", say("Two lists of one language lie at about 250, of related ones at 1,300 to 1,600, of unrelated ones at "
+                  "about 2,200",
+                  [round(min(v), -2) for v in scale.values()] == [200, 1300, 2200]
+                  and [round(max(v), -2) for v in scale.values()] == [300, 1600, 2200]), "R761"),
+        ("4", f"With *o* apart from *u* the distance is {k['places_of_crete']['with_o_apart_from_u']}.†", "R761"),
+        ("4", say("the names of persons at Knossos that are not surely Greek are built like these places too (distance "
+                  f"{k['places_of_crete']['persons_at_knossos']})", k["places_of_crete"]["persons_at_knossos"] < 250),
+         "R761"),
         ("4", say(f"none of {k['places_of_crete']['all_sounds']['deals']:,} trials comes as near, and if only the "
                   "vowels are dealt anew inside each row of one consonant, one in 700 "
                   f"(p = {k['places_of_crete']['vowels']['p']:.4f}).†",
                   k["places_of_crete"]["all_sounds"]["as_near_as_it_is"] == 0
                   and 650 <= 1 / k["places_of_crete"]["vowels"]["p"] <= 750), "R761"),
         ("4", say("In the last sign the two lists are as unlike as unrelated languages: "
-                  "{} of {} places end in *-o*, and {} of {} words.†".format(
+                  "{} of {} places end in *-o* (two more are counted here), and {} of {} words.†".format(
                       *k["places_of_crete"]["end_in_o"]["names of the places"],
                       *k["places_of_crete"]["end_in_o"]["words of the accounts"]),
-                  k["places_of_crete"]["the_last_sign_alone"] > 2000), "R761"),
-        ("4", say("in trials lists as short as theirs were recognised in {} to {} of 100 cases only.†".format(
-                      *k["lists_as_short_recognised"]), k["lists_as_short_recognised"][1] < 80), "R763"),
+                  k["places_of_crete"]["the_last_sign_alone"] > 2000
+                  and k["places_of_crete"]["end_in_o"]["names of the places"][1]
+                  == k["places_of_crete"]["places_that_count"] + 2), "R761"),
+        ("4", say("trial lists of their size, as unlike these as the lists on the tablets are, were recognised in {} "
+                  "to {} of 100 cases if they were of Cretan make, and in {} to {} if of the mainland's.†".format(
+                      *k["trial_lists_recognised"]["Crete"], *k["trial_lists_recognised"]["mainland of Greece"]),
+                  k["trial_lists_recognised"]["Crete"][1] < 80), "R763"),
         ("4", say("The names of the {} places are nearer to those of Cretan places in Greek and Roman sources than to "
                   "those of mainland Greece (distance {} against {}, p = {:.4f}; the {} without a later counterpart {} "
                   "against {}, p = {:.4f}).†".format(*(v for x in k["places_by_region"] for v in (
                       x["names"], x["distance"]["Crete"], x["distance"]["mainland of Greece"],
                       x["p"]["mainland of Greece"]))),
                   all(x["p"]["mainland of Greece"] < 0.01 for x in k["places_by_region"])), "R763"),
-        ("4", say("and names of western Asia Minor may be as near ({}, p = {:.2f}).†".format(
+        ("4", say(f"with *a* for every eta of the mainland p is {k['with_a_for_eta']['p']:.3f}.†",
+                  0.01 < k["with_a_for_eta"]["p"] < 0.05), "R763"),
+        ("4", say("Names of the west coast of Asia Minor may be as near ({}, p = {:.2f}).†".format(
                       k["places_by_region"][0]["distance"]["west coast of Asia Minor"],
                       k["places_by_region"][0]["p"]["west coast of Asia Minor"]),
                   k["places_by_region"][0]["p"]["west coast of Asia Minor"] > 0.05), "R763"),
@@ -1645,13 +1674,14 @@ def sentences(d: dict) -> list:
                   "in four to six of ten, provided that the vowels of the signs are those of Linear B.†",
                   85 <= min(whole_table) and max(whole_table) <= 98 and 36 <= min(a_and_o) and max(a_and_o) <= 63),
          "R757"),
-        ("4", say("So the words in the accounts do not end as the names in Linear B do",
+        ("4", say("So the words in the accounts do not end as the names of persons in Linear B do",
                   ends["labels"] == ["ORTHOGRAPHIC_VARIATION_FAVOURED", "Q6_GENRE_ROBUST"]), "R690, R706"),
         ("4", say(f"{k['one_tablet']['alike']} of {k['one_tablet']['pairs']} pairs of words share the last sign, and "
                   f"chance gives {k['one_tablet']['expected']:.0f} (p = {k['one_tablet']['p']:.2f}).† (Lists of "
-                  "Knossos and Pylos cut to the same sizes show it in more than nine of ten samples, those of Mycenae "
-                  "and Thebes do not.)",
+                  "Knossos and Pylos cut to the same sizes show it in more than nine of ten samples. Those of Mycenae "
+                  "and Thebes do not, nor do lists of persons alone, so that this does not speak against endings.)",
                   k["one_tablet"]["label"] == k["one_tablet"]["mycenae_and_thebes"] == "NOT_FOUND"
+                  and min(k["one_tablet"]["missed_in_lists_of_persons"]) > 0.95
                   and max(k["one_tablet"]["missed_in_samples"].values()) < 0.1), "R760"),
         ("4", say(f"a quarter of those with three or more signs ({d['last_vowels']['linear_a_e'][0]} of "
                   f"{d['last_vowels']['linear_a_e'][1]}) end in a sign that is read with *e*, which has only "
@@ -1709,8 +1739,9 @@ def sentences(d: dict) -> list:
         ("5", "We found no dates, and amounts come back on other tablets no more often than chance would explain",
          "R520, R522"),
         ("7", f"That version has {k['corrections_of_the_version']} corrections more than the one before it", "R764"),
-        ("Works cited", f"(the lists of the {names['languages']}, the {last['languages']} and the {five['languages']} "
-                        "languages)", "R748, R751, R757"),
+        ("Works cited", f"(the lists of the {names['languages']}, the {last['languages']}, the "
+                        f"{k['places_of_crete']['languages']} and the {five['languages']} languages)",
+         "R748, R751, R757, R761"),
     ]
 
 

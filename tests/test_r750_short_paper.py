@@ -24,7 +24,7 @@ CITED = re.compile(r"\b([A-Z][a-zß]+)(?: and (?:others|[A-Z][a-zß]+))? \(?((?:
 MONTHS = {"September", "October", "December"}
 # what looks like a count in the paper's text and is none: tablets, signs, rounds, dates, works, sections
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
-                      r"|22 December|of 25 December(?: 2026)?|corpus_2026_12_25"
+                      r"|22 December|of 25 (?:and 26 )?December(?: 2026)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
                       r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 764|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
@@ -560,8 +560,7 @@ class ShortPaper(unittest.TestCase):
                  ("order/outside_without_two_doubtful_tablets/0", 30, "at five sites"),
                  ("examples/HT 110 a, a break after the 100", False, "100 or more"),
                  ("examples/HT 8, the head of each list and what its entries make, the second without its last/1/1",
-                  "6",
-                  "10 and 5 head its two lists"),
+                  "6", "which gave us the idea"),
                  ("examples/HT 118, KI beside the names/0", "9", "with their own 15, 6 and 4"),
                  ("committed/again/by_one_length/4 signs/p", 0.2, "probably the same words"),
                  ("committed/names/verdict", "OTHER_LANGUAGES_LEAN_TOO", "hardly ever do so as clearly"),
@@ -582,8 +581,16 @@ class ShortPaper(unittest.TestCase):
                  ("committed/places_of_crete/the_last_sign_alone", 300, "as unlike as unrelated languages"),
                  ("committed/tried_on_linear_b/large_amounts_came_in/Pylos", 0.004, "fails at Pylos"),
                  ("committed/montecchi/sums/HT 131, PO-TO-KU-RO/book", "300", "it has 400 or more"),
-                 ("committed/montecchi/sums/HT 100, the entries without KI, and KU-RO", ["96", "97"],
-                  "a broken number is six"),
+                 ("committed/montecchi/sums/HT 123, the entries under KI-RO, and the KI-RO at the foot/book",
+                  ["6", "6"], "do not make the last one"),
+                 ("committed/places_of_crete/persons_at_knossos", 900, "built like these places too"),
+                 ("committed/places_of_crete/usual_distances/related", [700, 900], "of related ones at"),
+                 ("committed/places_of_crete/places_that_count", 79, "two more are counted here"),
+                 ("committed/trial_lists_recognised/Crete", [80, 95], "as unlike these as the lists on the tablets"),
+                 ("committed/with_a_for_eta/p", 0.004, "for every eta of the mainland"),
+                 ("committed/one_tablet/missed_in_lists_of_persons", [0.4, 0.9, 1.0], "nor do lists of persons alone"),
+                 ("committed/corrected_since_it_was_held_against_the_print", [], "one is corrected now"),
+                 ("committed/counted_or_measured/known_case/COUNTED/goods/cloth", [4, 0], "Cloth is in neither group"),
                  ("totals/whole_lists/disagree", ["HT118"], "In two the list is whole"),
                  ("committed/clear/lists/do_not", [8, 9], "Of the ten that do not agree"),
                  ("committed/clear/in_print/PO-TO-KU-RO on HT 122", ["97", "tens"], "In the edition the 7 is doubtful"),
@@ -778,8 +785,9 @@ class ShortPaper(unittest.TestCase):
         self.assertIn("(PAPER.md)", (ROOT / "PAPER_admin_system.md").read_text(encoding="utf-8")[:900])
 
     def test_the_paper_is_short_and_says_what_it_is(self):
-        # with the table; 3600 until R757, 5800 until R762, 6000 until R761, 6200 until R763 (raised before their runs)
-        self.assertLess(len(body(self.paper).split()), 6400)
+        # with the table; 3600 until R757, 5800 until R762, 6000 until R761, 6200 until R763, 6400 until R765 (each time
+        # raised before the run of the round)
+        self.assertLess(len(body(self.paper).split()), 6600)
         for words in ("Which language they belong to is unknown.", "No specialist has checked it.",
                       "an AI system made by Anthropic", "D. F. Gurdzhi (2026) had counted the sums before us",
                       "D. Bourdeau (2026) had drawn the conclusion about the owners",
