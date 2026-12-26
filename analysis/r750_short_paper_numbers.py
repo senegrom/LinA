@@ -1128,7 +1128,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r763 = regions["known_cases"]
     trials = {region: [v["right"] for q, v in regions["for_linear_a"].items() if q.startswith(f"{region}: moved")]
               for region in ("Crete", "mainland of Greece")}
-    known = report("r761/known_cases.json")
+    known, r765 = report("r761/known_cases.json"), report("r765/what_sounds_can_tell.json")
     pairs, as_it_is = known["languages"]["pairs"], known["languages"]["changed"]["as it is"]
     usual = {"one language": [v["middle"][0] for v in as_it_is.values()],
              "related": [v["same family"]["middle"] for v in pairs.values()],
@@ -1202,6 +1202,12 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
                              for q in ("places of Crete at Knossos", "places without a later counterpart")],
         "trial_lists_recognised": {q: [min(v), max(v)] for q, v in trials.items()},
         "with_a_for_eta": regions["later_dialect"]["places of Crete at Knossos"],
+        "accounts_of_knossos": {"recognised_as_greek": r765["accounts_as_they_stand"]["Knossos"]["as it is"],
+                                "sorted_lists": [v["as it is"]["recognised"] for v in
+                                                 r765["greek_in_sorted_lists"].values()],
+                                "by_the_consonants_alone": r765["by_the_consonants_alone"],
+                                "by_the_rule_of_r761": {q: v for q, v in r765["by_the_rule_of_r761"].items()
+                                                        if q.startswith(("Linear A", "Knossos"))}},
         "montecchi": {"people_and_animals": r762["people_and_animals"]["by_the_book"]["people_and_animals"],
                       "sums": {q: v for q, v in r762["sums"].items() if q.startswith(("HT 100", "HT 116", "HT 93",
                                                                                       "HT 123", "HT 131"))},
@@ -1304,6 +1310,8 @@ def sentences(d: dict) -> list:
     doubted = k["clear"]["lists"]
     ones, sides, between = d["lists_of_ones"], u["by_support"], r["in_the_text_between_two_numbers"]
     bare = [d["bare_vowels"][k_] for k_ in ("haghia_triada", "elsewhere")]
+    knossos, samples = k["accounts_of_knossos"], k["accounts_of_knossos"]["by_the_rule_of_r761"]
+    linear_a, alone = samples["Linear A's accounts (R761, registered)"], knossos["by_the_consonants_alone"]
     return [
         ("Summary", say("in about four of ten rows with a number what is counted", 37 <= rows_["pct"] <= 43), "R750"),
         ("Summary", say("On the tablets about two in three of the undamaged signs and words are numbers, signs for "
@@ -1617,6 +1625,21 @@ def sentences(d: dict) -> list:
                       k["places_by_region"][0]["distance"]["west coast of Asia Minor"],
                       k["places_by_region"][0]["p"]["west coast of Asia Minor"]),
                   k["places_by_region"][0]["p"]["west coast of Asia Minor"] > 0.05), "R763"),
+        ("4", say(f"Greek in only {knossos['recognised_as_greek']['recognised']} of 100 samples of the accounts of "
+                  "Knossos; names hide it.†",
+                  set(knossos["sorted_lists"]) == {100} and knossos["recognised_as_greek"]["recognised"] < 20), "R765"),
+        ("4", say("The samples lie at {} to {} from Greek words, Linear A's accounts at {:,}.†".format(
+                      samples["Knossos, as they stand"]["Greek words"][0],
+                      samples["Knossos, as they stand"]["Greek words"][2], linear_a["Greek words"]),
+                  all(v["as far from Greek as Linear A"] == 0 and v["Greek words"][2] < linear_a["Greek words"]
+                      for q, v in samples.items() if q.endswith(("they stand", "misread", "three lists")))),
+         "R761, R765"),
+        ("4", say("By the consonants alone it is {} to {} against {}.†".format(
+                      *(str(x).replace("-", "−") for x in alone["Knossos, as they stand"]["Greek words"][::2]),
+                      alone["Linear A's accounts (R761, after its run)"]["Greek words"]),
+                  all(alone[f"Linear A's accounts{a}"][q] > alone[f"Knossos, as they stand{b}"][q][2]
+                      for a, b in ((" (R761, after its run)", ""), ("; w, j, q, d and z levelled",) * 2)
+                      for q in ("Greek words", "Greek names"))), "R761, R765"),
         ("4", say("With A-TI-KA, on a roundel from Zakros whose division into words is disputed, or SA-MA-DA, which "
                   "Montecchi thinks possible on HT 88, it would be "
                   f"{word(single['with A-TI-KA']['words'])} (p = {single['with A-TI-KA']['p']:.3f} and "

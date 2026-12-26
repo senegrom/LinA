@@ -18,6 +18,10 @@ for after the outcome was known. The registered files are read and not changed.
 4. two_parts(): the words of Haghia Triada against those found only elsewhere, as they are and without a plain vowel at the
    beginning.
 5. without_one_place(): the distance without any one of the places.
+6. by_one_half(): the distances to the three registered lists by the consonants alone and by the vowels alone; and by
+   the consonants with w and j counted as plain vowels, q as k, d as t and z as s in every list. Added with R765
+   (section 61), which found that "far from Greek" hangs on the vowels e and o, if all is counted; the review had the
+   first two rows.
 
 Usage: r761_after_the_run.py     (standard library; about a minute)
 """
@@ -201,6 +205,26 @@ def without_one_place(words: list, places: list, r761, rng: random.Random, deals
     return [some[0], some[-1]]
 
 
+# --------------------------------------------------------------------------------- 6, the consonants or the vowels alone
+LEVELLED = {"w": "", "j": "", "q": "k", "d": "t", "z": "s"}
+
+
+def by_one_half(words: list, lists: dict, r761, rng: random.Random, sets: int = 4000) -> dict:
+    row = {c: i for i, c in enumerate(r761.ROWS)}
+    to = [row[LEVELLED.get(c, c)] for c in r761.ROWS]                                 # where each row of consonants goes
+
+    def levelled(word: str) -> list:
+        sounds = [(i, r761.sound(s)) for i, s in enumerate(word.split("-")[:-1])]
+        return [to[s[0]] + 13 * (i > 0) for i, s in sounds if s]
+
+    halves = {"the consonants alone": r761.BLOCKS[:2], "the vowels alone": r761.BLOCKS[2:]}
+    kept = lambda some: [c for c in map(levelled, some) if c]
+    return {**{name: {k: r761.distance(words, v, rng, sets, blocks) for k, v in lists.items()}
+               for name, blocks in halves.items()},
+            "the consonants alone, w, j, q, d and z levelled": {
+                k: own_distance(kept(words), kept(v), r761.BLOCKS[:2], r761, rng, sets) for k, v in lists.items()}}
+
+
 def build(deals: int = DEALS) -> dict:
     r761, rng = _load("r761_registered", "analysis/r761_words_and_towns.py"), random.Random(SEED)
     lists = r761.linear_b()
@@ -214,7 +238,8 @@ def build(deals: int = DEALS) -> dict:
             "sounds_dealt_anew": sounds_dealt_anew(some, places, r761, base, rng, deals),
             "left_out": left_out(list(words), names, r761, rng),
             "two_parts": two_parts({w: words[w] for w in some}, r761, rng),
-            "without_any_one_place": without_one_place(some, places, r761, rng)}
+            "without_any_one_place": without_one_place(some, places, r761, rng),
+            "by_one_half": by_one_half(some, names, r761, random.Random(f"{SEED}, one half"))}
 
 
 def text(d: dict) -> str:

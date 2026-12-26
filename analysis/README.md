@@ -1807,6 +1807,13 @@ places among the words of an archive; it could not at Linear A's size.
 it and its change log. Since this round `r750_short_paper_numbers.py` counts on the new version; the other rounds stay on
 the one that they used.
 
+`r765_what_sounds_can_tell.py` (post hoc) tries on known languages and on Linear B whether a count of consonants and vowels
+can tell the language of accounts, which it cannot, and holds the accounts of Knossos against Greek by R761's rule, also
+as scribes with other habits of spelling would have written them. It reads no word of Linear A, and it refuses to hold
+the Cretan places and names that are kept for a better test against Luwian, Hittite, Akkadian and Ugaritic. It takes some
+minutes; `--local` needs lists that are not in the repository (`LINA_R765_LISTS`) and the texts of linearb.xyz
+(`LINA_LINEARB_JS`), `--living` NorthEuraLex (`LINA_NORTHEURALEX`).
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.

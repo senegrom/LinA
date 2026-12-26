@@ -385,15 +385,17 @@ Protonotariou-Deilaki 1990, for ARG Zg 1; and Macdonald and Schoep 1992 and Scho
 files the committed reports stand, and the test that needs Younger's page skips. R746's adoption writes its test layers
 into `data/intake/local/r746_layers`, as R743's does, and its run caches are under `LINA_R746_RUNS`.
 
-The rounds since, R747 to R763, changed no record of the corpus. Some of them
+The rounds since, R747 to R763 and R765, changed no record of the corpus. Some of them
 read word lists or texts from elsewhere, through an environment variable; none
 of these is committed, and without them the committed reports stand and the
 tests that need them skip. R748, R751 and R757 read the words of other
 languages in NorthEuraLex 0.9 (`LINA_NORTHEURALEX`), R754 five word lists of
 T. di Mino's kaphtor (`LINA_LEXICA`), R749 Younger's page of 2023
-(`LINA_R736_INPUTS`), and R747, R760 and R761 the digital texts of linearb.xyz
+(`LINA_R736_INPUTS`), and R747, R760, R761 and R765 the digital texts of linearb.xyz
 (`LINA_LINEARB_JS`). R763 makes its lists of old names of places from the gazetteer
-Pleiades (`LINA_PLEIADES`); the lists are committed. For R757 36 sides were held against the printed page
+Pleiades (`LINA_PLEIADES`); the lists are committed. R765 has lists of words of other
+languages in `reports/r765/`; those that serve only as trials are not committed
+(`LINA_R765_LISTS`). For R757 36 sides were held against the printed page
 (`reports/r757/held_against_the_print.tsv`). The addresses, terms and hashes of
 all sources stand in the register,
 [`corpus_sources.tsv`](../data/provenance/corpus_sources.tsv).

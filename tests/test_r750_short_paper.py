@@ -26,7 +26,7 @@ MONTHS = {"September", "October", "December"}
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
                       r"|22 December|of 25 (?:and 26 )?December(?: 2026)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 764|[Ss]ection \d"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 765|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -588,6 +588,11 @@ class ShortPaper(unittest.TestCase):
                  ("committed/places_of_crete/places_that_count", 79, "two more are counted here"),
                  ("committed/trial_lists_recognised/Crete", [80, 95], "as unlike these as the lists on the tablets"),
                  ("committed/with_a_for_eta/p", 0.004, "for every eta of the mainland"),
+                 ("committed/accounts_of_knossos/recognised_as_greek/recognised", 35, "names hide it"),
+                 ("committed/accounts_of_knossos/by_the_rule_of_r761/Knossos, a fifth misread/Greek words",
+                  [67, 393, 1500], "The samples lie at"),
+                 ("committed/accounts_of_knossos/by_the_consonants_alone/Knossos, as they stand/Greek words",
+                  [-15, 57, 700], "By the consonants alone"),
                  ("committed/one_tablet/missed_in_lists_of_persons", [0.4, 0.9, 1.0], "nor do lists of persons alone"),
                  ("committed/corrected_since_it_was_held_against_the_print", [], "one is corrected now"),
                  ("committed/counted_or_measured/known_case/COUNTED/goods/cloth", [4, 0], "Cloth is in neither group"),

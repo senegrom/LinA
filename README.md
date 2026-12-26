@@ -25,7 +25,7 @@ Linear A is a script of Minoan Crete, in use from about 1800 to 1450 BC. It has 
 
 - [`data/corpus_2026_12_25/`](data/corpus_2026_12_25/README.md) has the texts of the paper, and [`data/corpus_current/`](data/corpus_current/README.md) the version before it; on this one or on an earlier state of it ran the tests that were fixed beforehand. `data/lineara.xyz/inscriptions.json` and `data/linear_a_corpus.tsv` hold the same records before our corrections.
 - `data/external/`, `data/sigla/` and `data/lineara2-inscriptions/` are the work of others: lists of words and names in Linear B; the database of SigLA; a data set of December 2021 by the maker of lineara.xyz (sign by sign, with the certainty of each reading), which is no independent witness.
-- [`analysis/`](analysis/README.md) has the scripts, with what they print beside them, and `reports/` the numbers of the rounds since r617. The rounds of work are numbered to 764; that is the last number and not a count.
+- [`analysis/`](analysis/README.md) has the scripts, with what they print beside them, and `reports/` the numbers of the rounds since r617. The rounds of work are numbered to 765; that is the last number and not a count.
 - [`docs/`](docs/README.md) has the record of the rounds since September 2026, the designs that were fixed before a run, and guides. [`docs/HISTORY.md`](docs/HISTORY.md) is this page as it stood until 23 December 2026.
 - [`START_HERE.md`](START_HERE.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md) are for those who want to work with the repository; `tools/` and `tests/` have the programs for that.
 
@@ -56,6 +56,7 @@ The works that the paper rests on are listed at its end. The texts come from the
 - The texts of lineara.xyz (`data/lineara.xyz/`, and `data/corpus_current/` and `data/corpus_2026_12_25/`, which correct them): the main data file disclaims copyright, the repository names no licence.
 - Nine pictures made from the 3D models of the INSCRIBE project ([`data/inscribe_pictures/`](data/inscribe_pictures/README.md)): the project reserves all rights in its models, so the licences of this repository do not cover them.
 - The old names of places in `reports/r763/`: made from the gazetteer Pleiades (pleiades.stoa.org), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- The lists of words in `reports/r765/`: Luwian words from H. C. Melchert's lexicon of 1993, reproduced with the author's general consent; Hittite ones from a glossary in the public domain (Sturtevant 1936); Akkadian ones from ORACC, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); Ugaritic ones from Wiktionary and Greek ones from the lexicon of Liddell, Scott and Jones, both [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); those of 107 other languages from NorthEuraLex, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [`reports/r765/README.md`](reports/r765/README.md) has the credits.
 - Zolden's lists (`data/external/zolden/`): made from published editions and given for research; the code around them is under the MIT License.
 - All sources with their terms: [`data/provenance/corpus_sources.tsv`](data/provenance/corpus_sources.tsv).
 

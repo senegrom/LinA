@@ -7322,6 +7322,8 @@ was known.
 vowels in the same shares as the names of Cretan places, and Greek is far away. That supports the sounds as a set, and
 the old view that these places have their names from the language of the accounts or from one built like it. It names
 no language, does not exclude a close relative or some admixture, and does not show that the words are names of places.
+*(Added with R765, §61: by all four tables "not like Greek" hangs on how *e* and *o* were written; by the consonants
+alone Linear A's accounts are not like those of Knossos either way.)*
 
 **What was near it before.** Firth (2016, 399, table B2) finds the Cretan places 0.5% Greek, held against shepherds
 whose names are not Greek. B. Davis calls such names "most likely Minoan" (2024, 182). D. W. Packard (1974, after
@@ -7464,6 +7466,90 @@ regions only. One compiler of the Barrington Atlas has 140 of Crete's names. No 
 **Who asked before.** That these places are hardly Greek R. J. Firth had found (§58). E. L. Brown (1990, after Davis
 2025, 45) looked for Luwian in Cretan place names. That names in *-nth-* and *-ss-* are older than Greek is an old view
 (P. Kretschmer 1896, not at hand). Whole lists by region we have not found compared. (Our rounds: R466, R509, R699.)
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
+## 61. What can a count of sounds tell of the language of accounts? (R765)
+
+The words of the accounts are built like the names of 77 Cretan places, and not like Greek (§58). Is their make that of
+Luwian or Hittite (L. R. Palmer, S. Davis), of Akkadian or Ugaritic (C. H. Gordon)? A count was designed twice, tried
+on known cases, and not made. This section says why, and what the trials show of Greek (V. Georgiev, G. Nagy).
+
+**Who asked before.** B. Davis (2025, 45) calls all attempts to show a relationship with a known language unsuccessful.
+Most compare single words, as did our R317, R517 and R754 (see R718). R. J. Firth (2016) asks how Greek a list of names
+is, A. Nepal and F. Perono Cacciafoco (2024) compare words by their consonants. We have not found whole lists compared.
+
+**Two designs.** By the fixed lines of the first the Greek of the tablets was not recognised. Its reviewer proposed the
+*rank*: how many of 70 unrelated living languages (for Akkadian or Ugaritic 104, with Latin) are at least as near to
+the words? By the second a language is recognised if its rank is within 3% and its distance 600 or less; *w*, *j* count
+as vowels, *q* as *k*, *d* as *t*, *z* as *s*, *e* as *i*, *o* as *u*. Then its reviewer tried accounts as they stand.
+
+**Known cases** (`analysis/r765_what_sounds_can_tell.py`, lists in `reports/r765/`; counted afterwards). Of 100 samples
+of Linear A's size (382 words, as long as its own; shorter lists whole) so many are recognised as what they are:
+
+| in the place of the accounts | as it is | a tenth misread |
+|---|---:|---:|
+| common words of the tablets, as Greek | 100 | 82 |
+| words of Luwian or Hittite (five lists) | 100 | 80 (42 to 95) |
+| words of Akkadian or Ugaritic (four lists) | 100 | 97 (91 to 100) |
+| **all whole words of Knossos, each once, as Greek** | **5** | 6 |
+| the same of Pylos, as Greek | 48 | 27 |
+| made up: a quarter words of Luwian or Hittite, the rest names of persons | 69 (63 to 75) | 40 (27 to 52) |
+| made up: the same with Akkadian or Ugaritic | 53 (27 to 100) | 47 (21 to 76) |
+
+(Misread: signs that make up a tenth of the text exchange their sounds.) Of 100 lists of unrelated living languages 1.4
+are taken for Luwian or Hittite, 1.0 for Akkadian or Ugaritic, none for Greek. Whole tablets by lot do little better
+than words by lot: Knossos 10, Pylos 55. The 382 words of Mycenae and Thebes, as one list, are not recognised.
+
+**Why no count on Linear A.** *Names hide the language.* The accounts of Knossos are in Greek; yet by all their 1,291
+words Greek has rank 12.7%, by the common words alone 1.4%, by the names of persons, Greek or not, 39.4%. Without the
+names of persons and places the other 697 words are recognised in 63 of 100 samples. So the make of all words shows
+whose names stand in an archive, not in which language it is written. Nobody can sort Linear A's words, and "not
+recognised", the likeliest answer, would have said nothing. *There are false friends.* For Luwian or Hittite the rank
+of an unrelated list is nearly the share of its vowel *a* (rank correlation −0.91, 139 living lists): Arabic and Tamil
+nouns and Hebrew names of persons pass for them, and Ugaritic words among Hebrew names in 52 of 100 cases. *So the
+words wait for a better test.* By this count nobody has held them, the 77 places, the names at Knossos not surely Greek
+or the later Cretan names (§60) against these languages; the program refuses all but the first, which it does not read.
+(A trial for §60 held the later names against some 60 Hittite and Luwian places; its outcome was not opened.)
+
+**What holds of Greek,** by the rule registered in §58. The lowest, the middle and the highest of 300 samples:
+
+| | from Greek words | from Greek names | from the 77 places |
+|---|---:|---:|---:|
+| **Linear A's accounts (§58)** | **1,448** | **1,712** | **37** |
+| Knossos, as its scribes wrote | 93, 237, 520 | 205, 466, 785 | −42, 353, 806 |
+| with half of the *e* as *i*, half of the *o* as *a* | 735, 1,093, 1,423 | 913, 1,303, 1,809 | −103, 222, 681 |
+
+As Linear B's scribes wrote, no sample is as far from Greek as Linear A's words, nor with a fifth misread (at most
+1,232 from Greek words). But by all four tables this hangs on *e* and *o*, rare in Linear A (`PAPER.md`, section 4),
+and so does the "not like Greek" of §58. With half of them changed they are as rare as in the 77 names, and 97 of 100
+samples of Knossos get Linear A's label (near the places, far from Greek); with seven of ten 97 are as far from Greek
+as its words, 88 near the places too. (With *e* alone 12 and 80 get it; *o* as *u* does not show.) Among words built
+like the places a fifth of Greek ones puts none of 900 as far, as many as Knossos has (13%) 3 of 100, a tenth 15.
+
+**By the consonants alone** *e* and *o* do not matter:
+
+| | from Greek words | from Greek names | from the 77 places |
+|---|---:|---:|---:|
+| **Linear A's accounts** | **631** | **938** | **64** |
+| Knossos, as its scribes wrote | −15, 57, 181 | 117, 296, 543 | −95, 212, 584 |
+| **Linear A's accounts,** *w, j, q, d, z* levelled | **417** | **522** | **39** |
+| Knossos, the same | −18, 52, 166 | 49, 219, 477 | −96, 142, 519 |
+
+(With a fifth misread Knossos lies at most at 722 from Greek words. Linear A's numbers were made after the run of §58,
+by `analysis/r761_after_the_run.py`; its reviewer had found the first row on 25 December.) So **Linear A's accounts are
+not Greek ones like those of Knossos, if its consonants have the sounds of Linear B, however *e* and *o* were
+written.** Accounts with fewer Greek words and names are not excluded: words built like the places lie by the
+consonants at 464 to 933 from Greek words if a tenth of them is Greek, at 314 to 835 if a fifth is.
+
+**What could decide the question.** Texts with fewer names, or a list of common words: a hundred from Knossos are
+recognised in 99 of 100 cases (Pylos 87). Nobody knows Linear A's; rules that know no language (words on two tablets or
+more, before the first number) find Greek in 6 and 35 of 100.
+
+**Weak spots.** Of the nine lists behind 80 and 97 only one is from another dictionary than the lists it is held
+against, Hittite words of a second dictionary: 42 with a tenth misread. The Greek words are those cited from Homer;
+with the whole dictionary the 99 surely Greek names of Pylos are missed. The lines were drawn on one half of the known
+cases and tried once on the other; most had been seen before. No specialist has checked the lists.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 
