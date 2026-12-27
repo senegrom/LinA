@@ -1126,7 +1126,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r761, after = report("r761/words_and_towns.json"), report("r761/after_the_run.json")
     regions = report("r763/places_by_region.json")
     r766 = report("r766/one_language_or_several.json")["local trials"]["archives"]
-    r767 = report("r767/two_consonants.json")
+    r767, r768 = report("r767/two_consonants.json"), report("r768/fractions_by_goods.json")
     r763 = regions["known_cases"]
     trials = {region: [v["right"] for q, v in regions["for_linear_a"].items() if q.startswith(f"{region}: moved")]
               for region in ("Crete", "mainland of Greece")}
@@ -1211,6 +1211,8 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
                 "Hittite (Wiktionary), in Hattic's lengths", "Hittite (Sturtevant), in Hattic's lengths", "Hattic")))},
         "two_consonants": {"sentence": r767["in_the_paper"], **{q: r767["decides"][q] for q in (
             "label", "tested", "like", "expected")}},
+        "fractions_by_goods": {"p": r768["linear_a"]["dry_and_liquid"]["all"]["p"], "found_in_linear_b": [
+            v["found_of_100"]["as they are"] for v in r768["linear_b"].values()]},
         "accounts_of_knossos": {"recognised_as_greek": r765["accounts_as_they_stand"]["Knossos"]["as it is"],
                                 "sorted_lists": [v["as it is"]["recognised"] for v in
                                                  r765["greek_in_sorted_lists"].values()],
@@ -1492,6 +1494,9 @@ def sentences(d: dict) -> list:
         ("2", say("the first four numbers written there, 1, 1 J, 2 E and 3 E F, grow by half each time if E is ¼ and F "
                   "is ⅛", x["HT Zd 157+156, the first four numbers"] == ["1", "1 J", "2 E", "3 E F"]
                   and x["HT Zd 157+156, each against the one before"] == ["3/2", "3/2", "3/2"]), "R757"),
+        ("2", say("The signs serve dry goods and liquids alike (Younger, Corazza); Linear B has a measure of its own for each.†",
+                  k["fractions_by_goods"]["p"] > 0.1 and min(k["fractions_by_goods"]["found_in_linear_b"]) > 95),
+         "R768"),
         ("2", say(f"Six signs, KU, KA, SI, RO, ZE and \\*301, stand alone on {sum(s['alone_on_nodules'].values())} of "
                   f"the {c['nodules_with_text']} nodules", min(s["alone_on_nodules"].values()) > s["next"][0][1] + 10),
          "R750, R757"),

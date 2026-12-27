@@ -1,0 +1,333 @@
+{
+ "round": "r768",
+ "post_hoc": true,
+ "linear_a": {
+  "rows_with_known_goods": 460,
+  "rows": 173,
+  "sides": 83,
+  "goods": {
+   "grain": 23,
+   "figs": 24,
+   "olives": 7,
+   "spices": 57,
+   "oil": 41,
+   "wine": 21
+  },
+  "dry": 111,
+  "liquid": 62,
+  "signs": [
+   "J",
+   "E",
+   "B",
+   "D",
+   "K",
+   "A",
+   "JE",
+   "L2",
+   "H",
+   "W",
+   "DD",
+   "F",
+   "L",
+   "L4",
+   "L6",
+   "X"
+  ],
+  "table": {
+   "grain": [
+    11,
+    3,
+    1,
+    4,
+    1,
+    1,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "figs": [
+    6,
+    7,
+    4,
+    4,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "olives": [
+    1,
+    4,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spices": [
+    21,
+    9,
+    10,
+    3,
+    8,
+    2,
+    4,
+    7,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "oil": [
+    14,
+    2,
+    5,
+    4,
+    2,
+    4,
+    3,
+    3,
+    4,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "wine": [
+    10,
+    2,
+    0,
+    1,
+    2,
+    2,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "five_times_or_more": {
+   "J": {
+    "dry": 39,
+    "liquid": 24
+   },
+   "E": {
+    "dry": 23,
+    "liquid": 4
+   },
+   "B": {
+    "dry": 15,
+    "liquid": 5
+   },
+   "D": {
+    "dry": 12,
+    "liquid": 5
+   },
+   "K": {
+    "dry": 11,
+    "liquid": 4
+   },
+   "A": {
+    "dry": 5,
+    "liquid": 6
+   },
+   "JE": {
+    "dry": 6,
+    "liquid": 5
+   },
+   "L2": {
+    "dry": 7,
+    "liquid": 3
+   },
+   "H": {
+    "dry": 2,
+    "liquid": 5
+   }
+  },
+  "of_one_kind_only": [
+   "F",
+   "L",
+   "L4",
+   "L6",
+   "X"
+  ],
+  "dry_and_liquid": {
+   "all": {
+    "G": 20.2,
+    "by_chance": 17.4,
+    "p": 0.2599
+   },
+   "inside_a_side": {
+    "G": 20.2,
+    "by_chance": 14.8,
+    "p": 0.061
+   }
+  },
+  "six_goods": {
+   "all": {
+    "G": 88.2,
+    "by_chance": 71.5,
+    "p": 0.0448
+   },
+   "inside_a_side": {
+    "G": 88.2,
+    "by_chance": 65.9,
+    "p": 0.0014
+   }
+  },
+  "each_portion_once_on_a_side": {
+   "rows": 148,
+   "all": {
+    "G": 76.4,
+    "by_chance": 72.3,
+    "p": 0.3181
+   },
+   "inside_a_side": {
+    "G": 76.4,
+    "by_chance": 66.4,
+    "p": 0.0528
+   },
+   "dry_and_liquid": {
+    "all": {
+     "G": 13.5,
+     "by_chance": 17.2,
+     "p": 0.7526
+    },
+    "inside_a_side": {
+     "G": 13.5,
+     "by_chance": 13.6,
+     "p": 0.4759
+    }
+   }
+  },
+  "joined_to_the_sign_for_the_good": {
+   "rows": {
+    "grain": [
+     10,
+     110
+    ],
+    "figs": [
+     0,
+     57
+    ],
+    "olives": [
+     0,
+     25
+    ],
+    "spices": [
+     29,
+     80
+    ],
+    "oil": [
+     0,
+     116
+    ],
+    "wine": [
+     0,
+     72
+    ]
+   },
+   "with_a_whole_number": 19,
+   "signs": {
+    "CYP+D": 16,
+    "CYP+E": 12,
+    "CYP+K": 1,
+    "GRA+B": 2,
+    "GRA+F": 3,
+    "GRA+H": 1,
+    "GRA+K+L2": 2,
+    "GRA+L2": 1,
+    "GRA+L3+L3": 1
+   }
+  }
+ },
+ "linear_b": {
+  "Knossos": {
+   "rows": {
+    "grain": 57,
+    "figs": 14,
+    "olives": 7,
+    "spices": 15,
+    "oil": 78,
+    "wine": 13
+   },
+   "rows_in_a_sample": 113,
+   "found_of_100": {
+    "as they are": 100.0,
+    "a tenth misread": 100.0
+   }
+  },
+  "Pylos": {
+   "rows": {
+    "grain": 462,
+    "figs": 29,
+    "olives": 7,
+    "spices": 7,
+    "oil": 35,
+    "wine": 7
+   },
+   "rows_in_a_sample": 103,
+   "found_of_100": {
+    "as they are": 100.0,
+    "a tenth misread": 100.0
+   }
+  },
+  "Mycenae and Thebes": {
+   "rows": {
+    "grain": 37,
+    "figs": 1,
+    "olives": 6,
+    "spices": 11,
+    "oil": 1,
+    "wine": 14
+   },
+   "rows_in_a_sample": 56,
+   "found_of_100": {
+    "as they are": 100.0,
+    "a tenth misread": 100.0
+   }
+  }
+ },
+ "how_small": {
+  "0.1": 27.3,
+  "0.2": 100.0,
+  "0.3": 100.0
+ }
+}

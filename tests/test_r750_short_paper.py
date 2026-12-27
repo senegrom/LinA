@@ -26,7 +26,7 @@ MONTHS = {"September", "October", "December"}
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
                       r"|22 December|of 25 (?:and 26 |to 27 )?December(?: 2026)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 767|[Ss]ection \d"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 768|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -596,6 +596,7 @@ class ShortPaper(unittest.TestCase):
                   [67, 393, 1500], "The samples lie at"),
                  ("committed/accounts_of_knossos/by_the_consonants_alone/Knossos, as they stand/Greek words",
                   [-15, 57, 700], "By the consonants alone"),
+                 ("committed/fractions_by_goods/p", 0.004, "serve dry goods and liquids alike"),
                  ("committed/two_consonants/label", "NO_TRACE", "or write them otherwise"),
                  ("committed/two_consonants/expected", 9.4, "singles out no word"),
                  ("committed/one_tablet/missed_in_lists_of_persons", [0.4, 0.9, 1.0], "nor do lists of persons alone"),

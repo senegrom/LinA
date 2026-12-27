@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r767` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r768` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1824,6 +1824,9 @@ vowel of the next syllable, as Linear B does. Its one run has been made (OPEN); 
 in some minutes and needs `LINA_LINEARB_JS` and `LINA_NORTHEURALEX`. `r767_after_the_run.py` (post hoc) counts without
 doubtful readings and with each family of words once, and asks what the number fits; it takes some seconds, with
 `--local` some minutes.
+
+`r768_fractions_by_goods.py` (post hoc) asks whether the signs for parts of a unit go with dry goods or with liquids, as
+measures in Linear B do. It takes a minute; `--local` counts the measures of Linear B again (`LINA_LINEARB_JS`).
 
 ## Cretan Hieroglyphic legacy guard
 

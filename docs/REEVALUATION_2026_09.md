@@ -7699,3 +7699,56 @@ edition, the others in J. Younger's marks and in SigLA only.
 one at hand is SU-KI-RI-TA, probably Sybrita, and SigLA reads it SU-KI-RA-TA.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
+
+## 64. Fractions or measures? (R768)
+
+For less than a unit Linear A has some sixteen signs, Linear B none: its scribes name measures, and dry goods and
+liquids have some of their own. T, a tenth of the unit, stands with grain, figs, olives and spices, S, a third, with
+oil and wine; V and Z stand with both. Linear A's signs are taken for fractions (E. L. Bennett 1950 and others). If
+they were measures like those of Linear B, some should stand with dry goods only and others with liquids.
+
+**Who said it before.** J. Younger found it "puzzling" that Linear A has "no separate sequence for volumes/capacities
+and wet or dry weight" (the index of his pages, 14b). M. Corazza writes that "the shape of the fraction signs does not
+change for different types of products" (thesis, Bologna 2023, 58). Neither gives a count. R451 made the table in June
+2026 and saw no division, but did not ask whether its count would have found one. So this is post hoc; new is the known
+case.
+
+**The count** (`analysis/r768_fractions_by_goods.py`, `reports/r768/`). Of the 460 rows whose measured goods are known
+(§51 and §59) 173 have a sign for a fraction, 111 with dry goods, 62 with liquids. Each of the nine signs that stand
+five times or more stands with both:
+
+| | J | E | B | D | K | A | JE | L2 | H |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| dry goods | 39 | 23 | 15 | 12 | 11 | 5 | 6 | 7 | 2 |
+| oil and wine | 24 | 4 | 5 | 5 | 4 | 6 | 5 | 3 | 5 |
+
+If the goods are exchanged among the rows, one in four trials gives as uneven a table (p = 0.26; exchanged only among
+the rows on one side of a tablet 0.06, but 0.48 if each portion of a side counts once, since some lists repeat one).
+**The known case:** 113, 103, 56 rows of Linear B, from Knossos, from Pylos, and from Mycenae with Thebes, show the
+division at p below 0.01 in all of 300 samples each, also if a tenth of the signs change places. If a fifth of Linear
+A's rows with oil and wine had a sign of their own, it would show in 100 of 100 cases; if a tenth had, in 27.
+
+**So Linear A writes the parts of a unit of dry goods and of liquids with the same signs** (eleven of the sixteen stand
+with both; F, L, L4, L6 and X stand once or twice, with one kind only), where Linear B has T for the one and S for the
+other. The signs are fractions, as J is on HT 104 (a half), or measures that serve for everything, as V and Z do; this
+count cannot tell the two apart. Nor does it see whether a sign is the same part of both units (V is 1/60 of Linear B's
+dry unit and 1/18 of the liquid one), or whether the units themselves were of different size, which is not known
+(Montecchi 2019, 109; I. Schoep 2002, after Corazza).
+
+**Signs joined to the goods.** The count takes the numbers only. With grain and CYP a sign for a fraction can also be
+joined to the sign for the good: GRA+L2 with 230 on HT 22, CYP+E with 20 on HT 110a. B. Montecchi (2019, 116 and 151)
+takes these for smaller measures. They stand in 39 of the 460 rows, 10 with grain and 29 with CYP, 19 of them with a
+whole number, and in none with oil, wine, figs or olives. So where such a sign works as a measure, it does go with the
+goods.
+
+**The six goods.** In the numbers no goods have fractions of their own, as far as can be seen. Here p is 0.045, and
+0.001 inside a side; but this comes from the lists that repeat one portion from row to row (KH 6 has J beside CYP six
+times, HT 91 A beside oil four times; for KH 11 see §52). With each portion of a side counted once p is 0.32 and 0.05.
+(E stands with dry goods in 23 of 27 cases, H with liquids in 5 of 7; nine signs were looked at.)
+
+**Weak spots.** CYP counts as dry, spice or grain; 49 of the 57 rows with spices are from other places than Haghia
+Triada. Rows whose goods are not known, about half of those with a fraction, are left out. The rows of Linear B are
+those of a digital text. A reviewer counted all of this again, and found the joined signs and those who had said it
+before.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
