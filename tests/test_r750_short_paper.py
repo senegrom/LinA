@@ -26,7 +26,7 @@ MONTHS = {"September", "October", "December"}
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
                       r"|22 December|of 25 (?:and 26 )?December(?: 2026)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 765|[Ss]ection \d"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 766|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -586,8 +586,11 @@ class ShortPaper(unittest.TestCase):
                  ("committed/places_of_crete/persons_at_knossos", 900, "built like these places too"),
                  ("committed/places_of_crete/usual_distances/related", [700, 900], "of related ones at"),
                  ("committed/places_of_crete/places_that_count", 79, "two more are counted here"),
-                 ("committed/trial_lists_recognised/Crete", [80, 95], "as unlike these as the lists on the tablets"),
+                 ("committed/trial_lists_recognised/Crete", [80, 95], "as unlike these as the tablets' lists are"),
                  ("committed/with_a_for_eta/p", 0.004, "for every eta of the mainland"),
+                 ("committed/near_to_made_up_accounts/Akkadian, 75% names | Sumerian (ePSD2)", 20,
+                  "nearly as near as Akkadian"),
+                 ("committed/near_to_made_up_accounts/Hittite, 75% names | Hattic", 30, "as near as Hittite"),
                  ("committed/accounts_of_knossos/recognised_as_greek/recognised", 35, "names hide it"),
                  ("committed/accounts_of_knossos/by_the_rule_of_r761/Knossos, a fifth misread/Greek words",
                   [67, 393, 1500], "The samples lie at"),

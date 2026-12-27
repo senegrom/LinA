@@ -1125,6 +1125,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r760, seen_in_b = report("r760/words_of_one_tablet.json"), report("r760/known_cases.json")
     r761, after = report("r761/words_and_towns.json"), report("r761/after_the_run.json")
     regions = report("r763/places_by_region.json")
+    r766 = report("r766/one_language_or_several.json")["local trials"]["archives"]
     r763 = regions["known_cases"]
     trials = {region: [v["right"] for q, v in regions["for_linear_a"].items() if q.startswith(f"{region}: moved")]
               for region in ("Crete", "mainland of Greece")}
@@ -1202,6 +1203,11 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
                              for q in ("places of Crete at Knossos", "places without a later counterpart")],
         "trial_lists_recognised": {q: [min(v), max(v)] for q, v in trials.items()},
         "with_a_for_eta": regions["later_dialect"]["places of Crete at Knossos"],
+        "near_to_made_up_accounts": {q: r766[q]["NEAR"] for q in (
+            *(f"Akkadian, 75% names | {front}" for front in (
+                "Akkadian of scholars", "Akkadian as inflected", "Sumerian (ePSD2)", "Sumerian (Wiktionary)")),
+            *(f"Hittite, 75% names | {front}" for front in (
+                "Hittite (Wiktionary), in Hattic's lengths", "Hittite (Sturtevant), in Hattic's lengths", "Hattic")))},
         "accounts_of_knossos": {"recognised_as_greek": r765["accounts_as_they_stand"]["Knossos"]["as it is"],
                                 "sorted_lists": [v["as it is"]["recognised"] for v in
                                                  r765["greek_in_sorted_lists"].values()],
@@ -1310,6 +1316,7 @@ def sentences(d: dict) -> list:
     doubted = k["clear"]["lists"]
     ones, sides, between = d["lists_of_ones"], u["by_support"], r["in_the_text_between_two_numbers"]
     bare = [d["bare_vowels"][k_] for k_ in ("haghia_triada", "elsewhere")]
+    near = {q.split(" | ")[1]: v for q, v in k["near_to_made_up_accounts"].items()}
     knossos, samples = k["accounts_of_knossos"], k["accounts_of_knossos"]["by_the_rule_of_r761"]
     linear_a, alone = samples["Linear A's accounts (R761, registered)"], knossos["by_the_consonants_alone"]
     return [
@@ -1609,9 +1616,8 @@ def sentences(d: dict) -> list:
                   k["places_of_crete"]["the_last_sign_alone"] > 2000
                   and k["places_of_crete"]["end_in_o"]["names of the places"][1]
                   == k["places_of_crete"]["places_that_count"] + 2), "R761"),
-        ("4", say("trial lists of their size, as unlike these as the lists on the tablets are, were recognised in {} "
-                  "to {} of 100 cases if they were of Cretan make, and in {} to {} if of the mainland's.†".format(
-                      *k["trial_lists_recognised"]["Crete"], *k["trial_lists_recognised"]["mainland of Greece"]),
+        ("4", say("made-up lists as unlike these as the tablets' lists are were recognised in only {} to {} of 100 "
+                  "cases.†".format(*k["trial_lists_recognised"]["Crete"]),
                   k["trial_lists_recognised"]["Crete"][1] < 80), "R763"),
         ("4", say("The names of the {} places are nearer to those of Cretan places in Greek and Roman sources than to "
                   "those of mainland Greece (distance {} against {}, p = {:.4f}; the {} without a later counterpart {} "
@@ -1734,6 +1740,12 @@ def sentences(d: dict) -> list:
               "could have passed at all", "R688"),
         ("4", f"lets only {word(k['readings']['gods'][0])} of {word(k['readings']['gods'][1])} gods pass", "R724"),
         # ---------------------------------------------------------------------------------- 5, what is not known
+        ("5", say("A count of sounds cannot tell whether the inscriptions on vessels are in the language of the "
+                  "accounts: beside made-up Akkadian accounts full of names Sumerian words lie nearly as near as "
+                  "Akkadian ones, beside Hittite ones Hattic words as near as Hittite.†",
+                  min(near["Sumerian (ePSD2)"], near["Sumerian (Wiktionary)"]) > 0.65 * near["Akkadian of scholars"]
+                  and near["Hittite (Wiktionary), in Hattic's lengths"] < near["Hattic"] + 5
+                  and near["Hittite (Sturtevant), in Hattic's lengths"] < near["Hattic"] + 10), "R766"),
         ("5", "their endings speak against Greek, and against any language whose names would show endings as regular "
               "in this script", "R690, R706"),
         ("5", f"{word(len(several)).capitalize()} of them stand with "

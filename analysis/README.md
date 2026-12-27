@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r764` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r766` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1813,6 +1813,11 @@ as scribes with other habits of spelling would have written them. It reads no wo
 the Cretan places and names that are kept for a better test against Luwian, Hittite, Akkadian and Ugaritic. It takes some
 minutes; `--local` needs lists that are not in the repository (`LINA_R765_LISTS`) and the texts of linearb.xyz
 (`LINA_LINEARB_JS`), `--living` NorthEuraLex (`LINA_NORTHEURALEX`).
+
+`r766_one_language_or_several.py` (post hoc) tries on known languages and on Linear B whether the same count can tell if the
+inscriptions on vessels are in the language of the accounts, which it cannot, and puts three older numbers of Linear A on a
+scale of known lists. It reads no word of Linear A. It takes a few minutes; `--local` needs the lists of
+`LINA_R765_LISTS`.
 
 ## Cretan Hieroglyphic legacy guard
 

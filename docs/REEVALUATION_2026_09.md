@@ -7553,6 +7553,62 @@ cases and tried once on the other; most had been seen before. No specialist has 
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 
+## 62. One language or several? The words on vessels beside the words of the accounts (R766)
+
+`PAPER.md` takes Linear A to be one language. Are the inscriptions on vessels, with their formula, in that of the
+accounts? A count of consonants and vowels was designed to tell it, tried where the answer is known, and not made. B.
+Davis argues for one language (2025, 44; 2014, 179–181, and 2026, 74–78, not at hand), Y. Duhoux for several (2020, not
+at hand; after V. Petrakis and P. M. Steele 2025, 172). Davis sets aside unrelated languages that share words or sounds
+(2024, 180, n. 23); below such pairs are real. Our R692, R695 and R702 compared the signs without a known case.
+
+**The count** is R761's distance (§58), but words with three signs in a row in common count once, and a plain vowel at
+the beginning is taken off; NEAR is up to 400, FAR from 1,000. In a trial 64 other words, as long as those on stone and
+metal and repeated as often, stand beside 382 of accounts, a tenth misread alike in both. By its criterion the design
+passed with limits for all objects, not for stone and metal; few of its pairs shared a land.
+
+**Known cases** (`analysis/r766_one_language_or_several.py`, `reports/r766/`; counted afterwards). NEAR/FAR in about so
+many of 100 trials ('and': two sources). The Akkadian and Hittite ones are made up, three quarters names. Hittite and
+the Greek of accounts are drawn in the lengths of Hattic and the Cretan places, since short words lie nearer.
+
+| the accounts | the scribes' language | another one of the land | a foreign one |
+|---|---|---|---|
+| Knossos (without names of persons) | Greek, of accounts 85/0 (95/0), of Homer 15/10 | Cretan places 25/1 (5/10) | |
+| Akkadian | of scholars 90/0, inflected 80/0 | Sumerian 65/1 and 80/0 | Luwian 0/95 |
+| Hittite | 45/2 and 75/0 | Hattic 75/0, Hurrian 70/0 and 40/2 | Akkadian 5/25, Sumerian 0/90 |
+
+**Why no count on Linear A.** *Another language of the land can lie as near as the scribes' own,* and is hardly ever
+FAR. At Knossos and in Hittite texts names bring it near: beside names alone Cretan places are NEAR in 60, Hattic words
+in 75, beside Hittite words in 15. The Akkadian names are Akkadian; but Sumerian is of a like make: beside these names
+it is NEAR in 65 and 80, Akkadian in 60 and 55. With half names Sumerian has 65 and 85, Hattic 60; with a quarter 50
+and 80, Hattic 35. *So NEAR would prove nothing.* A foreign one is hardly ever NEAR, but not always FAR, and hides
+among names. Shared words decide nothing: R702 has 1 of 45, made-up accounts 0 to 9 of 64 for one language, 0 to 2 for
+two. *Nor would a test be blind:* R761's review had already counted the distance: for stone and metal 705, without a
+plain vowel at the beginning 576 (forms not merged): OPEN. Stone vessels alone: 1,180 (merged 722), with the vowel.
+
+**What the older numbers can say,** on a scale made afterwards. By R702 the words on stone vessels lie at 1,057 from
+those of the accounts (126.1 where chance gives 92.6). That is a count of whole signs, in which one language lies at
+about 1,000 and a foreign one at 3,300. The 705 is R761's distance. Of 100 trials so many are as low, or lower:
+
+| on the vessels (foreign: without names in the accounts; the rest local names) | 1,057 | 705 | NEAR | FAR |
+|---|---:|---:|---:|---:|
+| the accounts' language: ancient; living | 51; 81 | 56; 93 | 67; 92 | 1; 0 |
+| another one of the land | 24 | 57 | 69 | 0 |
+| a foreign one: 100, 80, 67, 50, 33% | 0, 9, 22, 53, 76 | 2, 13, 32, 57, 75 | 3, 20, 44, 73, 88 | 73, 28, 7, 1, 0 |
+
+By R702's number **the words on stone vessels are hardly all of a language that has left no names in the accounts:** if
+all were, none of 927 trials with 42 pairs of languages would give so low a number, if four fifths were, 9 of 100; if
+half were, and the rest names of the land, 53, as in one language. So the language of the formula stays open.
+
+**What would help.** Words of the accounts that are no names: beside 80 of them Akkadian is NEAR in 95 and Sumerian in
+45 and 55, Hittite in 70 and 90, Hattic in 15; but nobody can sort them out (§61). Known cases of running text, such as
+Sumerian dedications beside real Akkadian accounts; beginnings and endings instead of shares.
+
+**Weak spots.** Only Knossos is a real archive. How many words of accounts are names is open (by R761's lists 52% of
+the different ones at Knossos, 33% at Pylos). Hattic, Hurrian and the second Sumerian list have 130 to 300 words, so
+that one list is tried again and again. R702 read an older corpus by other rules. No specialist has checked the lists.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*
