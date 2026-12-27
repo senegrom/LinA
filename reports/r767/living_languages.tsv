@@ -1,0 +1,980 @@
+# The words of 107 languages (NorthEuraLex 0.9, J. Dellert and others 2020, CC BY 4.0) in
+# the signs of Linear B, written in nine ways, and the count of R767 on each list. Made by
+# analysis/r767_two_consonants.py with --known-case. half: the families on which the rule was chosen, and
+# those kept for the trial.
+# linear_b: a stop before a consonant takes the vowel of the next syllable, as in Linear B.
+# cyprus: the same, and r, l, s, j, w before a consonant take the vowel before them, as on Cyprus.
+# stop_out: a stop before a consonant is not written.
+# second_out: r, l, n, m, s after a stop are not written.
+# always_a: a stop before a consonant always takes a.
+# always_i: always i.
+# always_u: always u.
+# vowel_before: it takes the vowel before it (at the beginning of a word the next).
+# no_clusters: as in Linear B, without the words in which a vowel is borrowed.
+# share: the part of the tested pairs in which the stop stands directly before the consonant of the next
+# sign. NEXT_VOWEL, NO_TRACE: of 80 trials with as many pairs as Linear A has, per cent; empty where a
+# list has too few pairs (10 with r, 5 with s and 25 together are asked).
+language	family	half	way	words	pairs_with_r	pairs_with_s	K_tested	K_others	D	Y	share	NEXT_VOWEL	NO_TRACE
+Finnish	Uralic	trial	linear_b	833	24	17	0.197	-0.018	0.216	-0.061	0.195	0.0	0.0
+North Karelian	Uralic	trial	linear_b	896	26	26	0.270	-0.010	0.280	0.047	0.288	0.0	0.0
+Olonets Karelian	Uralic	trial	linear_b	1021	55	27	0.513	-0.033	0.546	-0.026	0.488	100.0	0.0
+Veps	Uralic	trial	linear_b	680	27	12	0.191	-0.052	0.244	0.089	0.256	27.5	0.0
+Estonian	Uralic	trial	linear_b	717	46	27	0.427	0.003	0.423	-0.055	0.452	100.0	0.0
+Livonian	Uralic	trial	linear_b	638	40	12	0.566	0.074	0.492	0.024	0.577	100.0	0.0
+Southern Sami	Uralic	trial	linear_b	787	46	10	0.524	-0.022	0.545	0.047	0.625	100.0	0.0
+Lule Sami	Uralic	trial	linear_b	806	16	12	0.124	0.041	0.084	-0.078	0.143	0.0	27.5
+Northern Sami	Uralic	trial	linear_b	723	28	8	0.094	0.043	0.051	0.001	0.056	0.0	8.8
+Inari Sami	Uralic	trial	linear_b	729	9	8	-0.047	-0.109	0.063	0.120	0.059		
+Skolt Sami	Uralic	trial	linear_b	632	13	3	0.892	-0.050	0.942	0.216	0.625		
+Kildin Sami	Uralic	trial	linear_b	530	18	8	0.620	0.025	0.595	0.193	0.615	100.0	0.0
+Hill Mari	Uralic	trial	linear_b	688	35	22	0.375	0.175	0.200	-0.035	0.298	42.5	0.0
+Meadow Mari	Uralic	trial	linear_b	666	26	17	0.361	0.057	0.304	0.085	0.302	70.0	0.0
+Moksha	Uralic	trial	linear_b	682	19	19	0.373	-0.001	0.373	0.004	0.447	95.0	0.0
+Erzya	Uralic	trial	linear_b	710	28	24	0.564	0.112	0.453	0.032	0.481	100.0	0.0
+Udmurt	Uralic	trial	linear_b	673	24	29	0.230	0.034	0.196	0.027	0.170	3.8	0.0
+Komi-Permyak	Uralic	trial	linear_b	665	42	45	0.538	-0.011	0.549	0.108	0.563	100.0	0.0
+Komi-Zyrian	Uralic	trial	linear_b	684	31	28	0.512	0.026	0.486	0.170	0.475	100.0	0.0
+Hungarian	Uralic	trial	linear_b	607	28	15	0.509	0.212	0.297	0.007	0.279	25.0	0.0
+Northern Khanty	Uralic	trial	linear_b	478	27	12	0.332	-0.017	0.349	-0.083	0.333	100.0	0.0
+Northern Mansi	Uralic	trial	linear_b	684	71	31	0.419	-0.033	0.452	0.133	0.451	96.2	0.0
+Northern Selkup	Uralic	trial	linear_b	607	40	15	0.181	0.032	0.149	0.060	0.182	0.0	0.0
+Tundra Nenets	Uralic	trial	linear_b	681	29	19	0.125	0.083	0.042	0.059	0.125	0.0	56.2
+Forest Enets	Uralic	trial	linear_b	580	24	24	0.123	0.021	0.102	0.077	0.146	0.0	2.5
+Nganasan	Uralic	trial	linear_b	834	92	31	0.059	0.150	-0.091	0.030	0.000	0.0	100.0
+Bengali	Indo-European	development	linear_b	641	64	15	0.367	0.014	0.354	-0.044	0.354	63.8	0.0
+Hindi	Indo-European	development	linear_b	767	47	22	0.128	-0.054	0.181	0.095	0.246	0.0	1.2
+Northern Pashto	Indo-European	development	linear_b	665	56	25	0.304	-0.059	0.363	0.043	0.333	70.0	0.0
+Western Farsi	Indo-European	development	linear_b	593	29	23	0.166	-0.020	0.185	0.013	0.096	5.0	0.0
+Northern Kurdish	Indo-European	development	linear_b	512	26	9	0.045	-0.087	0.132	0.023	0.000	0.0	15.0
+Ossetian	Indo-European	development	linear_b	698	21	23	0.173	0.038	0.135	-0.000	0.182	0.0	11.2
+Armenian	Indo-European	development	linear_b	628	22	9	0.136	0.039	0.097	-0.005	0.194	0.0	40.0
+Modern Greek	Indo-European	development	linear_b	797	141	46	0.617	-0.006	0.623	0.002	0.583	100.0	0.0
+Standard Albanian	Indo-European	development	linear_b	651	88	21	0.415	0.031	0.384	-0.064	0.468	30.0	0.0
+Bulgarian	Indo-European	development	linear_b	751	109	13	0.713	-0.044	0.758	0.114	0.746	100.0	0.0
+Croatian	Indo-European	development	linear_b	903	148	26	0.676	-0.003	0.679	-0.047	0.690	100.0	0.0
+Slovene	Indo-European	development	linear_b	772	143	19	0.663	0.014	0.648	0.003	0.691	100.0	0.0
+Slovak	Indo-European	development	linear_b	791	104	17	0.688	0.055	0.632	-0.076	0.702	100.0	0.0
+Czech	Indo-European	development	linear_b	727	91	12	0.736	0.014	0.722	-0.046	0.728	100.0	0.0
+Polish	Indo-European	development	linear_b	735	58	41	0.772	0.008	0.764	-0.131	0.808	100.0	0.0
+Ukrainian	Indo-European	development	linear_b	825	130	23	0.706	-0.055	0.762	0.216	0.569	100.0	0.0
+Belarusian	Indo-European	development	linear_b	743	112	32	0.621	-0.079	0.700	0.031	0.653	100.0	0.0
+Russian	Indo-European	development	linear_b	722	100	22	0.540	-0.046	0.587	-0.067	0.590	100.0	0.0
+Lithuanian	Indo-European	development	linear_b	931	138	55	0.708	0.029	0.679	0.020	0.699	100.0	0.0
+Latvian	Indo-European	development	linear_b	725	87	22	0.678	0.081	0.598	-0.052	0.697	100.0	0.0
+Icelandic	Indo-European	development	linear_b	621	72	4	0.864	0.131	0.733	-0.257	0.882		
+Norwegian (Bokmål)	Indo-European	development	linear_b	469	47	7	0.635	0.029	0.606	0.202	0.630	100.0	0.0
+Swedish	Indo-European	development	linear_b	504	49	8	0.704	0.040	0.664	0.182	0.684	100.0	0.0
+Danish	Indo-European	development	linear_b	453	54	5	0.743	0.083	0.660	0.177	0.678	100.0	0.0
+German	Indo-European	development	linear_b	549	59	8	0.699	0.094	0.605	0.144	0.716	100.0	0.0
+Dutch	Indo-European	development	linear_b	546	67	6	0.748	-0.003	0.752	0.206	0.726	100.0	0.0
+English	Indo-European	development	linear_b	332	30	4	0.693	0.026	0.667	-0.254	0.676		
+Irish	Indo-European	development	linear_b	452	40	1	0.623	-0.006	0.629	0.089	0.659		
+Welsh	Indo-European	development	linear_b	614	74	3	0.849	0.027	0.822	0.018	0.844		
+Breton	Indo-European	development	linear_b	528	56	7	0.599	0.139	0.460	-0.062	0.571	2.5	0.0
+Latin	Indo-European	development	linear_b	850	149	19	0.585	-0.010	0.595	0.069	0.565	100.0	0.0
+French	Indo-European	development	linear_b	629	68	10	0.708	-0.001	0.710	0.310	0.641	100.0	0.0
+Catalan	Indo-European	development	linear_b	666	86	24	0.599	-0.026	0.625	0.050	0.582	100.0	0.0
+Spanish	Indo-European	development	linear_b	807	100	14	0.576	0.030	0.546	0.068	0.500	97.5	0.0
+Portuguese	Indo-European	development	linear_b	855	113	24	0.541	-0.036	0.577	0.056	0.460	97.5	0.0
+Italian	Indo-European	development	linear_b	946	151	19	0.477	-0.007	0.484	-0.014	0.518	10.0	0.0
+Romanian	Indo-European	development	linear_b	761	91	18	0.674	-0.031	0.705	0.050	0.651	100.0	0.0
+Turkish	Turkic	trial	linear_b	727	59	31	0.330	0.198	0.132	-0.029	0.211	0.0	7.5
+North Azerbaijani	Turkic	trial	linear_b	647	59	23	0.237	0.059	0.177	-0.079	0.244	0.0	5.0
+Northern Uzbek	Turkic	trial	linear_b	589	48	30	0.186	0.015	0.171	-0.109	0.269	2.5	11.2
+Kazakh	Turkic	trial	linear_b	695	54	23	0.161	0.151	0.010	-0.065	0.091	0.0	71.2
+Bashkir	Turkic	trial	linear_b	604	71	16	0.334	0.160	0.173	0.111	0.184	1.2	0.0
+Tatar	Turkic	trial	linear_b	702	58	25	0.232	0.117	0.115	-0.000	0.253	0.0	28.8
+Sakha	Turkic	trial	linear_b	544	49	10	0.407	0.371	0.036	-0.063	0.153	0.0	15.0
+Chuvash	Turkic	trial	linear_b	528	23	17	0.320	0.085	0.236	0.038	0.200	51.2	0.0
+Khalkha Mongolian	Mongolic-Khitan	development	linear_b	524	26	1	0.499	0.342	0.157	0.089	0.148		
+Buryat	Mongolic-Khitan	development	linear_b	715	67	40	0.554	0.378	0.177	-0.045	0.196	0.0	5.0
+Kalmyk	Mongolic-Khitan	development	linear_b	487	24	10	0.239	0.187	0.052	-0.051	0.176	0.0	3.8
+Evenki	Tungusic	trial	linear_b	911	63	20	0.332	0.301	0.030	-0.111	0.169	0.0	28.8
+Manchu	Tungusic	trial	linear_b	842	71	59	0.314	0.183	0.130	-0.016	0.138	0.0	11.2
+Nanai	Tungusic	trial	linear_b	764	73	34	0.216	0.209	0.007	-0.147	0.047	0.0	95.0
+Ket	Yeniseian	trial	linear_b	406	21	10	0.209	-0.056	0.264	0.025	0.226	15.0	0.0
+Northern Yukaghir	Yukaghir	trial	linear_b	632	58	5	0.255	0.199	0.056	-0.084	0.063	0.0	17.5
+Southern Yukaghir	Yukaghir	trial	linear_b	580	18	11	0.452	0.161	0.290	0.152	0.069	62.5	0.0
+Itelmen	Chukotko-Kamchatkan	development	linear_b	415	28	17	0.697	0.121	0.577	0.043	0.667	100.0	0.0
+Chukchi	Chukotko-Kamchatkan	development	linear_b	803	102	1	0.347	0.012	0.335	0.060	0.379		
+Nivkh	Nivkh	trial	linear_b	313	17	2	0.774	0.080	0.694	-0.080	0.842		
+Hokkaido Ainu	Ainu	development	linear_b	689	50	25	0.293	-0.006	0.299	0.130	0.067	16.2	0.0
+Korean	Koreanic	development	linear_b	745	47	13	0.116	-0.026	0.142	0.064	0.083	0.0	0.0
+Japanese	Japonic	trial	linear_b	781	26	21	0.021	0.066	-0.045	0.075	0.021	0.0	90.0
+Aleut	Eskimo-Aleut	trial	linear_b	676	55	27	0.414	0.052	0.362	0.113	0.354	63.8	0.0
+Central Siberian Yupik	Eskimo-Aleut	trial	linear_b	686	30	16	0.596	0.025	0.570	-0.107	0.457	100.0	0.0
+Kalaallisut	Eskimo-Aleut	trial	linear_b	787	79	61	-0.031	0.000	-0.031	0.053	0.014	0.0	98.8
+Kannada	Dravidian	development	linear_b	785	80	18	0.377	-0.042	0.419	0.240	0.286	97.5	0.0
+Malayalam	Dravidian	development	linear_b	821	129	32	0.219	0.033	0.186	-0.065	0.248	6.2	0.0
+Tamil	Dravidian	development	linear_b	727	81	7	-0.013	0.023	-0.035	-0.067	0.000	0.0	97.5
+Telugu	Dravidian	development	linear_b	825	160	23	0.455	0.019	0.436	0.076	0.377	86.2	0.0
+Burushaski	Burushaski	trial	linear_b	427	23	6	0.147	0.064	0.083	0.007	0.034	0.0	60.0
+Georgian	Kartvelian	development	linear_b	925	76	30	0.487	0.100	0.387	0.059	0.443	81.2	0.0
+Basque	Basque	trial	linear_b	865	80	13	0.166	-0.063	0.229	0.171	0.140	0.0	0.0
+Abkhaz	Abkhaz-Adyge	development	linear_b	473	26	43	0.525	-0.023	0.548	0.076	0.507	85.0	0.0
+Adyghe	Abkhaz-Adyge	development	linear_b	520	20	33	0.571	0.079	0.492	-0.072	0.472	100.0	0.0
+Avar	Nakh-Daghestanian	trial	linear_b	608	35	36	0.208	-0.004	0.212	0.106	0.085	8.8	0.0
+Tsez	Nakh-Daghestanian	trial	linear_b	616	23	18	0.149	0.105	0.044	0.141	0.024	0.0	22.5
+Lak	Nakh-Daghestanian	trial	linear_b	597	24	22	0.372	0.103	0.269	0.049	0.304	46.2	0.0
+Lezgian	Nakh-Daghestanian	trial	linear_b	459	25	19	0.431	0.175	0.256	0.043	0.159	10.0	0.0
+Dargwa	Nakh-Daghestanian	trial	linear_b	701	36	8	0.293	0.070	0.223	0.014	0.114	1.2	5.0
+Chechen	Nakh-Daghestanian	trial	linear_b	450	17	14	0.387	-0.060	0.447	0.072	0.226	97.5	0.0
+Standard Arabic	Afro-Asiatic	development	linear_b	491	24	8	-0.143	-0.157	0.014	0.108	0.156	0.0	88.8
+Modern Hebrew	Afro-Asiatic	development	linear_b	621	27	12	0.520	0.071	0.449	0.071	0.462	100.0	0.0
+Mandarin Chinese	Sino-Tibetan	development	linear_b	509	2	2	0.000	-0.032	0.032	0.054	0.000		
+Finnish	Uralic	trial	cyprus	884	63	47	0.677	-0.032	0.709	0.534	0.109	100.0	0.0
+North Karelian	Uralic	trial	cyprus	919	60	47	0.616	-0.008	0.624	0.525	0.196	100.0	0.0
+Olonets Karelian	Uralic	trial	cyprus	1042	104	59	0.732	-0.004	0.736	0.470	0.245	100.0	0.0
+Veps	Uralic	trial	cyprus	850	89	61	0.589	-0.020	0.610	0.393	0.173	100.0	0.0
+Estonian	Uralic	trial	cyprus	889	96	56	0.567	0.008	0.558	0.410	0.309	100.0	0.0
+Livonian	Uralic	trial	cyprus	770	78	62	0.467	0.067	0.400	0.565	0.400	92.5	0.0
+Southern Sami	Uralic	trial	cyprus	939	111	56	0.661	0.039	0.622	0.488	0.281	100.0	0.0
+Lule Sami	Uralic	trial	cyprus	1015	75	45	0.553	0.082	0.471	0.401	0.083	100.0	0.0
+Northern Sami	Uralic	trial	cyprus	822	54	35	0.550	0.099	0.451	0.308	0.045	100.0	0.0
+Inari Sami	Uralic	trial	cyprus	903	64	55	0.504	-0.049	0.553	0.636	0.084	100.0	0.0
+Skolt Sami	Uralic	trial	cyprus	860	80	54	0.663	0.007	0.656	0.678	0.321	100.0	0.0
+Kildin Sami	Uralic	trial	cyprus	743	78	38	0.711	0.057	0.654	0.470	0.250	100.0	0.0
+Hill Mari	Uralic	trial	cyprus	848	158	74	0.570	0.165	0.405	0.346	0.134	67.5	0.0
+Meadow Mari	Uralic	trial	cyprus	830	143	72	0.593	0.091	0.503	0.466	0.153	98.8	0.0
+Moksha	Uralic	trial	cyprus	796	102	74	0.602	0.079	0.522	0.407	0.227	100.0	0.0
+Erzya	Uralic	trial	cyprus	805	104	80	0.642	0.138	0.504	0.414	0.293	97.5	0.0
+Udmurt	Uralic	trial	cyprus	790	110	79	0.558	0.019	0.539	0.485	0.138	100.0	0.0
+Komi-Permyak	Uralic	trial	cyprus	829	108	113	0.670	0.046	0.625	0.354	0.344	100.0	0.0
+Komi-Zyrian	Uralic	trial	cyprus	858	111	75	0.714	0.010	0.704	0.466	0.210	100.0	0.0
+Hungarian	Uralic	trial	cyprus	834	117	100	0.594	0.233	0.361	0.221	0.212	41.2	0.0
+Northern Khanty	Uralic	trial	cyprus	631	84	37	0.566	-0.006	0.572	0.410	0.207	100.0	0.0
+Northern Mansi	Uralic	trial	cyprus	831	162	57	0.557	-0.050	0.606	0.515	0.269	100.0	0.0
+Northern Selkup	Uralic	trial	cyprus	680	112	33	0.610	0.024	0.586	0.546	0.124	100.0	0.0
+Tundra Nenets	Uralic	trial	cyprus	804	130	23	0.348	0.055	0.293	0.412	0.078	0.0	0.0
+Forest Enets	Uralic	trial	cyprus	674	71	49	0.498	0.004	0.494	0.265	0.142	100.0	0.0
+Nganasan	Uralic	trial	cyprus	855	147	26	0.345	0.131	0.214	0.263	0.000	0.0	11.2
+Bengali	Indo-European	development	cyprus	768	123	37	0.488	0.033	0.455	0.383	0.281	100.0	0.0
+Hindi	Indo-European	development	cyprus	941	106	46	0.333	0.029	0.304	0.311	0.197	13.8	1.2
+Northern Pashto	Indo-European	development	cyprus	822	109	48	0.432	0.130	0.302	0.161	0.242	20.0	0.0
+Western Farsi	Indo-European	development	cyprus	758	91	74	0.360	-0.046	0.405	0.370	0.061	92.5	0.0
+Northern Kurdish	Indo-European	development	cyprus	689	117	53	0.341	-0.078	0.419	0.350	0.041	82.5	0.0
+Ossetian	Indo-European	development	cyprus	969	140	99	0.406	0.149	0.257	0.153	0.113	1.2	1.2
+Armenian	Indo-European	development	cyprus	856	122	46	0.475	0.104	0.371	0.256	0.220	10.0	0.0
+Modern Greek	Indo-European	development	cyprus	878	221	72	0.621	0.106	0.515	0.252	0.485	100.0	0.0
+Standard Albanian	Indo-European	development	cyprus	801	166	61	0.542	0.151	0.392	0.202	0.308	53.8	0.0
+Bulgarian	Indo-European	development	cyprus	860	182	77	0.757	0.079	0.678	0.443	0.544	100.0	0.0
+Croatian	Indo-European	development	cyprus	1023	229	71	0.707	0.129	0.578	0.361	0.603	100.0	0.0
+Slovene	Indo-European	development	cyprus	872	217	59	0.706	0.164	0.542	0.290	0.543	97.5	0.0
+Slovak	Indo-European	development	cyprus	971	195	75	0.681	0.205	0.476	0.216	0.611	93.8	0.0
+Czech	Indo-European	development	cyprus	920	189	66	0.697	0.186	0.512	0.259	0.635	98.8	0.0
+Polish	Indo-European	development	cyprus	911	120	106	0.723	0.122	0.601	0.305	0.584	100.0	0.0
+Ukrainian	Indo-European	development	cyprus	892	179	59	0.720	0.104	0.616	0.452	0.424	100.0	0.0
+Belarusian	Indo-European	development	cyprus	885	179	110	0.674	0.077	0.597	0.442	0.554	100.0	0.0
+Russian	Indo-European	development	cyprus	863	194	78	0.614	0.096	0.519	0.391	0.430	93.8	0.0
+Lithuanian	Indo-European	development	cyprus	1096	298	131	0.687	0.097	0.589	0.428	0.506	100.0	0.0
+Latvian	Indo-European	development	cyprus	1060	289	84	0.594	0.218	0.375	0.184	0.552	7.5	0.0
+Icelandic	Indo-European	development	cyprus	840	167	32	0.800	0.261	0.539	0.241	0.598	100.0	0.0
+Norwegian (Bokmål)	Indo-European	development	cyprus	611	99	23	0.696	0.181	0.515	0.415	0.426	100.0	0.0
+Swedish	Indo-European	development	cyprus	736	123	32	0.716	0.215	0.501	0.381	0.523	83.8	0.0
+Danish	Indo-European	development	cyprus	580	104	21	0.750	0.198	0.553	0.482	0.472	100.0	0.0
+German	Indo-European	development	cyprus	794	136	39	0.673	0.137	0.536	0.194	0.623	96.2	0.0
+Dutch	Indo-European	development	cyprus	754	133	39	0.610	0.149	0.461	0.330	0.523	33.8	0.0
+English	Indo-European	development	cyprus	614	79	20	0.748	0.215	0.533	0.071	0.646	98.8	0.0
+Irish	Indo-European	development	cyprus	648	111	24	0.659	0.205	0.454	0.222	0.437	98.8	0.0
+Welsh	Indo-European	development	cyprus	820	180	16	0.758	0.027	0.732	0.328	0.577	100.0	0.0
+Breton	Indo-European	development	cyprus	719	168	37	0.662	0.254	0.408	0.045	0.410	57.5	0.0
+Latin	Indo-European	development	cyprus	922	253	63	0.704	0.048	0.656	0.467	0.408	100.0	0.0
+French	Indo-European	development	cyprus	729	142	27	0.688	0.020	0.668	0.478	0.479	100.0	0.0
+Catalan	Indo-European	development	cyprus	779	152	46	0.634	-0.024	0.659	0.406	0.394	100.0	0.0
+Spanish	Indo-European	development	cyprus	922	257	57	0.685	0.043	0.643	0.567	0.306	100.0	0.0
+Portuguese	Indo-European	development	cyprus	928	244	85	0.659	0.000	0.659	0.531	0.277	100.0	0.0
+Italian	Indo-European	development	cyprus	987	231	37	0.654	0.074	0.580	0.392	0.328	100.0	0.0
+Romanian	Indo-European	development	cyprus	888	195	54	0.671	0.090	0.581	0.370	0.414	100.0	0.0
+Turkish	Turkic	trial	cyprus	884	170	64	0.654	0.255	0.398	0.208	0.158	53.8	0.0
+North Azerbaijani	Turkic	trial	cyprus	832	168	67	0.629	0.061	0.568	0.342	0.145	100.0	0.0
+Northern Uzbek	Turkic	trial	cyprus	783	170	66	0.630	0.028	0.602	0.376	0.161	100.0	0.0
+Kazakh	Turkic	trial	cyprus	823	144	68	0.535	0.166	0.369	0.305	0.085	48.8	0.0
+Bashkir	Turkic	trial	cyprus	715	142	35	0.586	0.183	0.402	0.289	0.147	65.0	0.0
+Tatar	Turkic	trial	cyprus	799	134	56	0.555	0.145	0.410	0.321	0.163	75.0	0.0
+Sakha	Turkic	trial	cyprus	687	122	23	0.578	0.343	0.235	0.270	0.090	37.5	0.0
+Chuvash	Turkic	trial	cyprus	675	92	52	0.505	0.085	0.420	0.386	0.153	95.0	0.0
+Khalkha Mongolian	Mongolic-Khitan	development	cyprus	786	164	31	0.713	0.346	0.367	0.198	0.164	41.2	0.0
+Buryat	Mongolic-Khitan	development	cyprus	862	234	59	0.742	0.369	0.373	0.309	0.099	5.0	2.5
+Kalmyk	Mongolic-Khitan	development	cyprus	710	139	40	0.505	0.245	0.260	0.254	0.184	3.8	1.2
+Evenki	Tungusic	trial	cyprus	978	142	34	0.586	0.291	0.295	0.205	0.114	27.5	0.0
+Manchu	Tungusic	trial	cyprus	918	137	76	0.512	0.172	0.340	0.246	0.103	16.2	0.0
+Nanai	Tungusic	trial	cyprus	804	133	37	0.425	0.214	0.211	0.078	0.047	0.0	36.2
+Ket	Yeniseian	trial	cyprus	570	74	38	0.405	0.029	0.376	0.359	0.161	75.0	0.0
+Northern Yukaghir	Yukaghir	trial	cyprus	692	99	12	0.473	0.207	0.265	0.212	0.081	97.5	0.0
+Southern Yukaghir	Yukaghir	trial	cyprus	643	52	17	0.539	0.133	0.406	0.454	0.029	92.5	0.0
+Itelmen	Chukotko-Kamchatkan	development	cyprus	550	124	60	0.632	0.216	0.416	0.247	0.489	93.8	0.0
+Chukchi	Chukotko-Kamchatkan	development	cyprus	909	281	5	0.604	0.050	0.555	0.430	0.210	100.0	0.0
+Nivkh	Nivkh	trial	cyprus	545	82	7	0.569	0.176	0.392	0.289	0.506	100.0	0.0
+Hokkaido Ainu	Ainu	development	cyprus	762	58	39	0.298	-0.005	0.303	0.294	0.062	1.2	0.0
+Korean	Koreanic	development	cyprus	827	93	24	0.313	-0.005	0.318	0.383	0.051	23.8	0.0
+Japanese	Japonic	trial	cyprus	799	29	26	0.078	0.064	0.015	0.090	0.018	0.0	47.5
+Aleut	Eskimo-Aleut	trial	cyprus	822	206	113	0.308	0.050	0.257	0.093	0.301	12.5	0.0
+Central Siberian Yupik	Eskimo-Aleut	trial	cyprus	775	132	68	0.695	0.028	0.667	0.525	0.340	100.0	0.0
+Kalaallisut	Eskimo-Aleut	trial	cyprus	919	198	77	0.267	0.014	0.253	0.314	0.015	3.8	2.5
+Kannada	Dravidian	development	cyprus	782	88	23	0.453	-0.035	0.489	0.421	0.270	100.0	0.0
+Malayalam	Dravidian	development	cyprus	868	183	38	0.351	0.058	0.293	0.149	0.226	68.8	0.0
+Tamil	Dravidian	development	cyprus	786	126	11	0.145	0.049	0.095	0.089	0.007	0.0	91.2
+Telugu	Dravidian	development	cyprus	827	174	24	0.505	0.032	0.472	0.196	0.343	98.8	0.0
+Burushaski	Burushaski	trial	cyprus	632	83	27	0.333	0.116	0.217	0.319	0.045	10.0	0.0
+Georgian	Kartvelian	development	cyprus	998	152	48	0.575	0.164	0.411	0.305	0.380	100.0	0.0
+Basque	Basque	trial	cyprus	935	156	65	0.467	-0.033	0.500	0.579	0.068	100.0	0.0
+Abkhaz	Abkhaz-Adyge	development	cyprus	586	55	74	0.616	-0.014	0.630	0.363	0.395	100.0	0.0
+Adyghe	Abkhaz-Adyge	development	cyprus	678	51	81	0.618	0.079	0.539	0.098	0.394	98.8	0.0
+Avar	Nakh-Daghestanian	trial	cyprus	789	101	143	0.650	0.046	0.604	0.515	0.049	100.0	0.0
+Tsez	Nakh-Daghestanian	trial	cyprus	690	41	30	0.421	0.134	0.287	0.269	0.056	30.0	0.0
+Lak	Nakh-Daghestanian	trial	cyprus	742	86	44	0.529	0.134	0.395	0.286	0.223	63.8	0.0
+Lezgian	Nakh-Daghestanian	trial	cyprus	685	109	40	0.549	0.239	0.310	0.167	0.141	28.8	0.0
+Dargwa	Nakh-Daghestanian	trial	cyprus	872	163	35	0.518	0.065	0.453	0.402	0.056	97.5	0.0
+Chechen	Nakh-Daghestanian	trial	cyprus	553	57	33	0.638	0.017	0.622	0.554	0.078	100.0	0.0
+Standard Arabic	Afro-Asiatic	development	cyprus	632	48	22	0.158	-0.080	0.238	0.407	0.157	40.0	0.0
+Modern Hebrew	Afro-Asiatic	development	cyprus	725	70	28	0.556	0.147	0.409	0.226	0.296	93.8	0.0
+Mandarin Chinese	Sino-Tibetan	development	cyprus	597	11	8	0.276	0.040	0.236	0.280	0.000		
+Finnish	Uralic	trial	stop_out	822	23	15	-0.033	-0.013	-0.019	-0.066	0.000	0.0	72.5
+North Karelian	Uralic	trial	stop_out	885	23	17	-0.032	-0.013	-0.019	0.056	0.000	0.0	96.2
+Olonets Karelian	Uralic	trial	stop_out	1010	32	17	0.072	-0.035	0.107	-0.031	0.000	0.0	1.2
+Veps	Uralic	trial	stop_out	654	20	10	-0.050	-0.029	-0.021	0.057	0.000	0.0	98.8
+Estonian	Uralic	trial	stop_out	694	32	14	0.046	0.003	0.043	-0.042	0.000	0.0	40.0
+Livonian	Uralic	trial	stop_out	594	18	7	-0.017	0.064	-0.081	0.112	0.000	0.0	100.0
+Southern Sami	Uralic	trial	stop_out	757	17	5	-0.181	-0.054	-0.127	0.076	0.000		
+Lule Sami	Uralic	trial	stop_out	760	16	9	0.025	0.078	-0.052	-0.091	0.000	0.0	98.8
+Northern Sami	Uralic	trial	stop_out	662	27	7	0.031	0.106	-0.075	-0.052	0.000	0.0	100.0
+Inari Sami	Uralic	trial	stop_out	715	9	7	-0.101	-0.075	-0.026	0.074	0.000		
+Skolt Sami	Uralic	trial	stop_out	558	8	0	0.400	0.009	0.391	0.138	0.000		
+Kildin Sami	Uralic	trial	stop_out	477	9	5	-0.008	0.007	-0.015	-0.050	0.000		
+Hill Mari	Uralic	trial	stop_out	670	28	15	0.138	0.168	-0.030	-0.040	0.000	0.0	91.2
+Meadow Mari	Uralic	trial	stop_out	641	17	12	0.062	0.052	0.010	0.052	0.000	0.0	95.0
+Moksha	Uralic	trial	stop_out	641	9	12	-0.079	-0.050	-0.029	0.085	0.000		
+Erzya	Uralic	trial	stop_out	679	16	14	0.206	0.117	0.090	0.050	0.000	0.0	23.8
+Udmurt	Uralic	trial	stop_out	671	20	27	0.031	0.008	0.024	0.102	0.000	0.0	41.2
+Komi-Permyak	Uralic	trial	stop_out	615	19	28	-0.030	-0.042	0.012	0.094	0.000	0.0	2.5
+Komi-Zyrian	Uralic	trial	stop_out	639	15	25	0.063	0.000	0.062	0.146	0.000	0.0	71.2
+Hungarian	Uralic	trial	stop_out	588	20	11	0.216	0.234	-0.018	-0.064	0.000	0.0	98.8
+Northern Khanty	Uralic	trial	stop_out	457	22	7	0.113	-0.032	0.145	-0.087	0.000	0.0	0.0
+Northern Mansi	Uralic	trial	stop_out	670	45	24	0.059	-0.037	0.096	0.086	0.000	0.0	7.5
+Northern Selkup	Uralic	trial	stop_out	591	34	11	-0.043	0.055	-0.098	0.014	0.000	0.0	100.0
+Tundra Nenets	Uralic	trial	stop_out	663	23	18	0.000	0.092	-0.092	0.064	0.000	0.0	100.0
+Forest Enets	Uralic	trial	stop_out	576	20	22	-0.009	0.043	-0.051	0.027	0.000	0.0	100.0
+Nganasan	Uralic	trial	stop_out	815	90	30	0.066	0.150	-0.084	0.023	0.000	0.0	100.0
+Bengali	Indo-European	development	stop_out	633	42	13	0.114	0.001	0.113	-0.037	0.000	0.0	1.2
+Hindi	Indo-European	development	stop_out	710	32	20	-0.094	-0.056	-0.038	0.067	0.000	0.0	100.0
+Northern Pashto	Indo-European	development	stop_out	642	38	21	-0.030	-0.084	0.053	0.060	0.000	0.0	56.2
+Western Farsi	Indo-European	development	stop_out	575	28	20	0.108	-0.015	0.123	-0.024	0.000	0.0	2.5
+Northern Kurdish	Indo-European	development	stop_out	507	26	9	0.045	-0.071	0.116	0.007	0.000	0.0	16.2
+Ossetian	Indo-European	development	stop_out	687	20	17	0.017	0.041	-0.024	0.066	0.000	0.0	96.2
+Armenian	Indo-European	development	stop_out	590	21	5	0.010	0.065	-0.055	-0.110	0.000	0.0	100.0
+Modern Greek	Indo-European	development	stop_out	781	73	14	0.123	0.003	0.120	-0.005	0.000	0.0	0.0
+Standard Albanian	Indo-European	development	stop_out	630	38	21	-0.073	0.005	-0.078	-0.000	0.000	0.0	100.0
+Bulgarian	Indo-European	development	stop_out	697	24	12	-0.045	0.019	-0.064	0.032	0.000	0.0	100.0
+Croatian	Indo-European	development	stop_out	835	41	22	0.038	-0.017	0.055	0.025	0.000	0.0	40.0
+Slovene	Indo-European	development	stop_out	735	41	17	0.050	0.021	0.029	0.003	0.000	0.0	56.2
+Slovak	Indo-European	development	stop_out	709	24	14	-0.009	0.052	-0.061	-0.068	0.000	0.0	100.0
+Czech	Indo-European	development	stop_out	658	19	9	0.006	-0.016	0.022	0.023	0.000	0.0	70.0
+Polish	Indo-European	development	stop_out	677	15	6	0.072	0.002	0.069	-0.075	0.000		
+Ukrainian	Indo-European	development	stop_out	777	46	21	0.299	-0.056	0.355	0.169	0.000	88.8	0.0
+Belarusian	Indo-European	development	stop_out	668	35	11	-0.200	-0.096	-0.104	0.093	0.000	0.0	100.0
+Russian	Indo-European	development	stop_out	681	32	19	-0.049	-0.070	0.021	0.011	0.000	0.0	81.2
+Lithuanian	Indo-European	development	stop_out	861	33	32	0.095	0.026	0.069	0.002	0.000	0.0	26.2
+Latvian	Indo-European	development	stop_out	678	20	19	0.091	0.080	0.011	-0.099	0.000	0.0	95.0
+Icelandic	Indo-European	development	stop_out	548	13	3	0.075	0.160	-0.085	-0.132	0.000		
+Norwegian (Bokmål)	Indo-European	development	stop_out	422	16	6	-0.084	0.142	-0.226	0.018	0.000		
+Swedish	Indo-European	development	stop_out	470	15	6	-0.047	-0.035	-0.012	0.291	0.000		
+Danish	Indo-European	development	stop_out	413	18	5	-0.034	0.058	-0.092	0.159	0.000		
+German	Indo-European	development	stop_out	510	13	8	-0.050	0.068	-0.118	0.087	0.000		
+Dutch	Indo-European	development	stop_out	492	20	6	-0.105	0.033	-0.138	0.078	0.000	0.0	100.0
+English	Indo-European	development	stop_out	303	10	4	0.072	0.053	0.020	-0.281	0.000		
+Irish	Indo-European	development	stop_out	428	15	1	0.072	-0.080	0.153	0.164	0.000		
+Welsh	Indo-European	development	stop_out	593	18	3	-0.029	0.043	-0.072	0.003	0.000		
+Breton	Indo-European	development	stop_out	542	28	7	0.158	0.135	0.023	-0.060	0.000	0.0	98.8
+Latin	Indo-European	development	stop_out	836	76	12	0.068	-0.015	0.083	0.004	0.000	0.0	3.8
+French	Indo-European	development	stop_out	559	22	8	0.147	-0.021	0.168	0.220	0.000	0.0	0.0
+Catalan	Indo-European	development	stop_out	628	32	19	0.058	0.016	0.043	0.005	0.000	0.0	71.2
+Spanish	Indo-European	development	stop_out	793	48	14	0.154	-0.016	0.170	0.100	0.000	0.0	0.0
+Portuguese	Indo-European	development	stop_out	841	58	21	0.123	-0.034	0.157	-0.013	0.000	0.0	7.5
+Italian	Indo-European	development	stop_out	921	78	19	-0.034	0.001	-0.035	-0.033	0.000	0.0	100.0
+Romanian	Indo-European	development	stop_out	743	33	16	0.127	-0.008	0.135	0.019	0.000	0.0	1.2
+Turkish	Turkic	trial	stop_out	681	45	25	0.165	0.124	0.041	0.066	0.000	0.0	65.0
+North Azerbaijani	Turkic	trial	stop_out	599	43	17	0.083	0.146	-0.062	-0.163	0.000	0.0	96.2
+Northern Uzbek	Turkic	trial	stop_out	540	32	25	0.083	0.032	0.051	-0.083	0.000	0.0	32.5
+Kazakh	Turkic	trial	stop_out	673	53	18	0.091	0.122	-0.032	-0.050	0.000	0.0	92.5
+Bashkir	Turkic	trial	stop_out	588	59	14	0.200	0.170	0.031	0.091	0.000	0.0	68.8
+Tatar	Turkic	trial	stop_out	692	44	22	0.096	0.079	0.017	0.017	0.000	0.0	96.2
+Sakha	Turkic	trial	stop_out	543	46	5	0.326	0.396	-0.070	-0.123	0.000	0.0	100.0
+Chuvash	Turkic	trial	stop_out	495	18	11	0.146	0.101	0.045	0.004	0.000	0.0	48.8
+Khalkha Mongolian	Mongolic-Khitan	development	stop_out	508	22	1	0.371	0.306	0.065	-0.001	0.000		
+Buryat	Mongolic-Khitan	development	stop_out	691	53	33	0.456	0.396	0.060	-0.036	0.000	0.0	81.2
+Kalmyk	Mongolic-Khitan	development	stop_out	468	22	7	0.145	0.181	-0.036	-0.072	0.000	0.0	72.5
+Evenki	Tungusic	trial	stop_out	871	57	16	0.176	0.313	-0.137	-0.135	0.000	0.0	100.0
+Manchu	Tungusic	trial	stop_out	820	68	45	0.206	0.142	0.064	0.035	0.000	0.0	25.0
+Nanai	Tungusic	trial	stop_out	763	68	33	0.165	0.170	-0.005	-0.109	0.000	0.0	96.2
+Ket	Yeniseian	trial	stop_out	400	15	10	-0.007	0.035	-0.041	-0.086	0.000	0.0	90.0
+Northern Yukaghir	Yukaghir	trial	stop_out	627	55	4	0.213	0.206	0.007	-0.086	0.000		
+Southern Yukaghir	Yukaghir	trial	stop_out	578	17	11	0.383	0.166	0.217	0.158	0.000	7.5	0.0
+Itelmen	Chukotko-Kamchatkan	development	stop_out	369	10	6	0.065	0.141	-0.076	-0.019	0.000		
+Chukchi	Chukotko-Kamchatkan	development	stop_out	755	68	1	0.044	-0.024	0.068	0.087	0.000		
+Nivkh	Nivkh	trial	stop_out	293	3	1	0.000	0.092	-0.092	-0.220	0.000		
+Hokkaido Ainu	Ainu	development	stop_out	674	49	21	0.245	0.009	0.236	0.134	0.000	0.0	1.2
+Korean	Koreanic	development	stop_out	736	45	9	0.018	-0.024	0.042	0.070	0.000	0.0	70.0
+Japanese	Japonic	trial	stop_out	781	26	21	0.021	0.063	-0.042	0.077	0.000	0.0	98.8
+Aleut	Eskimo-Aleut	trial	stop_out	636	35	22	0.081	0.063	0.018	0.077	0.000	0.0	93.8
+Central Siberian Yupik	Eskimo-Aleut	trial	stop_out	633	19	13	0.244	-0.009	0.253	0.059	0.000	6.2	0.0
+Kalaallisut	Eskimo-Aleut	trial	stop_out	785	77	61	-0.050	0.002	-0.052	0.051	0.000	0.0	100.0
+Kannada	Dravidian	development	stop_out	785	63	11	0.197	-0.048	0.245	0.212	0.000	12.5	0.0
+Malayalam	Dravidian	development	stop_out	813	107	21	0.050	0.037	0.013	-0.061	0.000	0.0	50.0
+Tamil	Dravidian	development	stop_out	726	81	7	-0.013	0.026	-0.038	-0.070	0.000	0.0	100.0
+Telugu	Dravidian	development	stop_out	829	109	16	0.138	0.035	0.103	0.033	0.000	0.0	60.0
+Burushaski	Burushaski	trial	stop_out	421	23	5	0.136	0.039	0.097	0.033	0.000	0.0	75.0
+Georgian	Kartvelian	development	stop_out	846	45	21	0.013	0.019	-0.006	-0.053	0.000	0.0	96.2
+Basque	Basque	trial	stop_out	864	67	13	0.037	-0.068	0.105	0.178	0.000	0.0	38.8
+Abkhaz	Abkhaz-Adyge	development	stop_out	407	20	16	-0.035	-0.034	-0.002	0.042	0.000	0.0	95.0
+Adyghe	Abkhaz-Adyge	development	stop_out	497	17	18	0.258	0.055	0.203	0.002	0.000	26.2	0.0
+Avar	Nakh-Daghestanian	trial	stop_out	559	31	32	0.146	-0.027	0.173	0.129	0.000	0.0	1.2
+Tsez	Nakh-Daghestanian	trial	stop_out	615	22	18	0.139	0.067	0.072	0.187	0.000	0.0	16.2
+Lak	Nakh-Daghestanian	trial	stop_out	573	20	17	0.177	0.154	0.023	-0.050	0.000	0.0	43.8
+Lezgian	Nakh-Daghestanian	trial	stop_out	441	20	17	0.306	0.130	0.176	0.093	0.000	0.0	0.0
+Dargwa	Nakh-Daghestanian	trial	stop_out	664	29	8	0.192	0.060	0.133	0.062	0.000	0.0	27.5
+Chechen	Nakh-Daghestanian	trial	stop_out	436	13	14	0.228	-0.060	0.288	0.074	0.000	31.2	0.0
+Standard Arabic	Afro-Asiatic	development	stop_out	473	21	6	-0.174	-0.110	-0.064	0.056	0.000	0.0	100.0
+Modern Hebrew	Afro-Asiatic	development	stop_out	596	16	8	0.062	0.067	-0.005	0.026	0.000		
+Mandarin Chinese	Sino-Tibetan	development	stop_out	490	2	2	0.000	-0.054	0.054	0.076	0.000		
+Finnish	Uralic	trial	second_out	828	23	10	0.018	-0.023	0.041	-0.052	0.000	0.0	28.8
+North Karelian	Uralic	trial	second_out	884	23	14	-0.015	-0.008	-0.007	0.039	0.000	0.0	92.5
+Olonets Karelian	Uralic	trial	second_out	1014	31	14	0.101	-0.036	0.136	-0.018	0.000	0.0	0.0
+Veps	Uralic	trial	second_out	677	20	10	-0.007	-0.047	0.040	0.084	0.033	0.0	77.5
+Estonian	Uralic	trial	second_out	710	31	15	0.084	0.014	0.070	-0.066	0.109	0.0	12.5
+Livonian	Uralic	trial	second_out	608	18	5	-0.062	0.082	-0.144	0.017	0.043		
+Southern Sami	Uralic	trial	second_out	770	20	6	-0.112	-0.031	-0.081	0.053	0.000	0.0	100.0
+Lule Sami	Uralic	trial	second_out	777	15	9	0.018	0.060	-0.042	-0.098	0.000		
+Northern Sami	Uralic	trial	second_out	683	29	7	0.013	0.074	-0.060	0.003	0.000	0.0	100.0
+Inari Sami	Uralic	trial	second_out	720	9	7	-0.101	-0.092	-0.009	0.103	0.000		
+Skolt Sami	Uralic	trial	second_out	606	6	0	0.667	-0.054	0.721	0.221	0.000		
+Kildin Sami	Uralic	trial	second_out	509	6	4	0.116	0.035	0.081	0.025	0.000		
+Hill Mari	Uralic	trial	second_out	681	29	13	0.185	0.173	0.012	-0.054	0.000	0.0	78.8
+Meadow Mari	Uralic	trial	second_out	657	17	12	0.062	0.060	0.002	0.068	0.000	0.0	83.8
+Moksha	Uralic	trial	second_out	667	10	12	-0.081	0.010	-0.091	0.022	0.000		
+Erzya	Uralic	trial	second_out	689	14	12	0.233	0.106	0.126	0.037	0.000	0.0	10.0
+Udmurt	Uralic	trial	second_out	669	20	24	0.061	0.028	0.033	0.034	0.000	0.0	40.0
+Komi-Permyak	Uralic	trial	second_out	637	16	25	0.043	-0.005	0.047	0.085	0.024	0.0	18.8
+Komi-Zyrian	Uralic	trial	second_out	658	9	25	0.145	0.054	0.091	0.135	0.000		
+Hungarian	Uralic	trial	second_out	589	19	11	0.237	0.240	-0.003	-0.031	0.000	0.0	100.0
+Northern Khanty	Uralic	trial	second_out	467	20	7	0.119	-0.046	0.165	-0.044	0.000	0.0	0.0
+Northern Mansi	Uralic	trial	second_out	672	50	21	0.070	-0.030	0.101	0.145	0.014	0.0	2.5
+Northern Selkup	Uralic	trial	second_out	601	37	12	-0.012	0.040	-0.052	0.020	0.000	0.0	72.5
+Tundra Nenets	Uralic	trial	second_out	675	23	20	0.026	0.086	-0.061	0.042	0.000	0.0	100.0
+Forest Enets	Uralic	trial	second_out	579	19	22	-0.007	0.027	-0.034	0.072	0.000	0.0	100.0
+Nganasan	Uralic	trial	second_out	822	90	30	0.066	0.162	-0.096	0.018	0.000	0.0	100.0
+Bengali	Indo-European	development	second_out	633	40	14	0.097	0.035	0.062	-0.090	0.000	0.0	38.8
+Hindi	Indo-European	development	second_out	749	32	20	-0.101	-0.114	0.013	0.132	0.000	0.0	92.5
+Northern Pashto	Indo-European	development	second_out	648	36	20	-0.018	-0.048	0.030	0.016	0.000	0.0	71.2
+Western Farsi	Indo-European	development	second_out	585	28	19	0.095	-0.021	0.116	0.003	0.000	0.0	2.5
+Northern Kurdish	Indo-European	development	second_out	508	26	9	0.045	-0.069	0.113	0.004	0.000	0.0	16.2
+Ossetian	Indo-European	development	second_out	694	20	16	-0.020	0.049	-0.069	-0.011	0.000	0.0	100.0
+Armenian	Indo-European	development	second_out	612	18	5	0.053	0.041	0.012	-0.082	0.000		
+Modern Greek	Indo-European	development	second_out	779	77	18	0.103	0.018	0.085	-0.005	0.000	0.0	3.8
+Standard Albanian	Indo-European	development	second_out	639	39	21	-0.073	-0.013	-0.060	-0.021	0.000	0.0	100.0
+Bulgarian	Indo-European	development	second_out	734	23	13	-0.031	-0.028	-0.003	0.101	0.028	0.0	98.8
+Croatian	Indo-European	development	second_out	891	39	32	0.043	0.013	0.030	-0.045	0.042	0.0	71.2
+Slovene	Indo-European	development	second_out	755	37	27	0.037	0.035	0.002	-0.018	0.016	0.0	100.0
+Slovak	Indo-European	development	second_out	785	23	16	-0.009	0.059	-0.069	-0.084	0.026	0.0	100.0
+Czech	Indo-European	development	second_out	720	20	10	0.012	0.039	-0.027	-0.073	0.033	0.0	86.2
+Polish	Indo-European	development	second_out	714	16	10	0.117	0.052	0.065	-0.167	0.115	0.0	12.5
+Ukrainian	Indo-European	development	second_out	820	47	25	0.297	-0.035	0.332	0.219	0.000	61.2	0.0
+Belarusian	Indo-European	development	second_out	720	36	15	-0.086	-0.075	-0.012	-0.008	0.039	0.0	56.2
+Russian	Indo-European	development	second_out	708	31	21	-0.101	-0.048	-0.053	-0.031	0.000	0.0	100.0
+Lithuanian	Indo-European	development	second_out	913	36	42	0.140	0.038	0.101	0.035	0.090	0.0	2.5
+Latvian	Indo-European	development	second_out	694	19	24	0.133	0.079	0.054	-0.025	0.070	0.0	97.5
+Icelandic	Indo-European	development	second_out	583	8	4	0.000	0.163	-0.163	-0.294	0.000		
+Norwegian (Bokmål)	Indo-European	development	second_out	448	13	6	0.024	0.114	-0.090	0.117	0.000		
+Swedish	Indo-European	development	second_out	492	12	6	-0.108	0.093	-0.200	0.129	0.000		
+Danish	Indo-European	development	second_out	438	14	7	-0.024	0.058	-0.082	0.262	0.000		
+German	Indo-European	development	second_out	528	11	9	-0.026	0.081	-0.107	0.157	0.000		
+Dutch	Indo-European	development	second_out	526	15	6	-0.077	0.008	-0.085	0.195	0.000		
+English	Indo-European	development	second_out	309	9	5	0.100	0.024	0.076	-0.259	0.000		
+Irish	Indo-European	development	second_out	435	16	2	0.119	-0.085	0.203	0.104	0.000		
+Welsh	Indo-European	development	second_out	602	11	3	0.086	0.060	0.026	-0.004	0.000		
+Breton	Indo-European	development	second_out	545	24	11	0.168	0.159	0.009	-0.132	0.000	0.0	81.2
+Latin	Indo-European	development	second_out	837	66	12	0.100	-0.027	0.127	0.105	0.000	0.0	0.0
+French	Indo-European	development	second_out	605	18	8	0.204	-0.039	0.244	0.302	0.000	17.5	0.0
+Catalan	Indo-European	development	second_out	641	28	25	0.034	-0.010	0.044	0.045	0.000	0.0	48.8
+Spanish	Indo-European	development	second_out	802	45	15	0.180	0.012	0.169	0.072	0.000	10.0	0.0
+Portuguese	Indo-European	development	second_out	841	55	25	0.129	-0.042	0.171	0.057	0.000	0.0	2.5
+Italian	Indo-European	development	second_out	931	68	23	-0.020	-0.007	-0.013	-0.002	0.000	0.0	100.0
+Romanian	Indo-European	development	second_out	750	26	23	0.158	-0.040	0.198	0.029	0.000	5.0	0.0
+Turkish	Turkic	trial	second_out	705	43	25	0.197	0.151	0.046	0.020	0.000	0.0	46.2
+North Azerbaijani	Turkic	trial	second_out	620	41	18	0.128	0.098	0.030	-0.119	0.000	0.0	26.2
+Northern Uzbek	Turkic	trial	second_out	567	31	26	0.081	0.065	0.016	-0.151	0.000	0.0	75.0
+Kazakh	Turkic	trial	second_out	691	54	16	0.099	0.149	-0.050	-0.063	0.000	0.0	96.2
+Bashkir	Turkic	trial	second_out	592	60	12	0.212	0.167	0.045	0.095	0.000	0.0	58.8
+Tatar	Turkic	trial	second_out	692	41	21	0.110	0.111	-0.001	0.006	0.000	0.0	98.8
+Sakha	Turkic	trial	second_out	543	47	3	0.316	0.372	-0.057	-0.064	0.000		
+Chuvash	Turkic	trial	second_out	507	19	9	0.163	0.106	0.058	0.018	0.000	0.0	56.2
+Khalkha Mongolian	Mongolic-Khitan	development	second_out	517	23	1	0.446	0.340	0.105	-0.006	0.042		
+Buryat	Mongolic-Khitan	development	second_out	699	55	34	0.447	0.385	0.062	-0.044	0.000	0.0	68.8
+Kalmyk	Mongolic-Khitan	development	second_out	484	22	5	0.084	0.196	-0.112	-0.059	0.000	0.0	100.0
+Evenki	Tungusic	trial	second_out	901	59	12	0.200	0.315	-0.115	-0.117	0.000	0.0	100.0
+Manchu	Tungusic	trial	second_out	833	74	41	0.216	0.163	0.053	-0.008	0.000	0.0	52.5
+Nanai	Tungusic	trial	second_out	763	69	34	0.185	0.202	-0.017	-0.153	0.000	0.0	98.8
+Ket	Yeniseian	trial	second_out	404	15	9	0.007	-0.029	0.036	-0.002	0.000		
+Northern Yukaghir	Yukaghir	trial	second_out	631	56	4	0.221	0.200	0.021	-0.096	0.000		
+Southern Yukaghir	Yukaghir	trial	second_out	581	17	10	0.402	0.171	0.232	0.154	0.000	10.0	0.0
+Itelmen	Chukotko-Kamchatkan	development	second_out	402	12	6	0.050	0.134	-0.084	0.016	0.000		
+Chukchi	Chukotko-Kamchatkan	development	second_out	801	65	1	0.050	0.004	0.045	0.067	0.000		
+Nivkh	Nivkh	trial	second_out	301	3	1	0.100	0.112	-0.012	-0.112	0.250		
+Hokkaido Ainu	Ainu	development	second_out	683	49	22	0.243	0.004	0.239	0.134	0.000	0.0	0.0
+Korean	Koreanic	development	second_out	745	46	9	0.030	-0.033	0.062	0.071	0.000	0.0	43.8
+Japanese	Japonic	trial	second_out	781	26	20	0.003	0.065	-0.062	0.075	0.000	0.0	98.8
+Aleut	Eskimo-Aleut	trial	second_out	657	35	22	0.108	0.071	0.036	0.053	0.000	0.0	81.2
+Central Siberian Yupik	Eskimo-Aleut	trial	second_out	667	18	8	0.132	0.030	0.102	-0.112	0.000	0.0	50.0
+Kalaallisut	Eskimo-Aleut	trial	second_out	785	77	61	-0.050	0.002	-0.052	0.051	0.000	0.0	100.0
+Kannada	Dravidian	development	second_out	784	62	12	0.199	-0.047	0.246	0.247	0.000	15.0	0.0
+Malayalam	Dravidian	development	second_out	816	107	19	0.038	0.023	0.015	-0.063	0.000	0.0	58.8
+Tamil	Dravidian	development	second_out	728	81	7	-0.013	0.023	-0.035	-0.067	0.000	0.0	100.0
+Telugu	Dravidian	development	second_out	829	107	13	0.183	0.022	0.161	0.055	0.000	0.0	15.0
+Burushaski	Burushaski	trial	second_out	424	23	6	0.147	0.048	0.099	0.024	0.034	0.0	62.5
+Georgian	Kartvelian	development	second_out	899	45	21	0.038	0.066	-0.028	-0.041	0.000	0.0	92.5
+Basque	Basque	trial	second_out	864	67	14	0.035	-0.061	0.096	0.172	0.000	0.0	60.0
+Abkhaz	Abkhaz-Adyge	development	second_out	436	23	15	0.045	-0.006	0.051	0.030	0.026	0.0	30.0
+Adyghe	Abkhaz-Adyge	development	second_out	523	15	15	0.267	0.077	0.189	-0.097	0.000	22.5	7.5
+Avar	Nakh-Daghestanian	trial	second_out	607	33	34	0.126	-0.007	0.133	0.102	0.000	0.0	0.0
+Tsez	Nakh-Daghestanian	trial	second_out	612	22	18	0.139	0.093	0.046	0.153	0.000	0.0	16.2
+Lak	Nakh-Daghestanian	trial	second_out	575	15	17	0.139	0.130	0.009	0.022	0.000	0.0	52.5
+Lezgian	Nakh-Daghestanian	trial	second_out	448	20	17	0.309	0.169	0.140	0.048	0.000	0.0	0.0
+Dargwa	Nakh-Daghestanian	trial	second_out	687	28	8	0.161	0.061	0.100	0.042	0.000	0.0	30.0
+Chechen	Nakh-Daghestanian	trial	second_out	447	13	13	0.250	-0.066	0.316	0.078	0.000	66.2	0.0
+Standard Arabic	Afro-Asiatic	development	second_out	487	22	7	-0.160	-0.168	0.008	0.113	0.000	0.0	93.8
+Modern Hebrew	Afro-Asiatic	development	second_out	603	13	10	0.012	0.064	-0.052	0.024	0.000		
+Mandarin Chinese	Sino-Tibetan	development	second_out	509	2	2	0.000	-0.032	0.032	0.054	0.000		
+Finnish	Uralic	trial	always_a	826	24	17	-0.009	-0.017	0.008	-0.063	0.195	0.0	98.8
+North Karelian	Uralic	trial	always_a	894	26	26	-0.056	0.001	-0.057	0.036	0.288	0.0	100.0
+Olonets Karelian	Uralic	trial	always_a	1020	56	27	0.016	-0.007	0.023	-0.051	0.482	0.0	17.5
+Veps	Uralic	trial	always_a	673	27	12	-0.042	-0.042	0.000	0.079	0.256	0.0	90.0
+Estonian	Uralic	trial	always_a	709	45	27	-0.044	-0.025	-0.020	-0.027	0.458	0.0	91.2
+Livonian	Uralic	trial	always_a	621	38	12	-0.189	-0.017	-0.172	0.115	0.580	0.0	100.0
+Southern Sami	Uralic	trial	always_a	790	45	10	-0.036	-0.037	0.001	0.062	0.618	0.0	98.8
+Lule Sami	Uralic	trial	always_a	787	16	12	-0.009	0.072	-0.081	-0.110	0.143	0.0	100.0
+Northern Sami	Uralic	trial	always_a	708	29	8	0.085	0.046	0.039	-0.002	0.054	0.0	22.5
+Inari Sami	Uralic	trial	always_a	724	9	8	-0.047	-0.052	0.005	0.062	0.059		
+Skolt Sami	Uralic	trial	always_a	625	13	3	0.248	-0.032	0.280	0.199	0.625		
+Kildin Sami	Uralic	trial	always_a	527	18	8	0.003	0.027	-0.024	-0.006	0.615	0.0	95.0
+Hill Mari	Uralic	trial	always_a	680	36	22	0.099	0.123	-0.024	0.017	0.293	0.0	67.5
+Meadow Mari	Uralic	trial	always_a	660	26	17	0.183	-0.000	0.183	0.142	0.302	0.0	0.0
+Moksha	Uralic	trial	always_a	661	18	18	-0.087	-0.033	-0.054	0.036	0.444	0.0	97.5
+Erzya	Uralic	trial	always_a	706	28	24	0.149	0.065	0.084	0.085	0.481	0.0	0.0
+Udmurt	Uralic	trial	always_a	668	25	29	0.044	-0.013	0.057	0.075	0.185	0.0	36.2
+Komi-Permyak	Uralic	trial	always_a	659	43	45	-0.037	-0.019	-0.018	0.116	0.568	0.0	90.0
+Komi-Zyrian	Uralic	trial	always_a	680	31	28	0.068	0.002	0.065	0.203	0.475	0.0	22.5
+Hungarian	Uralic	trial	always_a	606	28	15	0.277	0.158	0.119	0.057	0.279	0.0	33.8
+Northern Khanty	Uralic	trial	always_a	462	28	12	0.084	-0.003	0.086	-0.098	0.325	0.0	0.0
+Northern Mansi	Uralic	trial	always_a	676	71	31	0.154	0.013	0.141	0.087	0.451	0.0	2.5
+Northern Selkup	Uralic	trial	always_a	605	40	15	0.043	0.056	-0.013	0.035	0.182	0.0	97.5
+Tundra Nenets	Uralic	trial	always_a	677	29	19	0.005	0.065	-0.061	0.089	0.125	0.0	100.0
+Forest Enets	Uralic	trial	always_a	575	24	24	-0.006	0.050	-0.056	0.048	0.146	0.0	100.0
+Nganasan	Uralic	trial	always_a	833	92	31	0.059	0.123	-0.064	0.057	0.000	0.0	100.0
+Bengali	Indo-European	development	always_a	637	66	15	0.009	-0.017	0.026	-0.042	0.346	0.0	20.0
+Hindi	Indo-European	development	always_a	751	48	22	-0.106	-0.006	-0.100	0.048	0.243	0.0	100.0
+Northern Pashto	Indo-European	development	always_a	654	55	25	-0.031	-0.068	0.037	0.052	0.325	0.0	57.5
+Western Farsi	Indo-European	development	always_a	587	29	23	0.108	-0.006	0.114	-0.001	0.096	0.0	3.8
+Northern Kurdish	Indo-European	development	always_a	512	26	9	0.045	-0.051	0.096	-0.013	0.000	0.0	36.2
+Ossetian	Indo-European	development	always_a	684	20	23	-0.065	0.026	-0.091	0.012	0.186	0.0	97.5
+Armenian	Indo-European	development	always_a	606	22	9	0.056	0.042	0.014	-0.068	0.194	0.0	83.8
+Modern Greek	Indo-European	development	always_a	791	142	45	0.038	-0.017	0.055	0.013	0.583	0.0	30.0
+Standard Albanian	Indo-European	development	always_a	650	85	22	-0.043	0.023	-0.065	-0.056	0.467	0.0	100.0
+Bulgarian	Indo-European	development	always_a	741	109	13	0.007	-0.101	0.108	0.171	0.746	0.0	78.8
+Croatian	Indo-European	development	always_a	896	149	25	0.014	-0.037	0.050	-0.013	0.690	0.0	41.2
+Slovene	Indo-European	development	always_a	772	145	19	0.037	-0.014	0.051	-0.002	0.689	0.0	63.8
+Slovak	Indo-European	development	always_a	781	104	17	0.065	0.055	0.010	-0.092	0.702	0.0	96.2
+Czech	Indo-European	development	always_a	713	90	12	0.088	-0.036	0.125	-0.022	0.725	0.0	0.0
+Polish	Indo-European	development	always_a	724	59	40	0.021	-0.023	0.044	-0.101	0.808	0.0	57.5
+Ukrainian	Indo-European	development	always_a	821	136	23	0.210	-0.050	0.260	0.211	0.585	3.8	0.0
+Belarusian	Indo-European	development	always_a	720	104	32	-0.078	-0.070	-0.008	0.023	0.669	0.0	98.8
+Russian	Indo-European	development	always_a	707	99	22	-0.025	-0.056	0.031	-0.057	0.603	0.0	88.8
+Lithuanian	Indo-European	development	always_a	923	136	55	0.036	0.023	0.012	0.025	0.702	0.0	72.5
+Latvian	Indo-European	development	always_a	703	82	22	0.065	0.081	-0.017	-0.053	0.721	0.0	90.0
+Icelandic	Indo-European	development	always_a	606	71	4	0.033	0.054	-0.021	-0.180	0.880		
+Norwegian (Bokmål)	Indo-European	development	always_a	469	48	7	0.071	0.045	0.025	0.186	0.618	0.0	96.2
+Swedish	Indo-European	development	always_a	503	49	8	0.016	-0.065	0.081	0.287	0.667	0.0	12.5
+Danish	Indo-European	development	always_a	456	54	5	0.100	0.006	0.094	0.254	0.661	0.0	26.2
+German	Indo-European	development	always_a	551	59	8	-0.007	0.023	-0.030	0.215	0.716	0.0	100.0
+Dutch	Indo-European	development	always_a	552	68	6	0.008	0.053	-0.045	0.149	0.716	0.0	100.0
+English	Indo-European	development	always_a	330	30	4	0.220	0.058	0.162	-0.286	0.676		
+Irish	Indo-European	development	always_a	446	40	1	0.058	-0.009	0.067	0.092	0.659		
+Welsh	Indo-European	development	always_a	601	74	3	-0.028	0.041	-0.070	0.004	0.844		
+Breton	Indo-European	development	always_a	529	59	7	0.062	0.110	-0.048	-0.033	0.576	0.0	100.0
+Latin	Indo-European	development	always_a	848	150	19	0.012	-0.030	0.042	0.088	0.568	0.0	6.2
+French	Indo-European	development	always_a	609	67	10	0.080	-0.037	0.117	0.346	0.662	0.0	6.2
+Catalan	Indo-European	development	always_a	667	88	24	-0.005	0.043	-0.048	-0.018	0.580	0.0	93.8
+Spanish	Indo-European	development	always_a	796	96	14	0.092	-0.003	0.095	0.102	0.500	0.0	2.5
+Portuguese	Indo-European	development	always_a	846	109	24	0.082	-0.021	0.103	0.042	0.451	0.0	51.2
+Italian	Indo-European	development	always_a	930	146	19	-0.047	0.018	-0.066	-0.040	0.521	0.0	100.0
+Romanian	Indo-European	development	always_a	760	95	18	0.016	-0.003	0.019	0.022	0.637	0.0	73.8
+Turkish	Turkic	trial	always_a	727	60	31	0.163	0.037	0.126	0.132	0.209	0.0	10.0
+North Azerbaijani	Turkic	trial	always_a	641	59	23	0.130	0.078	0.052	-0.097	0.244	0.0	65.0
+Northern Uzbek	Turkic	trial	always_a	581	48	30	0.101	0.058	0.043	-0.152	0.269	0.0	82.5
+Kazakh	Turkic	trial	always_a	698	54	23	0.051	0.067	-0.016	0.018	0.091	0.0	98.8
+Bashkir	Turkic	trial	always_a	602	71	16	0.259	0.149	0.109	0.122	0.184	0.0	28.8
+Tatar	Turkic	trial	always_a	701	58	25	0.153	0.079	0.074	0.038	0.253	0.0	50.0
+Sakha	Turkic	trial	always_a	549	49	10	0.258	0.353	-0.095	-0.045	0.153	0.0	100.0
+Chuvash	Turkic	trial	always_a	524	23	17	0.168	0.028	0.139	0.095	0.200	0.0	0.0
+Khalkha Mongolian	Mongolic-Khitan	development	always_a	534	26	1	0.420	0.145	0.275	0.143	0.148		
+Buryat	Mongolic-Khitan	development	always_a	714	67	40	0.364	0.332	0.032	0.001	0.196	0.0	71.2
+Kalmyk	Mongolic-Khitan	development	always_a	478	24	10	0.045	0.080	-0.035	0.057	0.176	0.0	100.0
+Evenki	Tungusic	trial	always_a	906	63	20	0.235	0.236	-0.002	-0.053	0.169	0.0	85.0
+Manchu	Tungusic	trial	always_a	846	71	59	0.185	0.143	0.042	0.025	0.138	0.0	35.0
+Nanai	Tungusic	trial	always_a	761	73	34	0.173	0.140	0.034	-0.078	0.047	0.0	85.0
+Ket	Yeniseian	trial	always_a	398	20	10	-0.027	0.041	-0.068	-0.071	0.233	0.0	100.0
+Northern Yukaghir	Yukaghir	trial	always_a	629	58	5	0.177	0.212	-0.035	-0.100	0.063	0.0	96.2
+Southern Yukaghir	Yukaghir	trial	always_a	583	18	11	0.368	0.157	0.212	0.157	0.069	5.0	0.0
+Itelmen	Chukotko-Kamchatkan	development	always_a	412	28	17	0.049	0.065	-0.016	0.099	0.667	0.0	97.5
+Chukchi	Chukotko-Kamchatkan	development	always_a	807	104	1	-0.064	-0.009	-0.055	0.078	0.390		
+Nivkh	Nivkh	trial	always_a	307	17	2	0.031	0.086	-0.055	-0.086	0.842		
+Hokkaido Ainu	Ainu	development	always_a	678	50	25	0.225	0.012	0.213	0.116	0.067	0.0	1.2
+Korean	Koreanic	development	always_a	739	46	13	0.012	-0.014	0.026	0.052	0.085	0.0	85.0
+Japanese	Japonic	trial	always_a	778	26	21	-0.004	0.064	-0.068	0.077	0.021	0.0	92.5
+Aleut	Eskimo-Aleut	trial	always_a	669	54	27	0.092	0.032	0.060	0.134	0.346	0.0	53.8
+Central Siberian Yupik	Eskimo-Aleut	trial	always_a	672	30	16	0.211	-0.030	0.241	-0.051	0.457	12.5	0.0
+Kalaallisut	Eskimo-Aleut	trial	always_a	785	79	61	-0.052	-0.005	-0.047	0.059	0.014	0.0	100.0
+Kannada	Dravidian	development	always_a	787	81	18	0.106	-0.034	0.139	0.232	0.293	0.0	1.2
+Malayalam	Dravidian	development	always_a	818	129	32	0.081	0.061	0.019	-0.094	0.248	0.0	65.0
+Tamil	Dravidian	development	always_a	727	81	7	-0.013	0.023	-0.035	-0.067	0.000	0.0	97.5
+Telugu	Dravidian	development	always_a	824	159	23	0.138	0.035	0.103	0.060	0.385	0.0	45.0
+Burushaski	Burushaski	trial	always_a	428	23	6	0.147	0.064	0.083	0.007	0.034	0.0	63.8
+Georgian	Kartvelian	development	always_a	901	76	30	0.006	0.011	-0.005	0.004	0.434	0.0	86.2
+Basque	Basque	trial	always_a	864	80	13	-0.000	-0.063	0.063	0.172	0.140	0.0	86.2
+Abkhaz	Abkhaz-Adyge	development	always_a	469	26	43	-0.081	-0.047	-0.035	0.097	0.507	0.0	100.0
+Adyghe	Abkhaz-Adyge	development	always_a	511	19	33	0.114	0.032	0.081	-0.026	0.462	0.0	0.0
+Avar	Nakh-Daghestanian	trial	always_a	604	35	36	0.141	-0.046	0.186	0.148	0.085	0.0	0.0
+Tsez	Nakh-Daghestanian	trial	always_a	612	23	18	0.149	0.084	0.065	0.162	0.024	0.0	18.8
+Lak	Nakh-Daghestanian	trial	always_a	597	24	23	0.197	0.126	0.071	-0.008	0.319	0.0	16.2
+Lezgian	Nakh-Daghestanian	trial	always_a	458	25	19	0.259	0.077	0.182	0.141	0.159	0.0	0.0
+Dargwa	Nakh-Daghestanian	trial	always_a	686	36	8	0.064	0.055	0.009	0.029	0.114	0.0	85.0
+Chechen	Nakh-Daghestanian	trial	always_a	459	19	14	0.168	-0.023	0.191	0.035	0.212	0.0	0.0
+Standard Arabic	Afro-Asiatic	development	always_a	484	24	8	-0.143	-0.159	0.016	0.111	0.156	0.0	90.0
+Modern Hebrew	Afro-Asiatic	development	always_a	617	27	12	-0.016	-0.017	0.001	0.124	0.462	0.0	100.0
+Mandarin Chinese	Sino-Tibetan	development	always_a	502	2	2	0.000	-0.020	0.020	0.042	0.000		
+Finnish	Uralic	trial	always_i	829	24	17	0.012	-0.012	0.023	-0.068	0.195	0.0	96.2
+North Karelian	Uralic	trial	always_i	885	26	26	-0.012	-0.014	0.002	0.051	0.288	0.0	92.5
+Olonets Karelian	Uralic	trial	always_i	1015	56	27	0.102	-0.056	0.157	-0.002	0.482	0.0	0.0
+Veps	Uralic	trial	always_i	673	27	12	-0.097	-0.034	-0.063	0.071	0.256	0.0	100.0
+Estonian	Uralic	trial	always_i	721	47	27	-0.053	0.016	-0.069	-0.068	0.446	0.0	100.0
+Livonian	Uralic	trial	always_i	625	40	12	-0.027	0.027	-0.054	0.071	0.596	0.0	98.8
+Southern Sami	Uralic	trial	always_i	785	47	10	-0.030	-0.050	0.020	0.075	0.632	0.0	40.0
+Lule Sami	Uralic	trial	always_i	794	17	12	-0.005	0.041	-0.046	-0.078	0.172	0.0	100.0
+Northern Sami	Uralic	trial	always_i	713	29	8	0.062	0.056	0.006	-0.012	0.054	0.0	90.0
+Inari Sami	Uralic	trial	always_i	728	9	8	-0.111	-0.064	-0.047	0.075	0.059		
+Skolt Sami	Uralic	trial	always_i	626	13	3	0.183	-0.025	0.208	0.192	0.625		
+Kildin Sami	Uralic	trial	always_i	526	18	8	0.032	-0.031	0.063	0.112	0.615	0.0	65.0
+Hill Mari	Uralic	trial	always_i	695	37	22	0.132	0.110	0.022	0.030	0.288	0.0	51.2
+Meadow Mari	Uralic	trial	always_i	669	26	17	0.109	0.009	0.100	0.133	0.302	0.0	1.2
+Moksha	Uralic	trial	always_i	679	19	19	-0.043	-0.072	0.029	0.075	0.474	0.0	25.0
+Erzya	Uralic	trial	always_i	713	27	25	0.085	0.030	0.055	0.120	0.500	0.0	0.0
+Udmurt	Uralic	trial	always_i	662	24	29	0.028	-0.003	0.031	0.065	0.170	0.0	60.0
+Komi-Permyak	Uralic	trial	always_i	658	42	45	0.022	-0.027	0.049	0.124	0.575	0.0	60.0
+Komi-Zyrian	Uralic	trial	always_i	669	31	28	0.130	0.005	0.125	0.201	0.475	0.0	1.2
+Hungarian	Uralic	trial	always_i	611	28	15	0.204	0.113	0.091	0.101	0.279	0.0	51.2
+Northern Khanty	Uralic	trial	always_i	477	27	12	0.116	-0.061	0.177	-0.040	0.333	0.0	0.0
+Northern Mansi	Uralic	trial	always_i	679	72	31	-0.035	0.009	-0.045	0.091	0.456	0.0	61.2
+Northern Selkup	Uralic	trial	always_i	602	40	15	-0.081	0.040	-0.121	0.051	0.182	0.0	98.8
+Tundra Nenets	Uralic	trial	always_i	680	29	19	0.002	0.095	-0.093	0.060	0.125	0.0	100.0
+Forest Enets	Uralic	trial	always_i	579	24	24	-0.020	0.038	-0.058	0.060	0.146	0.0	100.0
+Nganasan	Uralic	trial	always_i	831	92	31	0.059	0.123	-0.064	0.057	0.000	0.0	98.8
+Bengali	Indo-European	development	always_i	644	68	15	0.052	-0.016	0.068	-0.036	0.349	0.0	2.5
+Hindi	Indo-European	development	always_i	764	48	22	-0.100	-0.052	-0.048	0.071	0.243	0.0	98.8
+Northern Pashto	Indo-European	development	always_i	675	57	25	0.012	-0.053	0.065	0.027	0.341	0.0	41.2
+Western Farsi	Indo-European	development	always_i	589	29	23	0.065	0.020	0.045	-0.057	0.096	0.0	32.5
+Northern Kurdish	Indo-European	development	always_i	515	26	9	0.045	-0.033	0.077	-0.032	0.000	0.0	46.2
+Ossetian	Indo-European	development	always_i	692	21	23	0.040	0.053	-0.013	-0.015	0.182	0.0	82.5
+Armenian	Indo-European	development	always_i	624	23	9	0.001	0.023	-0.022	-0.065	0.219	0.0	100.0
+Modern Greek	Indo-European	development	always_i	788	143	46	0.016	-0.012	0.028	0.011	0.577	0.0	38.8
+Standard Albanian	Indo-European	development	always_i	657	88	21	-0.036	-0.005	-0.031	-0.028	0.468	0.0	100.0
+Bulgarian	Indo-European	development	always_i	747	109	13	-0.028	-0.047	0.019	0.117	0.738	0.0	98.8
+Croatian	Indo-European	development	always_i	901	151	25	-0.027	-0.039	0.012	-0.011	0.682	0.0	81.2
+Slovene	Indo-European	development	always_i	775	145	19	-0.015	-0.009	-0.006	-0.007	0.683	0.0	81.2
+Slovak	Indo-European	development	always_i	781	104	17	0.005	0.042	-0.037	-0.090	0.702	0.0	100.0
+Czech	Indo-European	development	always_i	721	91	12	0.044	0.027	0.017	-0.087	0.718	0.0	81.2
+Polish	Indo-European	development	always_i	732	61	41	-0.001	-0.010	0.009	-0.114	0.784	0.0	93.8
+Ukrainian	Indo-European	development	always_i	825	139	23	0.172	-0.038	0.209	0.198	0.580	6.2	0.0
+Belarusian	Indo-European	development	always_i	740	112	32	-0.005	-0.039	0.034	-0.009	0.660	0.0	76.2
+Russian	Indo-European	development	always_i	714	99	22	-0.050	-0.042	-0.007	-0.070	0.595	0.0	90.0
+Lithuanian	Indo-European	development	always_i	920	142	54	0.003	0.011	-0.008	0.037	0.689	0.0	70.0
+Latvian	Indo-European	development	always_i	721	89	22	-0.021	0.038	-0.059	-0.010	0.685	0.0	96.2
+Icelandic	Indo-European	development	always_i	609	71	4	0.006	0.078	-0.073	-0.204	0.880		
+Norwegian (Bokmål)	Indo-European	development	always_i	468	47	7	0.065	0.069	-0.004	0.162	0.611	0.0	100.0
+Swedish	Indo-European	development	always_i	502	46	8	0.056	0.009	0.047	0.213	0.667	0.0	61.2
+Danish	Indo-European	development	always_i	455	54	5	0.098	-0.002	0.101	0.263	0.661	0.0	15.0
+German	Indo-European	development	always_i	550	59	8	-0.041	0.017	-0.058	0.222	0.716	0.0	100.0
+Dutch	Indo-European	development	always_i	552	68	6	0.012	0.006	0.006	0.196	0.716	0.0	100.0
+English	Indo-European	development	always_i	332	29	4	-0.010	0.021	-0.031	-0.249	0.697		
+Irish	Indo-European	development	always_i	450	40	1	0.039	-0.074	0.113	0.157	0.659		
+Welsh	Indo-European	development	always_i	612	73	3	0.013	0.052	-0.038	-0.006	0.829		
+Breton	Indo-European	development	always_i	541	62	7	0.056	0.100	-0.043	-0.023	0.551	0.0	100.0
+Latin	Indo-European	development	always_i	845	149	19	0.001	-0.036	0.037	0.095	0.560	0.0	55.0
+French	Indo-European	development	always_i	616	69	10	0.039	-0.011	0.050	0.320	0.646	0.0	22.5
+Catalan	Indo-European	development	always_i	663	88	24	0.002	0.008	-0.006	0.016	0.589	0.0	60.0
+Spanish	Indo-European	development	always_i	805	102	14	0.096	-0.008	0.104	0.107	0.491	1.2	2.5
+Portuguese	Indo-European	development	always_i	857	116	24	0.069	-0.018	0.087	0.038	0.457	0.0	42.5
+Italian	Indo-European	development	always_i	943	155	19	-0.036	-0.023	-0.013	0.002	0.511	0.0	98.8
+Romanian	Indo-European	development	always_i	755	94	18	0.066	-0.048	0.113	0.066	0.634	0.0	8.8
+Turkish	Turkic	trial	always_i	731	61	31	0.114	0.059	0.055	0.097	0.217	0.0	56.2
+North Azerbaijani	Turkic	trial	always_i	645	59	23	0.028	0.050	-0.023	-0.080	0.244	0.0	91.2
+Northern Uzbek	Turkic	trial	always_i	581	49	30	0.013	-0.036	0.049	-0.049	0.278	0.0	92.5
+Kazakh	Turkic	trial	always_i	708	54	23	0.090	0.041	0.049	0.044	0.091	0.0	72.5
+Bashkir	Turkic	trial	always_i	614	72	16	0.170	0.123	0.047	0.149	0.193	0.0	38.8
+Tatar	Turkic	trial	always_i	713	58	25	0.092	0.026	0.066	0.081	0.253	0.0	50.0
+Sakha	Turkic	trial	always_i	551	49	10	0.238	0.313	-0.075	-0.005	0.153	0.0	100.0
+Chuvash	Turkic	trial	always_i	531	24	17	0.151	0.058	0.093	0.066	0.220	0.0	5.0
+Khalkha Mongolian	Mongolic-Khitan	development	always_i	537	26	1	0.345	0.227	0.118	0.018	0.148		
+Buryat	Mongolic-Khitan	development	always_i	725	67	40	0.331	0.279	0.053	0.054	0.196	0.0	50.0
+Kalmyk	Mongolic-Khitan	development	always_i	493	24	10	0.074	0.068	0.006	0.068	0.176	0.0	91.2
+Evenki	Tungusic	trial	always_i	906	64	20	0.128	0.241	-0.113	-0.058	0.167	0.0	100.0
+Manchu	Tungusic	trial	always_i	846	71	58	0.213	0.110	0.103	0.058	0.140	0.0	10.0
+Nanai	Tungusic	trial	always_i	760	73	34	0.145	0.084	0.060	-0.023	0.047	0.0	71.2
+Ket	Yeniseian	trial	always_i	401	20	10	0.000	-0.030	0.030	-0.000	0.233	0.0	25.0
+Northern Yukaghir	Yukaghir	trial	always_i	629	58	5	0.183	0.198	-0.015	-0.085	0.063	0.0	83.8
+Southern Yukaghir	Yukaghir	trial	always_i	576	18	11	0.452	0.159	0.293	0.155	0.069	61.2	0.0
+Itelmen	Chukotko-Kamchatkan	development	always_i	418	28	17	0.019	0.035	-0.016	0.129	0.667	0.0	97.5
+Chukchi	Chukotko-Kamchatkan	development	always_i	806	104	1	-0.041	-0.029	-0.012	0.094	0.390		
+Nivkh	Nivkh	trial	always_i	304	16	2	-0.040	0.029	-0.069	-0.029	0.889		
+Hokkaido Ainu	Ainu	development	always_i	685	50	25	0.225	-0.006	0.231	0.134	0.067	0.0	0.0
+Korean	Koreanic	development	always_i	735	45	13	0.015	-0.008	0.023	0.046	0.086	0.0	93.8
+Japanese	Japonic	trial	always_i	781	26	21	-0.003	0.066	-0.069	0.074	0.021	0.0	96.2
+Aleut	Eskimo-Aleut	trial	always_i	666	54	26	0.147	0.048	0.099	0.096	0.362	0.0	15.0
+Central Siberian Yupik	Eskimo-Aleut	trial	always_i	678	30	16	-0.015	0.012	-0.027	-0.093	0.457	0.0	55.0
+Kalaallisut	Eskimo-Aleut	trial	always_i	787	79	61	-0.053	-0.005	-0.048	0.058	0.014	0.0	100.0
+Kannada	Dravidian	development	always_i	784	82	18	0.122	-0.041	0.163	0.240	0.290	0.0	1.2
+Malayalam	Dravidian	development	always_i	824	130	32	-0.033	-0.014	-0.020	-0.019	0.247	0.0	67.5
+Tamil	Dravidian	development	always_i	728	81	7	-0.013	0.018	-0.031	-0.062	0.000	0.0	98.8
+Telugu	Dravidian	development	always_i	830	163	23	0.029	0.024	0.005	0.071	0.382	0.0	70.0
+Burushaski	Burushaski	trial	always_i	432	23	6	0.127	0.047	0.081	0.025	0.034	0.0	77.5
+Georgian	Kartvelian	development	always_i	913	78	30	0.038	0.010	0.028	0.055	0.454	0.0	85.0
+Basque	Basque	trial	always_i	864	79	13	0.030	-0.067	0.096	0.175	0.141	0.0	68.8
+Abkhaz	Abkhaz-Adyge	development	always_i	476	26	42	0.134	0.015	0.119	0.008	0.515	0.0	0.0
+Adyghe	Abkhaz-Adyge	development	always_i	534	20	34	0.093	0.038	0.055	-0.023	0.463	0.0	2.5
+Avar	Nakh-Daghestanian	trial	always_i	600	35	36	0.131	-0.007	0.138	0.109	0.085	0.0	0.0
+Tsez	Nakh-Daghestanian	trial	always_i	607	22	18	0.139	0.016	0.123	0.230	0.025	0.0	0.0
+Lak	Nakh-Daghestanian	trial	always_i	592	25	22	0.046	0.064	-0.019	0.051	0.298	0.0	90.0
+Lezgian	Nakh-Daghestanian	trial	always_i	465	26	20	0.213	0.111	0.102	0.107	0.196	0.0	10.0
+Dargwa	Nakh-Daghestanian	trial	always_i	688	36	8	0.139	0.061	0.078	0.023	0.114	0.0	47.5
+Chechen	Nakh-Daghestanian	trial	always_i	455	17	14	0.169	-0.036	0.205	0.048	0.161	3.8	0.0
+Standard Arabic	Afro-Asiatic	development	always_i	493	26	8	-0.190	0.056	-0.246	-0.175	0.147	0.0	100.0
+Modern Hebrew	Afro-Asiatic	development	always_i	626	28	12	0.115	0.169	-0.053	-0.050	0.475	0.0	97.5
+Mandarin Chinese	Sino-Tibetan	development	always_i	505	2	2	0.000	-0.034	0.034	0.055	0.000		
+Finnish	Uralic	trial	always_u	831	24	17	0.014	-0.001	0.015	-0.079	0.195	0.0	92.5
+North Karelian	Uralic	trial	always_u	887	26	26	0.055	-0.013	0.069	0.050	0.288	0.0	26.2
+Olonets Karelian	Uralic	trial	always_u	1014	56	27	0.078	-0.043	0.121	-0.015	0.494	0.0	1.2
+Veps	Uralic	trial	always_u	673	27	12	-0.011	-0.016	0.005	0.052	0.256	0.0	47.5
+Estonian	Uralic	trial	always_u	715	46	27	-0.013	0.019	-0.032	-0.071	0.452	0.0	83.8
+Livonian	Uralic	trial	always_u	632	41	12	0.020	0.030	-0.011	0.068	0.585	0.0	100.0
+Southern Sami	Uralic	trial	always_u	790	46	10	-0.075	-0.030	-0.045	0.055	0.625	0.0	100.0
+Lule Sami	Uralic	trial	always_u	781	17	12	-0.125	0.061	-0.186	-0.099	0.172	0.0	100.0
+Northern Sami	Uralic	trial	always_u	714	31	8	0.044	0.074	-0.031	-0.030	0.077	0.0	100.0
+Inari Sami	Uralic	trial	always_u	728	9	8	-0.101	-0.069	-0.032	0.080	0.059		
+Skolt Sami	Uralic	trial	always_u	626	13	3	0.297	-0.020	0.317	0.187	0.625		
+Kildin Sami	Uralic	trial	always_u	527	18	8	0.003	-0.001	0.004	0.068	0.615	0.0	97.5
+Hill Mari	Uralic	trial	always_u	687	37	22	0.126	0.118	0.008	0.022	0.288	0.0	60.0
+Meadow Mari	Uralic	trial	always_u	669	26	17	0.080	0.011	0.070	0.131	0.302	0.0	26.2
+Moksha	Uralic	trial	always_u	676	19	19	-0.003	-0.059	0.055	0.062	0.474	0.0	0.0
+Erzya	Uralic	trial	always_u	716	28	25	0.093	0.052	0.041	0.098	0.491	0.0	1.2
+Udmurt	Uralic	trial	always_u	670	25	29	0.109	0.019	0.091	0.043	0.185	0.0	1.2
+Komi-Permyak	Uralic	trial	always_u	663	43	45	0.009	-0.032	0.041	0.129	0.568	0.0	30.0
+Komi-Zyrian	Uralic	trial	always_u	680	31	28	0.040	-0.006	0.046	0.212	0.475	0.0	66.2
+Hungarian	Uralic	trial	always_u	609	28	15	0.242	0.113	0.129	0.102	0.279	0.0	15.0
+Northern Khanty	Uralic	trial	always_u	478	28	12	0.055	-0.058	0.114	-0.042	0.325	0.0	1.2
+Northern Mansi	Uralic	trial	always_u	667	72	31	-0.088	0.001	-0.088	0.100	0.456	0.0	96.2
+Northern Selkup	Uralic	trial	always_u	609	39	15	-0.021	0.043	-0.064	0.048	0.185	0.0	100.0
+Tundra Nenets	Uralic	trial	always_u	680	29	19	0.034	0.074	-0.040	0.081	0.125	0.0	97.5
+Forest Enets	Uralic	trial	always_u	576	24	24	0.014	-0.001	0.014	0.099	0.146	0.0	88.8
+Nganasan	Uralic	trial	always_u	830	92	31	0.059	0.146	-0.087	0.034	0.000	0.0	98.8
+Bengali	Indo-European	development	always_u	642	66	15	0.050	0.011	0.039	-0.062	0.358	0.0	6.2
+Hindi	Indo-European	development	always_u	768	46	22	-0.084	-0.028	-0.055	0.050	0.221	0.0	100.0
+Northern Pashto	Indo-European	development	always_u	677	57	25	-0.003	-0.035	0.032	0.010	0.329	0.0	72.5
+Western Farsi	Indo-European	development	always_u	594	29	23	0.089	0.032	0.057	-0.055	0.096	0.0	26.2
+Northern Kurdish	Indo-European	development	always_u	513	26	9	0.045	-0.049	0.094	-0.016	0.000	0.0	32.5
+Ossetian	Indo-European	development	always_u	695	21	23	-0.022	0.041	-0.063	-0.003	0.182	0.0	100.0
+Armenian	Indo-European	development	always_u	626	23	9	-0.009	0.079	-0.087	-0.111	0.219	0.0	100.0
+Modern Greek	Indo-European	development	always_u	809	148	47	0.049	-0.021	0.070	0.017	0.574	0.0	21.2
+Standard Albanian	Indo-European	development	always_u	651	85	22	-0.026	-0.005	-0.021	-0.028	0.477	0.0	100.0
+Bulgarian	Indo-European	development	always_u	747	109	13	-0.010	-0.035	0.024	0.105	0.746	0.0	91.2
+Croatian	Indo-European	development	always_u	910	150	26	0.020	-0.031	0.051	-0.019	0.688	0.0	25.0
+Slovene	Indo-European	development	always_u	781	147	19	0.009	0.006	0.003	-0.014	0.681	0.0	67.5
+Slovak	Indo-European	development	always_u	789	105	17	0.024	0.011	0.013	-0.055	0.705	0.0	100.0
+Czech	Indo-European	development	always_u	725	90	12	0.038	-0.026	0.064	-0.030	0.725	0.0	1.2
+Polish	Indo-European	development	always_u	729	61	41	0.005	0.009	-0.003	-0.132	0.784	0.0	98.8
+Ukrainian	Indo-European	development	always_u	831	139	23	0.145	-0.057	0.201	0.217	0.580	6.2	0.0
+Belarusian	Indo-European	development	always_u	743	112	31	-0.024	-0.048	0.024	0.001	0.657	0.0	78.8
+Russian	Indo-European	development	always_u	716	101	22	-0.016	-0.051	0.035	-0.062	0.602	0.0	73.8
+Lithuanian	Indo-European	development	always_u	922	139	55	0.055	0.002	0.053	0.047	0.701	0.0	13.8
+Latvian	Indo-European	development	always_u	719	88	22	0.020	0.035	-0.015	-0.007	0.691	0.0	96.2
+Icelandic	Indo-European	development	always_u	610	71	4	0.003	0.006	-0.003	-0.131	0.880		
+Norwegian (Bokmål)	Indo-European	development	always_u	470	49	7	0.078	0.100	-0.022	0.131	0.607	0.0	100.0
+Swedish	Indo-European	development	always_u	507	49	8	0.027	-0.035	0.062	0.257	0.667	0.0	37.5
+Danish	Indo-European	development	always_u	454	54	5	0.084	-0.010	0.094	0.270	0.661	0.0	10.0
+German	Indo-European	development	always_u	552	59	8	-0.008	-0.012	0.004	0.250	0.716	0.0	93.8
+Dutch	Indo-European	development	always_u	553	68	6	-0.019	0.016	-0.035	0.187	0.716	0.0	100.0
+English	Indo-European	development	always_u	336	31	4	0.060	-0.007	0.067	-0.221	0.657		
+Irish	Indo-European	development	always_u	459	42	1	-0.001	-0.020	0.019	0.103	0.628		
+Welsh	Indo-European	development	always_u	617	75	3	-0.016	0.042	-0.058	0.003	0.833		
+Breton	Indo-European	development	always_u	535	62	7	0.102	0.114	-0.012	-0.037	0.565	0.0	100.0
+Latin	Indo-European	development	always_u	852	151	19	0.069	-0.000	0.069	0.059	0.565	0.0	1.2
+French	Indo-European	development	always_u	609	69	10	0.060	-0.007	0.067	0.316	0.646	0.0	36.2
+Catalan	Indo-European	development	always_u	661	87	24	0.051	0.023	0.028	0.001	0.586	0.0	48.8
+Spanish	Indo-European	development	always_u	805	102	14	0.077	-0.011	0.087	0.109	0.491	0.0	0.0
+Portuguese	Indo-European	development	always_u	851	113	24	0.102	-0.038	0.140	0.059	0.460	0.0	21.2
+Italian	Indo-European	development	always_u	948	156	19	0.007	0.000	0.007	-0.021	0.514	0.0	100.0
+Romanian	Indo-European	development	always_u	750	93	18	0.061	0.005	0.055	0.013	0.631	0.0	41.2
+Turkish	Turkic	trial	always_u	723	60	31	0.117	0.082	0.035	0.070	0.220	0.0	67.5
+North Azerbaijani	Turkic	trial	always_u	637	59	23	0.023	0.090	-0.067	-0.125	0.244	0.0	98.8
+Northern Uzbek	Turkic	trial	always_u	596	49	30	0.027	-0.007	0.034	-0.087	0.278	0.0	91.2
+Kazakh	Turkic	trial	always_u	704	54	23	0.090	0.052	0.038	0.033	0.091	0.0	76.2
+Bashkir	Turkic	trial	always_u	603	69	16	0.160	0.164	-0.004	0.107	0.176	0.0	56.2
+Tatar	Turkic	trial	always_u	714	58	25	0.079	0.026	0.053	0.081	0.253	0.0	72.5
+Sakha	Turkic	trial	always_u	545	49	10	0.260	0.329	-0.069	-0.021	0.153	0.0	100.0
+Chuvash	Turkic	trial	always_u	531	23	17	0.117	0.062	0.055	0.062	0.200	0.0	25.0
+Khalkha Mongolian	Mongolic-Khitan	development	always_u	532	25	1	0.379	0.184	0.195	0.118	0.154		
+Buryat	Mongolic-Khitan	development	always_u	727	67	40	0.331	0.279	0.052	0.054	0.196	0.0	53.8
+Kalmyk	Mongolic-Khitan	development	always_u	489	24	10	0.051	0.047	0.004	0.090	0.176	0.0	90.0
+Evenki	Tungusic	trial	always_u	912	63	20	0.156	0.204	-0.048	-0.021	0.157	0.0	100.0
+Manchu	Tungusic	trial	always_u	842	71	59	0.169	0.121	0.049	0.047	0.138	0.0	25.0
+Nanai	Tungusic	trial	always_u	761	73	34	0.162	0.118	0.044	-0.056	0.047	0.0	85.0
+Ket	Yeniseian	trial	always_u	402	20	10	-0.004	-0.007	0.003	-0.023	0.233	0.0	96.2
+Northern Yukaghir	Yukaghir	trial	always_u	626	58	5	0.223	0.193	0.030	-0.080	0.063	0.0	65.0
+Southern Yukaghir	Yukaghir	trial	always_u	580	18	11	0.358	0.150	0.208	0.164	0.069	6.2	0.0
+Itelmen	Chukotko-Kamchatkan	development	always_u	417	28	17	0.036	0.068	-0.032	0.096	0.667	0.0	100.0
+Chukchi	Chukotko-Kamchatkan	development	always_u	805	103	1	-0.025	-0.049	0.024	0.114	0.394		
+Nivkh	Nivkh	trial	always_u	313	17	2	0.030	0.019	0.011	-0.019	0.842		
+Hokkaido Ainu	Ainu	development	always_u	684	50	25	0.243	0.002	0.240	0.122	0.067	1.2	0.0
+Korean	Koreanic	development	always_u	737	47	13	0.050	-0.022	0.072	0.061	0.083	0.0	37.5
+Japanese	Japonic	trial	always_u	781	26	21	0.021	0.061	-0.040	0.079	0.021	0.0	91.2
+Aleut	Eskimo-Aleut	trial	always_u	669	54	27	0.072	0.041	0.032	0.102	0.358	0.0	57.5
+Central Siberian Yupik	Eskimo-Aleut	trial	always_u	682	30	16	0.122	-0.020	0.142	-0.061	0.457	0.0	0.0
+Kalaallisut	Eskimo-Aleut	trial	always_u	787	79	61	-0.053	-0.002	-0.051	0.055	0.014	0.0	100.0
+Kannada	Dravidian	development	always_u	787	82	18	0.073	-0.058	0.131	0.257	0.300	0.0	2.5
+Malayalam	Dravidian	development	always_u	816	129	32	-0.035	0.006	-0.041	-0.039	0.248	0.0	95.0
+Tamil	Dravidian	development	always_u	728	81	7	-0.013	0.031	-0.044	-0.075	0.000	0.0	98.8
+Telugu	Dravidian	development	always_u	831	163	23	0.051	0.007	0.044	0.088	0.387	0.0	83.8
+Burushaski	Burushaski	trial	always_u	436	23	6	0.127	0.024	0.103	0.047	0.034	0.0	71.2
+Georgian	Kartvelian	development	always_u	921	78	30	0.020	0.005	0.015	0.030	0.444	0.0	87.5
+Basque	Basque	trial	always_u	866	80	13	0.025	-0.067	0.092	0.175	0.140	0.0	66.2
+Abkhaz	Abkhaz-Adyge	development	always_u	486	26	44	0.016	-0.017	0.033	0.049	0.514	0.0	98.8
+Adyghe	Abkhaz-Adyge	development	always_u	534	20	34	0.093	0.027	0.066	-0.013	0.463	0.0	0.0
+Avar	Nakh-Daghestanian	trial	always_u	616	35	36	0.132	-0.009	0.141	0.111	0.085	0.0	0.0
+Tsez	Nakh-Daghestanian	trial	always_u	613	23	18	0.126	0.008	0.117	0.238	0.024	0.0	3.8
+Lak	Nakh-Daghestanian	trial	always_u	596	25	23	0.098	0.095	0.003	0.057	0.312	0.0	76.2
+Lezgian	Nakh-Daghestanian	trial	always_u	463	26	19	0.240	0.073	0.167	0.145	0.178	0.0	0.0
+Dargwa	Nakh-Daghestanian	trial	always_u	696	36	8	0.167	0.018	0.148	0.065	0.114	0.0	11.2
+Chechen	Nakh-Daghestanian	trial	always_u	457	18	14	0.222	-0.071	0.294	0.083	0.219	15.0	0.0
+Standard Arabic	Afro-Asiatic	development	always_u	498	26	8	-0.133	0.028	-0.161	-0.116	0.147	0.0	100.0
+Modern Hebrew	Afro-Asiatic	development	always_u	626	28	12	0.075	0.040	0.035	0.052	0.475	0.0	13.8
+Mandarin Chinese	Sino-Tibetan	development	always_u	507	2	2	0.000	-0.052	0.052	0.074	0.000		
+Finnish	Uralic	trial	vowel_before	830	24	17	-0.009	0.142	-0.151	-0.222	0.195	0.0	100.0
+North Karelian	Uralic	trial	vowel_before	893	26	26	0.021	0.110	-0.089	-0.072	0.288	0.0	100.0
+Olonets Karelian	Uralic	trial	vowel_before	1021	55	27	0.178	0.136	0.041	-0.195	0.488	0.0	68.8
+Veps	Uralic	trial	vowel_before	671	27	12	0.051	0.177	-0.126	-0.141	0.256	0.0	100.0
+Estonian	Uralic	trial	vowel_before	714	46	27	0.061	0.247	-0.186	-0.299	0.452	0.0	100.0
+Livonian	Uralic	trial	vowel_before	624	41	12	0.459	0.525	-0.065	-0.426	0.585	0.0	100.0
+Southern Sami	Uralic	trial	vowel_before	788	46	10	0.345	0.151	0.194	-0.126	0.625	0.0	32.5
+Lule Sami	Uralic	trial	vowel_before	787	16	12	0.057	0.317	-0.260	-0.354	0.143	0.0	100.0
+Northern Sami	Uralic	trial	vowel_before	711	29	8	0.061	0.576	-0.515	-0.531	0.054	0.0	100.0
+Inari Sami	Uralic	trial	vowel_before	727	9	8	-0.101	0.126	-0.227	-0.116	0.059		
+Skolt Sami	Uralic	trial	vowel_before	623	13	3	0.389	0.739	-0.350	-0.572	0.625		
+Kildin Sami	Uralic	trial	vowel_before	525	18	8	-0.003	0.726	-0.729	-0.705	0.615	0.0	100.0
+Hill Mari	Uralic	trial	vowel_before	681	35	22	0.206	0.405	-0.199	-0.265	0.298	0.0	100.0
+Meadow Mari	Uralic	trial	vowel_before	663	26	17	0.173	0.376	-0.204	-0.235	0.302	0.0	100.0
+Moksha	Uralic	trial	vowel_before	666	18	19	0.144	0.344	-0.200	-0.342	0.459	0.0	100.0
+Erzya	Uralic	trial	vowel_before	709	28	24	0.348	0.371	-0.023	-0.222	0.481	0.0	66.2
+Udmurt	Uralic	trial	vowel_before	667	24	29	0.138	0.286	-0.148	-0.224	0.170	0.0	100.0
+Komi-Permyak	Uralic	trial	vowel_before	657	42	45	0.196	0.521	-0.325	-0.424	0.563	0.0	100.0
+Komi-Zyrian	Uralic	trial	vowel_before	674	31	28	0.145	0.472	-0.328	-0.266	0.475	0.0	100.0
+Hungarian	Uralic	trial	vowel_before	596	28	15	0.222	0.503	-0.281	-0.294	0.279	0.0	100.0
+Northern Khanty	Uralic	trial	vowel_before	471	27	12	0.056	0.304	-0.248	-0.404	0.333	0.0	100.0
+Northern Mansi	Uralic	trial	vowel_before	677	71	31	0.019	0.291	-0.272	-0.190	0.451	0.0	100.0
+Northern Selkup	Uralic	trial	vowel_before	607	40	15	0.046	0.281	-0.235	-0.190	0.182	0.0	100.0
+Tundra Nenets	Uralic	trial	vowel_before	675	29	19	0.041	0.291	-0.251	-0.136	0.125	0.0	100.0
+Forest Enets	Uralic	trial	vowel_before	575	24	24	-0.013	0.222	-0.235	-0.123	0.146	0.0	100.0
+Nganasan	Uralic	trial	vowel_before	833	92	31	0.059	0.261	-0.202	-0.081	0.000	0.0	100.0
+Bengali	Indo-European	development	vowel_before	638	64	15	0.260	0.230	0.030	-0.260	0.354	0.0	82.5
+Hindi	Indo-European	development	vowel_before	756	47	22	0.030	0.350	-0.320	-0.328	0.246	0.0	100.0
+Northern Pashto	Indo-European	development	vowel_before	663	56	25	0.173	0.095	0.078	-0.111	0.333	0.0	30.0
+Western Farsi	Indo-European	development	vowel_before	589	29	23	0.090	0.297	-0.207	-0.303	0.096	0.0	100.0
+Northern Kurdish	Indo-European	development	vowel_before	509	26	9	0.045	0.062	-0.017	-0.126	0.000	0.0	91.2
+Ossetian	Indo-European	development	vowel_before	687	21	23	0.110	0.215	-0.105	-0.177	0.182	0.0	100.0
+Armenian	Indo-European	development	vowel_before	611	22	9	0.003	0.403	-0.400	-0.430	0.194	0.0	100.0
+Modern Greek	Indo-European	development	vowel_before	789	141	46	0.429	0.200	0.229	-0.201	0.583	25.0	0.0
+Standard Albanian	Indo-European	development	vowel_before	649	87	21	0.368	0.167	0.202	-0.200	0.463	0.0	11.2
+Bulgarian	Indo-European	development	vowel_before	745	108	13	0.410	0.299	0.111	-0.229	0.744	0.0	62.5
+Croatian	Indo-European	development	vowel_before	902	148	26	0.486	0.248	0.238	-0.298	0.690	0.0	18.8
+Slovene	Indo-European	development	vowel_before	769	141	19	0.435	0.270	0.165	-0.253	0.694	0.0	31.2
+Slovak	Indo-European	development	vowel_before	778	103	17	0.439	0.484	-0.044	-0.512	0.708	0.0	100.0
+Czech	Indo-European	development	vowel_before	714	89	12	0.533	0.468	0.065	-0.499	0.733	0.0	81.2
+Polish	Indo-European	development	vowel_before	727	58	41	0.646	0.390	0.256	-0.514	0.808	10.0	0.0
+Ukrainian	Indo-European	development	vowel_before	819	131	23	0.525	0.215	0.310	-0.055	0.571	15.0	0.0
+Belarusian	Indo-European	development	vowel_before	734	109	32	0.356	0.460	-0.105	-0.508	0.652	0.0	98.8
+Russian	Indo-European	development	vowel_before	712	100	22	0.363	0.364	-0.001	-0.477	0.590	0.0	100.0
+Lithuanian	Indo-European	development	vowel_before	920	137	55	0.426	0.351	0.075	-0.303	0.698	0.0	47.5
+Latvian	Indo-European	development	vowel_before	712	87	22	0.336	0.391	-0.055	-0.362	0.697	0.0	100.0
+Icelandic	Indo-European	development	vowel_before	608	71	4	0.594	0.607	-0.013	-0.733	0.880		
+Norwegian (Bokmål)	Indo-European	development	vowel_before	464	47	7	0.494	0.580	-0.086	-0.350	0.630	0.0	100.0
+Swedish	Indo-European	development	vowel_before	497	46	8	0.542	0.495	0.047	-0.273	0.685	0.0	100.0
+Danish	Indo-European	development	vowel_before	452	53	5	0.529	0.485	0.045	-0.224	0.672	0.0	97.5
+German	Indo-European	development	vowel_before	550	59	8	0.480	0.365	0.115	-0.126	0.716	0.0	82.5
+Dutch	Indo-European	development	vowel_before	541	67	6	0.443	0.418	0.026	-0.215	0.726	0.0	100.0
+English	Indo-European	development	vowel_before	331	30	4	0.552	0.383	0.169	-0.611	0.676		
+Irish	Indo-European	development	vowel_before	452	40	1	0.623	0.489	0.134	-0.406	0.659		
+Welsh	Indo-European	development	vowel_before	609	73	3	0.559	0.326	0.233	-0.280	0.842		
+Breton	Indo-European	development	vowel_before	528	56	7	0.439	0.283	0.156	-0.206	0.571	0.0	93.8
+Latin	Indo-European	development	vowel_before	847	149	19	0.324	0.171	0.153	-0.112	0.565	0.0	52.5
+French	Indo-European	development	vowel_before	617	69	10	0.433	0.484	-0.051	-0.175	0.646	0.0	100.0
+Catalan	Indo-European	development	vowel_before	663	86	24	0.379	0.307	0.072	-0.283	0.582	0.0	51.2
+Spanish	Indo-European	development	vowel_before	802	99	14	0.385	0.218	0.167	-0.120	0.504	0.0	11.2
+Portuguese	Indo-European	development	vowel_before	852	112	24	0.316	0.122	0.195	-0.101	0.463	0.0	28.8
+Italian	Indo-European	development	vowel_before	939	149	19	0.286	0.180	0.106	-0.201	0.512	0.0	98.8
+Romanian	Indo-European	development	vowel_before	753	90	18	0.435	0.246	0.189	-0.228	0.648	0.0	16.2
+Turkish	Turkic	trial	vowel_before	723	59	31	0.185	0.448	-0.263	-0.296	0.211	0.0	100.0
+North Azerbaijani	Turkic	trial	vowel_before	638	59	23	0.076	0.458	-0.383	-0.494	0.244	0.0	100.0
+Northern Uzbek	Turkic	trial	vowel_before	584	48	30	0.051	0.400	-0.349	-0.485	0.269	0.0	100.0
+Kazakh	Turkic	trial	vowel_before	695	54	23	0.091	0.271	-0.180	-0.186	0.091	0.0	100.0
+Bashkir	Turkic	trial	vowel_before	600	70	16	0.219	0.386	-0.167	-0.115	0.186	0.0	100.0
+Tatar	Turkic	trial	vowel_before	707	58	25	0.130	0.345	-0.215	-0.241	0.253	0.0	100.0
+Sakha	Turkic	trial	vowel_before	543	49	10	0.276	0.471	-0.195	-0.163	0.153	0.0	100.0
+Chuvash	Turkic	trial	vowel_before	525	23	17	0.170	0.483	-0.313	-0.360	0.200	0.0	100.0
+Khalkha Mongolian	Mongolic-Khitan	development	vowel_before	525	26	1	0.399	0.562	-0.163	-0.322	0.148		
+Buryat	Mongolic-Khitan	development	vowel_before	715	67	40	0.453	0.523	-0.070	-0.190	0.196	0.0	100.0
+Kalmyk	Mongolic-Khitan	development	vowel_before	484	24	10	0.156	0.474	-0.318	-0.337	0.176	0.0	100.0
+Evenki	Tungusic	trial	vowel_before	909	63	20	0.189	0.493	-0.304	-0.310	0.169	0.0	100.0
+Manchu	Tungusic	trial	vowel_before	842	71	59	0.215	0.242	-0.027	-0.074	0.138	0.0	87.5
+Nanai	Tungusic	trial	vowel_before	757	73	34	0.169	0.344	-0.175	-0.283	0.047	0.0	100.0
+Ket	Yeniseian	trial	vowel_before	398	20	10	0.021	0.282	-0.261	-0.313	0.233	0.0	100.0
+Northern Yukaghir	Yukaghir	trial	vowel_before	628	58	5	0.191	0.254	-0.063	-0.142	0.063	0.0	100.0
+Southern Yukaghir	Yukaghir	trial	vowel_before	579	18	11	0.404	0.229	0.174	0.084	0.069	0.0	0.0
+Itelmen	Chukotko-Kamchatkan	development	vowel_before	401	28	17	0.397	0.549	-0.152	-0.385	0.667	0.0	100.0
+Chukchi	Chukotko-Kamchatkan	development	vowel_before	794	102	1	0.089	0.253	-0.164	-0.181	0.388		
+Nivkh	Nivkh	trial	vowel_before	307	17	2	0.409	0.526	-0.118	-0.526	0.842		
+Hokkaido Ainu	Ainu	development	vowel_before	682	50	25	0.243	0.115	0.128	0.013	0.067	0.0	30.0
+Korean	Koreanic	development	vowel_before	740	47	13	0.050	0.201	-0.151	-0.163	0.083	0.0	100.0
+Japanese	Japonic	trial	vowel_before	780	26	21	0.021	0.086	-0.065	0.055	0.021	0.0	96.2
+Aleut	Eskimo-Aleut	trial	vowel_before	665	55	27	0.099	0.319	-0.219	-0.153	0.354	0.0	100.0
+Central Siberian Yupik	Eskimo-Aleut	trial	vowel_before	675	30	16	0.332	0.284	0.048	-0.365	0.457	0.0	77.5
+Kalaallisut	Eskimo-Aleut	trial	vowel_before	786	79	61	-0.042	0.011	-0.053	0.042	0.014	0.0	100.0
+Kannada	Dravidian	development	vowel_before	785	80	18	0.224	0.070	0.154	0.129	0.286	0.0	10.0
+Malayalam	Dravidian	development	vowel_before	818	129	32	0.150	0.087	0.063	-0.120	0.248	0.0	33.8
+Tamil	Dravidian	development	vowel_before	728	81	7	-0.013	0.048	-0.061	-0.093	0.000	0.0	100.0
+Telugu	Dravidian	development	vowel_before	824	160	23	0.220	0.134	0.086	-0.040	0.377	0.0	26.2
+Burushaski	Burushaski	trial	vowel_before	427	23	6	0.147	0.091	0.056	-0.019	0.034	0.0	81.2
+Georgian	Kartvelian	development	vowel_before	907	76	30	0.120	0.416	-0.296	-0.336	0.443	0.0	100.0
+Basque	Basque	trial	vowel_before	864	80	13	0.156	-0.054	0.210	0.162	0.140	0.0	11.2
+Abkhaz	Abkhaz-Adyge	development	vowel_before	471	26	43	-0.049	0.149	-0.198	-0.098	0.507	0.0	100.0
+Adyghe	Abkhaz-Adyge	development	vowel_before	513	20	33	0.435	0.273	0.162	-0.267	0.472	10.0	0.0
+Avar	Nakh-Daghestanian	trial	vowel_before	605	35	36	0.179	0.276	-0.097	-0.174	0.085	0.0	100.0
+Tsez	Nakh-Daghestanian	trial	vowel_before	613	23	18	0.149	0.211	-0.062	0.035	0.024	0.0	93.8
+Lak	Nakh-Daghestanian	trial	vowel_before	589	25	23	0.170	0.323	-0.153	-0.171	0.312	0.0	100.0
+Lezgian	Nakh-Daghestanian	trial	vowel_before	455	25	19	0.316	0.434	-0.118	-0.217	0.159	0.0	100.0
+Dargwa	Nakh-Daghestanian	trial	vowel_before	692	36	8	0.293	0.310	-0.017	-0.220	0.114	0.0	95.0
+Chechen	Nakh-Daghestanian	trial	vowel_before	450	17	14	0.360	0.231	0.129	-0.219	0.226	2.5	16.2
+Standard Arabic	Afro-Asiatic	development	vowel_before	486	24	8	-0.159	0.287	-0.446	-0.371	0.156	0.0	100.0
+Modern Hebrew	Afro-Asiatic	development	vowel_before	622	27	12	0.314	0.362	-0.049	-0.220	0.462	0.0	77.5
+Mandarin Chinese	Sino-Tibetan	development	vowel_before	505	2	2	0.000	0.177	-0.177	-0.155	0.000		
+Finnish	Uralic	trial	no_clusters	766	20	8	0.028	-0.005	0.033	-0.053	0.000	0.0	45.0
+North Karelian	Uralic	trial	no_clusters	827	21	13	-0.005	-0.022	0.017	0.053	0.000	0.0	90.0
+Olonets Karelian	Uralic	trial	no_clusters	892	27	12	0.113	-0.038	0.150	-0.018	0.000	0.0	1.2
+Veps	Uralic	trial	no_clusters	579	18	8	-0.026	-0.026	0.001	0.084	0.000	0.0	80.0
+Estonian	Uralic	trial	no_clusters	611	31	10	0.016	-0.001	0.017	-0.035	0.000	0.0	53.8
+Livonian	Uralic	trial	no_clusters	508	14	5	-0.117	0.016	-0.134	0.119	0.000		
+Southern Sami	Uralic	trial	no_clusters	676	15	4	-0.216	-0.044	-0.172	0.064	0.000		
+Lule Sami	Uralic	trial	no_clusters	667	14	6	0.023	0.091	-0.068	-0.081	0.000		
+Northern Sami	Uralic	trial	no_clusters	557	22	4	0.100	0.109	-0.009	-0.050	0.000		
+Inari Sami	Uralic	trial	no_clusters	683	9	7	-0.101	-0.082	-0.019	0.084	0.000		
+Skolt Sami	Uralic	trial	no_clusters	454	6	0	0.667	-0.050	0.717	0.098	0.000		
+Kildin Sami	Uralic	trial	no_clusters	358	5	1	0.250	-0.008	0.258	-0.024	0.000		
+Hill Mari	Uralic	trial	no_clusters	582	26	10	0.204	0.186	0.018	-0.039	0.000	0.0	95.0
+Meadow Mari	Uralic	trial	no_clusters	574	13	11	0.106	0.033	0.072	0.096	0.000		
+Moksha	Uralic	trial	no_clusters	520	5	6	-0.098	-0.049	-0.048	0.150	0.000		
+Erzya	Uralic	trial	no_clusters	589	14	9	0.296	0.100	0.196	0.071	0.000		
+Udmurt	Uralic	trial	no_clusters	565	14	19	0.092	-0.002	0.094	0.073	0.000	0.0	5.0
+Komi-Permyak	Uralic	trial	no_clusters	412	11	14	0.059	0.030	0.028	0.074	0.000	0.0	30.0
+Komi-Zyrian	Uralic	trial	no_clusters	464	7	11	0.102	0.052	0.050	0.060	0.000		
+Hungarian	Uralic	trial	no_clusters	516	15	10	0.184	0.263	-0.079	0.013	0.000	0.0	100.0
+Northern Khanty	Uralic	trial	no_clusters	401	19	5	0.126	-0.032	0.158	-0.024	0.000		
+Northern Mansi	Uralic	trial	no_clusters	537	31	15	0.096	-0.011	0.108	0.161	0.000	0.0	0.0
+Northern Selkup	Uralic	trial	no_clusters	531	30	10	-0.031	0.025	-0.056	0.010	0.000	0.0	97.5
+Tundra Nenets	Uralic	trial	no_clusters	601	23	17	-0.004	0.122	-0.126	0.022	0.000	0.0	100.0
+Forest Enets	Uralic	trial	no_clusters	544	19	21	0.005	0.045	-0.040	0.037	0.000	0.0	100.0
+Nganasan	Uralic	trial	no_clusters	747	77	29	0.057	0.141	-0.084	0.008	0.000	0.0	100.0
+Bengali	Indo-European	development	no_clusters	550	36	9	0.121	0.006	0.115	-0.101	0.000	2.5	0.0
+Hindi	Indo-European	development	no_clusters	627	29	17	-0.054	-0.071	0.017	0.032	0.000	0.0	68.8
+Northern Pashto	Indo-European	development	no_clusters	574	36	16	-0.014	-0.074	0.061	0.020	0.000	0.0	55.0
+Western Farsi	Indo-European	development	no_clusters	534	25	17	0.090	0.024	0.066	-0.057	0.000	0.0	16.2
+Northern Kurdish	Indo-European	development	no_clusters	475	26	6	0.039	-0.058	0.097	-0.026	0.000	0.0	46.2
+Ossetian	Indo-European	development	no_clusters	627	20	14	-0.009	0.034	-0.043	-0.014	0.000	0.0	98.8
+Armenian	Indo-European	development	no_clusters	478	13	2	-0.034	0.118	-0.152	-0.155	0.000		
+Modern Greek	Indo-European	development	no_clusters	597	62	7	0.116	0.006	0.110	0.019	0.000	0.0	2.5
+Standard Albanian	Indo-European	development	no_clusters	536	35	16	-0.062	-0.042	-0.019	0.050	0.000	0.0	100.0
+Bulgarian	Indo-European	development	no_clusters	527	20	9	-0.049	-0.034	-0.015	0.106	0.000	0.0	100.0
+Croatian	Indo-European	development	no_clusters	607	34	21	0.052	-0.040	0.092	0.048	0.000	0.0	12.5
+Slovene	Indo-European	development	no_clusters	549	33	16	0.059	0.023	0.036	0.037	0.000	0.0	66.2
+Slovak	Indo-European	development	no_clusters	534	17	9	0.034	0.095	-0.061	-0.095	0.000	0.0	100.0
+Czech	Indo-European	development	no_clusters	474	13	7	-0.012	0.028	-0.040	-0.021	0.000		
+Polish	Indo-European	development	no_clusters	469	15	6	0.072	0.043	0.028	-0.133	0.000		
+Ukrainian	Indo-European	development	no_clusters	605	39	21	0.325	-0.047	0.373	0.191	0.000	90.0	0.0
+Belarusian	Indo-European	development	no_clusters	467	24	7	-0.190	-0.033	-0.157	-0.105	0.000	0.0	100.0
+Russian	Indo-European	development	no_clusters	487	23	14	-0.113	-0.046	-0.067	-0.124	0.000	0.0	100.0
+Lithuanian	Indo-European	development	no_clusters	642	27	22	0.161	0.030	0.131	0.056	0.000	0.0	0.0
+Latvian	Indo-European	development	no_clusters	528	17	5	0.066	0.076	-0.010	0.027	0.000		
+Icelandic	Indo-European	development	no_clusters	415	5	3	0.087	0.143	-0.057	-0.143	0.000		
+Norwegian (Bokmål)	Indo-European	development	no_clusters	361	10	6	0.015	0.154	-0.139	0.077	0.000		
+Swedish	Indo-European	development	no_clusters	375	9	6	-0.053	-0.088	0.035	0.358	0.000		
+Danish	Indo-European	development	no_clusters	352	9	5	0.043	0.044	-0.002	0.275	0.000		
+German	Indo-European	development	no_clusters	438	9	7	-0.038	0.029	-0.067	0.161	0.000		
+Dutch	Indo-European	development	no_clusters	408	13	5	-0.021	-0.000	-0.021	0.185	0.000		
+English	Indo-European	development	no_clusters	251	7	4	0.143	-0.027	0.170	-0.216	0.000		
+Irish	Indo-European	development	no_clusters	378	15	0	0.072	-0.053	0.125	0.072	0.000		
+Welsh	Indo-European	development	no_clusters	458	9	3	0.133	0.079	0.054	-0.073	0.000		
+Breton	Indo-European	development	no_clusters	447	24	7	0.167	0.164	0.003	-0.222	0.000	0.0	97.5
+Latin	Indo-European	development	no_clusters	686	61	11	0.094	-0.055	0.149	0.152	0.000	0.0	0.0
+French	Indo-European	development	no_clusters	436	12	7	0.162	-0.040	0.201	0.215	0.000		
+Catalan	Indo-European	development	no_clusters	525	25	16	0.064	0.002	0.062	0.039	0.000	0.0	35.0
+Spanish	Indo-European	development	no_clusters	652	42	11	0.138	-0.015	0.153	0.020	0.000	0.0	2.5
+Portuguese	Indo-European	development	no_clusters	738	53	20	0.128	-0.039	0.167	0.054	0.000	0.0	3.8
+Italian	Indo-European	development	no_clusters	743	67	16	-0.011	-0.023	0.013	-0.027	0.000	0.0	98.8
+Romanian	Indo-European	development	no_clusters	579	22	14	0.097	-0.009	0.107	-0.023	0.000	0.0	3.8
+Turkish	Turkic	trial	no_clusters	603	37	18	0.273	0.119	0.154	0.055	0.000	0.0	1.2
+North Azerbaijani	Turkic	trial	no_clusters	527	36	11	0.065	0.144	-0.079	-0.183	0.000	0.0	98.8
+Northern Uzbek	Turkic	trial	no_clusters	469	26	15	0.124	0.024	0.101	-0.061	0.000	0.0	16.2
+Kazakh	Turkic	trial	no_clusters	628	46	15	0.109	0.088	0.020	-0.008	0.000	0.0	75.0
+Bashkir	Turkic	trial	no_clusters	532	53	10	0.250	0.195	0.055	0.087	0.000	0.0	52.5
+Tatar	Turkic	trial	no_clusters	620	39	15	0.102	0.085	0.018	0.036	0.000	0.0	98.8
+Sakha	Turkic	trial	no_clusters	506	39	2	0.311	0.425	-0.114	-0.129	0.000		
+Chuvash	Turkic	trial	no_clusters	456	16	6	0.210	0.125	0.085	-0.036	0.000		
+Khalkha Mongolian	Mongolic-Khitan	development	no_clusters	453	19	0	0.400	0.299	0.101	0.061	0.000		
+Buryat	Mongolic-Khitan	development	no_clusters	625	48	31	0.413	0.395	0.018	-0.049	0.000	0.0	96.2
+Kalmyk	Mongolic-Khitan	development	no_clusters	419	20	3	0.071	0.151	-0.080	-0.065	0.000		
+Evenki	Tungusic	trial	no_clusters	679	35	7	0.296	0.341	-0.046	-0.225	0.000	0.0	100.0
+Manchu	Tungusic	trial	no_clusters	774	62	41	0.195	0.138	0.057	0.015	0.000	0.0	28.8
+Nanai	Tungusic	trial	no_clusters	645	55	29	0.157	0.153	0.004	-0.099	0.000	0.0	100.0
+Ket	Yeniseian	trial	no_clusters	348	12	8	-0.073	0.010	-0.083	-0.079	0.000		
+Northern Yukaghir	Yukaghir	trial	no_clusters	602	53	4	0.175	0.207	-0.032	-0.105	0.000		
+Southern Yukaghir	Yukaghir	trial	no_clusters	556	17	10	0.402	0.184	0.218	0.149	0.000	12.5	1.2
+Itelmen	Chukotko-Kamchatkan	development	no_clusters	259	8	4	0.045	0.254	-0.209	-0.102	0.000		
+Chukchi	Chukotko-Kamchatkan	development	no_clusters	543	44	1	0.110	-0.034	0.144	0.183	0.000		
+Nivkh	Nivkh	trial	no_clusters	226	2	1	0.000	0.078	-0.078	-0.078	0.000		
+Hokkaido Ainu	Ainu	development	no_clusters	617	49	19	0.266	0.009	0.257	0.148	0.000	1.2	0.0
+Korean	Koreanic	development	no_clusters	614	39	8	0.031	-0.028	0.059	0.079	0.000	0.0	27.5
+Japanese	Japonic	trial	no_clusters	765	26	20	0.003	0.065	-0.062	0.075	0.000	0.0	97.5
+Aleut	Eskimo-Aleut	trial	no_clusters	481	28	15	0.062	0.088	-0.026	0.106	0.000	0.0	100.0
+Central Siberian Yupik	Eskimo-Aleut	trial	no_clusters	389	12	4	0.327	-0.001	0.329	-0.064	0.000		
+Kalaallisut	Eskimo-Aleut	trial	no_clusters	779	77	61	-0.050	-0.004	-0.046	0.057	0.000	0.0	100.0
+Kannada	Dravidian	development	no_clusters	724	59	10	0.207	-0.065	0.271	0.234	0.000	60.0	0.0
+Malayalam	Dravidian	development	no_clusters	740	104	13	0.042	0.008	0.034	-0.049	0.000	0.0	51.2
+Tamil	Dravidian	development	no_clusters	719	80	7	-0.019	0.025	-0.044	-0.073	0.000	0.0	100.0
+Telugu	Dravidian	development	no_clusters	723	93	12	0.214	0.038	0.176	0.048	0.000	0.0	7.5
+Burushaski	Burushaski	trial	no_clusters	409	23	5	0.136	0.053	0.083	-0.028	0.000	0.0	81.2
+Georgian	Kartvelian	development	no_clusters	574	37	13	0.089	0.042	0.047	-0.038	0.000	0.0	57.5
+Basque	Basque	trial	no_clusters	848	67	13	0.037	-0.065	0.103	0.173	0.000	0.0	57.5
+Abkhaz	Abkhaz-Adyge	development	no_clusters	329	19	11	-0.022	-0.019	-0.003	0.027	0.000	0.0	98.8
+Adyghe	Abkhaz-Adyge	development	no_clusters	416	13	13	0.291	0.062	0.229	-0.095	0.000	32.5	0.0
+Avar	Nakh-Daghestanian	trial	no_clusters	436	28	27	0.153	-0.004	0.156	0.161	0.000	1.2	0.0
+Tsez	Nakh-Daghestanian	trial	no_clusters	559	19	15	0.153	0.052	0.101	0.204	0.000	0.0	8.8
+Lak	Nakh-Daghestanian	trial	no_clusters	494	15	15	0.141	0.074	0.068	0.016	0.000	0.0	8.8
+Lezgian	Nakh-Daghestanian	trial	no_clusters	392	19	12	0.235	0.126	0.109	0.002	0.000	0.0	2.5
+Dargwa	Nakh-Daghestanian	trial	no_clusters	565	27	6	0.177	0.113	0.064	-0.036	0.000	0.0	82.5
+Chechen	Nakh-Daghestanian	trial	no_clusters	409	13	13	0.250	-0.032	0.282	0.051	0.000	32.5	0.0
+Standard Arabic	Afro-Asiatic	development	no_clusters	449	21	6	-0.174	-0.131	-0.043	0.069	0.000	0.0	100.0
+Modern Hebrew	Afro-Asiatic	development	no_clusters	538	12	4	0.016	0.026	-0.010	0.053	0.000		
+Mandarin Chinese	Sino-Tibetan	development	no_clusters	427	2	2	0.000	-0.044	0.044	0.120	0.000		

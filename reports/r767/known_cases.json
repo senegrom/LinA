@@ -1,0 +1,1192 @@
+{
+ "linear_b": {
+  "whole": {
+   "Knossos": {
+    "words": 1295,
+    "tested": 253,
+    "with_r": 198,
+    "like": 145,
+    "expected": 53.280808,
+    "p": 0.0,
+    "K": 0.459241,
+    "others": 719,
+    "K_others": 0.034842,
+    "D": 0.424399,
+    "no_stop": 182,
+    "Y": 0.001956
+   },
+   "Pylos": {
+    "words": 1653,
+    "tested": 501,
+    "with_r": 404,
+    "like": 277,
+    "expected": 107.184189,
+    "p": 0.0,
+    "K": 0.431206,
+    "others": 1278,
+    "K_others": 0.005029,
+    "D": 0.426177,
+    "no_stop": 259,
+    "Y": 0.064765
+   },
+   "Mycenae with Thebes": {
+    "words": 382,
+    "tested": 98,
+    "with_r": 81,
+    "like": 57,
+    "expected": 22.119826,
+    "p": 0.0,
+    "K": 0.459674,
+    "others": 231,
+    "K_others": 0.049898,
+    "D": 0.409777,
+    "no_stop": 54,
+    "Y": -0.054354
+   },
+   "names of persons at Knossos, not surely Greek": {
+    "words": 533,
+    "tested": 78,
+    "with_r": 59,
+    "like": 47,
+    "expected": 17.895629,
+    "p": 0.0,
+    "K": 0.484231,
+    "others": 244,
+    "K_others": -0.01224,
+    "D": 0.496471,
+    "no_stop": 65,
+    "Y": 0.008086
+   },
+   "of these, only at Knossos and without a Greek ending": {
+    "words": 319,
+    "tested": 32,
+    "with_r": 24,
+    "like": 20,
+    "expected": 8.166667,
+    "p": 2e-06,
+    "K": 0.496503,
+    "others": 134,
+    "K_others": -0.037249,
+    "D": 0.533752,
+    "no_stop": 27,
+    "Y": 0.169434
+   },
+   "names of persons at Knossos, Greek beyond doubt": {
+    "words": 72,
+    "tested": 24,
+    "with_r": 18,
+    "like": 9,
+    "expected": 6.0,
+    "p": 0.10063,
+    "K": 0.166667,
+    "others": 73,
+    "K_others": -0.034828,
+    "D": 0.201494,
+    "no_stop": 12,
+    "Y": -0.108029
+   },
+   "77 Cretan places": {
+    "words": 79,
+    "tested": 14,
+    "with_r": 13,
+    "like": 9,
+    "expected": 4.692308,
+    "p": 0.013413,
+    "K": 0.46281,
+    "others": 25,
+    "K_others": 0.004367,
+    "D": 0.458443,
+    "no_stop": 8,
+    "Y": -0.267525
+   },
+   "names of persons at Pylos, not surely Greek": {
+    "words": 308,
+    "tested": 83,
+    "with_r": 58,
+    "like": 56,
+    "expected": 19.191034,
+    "p": 0.0,
+    "K": 0.576862,
+    "others": 178,
+    "K_others": 0.011287,
+    "D": 0.565574,
+    "no_stop": 38,
+    "Y": 0.082743
+   },
+   "names of persons at Pylos, Greek beyond doubt": {
+    "words": 99,
+    "tested": 36,
+    "with_r": 28,
+    "like": 11,
+    "expected": 7.410714,
+    "p": 0.097648,
+    "K": 0.125547,
+    "others": 89,
+    "K_others": -0.01122,
+    "D": 0.136767,
+    "no_stop": 14,
+    "Y": -0.062338
+   },
+   "places on the tablets of Pylos": {
+    "words": 122,
+    "tested": 39,
+    "with_r": 37,
+    "like": 23,
+    "expected": 10.040541,
+    "p": 6e-06,
+    "K": 0.447503,
+    "others": 110,
+    "K_others": -0.022974,
+    "D": 0.470478,
+    "no_stop": 31,
+    "Y": 0.055068
+   },
+   "words of the Greek accounts": {
+    "words": 466,
+    "tested": 119,
+    "with_r": 95,
+    "like": 71,
+    "expected": 25.688596,
+    "p": 0.0,
+    "K": 0.485593,
+    "others": 294,
+    "K_others": 0.011636,
+    "D": 0.473957,
+    "no_stop": 67,
+    "Y": 0.149679
+   }
+  },
+  "a stop before": {
+   "Knossos": {
+    "r": [
+     198,
+     0.446216
+    ],
+    "s": [
+     55,
+     0.507253
+    ],
+    "n": [
+     70,
+     0.184322
+    ],
+    "m": [
+     51,
+     0.008746
+    ],
+    "another stop": [
+     256,
+     0.078091
+    ]
+   },
+   "Pylos": {
+    "r": [
+     404,
+     0.43909
+    ],
+    "s": [
+     97,
+     0.39849
+    ],
+    "n": [
+     80,
+     0.248366
+    ],
+    "m": [
+     73,
+     0.29825
+    ],
+    "another stop": [
+     367,
+     0.102333
+    ]
+   },
+   "Mycenae with Thebes": {
+    "r": [
+     81,
+     0.441819
+    ],
+    "s": [
+     17,
+     0.544643
+    ],
+    "n": [
+     16,
+     0.664921
+    ],
+    "m": [
+     8,
+     0.0
+    ],
+    "another stop": [
+     92,
+     -0.004666
+    ]
+   }
+  },
+  "samples": {
+   "Knossos": {
+    "as it stands": {
+     "trials": 1000,
+     "NEXT_VOWEL": 89.1,
+     "OPEN": 10.9,
+     "NO_TRACE": 0.0,
+     "0.15 or less": 0.1,
+     "OPEN above 0.15, p below 0.01": 10.8,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.394
+    },
+    "a tenth of the text misread": {
+     "trials": 1000,
+     "NEXT_VOWEL": 64.4,
+     "OPEN": 35.4,
+     "NO_TRACE": 0.2,
+     "0.15 or less": 2.0,
+     "OPEN above 0.15, p below 0.01": 33.4,
+     "NO_TRACE, p below 0.01": 0.1,
+     "D": 0.332
+    },
+    "a fifth of the text misread": {
+     "trials": 1000,
+     "NEXT_VOWEL": 38.6,
+     "OPEN": 60.1,
+     "NO_TRACE": 1.3,
+     "0.15 or less": 10.8,
+     "OPEN above 0.15, p below 0.01": 49.8,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.271
+    },
+    "a third of the text misread": {
+     "trials": 400,
+     "NEXT_VOWEL": 21.5,
+     "OPEN": 73.5,
+     "NO_TRACE": 5.0,
+     "0.15 or less": 26.8,
+     "OPEN above 0.15, p below 0.01": 49.8,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.209
+    },
+    "the vowels dealt anew in every row": {
+     "trials": 400,
+     "NEXT_VOWEL": 0.0,
+     "OPEN": 21.0,
+     "NO_TRACE": 79.0,
+     "0.15 or less": 98.0,
+     "OPEN above 0.15, p below 0.01": 1.5,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": -0.017
+    },
+    "half of the e written as i, half of the o as a": {
+     "trials": 400,
+     "NEXT_VOWEL": 38.2,
+     "OPEN": 61.0,
+     "NO_TRACE": 0.8,
+     "0.15 or less": 8.8,
+     "OPEN above 0.15, p below 0.01": 51.8,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.276
+    },
+    "26 of the 71 pairs free of the rule": {
+     "trials": 400,
+     "NEXT_VOWEL": 21.5,
+     "OPEN": 78.0,
+     "NO_TRACE": 0.5,
+     "0.15 or less": 12.5,
+     "OPEN above 0.15, p below 0.01": 65.8,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.234
+    },
+    "the same, a fifth of the text misread": {
+     "trials": 400,
+     "NEXT_VOWEL": 4.8,
+     "OPEN": 88.0,
+     "NO_TRACE": 7.2,
+     "0.15 or less": 41.8,
+     "OPEN above 0.15, p below 0.01": 50.8,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.17
+    },
+    "p, t and k alone, 45 pairs": {
+     "trials": 400,
+     "NEXT_VOWEL": 90.2,
+     "OPEN": 9.8,
+     "NO_TRACE": 0.0,
+     "0.15 or less": 0.5,
+     "OPEN above 0.15, p below 0.01": 9.2,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.421
+    }
+   },
+   "Pylos": {
+    "as it stands": {
+     "trials": 1000,
+     "NEXT_VOWEL": 89.6,
+     "OPEN": 10.4,
+     "NO_TRACE": 0.0,
+     "0.15 or less": 0.1,
+     "OPEN above 0.15, p below 0.01": 10.3,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.398
+    },
+    "a tenth of the text misread": {
+     "trials": 1000,
+     "NEXT_VOWEL": 69.0,
+     "OPEN": 30.9,
+     "NO_TRACE": 0.1,
+     "0.15 or less": 1.3,
+     "OPEN above 0.15, p below 0.01": 29.4,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.345
+    },
+    "a fifth of the text misread": {
+     "trials": 1000,
+     "NEXT_VOWEL": 46.2,
+     "OPEN": 53.1,
+     "NO_TRACE": 0.7,
+     "0.15 or less": 9.0,
+     "OPEN above 0.15, p below 0.01": 43.6,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.293
+    },
+    "a third of the text misread": {
+     "trials": 400,
+     "NEXT_VOWEL": 21.2,
+     "OPEN": 73.0,
+     "NO_TRACE": 5.8,
+     "0.15 or less": 24.2,
+     "OPEN above 0.15, p below 0.01": 50.5,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.211
+    },
+    "the vowels dealt anew in every row": {
+     "trials": 400,
+     "NEXT_VOWEL": 0.0,
+     "OPEN": 24.2,
+     "NO_TRACE": 75.8,
+     "0.15 or less": 96.2,
+     "OPEN above 0.15, p below 0.01": 2.5,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": -0.014
+    },
+    "half of the e written as i, half of the o as a": {
+     "trials": 400,
+     "NEXT_VOWEL": 31.2,
+     "OPEN": 68.0,
+     "NO_TRACE": 0.8,
+     "0.15 or less": 7.8,
+     "OPEN above 0.15, p below 0.01": 54.5,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.258
+    },
+    "26 of the 71 pairs free of the rule": {
+     "trials": 400,
+     "NEXT_VOWEL": 23.5,
+     "OPEN": 76.5,
+     "NO_TRACE": 0.0,
+     "0.15 or less": 6.8,
+     "OPEN above 0.15, p below 0.01": 68.8,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.252
+    },
+    "the same, a fifth of the text misread": {
+     "trials": 400,
+     "NEXT_VOWEL": 9.5,
+     "OPEN": 83.8,
+     "NO_TRACE": 6.8,
+     "0.15 or less": 38.8,
+     "OPEN above 0.15, p below 0.01": 45.2,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.173
+    },
+    "p, t and k alone, 45 pairs": {
+     "trials": 400,
+     "NEXT_VOWEL": 94.2,
+     "OPEN": 5.8,
+     "NO_TRACE": 0.0,
+     "0.15 or less": 0.5,
+     "OPEN above 0.15, p below 0.01": 5.0,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.426
+    }
+   }
+  },
+  "interval": {
+   "Knossos": {
+    "samples": 200,
+    "D": 0.404378,
+    "held in": 96.5,
+    "width": 0.272635
+   },
+   "Pylos": {
+    "samples": 200,
+    "D": 0.383891,
+    "held in": 96.0,
+    "width": 0.253557
+   }
+  }
+ },
+ "languages": {
+  "ways": {
+   "linear_b": {
+    "development": {
+     "languages": 47,
+     "Y": 0.042599,
+     "trials": 3760,
+     "NEXT_VOWEL": 67.0,
+     "OPEN": 27.4,
+     "NO_TRACE": 5.6,
+     "0.15 or less": 14.7,
+     "OPEN above 0.15, p below 0.01": 16.1,
+     "NO_TRACE, p below 0.01": 0.2,
+     "D": 0.422
+    },
+    "trial": {
+     "languages": 50,
+     "Y": 0.028858,
+     "trials": 4000,
+     "NEXT_VOWEL": 34.4,
+     "OPEN": 50.4,
+     "NO_TRACE": 15.2,
+     "0.15 or less": 37.8,
+     "OPEN above 0.15, p below 0.01": 25.8,
+     "NO_TRACE, p below 0.01": 3.5,
+     "D": 0.214
+    }
+   },
+   "cyprus": {
+    "development": {
+     "languages": 53,
+     "Y": 0.311234,
+     "trials": 4240,
+     "NEXT_VOWEL": 75.5,
+     "OPEN": 22.6,
+     "NO_TRACE": 1.8,
+     "0.15 or less": 4.7,
+     "OPEN above 0.15, p below 0.01": 18.8,
+     "NO_TRACE, p below 0.01": 0.1,
+     "D": 0.407
+    },
+    "trial": {
+     "languages": 53,
+     "Y": 0.385942,
+     "trials": 4240,
+     "NEXT_VOWEL": 74.1,
+     "OPEN": 24.1,
+     "NO_TRACE": 1.8,
+     "0.15 or less": 7.6,
+     "OPEN above 0.15, p below 0.01": 18.3,
+     "NO_TRACE, p below 0.01": 0.8,
+     "D": 0.425
+    }
+   },
+   "stop_out": {
+    "development": {
+     "languages": 40,
+     "Y": 0.005658,
+     "trials": 3200,
+     "NEXT_VOWEL": 3.2,
+     "OPEN": 40.6,
+     "NO_TRACE": 56.2,
+     "0.15 or less": 80.7,
+     "OPEN above 0.15, p below 0.01": 11.1,
+     "NO_TRACE, p below 0.01": 3.7,
+     "D": 0.033
+    },
+    "trial": {
+     "languages": 46,
+     "Y": 0.042333,
+     "trials": 3680,
+     "NEXT_VOWEL": 1.0,
+     "OPEN": 37.2,
+     "NO_TRACE": 61.8,
+     "0.15 or less": 86.6,
+     "OPEN above 0.15, p below 0.01": 9.5,
+     "NO_TRACE, p below 0.01": 6.6,
+     "D": 0.016
+    }
+   },
+   "second_out": {
+    "development": {
+     "languages": 39,
+     "Y": -0.002119,
+     "trials": 3120,
+     "NEXT_VOWEL": 3.4,
+     "OPEN": 45.5,
+     "NO_TRACE": 51.1,
+     "0.15 or less": 78.0,
+     "OPEN above 0.15, p below 0.01": 14.9,
+     "NO_TRACE, p below 0.01": 2.6,
+     "D": 0.047
+    },
+    "trial": {
+     "languages": 42,
+     "Y": 0.028983,
+     "trials": 3360,
+     "NEXT_VOWEL": 1.8,
+     "OPEN": 41.6,
+     "NO_TRACE": 56.6,
+     "0.15 or less": 86.7,
+     "OPEN above 0.15, p below 0.01": 8.9,
+     "NO_TRACE, p below 0.01": 9.3,
+     "D": 0.035
+    }
+   },
+   "always_a": {
+    "development": {
+     "languages": 47,
+     "Y": 0.022594,
+     "trials": 3760,
+     "NEXT_VOWEL": 0.1,
+     "OPEN": 37.7,
+     "NO_TRACE": 62.2,
+     "0.15 or less": 90.1,
+     "OPEN above 0.15, p below 0.01": 5.1,
+     "NO_TRACE, p below 0.01": 2.0,
+     "D": 0.025
+    },
+    "trial": {
+     "languages": 50,
+     "Y": 0.036954,
+     "trials": 4000,
+     "NEXT_VOWEL": 0.3,
+     "OPEN": 41.4,
+     "NO_TRACE": 58.3,
+     "0.15 or less": 83.7,
+     "OPEN above 0.15, p below 0.01": 12.9,
+     "NO_TRACE, p below 0.01": 7.1,
+     "D": 0.026
+    }
+   },
+   "always_i": {
+    "development": {
+     "languages": 47,
+     "Y": 0.016141,
+     "trials": 3760,
+     "NEXT_VOWEL": 0.2,
+     "OPEN": 35.3,
+     "NO_TRACE": 64.5,
+     "0.15 or less": 91.1,
+     "OPEN above 0.15, p below 0.01": 5.4,
+     "NO_TRACE, p below 0.01": 1.7,
+     "D": 0.017
+    },
+    "trial": {
+     "languages": 50,
+     "Y": 0.059177,
+     "trials": 4000,
+     "NEXT_VOWEL": 1.3,
+     "OPEN": 41.8,
+     "NO_TRACE": 57.0,
+     "0.15 or less": 88.5,
+     "OPEN above 0.15, p below 0.01": 6.2,
+     "NO_TRACE, p below 0.01": 4.9,
+     "D": 0.035
+    }
+   },
+   "always_u": {
+    "development": {
+     "languages": 47,
+     "Y": 0.017041,
+     "trials": 3760,
+     "NEXT_VOWEL": 0.2,
+     "OPEN": 41.2,
+     "NO_TRACE": 58.6,
+     "0.15 or less": 93.1,
+     "OPEN above 0.15, p below 0.01": 5.7,
+     "NO_TRACE, p below 0.01": 1.1,
+     "D": 0.031
+    },
+    "trial": {
+     "languages": 50,
+     "Y": 0.056068,
+     "trials": 4000,
+     "NEXT_VOWEL": 0.4,
+     "OPEN": 42.2,
+     "NO_TRACE": 57.4,
+     "0.15 or less": 89.5,
+     "OPEN above 0.15, p below 0.01": 7.7,
+     "NO_TRACE, p below 0.01": 6.0,
+     "D": 0.035
+    }
+   },
+   "vowel_before": {
+    "development": {
+     "languages": 47,
+     "Y": -0.224086,
+     "trials": 3760,
+     "NEXT_VOWEL": 1.3,
+     "OPEN": 31.4,
+     "NO_TRACE": 67.3,
+     "0.15 or less": 88.0,
+     "OPEN above 0.15, p below 0.01": 10.7,
+     "NO_TRACE, p below 0.01": 42.5,
+     "D": -0.02
+    },
+    "trial": {
+     "languages": 50,
+     "Y": -0.219298,
+     "trials": 4000,
+     "NEXT_VOWEL": 0.1,
+     "OPEN": 9.4,
+     "NO_TRACE": 90.5,
+     "0.15 or less": 97.4,
+     "OPEN above 0.15, p below 0.01": 2.2,
+     "NO_TRACE, p below 0.01": 37.1,
+     "D": -0.164
+    }
+   },
+   "no_clusters": {
+    "development": {
+     "languages": 34,
+     "Y": 0.019865,
+     "trials": 2720,
+     "NEXT_VOWEL": 5.5,
+     "OPEN": 46.1,
+     "NO_TRACE": 48.4,
+     "0.15 or less": 78.3,
+     "OPEN above 0.15, p below 0.01": 11.7,
+     "NO_TRACE, p below 0.01": 3.3,
+     "D": 0.055
+    },
+    "trial": {
+     "languages": 35,
+     "Y": 0.021547,
+     "trials": 2800,
+     "NEXT_VOWEL": 1.3,
+     "OPEN": 41.3,
+     "NO_TRACE": 57.4,
+     "0.15 or less": 84.8,
+     "OPEN above 0.15, p below 0.01": 10.9,
+     "NO_TRACE, p below 0.01": 8.2,
+     "D": 0.023
+    }
+   }
+  },
+  "by_share": {
+   "under 0.15": {
+    "languages": 22,
+    "trials": 1760,
+    "NEXT_VOWEL": 4.3,
+    "OPEN": 60.3,
+    "NO_TRACE": 35.4,
+    "0.15 or less": 69.7,
+    "OPEN above 0.15, p below 0.01": 21.5,
+    "NO_TRACE, p below 0.01": 5.3,
+    "D": 0.092
+   },
+   "0.15 to 0.30": {
+    "languages": 26,
+    "trials": 2080,
+    "NEXT_VOWEL": 14.6,
+    "OPEN": 75.9,
+    "NO_TRACE": 9.5,
+    "0.15 or less": 39.5,
+    "OPEN above 0.15, p below 0.01": 42.1,
+    "NO_TRACE, p below 0.01": 2.7,
+    "D": 0.18
+   },
+   "0.30 to 0.45": {
+    "languages": 9,
+    "trials": 720,
+    "NEXT_VOWEL": 75.1,
+    "OPEN": 24.9,
+    "NO_TRACE": 0.0,
+    "0.15 or less": 0.1,
+    "OPEN above 0.15, p below 0.01": 24.6,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.342
+   },
+   "0.45 and more": {
+    "languages": 40,
+    "trials": 3200,
+    "NEXT_VOWEL": 93.0,
+    "OPEN": 7.0,
+    "NO_TRACE": 0.0,
+    "0.15 or less": 0.4,
+    "OPEN above 0.15, p below 0.01": 6.5,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.502
+   }
+  },
+  "share of 0.30 or more": {
+   "development": {
+    "languages": 34,
+    "as it stands": {
+     "trials": 2720,
+     "NEXT_VOWEL": 88.9,
+     "OPEN": 11.1,
+     "NO_TRACE": 0.0,
+     "0.15 or less": 0.5,
+     "OPEN above 0.15, p below 0.01": 10.4,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.475
+    },
+    "a tenth of the text misread": {
+     "trials": 612,
+     "NEXT_VOWEL": 79.7,
+     "OPEN": 19.9,
+     "NO_TRACE": 0.3,
+     "0.15 or less": 2.9,
+     "OPEN above 0.15, p below 0.01": 16.5,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.406
+    },
+    "a fifth of the text misread": {
+     "trials": 612,
+     "NEXT_VOWEL": 61.8,
+     "OPEN": 35.6,
+     "NO_TRACE": 2.6,
+     "0.15 or less": 10.1,
+     "OPEN above 0.15, p below 0.01": 26.3,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.352
+    }
+   },
+   "trial": {
+    "languages": 15,
+    "as it stands": {
+     "trials": 1200,
+     "NEXT_VOWEL": 91.4,
+     "OPEN": 8.6,
+     "NO_TRACE": 0.0,
+     "0.15 or less": 0.1,
+     "OPEN above 0.15, p below 0.01": 8.5,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.47
+    },
+    "a tenth of the text misread": {
+     "trials": 600,
+     "NEXT_VOWEL": 68.3,
+     "OPEN": 30.5,
+     "NO_TRACE": 1.2,
+     "0.15 or less": 6.0,
+     "OPEN above 0.15, p below 0.01": 25.7,
+     "NO_TRACE, p below 0.01": 0.0,
+     "D": 0.361
+    },
+    "a fifth of the text misread": {
+     "trials": 600,
+     "NEXT_VOWEL": 47.0,
+     "OPEN": 48.0,
+     "NO_TRACE": 5.0,
+     "0.15 or less": 16.8,
+     "OPEN above 0.15, p below 0.01": 33.5,
+     "NO_TRACE, p below 0.01": 0.5,
+     "D": 0.286
+    }
+   }
+  },
+  "few_clusters": {
+   "Lule Sami": {
+    "share": 0.142857,
+    "whole list": 0.083945,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 61.8,
+    "NO_TRACE": 38.2,
+    "0.15 or less": 99.2,
+    "OPEN above 0.15, p below 0.01": 0.8,
+    "NO_TRACE, p below 0.01": 0.5,
+    "D": 0.061
+   },
+   "Northern Sami": {
+    "share": 0.055556,
+    "whole list": 0.05109,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 94.2,
+    "NO_TRACE": 5.8,
+    "0.15 or less": 84.2,
+    "OPEN above 0.15, p below 0.01": 14.8,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.114
+   },
+   "Tundra Nenets": {
+    "share": 0.125,
+    "whole list": 0.041677,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 46.8,
+    "NO_TRACE": 53.2,
+    "0.15 or less": 99.8,
+    "OPEN above 0.15, p below 0.01": 0.2,
+    "NO_TRACE, p below 0.01": 3.0,
+    "D": 0.047
+   },
+   "Forest Enets": {
+    "share": 0.145833,
+    "whole list": 0.101769,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 95.0,
+    "NO_TRACE": 5.0,
+    "0.15 or less": 84.2,
+    "OPEN above 0.15, p below 0.01": 15.8,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.11
+   },
+   "Nganasan": {
+    "share": 0.0,
+    "whole list": -0.090711,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 0.2,
+    "NO_TRACE": 99.8,
+    "0.15 or less": 100.0,
+    "OPEN above 0.15, p below 0.01": 0.0,
+    "NO_TRACE, p below 0.01": 0.8,
+    "D": -0.104
+   },
+   "Western Farsi": {
+    "share": 0.096154,
+    "whole list": 0.185438,
+    "trials": 400,
+    "NEXT_VOWEL": 5.5,
+    "OPEN": 94.5,
+    "NO_TRACE": 0.0,
+    "0.15 or less": 5.5,
+    "OPEN above 0.15, p below 0.01": 87.2,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.225
+   },
+   "Northern Kurdish": {
+    "share": 0.0,
+    "whole list": 0.131838,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 83.2,
+    "NO_TRACE": 16.8,
+    "0.15 or less": 92.5,
+    "OPEN above 0.15, p below 0.01": 0.2,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.091
+   },
+   "Kazakh": {
+    "share": 0.090909,
+    "whole list": 0.010219,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 33.2,
+    "NO_TRACE": 66.8,
+    "0.15 or less": 98.8,
+    "OPEN above 0.15, p below 0.01": 1.2,
+    "NO_TRACE, p below 0.01": 4.8,
+    "D": 0.024
+   },
+   "Manchu": {
+    "share": 0.138462,
+    "whole list": 0.130282,
+    "trials": 400,
+    "NEXT_VOWEL": 0.5,
+    "OPEN": 92.8,
+    "NO_TRACE": 6.8,
+    "0.15 or less": 56.0,
+    "OPEN above 0.15, p below 0.01": 43.5,
+    "NO_TRACE, p below 0.01": 6.8,
+    "D": 0.141
+   },
+   "Nanai": {
+    "share": 0.046729,
+    "whole list": 0.006712,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 3.8,
+    "NO_TRACE": 96.2,
+    "0.15 or less": 100.0,
+    "OPEN above 0.15, p below 0.01": 0.0,
+    "NO_TRACE, p below 0.01": 80.0,
+    "D": -0.031
+   },
+   "Northern Yukaghir": {
+    "share": 0.063492,
+    "whole list": 0.056019,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 85.5,
+    "NO_TRACE": 14.5,
+    "0.15 or less": 86.5,
+    "OPEN above 0.15, p below 0.01": 13.5,
+    "NO_TRACE, p below 0.01": 14.5,
+    "D": 0.103
+   },
+   "Southern Yukaghir": {
+    "share": 0.068966,
+    "whole list": 0.290327,
+    "trials": 400,
+    "NEXT_VOWEL": 58.5,
+    "OPEN": 41.5,
+    "NO_TRACE": 0.0,
+    "0.15 or less": 0.0,
+    "OPEN above 0.15, p below 0.01": 41.5,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.314
+   },
+   "Hokkaido Ainu": {
+    "share": 0.066667,
+    "whole list": 0.298554,
+    "trials": 400,
+    "NEXT_VOWEL": 15.2,
+    "OPEN": 84.8,
+    "NO_TRACE": 0.0,
+    "0.15 or less": 3.2,
+    "OPEN above 0.15, p below 0.01": 79.8,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.245
+   },
+   "Korean": {
+    "share": 0.083333,
+    "whole list": 0.141863,
+    "trials": 400,
+    "NEXT_VOWEL": 0.2,
+    "OPEN": 99.8,
+    "NO_TRACE": 0.0,
+    "0.15 or less": 17.2,
+    "OPEN above 0.15, p below 0.01": 54.8,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.189
+   },
+   "Japanese": {
+    "share": 0.021277,
+    "whole list": -0.045054,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 9.2,
+    "NO_TRACE": 90.8,
+    "0.15 or less": 100.0,
+    "OPEN above 0.15, p below 0.01": 0.0,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": -0.001
+   },
+   "Kalaallisut": {
+    "share": 0.014286,
+    "whole list": -0.030871,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 0.8,
+    "NO_TRACE": 99.2,
+    "0.15 or less": 100.0,
+    "OPEN above 0.15, p below 0.01": 0.0,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": -0.059
+   },
+   "Tamil": {
+    "share": 0.0,
+    "whole list": -0.035418,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 1.5,
+    "NO_TRACE": 98.5,
+    "0.15 or less": 100.0,
+    "OPEN above 0.15, p below 0.01": 0.0,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": -0.045
+   },
+   "Burushaski": {
+    "share": 0.034483,
+    "whole list": 0.082897,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 33.5,
+    "NO_TRACE": 66.5,
+    "0.15 or less": 100.0,
+    "OPEN above 0.15, p below 0.01": 0.0,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.034
+   },
+   "Basque": {
+    "share": 0.139785,
+    "whole list": 0.229428,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 96.0,
+    "NO_TRACE": 4.0,
+    "0.15 or less": 66.2,
+    "OPEN above 0.15, p below 0.01": 0.2,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.131
+   },
+   "Avar": {
+    "share": 0.084507,
+    "whole list": 0.211641,
+    "trials": 400,
+    "NEXT_VOWEL": 6.2,
+    "OPEN": 93.8,
+    "NO_TRACE": 0.0,
+    "0.15 or less": 3.2,
+    "OPEN above 0.15, p below 0.01": 71.5,
+    "NO_TRACE, p below 0.01": 0.0,
+    "D": 0.22
+   },
+   "Tsez": {
+    "share": 0.02439,
+    "whole list": 0.043956,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 81.2,
+    "NO_TRACE": 18.8,
+    "0.15 or less": 94.0,
+    "OPEN above 0.15, p below 0.01": 6.0,
+    "NO_TRACE, p below 0.01": 0.5,
+    "D": 0.08
+   },
+   "Dargwa": {
+    "share": 0.113636,
+    "whole list": 0.223024,
+    "trials": 400,
+    "NEXT_VOWEL": 0.0,
+    "OPEN": 93.2,
+    "NO_TRACE": 6.8,
+    "0.15 or less": 54.2,
+    "OPEN above 0.15, p below 0.01": 45.8,
+    "NO_TRACE, p below 0.01": 0.2,
+    "D": 0.142
+   }
+  },
+  "scale": {
+   "languages": 97,
+   "correlation": 0.942976,
+   "middle of D less the share": -0.010993,
+   "standard deviation": 0.078856,
+   "two thirds of them": [
+    -0.08069,
+    0.058023
+   ]
+  }
+ },
+ "made_up": {
+  "0.00": {
+   "trials": 1000,
+   "NEXT_VOWEL": 0.0,
+   "OPEN": 22.7,
+   "NO_TRACE": 77.3,
+   "0.15 or less": 97.8,
+   "OPEN above 0.15, p below 0.01": 0.6,
+   "NO_TRACE, p below 0.01": 0.0,
+   "D": -0.003
+  },
+  "0.05": {
+   "trials": 1000,
+   "NEXT_VOWEL": 0.0,
+   "OPEN": 46.5,
+   "NO_TRACE": 53.5,
+   "0.15 or less": 91.7,
+   "OPEN above 0.15, p below 0.01": 2.2,
+   "NO_TRACE, p below 0.01": 0.0,
+   "D": 0.045
+  },
+  "0.10": {
+   "trials": 1000,
+   "NEXT_VOWEL": 0.5,
+   "OPEN": 70.1,
+   "NO_TRACE": 29.4,
+   "0.15 or less": 78.5,
+   "OPEN above 0.15, p below 0.01": 12.3,
+   "NO_TRACE, p below 0.01": 0.0,
+   "D": 0.091
+  },
+  "0.20": {
+   "trials": 1000,
+   "NEXT_VOWEL": 10.1,
+   "OPEN": 85.5,
+   "NO_TRACE": 4.4,
+   "0.15 or less": 31.3,
+   "OPEN above 0.15, p below 0.01": 49.8,
+   "NO_TRACE, p below 0.01": 0.0,
+   "D": 0.19
+  },
+  "0.30": {
+   "trials": 1000,
+   "NEXT_VOWEL": 45.7,
+   "OPEN": 54.1,
+   "NO_TRACE": 0.2,
+   "0.15 or less": 5.4,
+   "OPEN above 0.15, p below 0.01": 46.8,
+   "NO_TRACE, p below 0.01": 0.0,
+   "D": 0.291
+  },
+  "0.40": {
+   "trials": 1000,
+   "NEXT_VOWEL": 81.8,
+   "OPEN": 18.2,
+   "NO_TRACE": 0.0,
+   "0.15 or less": 0.3,
+   "OPEN above 0.15, p below 0.01": 17.8,
+   "NO_TRACE, p below 0.01": 0.0,
+   "D": 0.386
+  },
+  "0.50": {
+   "trials": 1000,
+   "NEXT_VOWEL": 98.2,
+   "OPEN": 1.8,
+   "NO_TRACE": 0.0,
+   "0.15 or less": 0.0,
+   "OPEN above 0.15, p below 0.01": 1.8,
+   "NO_TRACE, p below 0.01": 0.0,
+   "D": 0.489
+  }
+ },
+ "foreseen": {
+  "with the rate of 0.93 to 1.03, of 100": {
+   "linear_b": 4.953271,
+   "stop_out": 31.214953,
+   "second_out": 19.906542,
+   "always_a": 32.803738,
+   "always_i": 29.065421,
+   "always_u": 24.672897,
+   "vowel_before": 7.757009,
+   "samples of Knossos and Pylos": 0.0
+  },
+  "with both numbers, of 100": {
+   "linear_b": 2.88162,
+   "the six other ways": 10.46729,
+   "samples of Knossos and Pylos": 0.0
+  },
+  "samples of Knossos and Pylos, 5 to 95 of 100": {
+   "rate": [
+    1.109986,
+    1.317458
+   ],
+   "odds": [
+    1.494762,
+    3.543867
+   ]
+  },
+  "linear_b": {
+   "trials": 185,
+   "NEXT_VOWEL": 2.2,
+   "OPEN": 28.6,
+   "NO_TRACE": 69.2,
+   "0.15 or less": 78.4,
+   "OPEN above 0.15, p below 0.01": 18.4,
+   "NO_TRACE, p below 0.01": 0.0,
+   "D": -0.02
+  },
+  "the six other ways": {
+   "trials": 672,
+   "NEXT_VOWEL": 1.3,
+   "OPEN": 35.0,
+   "NO_TRACE": 63.7,
+   "0.15 or less": 89.6,
+   "OPEN above 0.15, p below 0.01": 5.7,
+   "NO_TRACE, p below 0.01": 1.6,
+   "D": 0.012
+  },
+  "at even odds beforehand": {
+   "NEXT_VOWEL": 1.494282,
+   "OPEN": 33.618436,
+   "NO_TRACE": 64.887281,
+   "0.15 or less": 87.182264
+  }
+ },
+ "wrong_sounds": {
+  "languages": 50,
+  "cases": 250,
+  "at 37 or less, of 100": {
+   "as it stands": 68.0,
+   "a tenth of the text misread": 38.0,
+   "a fifth of the text misread": 15.2,
+   "a third of the text misread": 6.4,
+   "the vowels dealt anew in every row": 7.2
+  }
+ }
+}
