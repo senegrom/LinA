@@ -25,7 +25,7 @@ Linear A is a script of Minoan Crete, in use from about 1800 to 1450 BC. It has 
 
 - [`data/corpus_2026_12_25/`](data/corpus_2026_12_25/README.md) has the texts of the paper, and [`data/corpus_current/`](data/corpus_current/README.md) the version before it; on this one or on an earlier state of it ran the tests that were fixed beforehand (the last, R767, on the new one). `data/lineara.xyz/inscriptions.json` and `data/linear_a_corpus.tsv` hold the same records before our corrections.
 - `data/external/`, `data/sigla/` and `data/lineara2-inscriptions/` are the work of others: lists of words and names in Linear B; the database of SigLA; a data set of December 2021 by the maker of lineara.xyz (sign by sign, with the certainty of each reading), which is no independent witness.
-- [`analysis/`](analysis/README.md) has the scripts, with what they print beside them, and `reports/` the numbers of the rounds since r617. The rounds of work are numbered to 768; that is the last number and not a count.
+- [`analysis/`](analysis/README.md) has the scripts, with what they print beside them, and `reports/` the numbers of the rounds since r617. The rounds of work are numbered to 769; that is the last number and not a count.
 - [`docs/`](docs/README.md) has the record of the rounds since September 2026, the designs that were fixed before a run, and guides. [`docs/HISTORY.md`](docs/HISTORY.md) is this page as it stood until 23 December 2026.
 - [`START_HERE.md`](START_HERE.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md) are for those who want to work with the repository; `tools/` and `tests/` have the programs for that.
 

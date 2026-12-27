@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r768` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r769` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1827,6 +1827,11 @@ doubtful readings and with each family of words once, and asks what the number f
 
 `r768_fractions_by_goods.py` (post hoc) asks whether the signs for parts of a unit go with dry goods or with liquids, as
 measures in Linear B do. It takes a minute; `--local` counts the measures of Linear B again (`LINA_LINEARB_JS`).
+
+`r769_old_lists_and_later_texts.py` (post hoc) tries on languages of known history whether a count of consonants and vowels
+leads from a list of words to a text of the same language a thousand years later. It seldom does, and so it was not asked
+of Linear A and Eteocretan. It reads no word of Linear A and nothing of Eteocretan but sizes. It prints the report in a
+second; `--local` makes the trials (three to five minutes a run) and needs `LINA_R769_LISTS` and `LINA_R765_LISTS`.
 
 ## Cretan Hieroglyphic legacy guard
 

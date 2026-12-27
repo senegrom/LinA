@@ -1127,6 +1127,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     regions = report("r763/places_by_region.json")
     r766 = report("r766/one_language_or_several.json")["local trials"]["archives"]
     r767, r768 = report("r767/two_consonants.json"), report("r768/fractions_by_goods.json")
+    r769 = [y[n] for y in report("r769/trials.json")["runs"].values() for n in ("382", "64")]
     r763 = regions["known_cases"]
     trials = {region: [v["right"] for q, v in regions["for_linear_a"].items() if q.startswith(f"{region}: moved")]
               for region in ("Crete", "mainland of Greece")}
@@ -1213,6 +1214,10 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
             "label", "tested", "like", "expected")}},
         "fractions_by_goods": {"p": r768["linear_a"]["dry_and_liquid"]["all"]["p"], "found_in_linear_b": [
             v["found_of_100"]["as they are"] for v in r768["linear_b"].values()]},
+        "later_stage_found": {q: [min(v), max(v)] for q, v in {
+            "as messy as ours": [y["names, half from elsewhere, messy"]["first"] for y in r769],
+            "words of the tablets, the law of Gortyn": [y["ancient"]["sisters"][
+                "common words of the tablets > the law of Gortyn"]["first"] for y in r769]}.items()},
         "accounts_of_knossos": {"recognised_as_greek": r765["accounts_as_they_stand"]["Knossos"]["as it is"],
                                 "sorted_lists": [v["as it is"]["recognised"] for v in
                                                  r765["greek_in_sorted_lists"].values()],
@@ -1759,6 +1764,8 @@ def sentences(d: dict) -> list:
                   min(near["Sumerian (ePSD2)"], near["Sumerian (Wiktionary)"]) > 0.65 * near["Akkadian of scholars"]
                   and near["Hittite (Wiktionary), in Hattic's lengths"] < near["Hattic"] + 5
                   and near["Hittite (Sturtevant), in Hattic's lengths"] < near["Hattic"] + 10), "R766"),
+        ("5", say("Nor could it tell whether later Eteocretan inscriptions continue Linear A's language.†",
+                  all(v[1] < 10 for v in k["later_stage_found"].values())), "R769"),
         ("5", "their endings speak against Greek, and against any language whose names would show endings as regular "
               "in this script", "R690, R706"),
         ("5", f"{word(len(several)).capitalize()} of them stand with "

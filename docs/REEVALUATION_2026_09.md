@@ -7752,3 +7752,59 @@ those of a digital text. A reviewer counted all of this again, and found the joi
 before.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
+
+## 65. Is Eteocretan a later form of Linear A's language? (R769)
+
+Some inscriptions of Dreros and Praisos in eastern Crete, of the 7th to 3rd centuries BC, are in Greek letters but not
+in Greek. Is their language, Eteocretan, a later form of Linear A's? A count of consonants and vowels was designed to
+tell it, tried where the answer is known, and not made: Eteocretan was held against nothing.
+
+**Who asked before.** B. Montecchi (2019, 16, n. 89) names the view that late echoes of Linear A's language can be seen
+in it, "ma Duhoux 1982 lo escluderebbe" (not at hand, nor Davis 2014, 193–278, and 2026, 16 and 88). C. H. Gordon
+(1962, 1975) offered a decipherment of both. We have found no count of sounds. *This project asked too:* five early
+scripts on Eteocretan, thrown out in R714, stand with their results in git's history (before commit 364c7df), and older
+files name it (`linear-a-compendium.md`, `comprehensive_glossary`, R461, tables of R714 and R719). They were not
+opened, so that it is open whether the outcome is unseen here.
+
+**What there is, and the count.** The five stones have 386 letters (178 vowels, 125 consonants right before a vowel, 64
+before another one; 28 damaged), with the scraps 434 in 54 stretches of 1 to 20. A list, 382 words as of accounts or 64
+as on stone and metal, gives the consonant and the vowel of every sign, a text every vowel and the consonant right
+before it; their shares are compared, weighed by how much a list and a text of two sister languages differ. The later
+text is *found* if no text of 70 to 106 unrelated languages, cut like the stones, lies nearer.
+
+**Known cases** (`analysis/r769_old_lists_and_later_texts.py`, `reports/r769/`; counted afterwards): 13 older stages
+and what became of them 800 to 1,550 years later. Ten have a real text, the Declaration of Human Rights, five of these
+enough names. Found in so many of 100 trials, lowest and highest of six runs (an unrelated text: up to 4):
+
+| list | text | 382 words | 64 words |
+|---|---|---:|---:|
+| words of a language | other words of it in a row; a real text in it | 75 to 78; 24 to 28 | 62 to 65; 22 to 26 |
+| words of an older stage | words of the later one in a row; a real text | 15 to 16; 8 to 11 | 13 to 17; 7 to 10 |
+| names; half of them foreign | the same real text | 11 to 14; 4 to 6 | 10 to 13; 4 to 6 |
+| **half foreign, a tenth misread** | **the same, damaged, a tenth Greek** | **4 to 5** | **4 to 6** |
+| tablets: words, Knossos, Pylos; Luwian words | law of Gortyn; Lycian (800, 900 years) | 0, 0, 0; 0 | 0–1, 0–3, 0; 0 |
+| Homer's words; Latin; Lycian | *Iliad*; Caesar; Lycian (no years) | 26–41; 46–61; 27–45 | 21–37; 43–55; 27–40 |
+
+**Why no count was made.** *Its answer would be worth next to nothing.* As messy as we take ours to be, the later text
+is found in 4 to 6 of 100 trials, an unrelated one in 1 to 3. A first place, which would seldom come, would turn even
+odds into 72 of 100, any other place into 49. *It is not the years alone:* a dictionary finds a real text of its own
+time in a quarter of the trials only. *Nor the short stones:* whole lists find a text of 5,700 letters in 12 to 13 (at
+a line that 2 of 100 unrelated texts pass: 20 to 34). *What could decide it:* words of known meaning, or a bilingual.
+
+**What came nearest:** names, if all are of one language (five medieval stages, all Indo-European). At that line, with
+weights learned on list and text of one language, they find the later text in 32 to 45 of 100 (64 names: 24 to 41),
+misread and damaged in 13 to 35 (18 to 34); we had asked for a third. The surely Greek names of the tablets find
+Gortyn's law in 7 to 21, or in 9 to 32 if the lists are ranked beside the law. But accounts are no such lists. With a
+quarter of the names from elsewhere the 13 to 35 become 10 to 20 (6 to 15), with half 4 to 13 (3 to 10); the accounts
+of Knossos and Pylos find the law in 0 to 6. The best of 48 ways, picked afterwards, has 20 with a quarter and 13 with
+half. If *w*, which Greek lost, is not counted, the tablets' common words find the *Iliad* in 17 to 59, but the law in
+1 to 5 (the accounts of Knossos in 3 to 27), and Luwian words never Lycian; nobody knows which way suits Eteocretan.
+
+**Weak spots.** How messy ours are is a guess. The lists of names are short (68 to 531). The way to count was chosen on
+five stages and tried on five others when the mean of all ten was known: no clean hold-out. Gortyn's law was typed by
+eye (C. D. Buck 1910, 261–265). No specialist has checked the lists; a reviewer with a program of their own came to the
+same answer. **Seen beforehand:** the numbers of §58, §60 and §61; Montecchi's remark; in a search, three lines of
+`comprehensive_glossary` that set A-TA, -NA and -I beside Eteocretan forms; single forms in R. A. Brown's notes, whose
+pages gave the sizes. No count of a letter, no distance.
+
+*Nothing here gives a value to a sign or a meaning to a word.*

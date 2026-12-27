@@ -26,7 +26,7 @@ MONTHS = {"September", "October", "December"}
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
                       r"|22 December|of 25 (?:and 26 |to 27 )?December(?: 2026)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 768|[Ss]ection \d"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 769|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -591,6 +591,7 @@ class ShortPaper(unittest.TestCase):
                  ("committed/near_to_made_up_accounts/Akkadian, 75% names | Sumerian (ePSD2)", 20,
                   "nearly as near as Akkadian"),
                  ("committed/near_to_made_up_accounts/Hittite, 75% names | Hattic", 30, "as near as Hittite"),
+                 ("committed/later_stage_found/as messy as ours", [21, 60], "later Eteocretan inscriptions"),
                  ("committed/accounts_of_knossos/recognised_as_greek/recognised", 35, "names hide it"),
                  ("committed/accounts_of_knossos/by_the_rule_of_r761/Knossos, a fifth misread/Greek words",
                   [67, 393, 1500], "The samples lie at"),
