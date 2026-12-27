@@ -527,8 +527,7 @@ class TheReport(Base):
         near = lambda *some: " and ".join(str(x["NEAR"]) for x in some)
         akkadian, hittite = "Akkadian, 75% names", "Hittite, 75% names"
         own = [f"{x}, in Hattic's lengths" for x in m.HITTITE]
-        self.assertIn("beside made-up Akkadian accounts full of names Sumerian words lie nearly as near as Akkadian "
-                      "ones, beside Hittite ones Hattic words as near as Hittite.†", flat("PAPER.md"))
+        self.assertIn("since in trials another language of the same land lies nearly as near.†", flat("PAPER.md"))
         for words in (
                 f"Sumerian words are near in {near(*self.land(akkadian, *m.SUMERIAN))} of 100 trials (two sources) and "
                 f"Akkadian ones in {near(*self.land(akkadian, m.SCHOLARS, m.INFLECTED))}, beside Hittite ones Hattic "

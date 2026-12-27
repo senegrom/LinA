@@ -1692,13 +1692,12 @@ def sentences(d: dict) -> list:
                   f"hardly ever do so as clearly ({names['share_as_far_pct']}% of the samples; "
                   "a test fixed beforehand, R748)",
                   names["verdict"] == "OTHER_LANGUAGES_DO_NOT_LEAN"), "R748"),
-        ("4", say("the names found only at Knossos are not like those of Pylos by its measure, nor the other way "
+        ("4", say("those found only at Knossos are not like those of Pylos by its measure, nor the other way "
                   f"round, in any of {sum(y['samples'] for y in real.values())} samples.†",
                   not any(y["p_below_0.01"] for y in real.values())), "R757"),
-        ("4", say(f"With these six among the other words p rises from {names['p'][0]} to "
-                  f"{lists['first, six_entries_moved']['p']:.2f} with the first list ({mended['p']:.2f} if three names "
-                  f"that it has missed are added) and from {lists['second, as_printed']['p']:.3f} to "
-                  f"{lists['second, six_entries_moved']['p']:.2f} with the second.†",
+        ("4", say(f"With these among the other words p rises from {names['p'][0]} to "
+                  f"{lists['first, six_entries_moved']['p']:.2f} (from {lists['second, as_printed']['p']:.3f} to "
+                  f"{lists['second, six_entries_moved']['p']:.2f} with the second list).†",
                   abs(lists["first, as_printed"]["p"] - names["p"][0]) < 0.005 and mended["p"] > 0.01
                   and min(lists[f"{y}, six_entries_moved"]["p"] for y in ("first", "second")) > 0.01),
          "R704, R748, R757"),
@@ -1759,8 +1758,7 @@ def sentences(d: dict) -> list:
         ("4", f"lets only {word(k['readings']['gods'][0])} of {word(k['readings']['gods'][1])} gods pass", "R724"),
         # ---------------------------------------------------------------------------------- 5, what is not known
         ("5", say("A count of sounds cannot tell whether the inscriptions on vessels are in the language of the "
-                  "accounts: beside made-up Akkadian accounts full of names Sumerian words lie nearly as near as "
-                  "Akkadian ones, beside Hittite ones Hattic words as near as Hittite.†",
+                  "accounts, since in trials another language of the same land lies nearly as near.†",
                   min(near["Sumerian (ePSD2)"], near["Sumerian (Wiktionary)"]) > 0.65 * near["Akkadian of scholars"]
                   and near["Hittite (Wiktionary), in Hattic's lengths"] < near["Hattic"] + 5
                   and near["Hittite (Sturtevant), in Hattic's lengths"] < near["Hattic"] + 10), "R766"),
