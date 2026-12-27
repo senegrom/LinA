@@ -6997,7 +6997,7 @@ makes the main counts again. It is post hoc: the counts had been seen in a first
 (`data/external/zolden/underdots.tsv`). All but 14 find their place in the corpus. Many of them stand beside a break
 and had been left out before. Of the 3,932 undamaged items 324 are marked: 16% of the words that are not read, 10% of
 the numbers, 5% of the signs for goods and people. The list is not complete: in SE-TO-I-JA the edition has two dots
-that it lacks.
+that it lacks. *(Added with R767, §63: at least eleven of Younger's own marks are missing from it.)*
 
 | | all | without what is marked |
 |---|---:|---:|
@@ -7392,8 +7392,8 @@ that it needs no number of an earlier report for these, and gave the same output
 
 ## 60. Are the Cretan places of the Knossos tablets of a Cretan make? (R763)
 
-The words of the accounts are built like the names of 77 Cretan places on the tablets of Knossos (§58). Is that make
-Cretan, or that of old place names all round the Aegean? A count of the words against place names in Greek and Roman
+The words of the accounts are built like the names of 77 Cretan places on the tablets of Knossos (§58; in how often
+each consonant and vowel occurs: §63). Is that make Cretan, or that of old place names all round the Aegean? A count of the words against place names in Greek and Roman
 sources, by region, was designed, tried on Linear B, and not made. This section says why, and what the trials show.
 
 **Why no count on Linear A.** *It would often be silent.* Made-up lists of 382 words of the make of later Crete are
@@ -7472,8 +7472,8 @@ regions only. One compiler of the Barrington Atlas has 140 of Crete's names. No 
 
 ## 61. What can a count of sounds tell of the language of accounts? (R765)
 
-The words of the accounts are built like the names of 77 Cretan places, and not like Greek (§58). Is their make that of
-Luwian or Hittite (L. R. Palmer, S. Davis), of Akkadian or Ugaritic (C. H. Gordon)? A count was designed twice, tried
+The words of the accounts are built like the names of 77 Cretan places, and not like Greek (§58; in how often each
+consonant and vowel occurs: §63). Is their make that of Luwian or Hittite (L. R. Palmer, S. Davis), of Akkadian or Ugaritic (C. H. Gordon)? A count was designed twice, tried
 on known cases, and not made. This section says why, and what the trials show of Greek (V. Georgiev, G. Nagy).
 
 **Who asked before.** B. Davis (2025, 45) calls all attempts to show a relationship with a known language unsuccessful.
@@ -7621,9 +7621,11 @@ A syllabary has no sign for a consonant alone. Linear B and, as a rule, the syll
 the same vowel more often than by chance. Do the words of Linear A show this mark?
 
 **Who asked before.** B. Davis (2026, 5) holds that Minoan had such clusters, and that the way Linear A writes them
-"will form an important part of any eventual decipherment"; his section on it (220–224) was not at hand. G. Goi (2026)
-and this project (R418, R528; R725, registered) had counted like vowels over *all* neighbouring signs: 1.3 to 1.4 times
-chance in Linear B, 1.0 in Linear A. R528 asked this very question in June 2026, without a chance level.
+"will form an important part of any eventual decipherment"; his section on it (220–224) was not at hand. (Linear B and
+the script of Cyprus spell such clusters "in different ways", as Davis says elsewhere, 2024, 182; the rule tested here
+is one that they share.) G. Goi (2026) and this project (R418, R528; R725, registered) had counted like vowels over
+*all* neighbouring signs: 1.3 to 1.4 times chance in Linear B, 1.0 in Linear A. R528 asked this very question in June
+2026, without a chance level.
 
 **The test** (`docs/R767_TWO_CONSONANTS_REGISTRATION.md`). The design, the program, its known cases and a sentence for
 every outcome were fixed in commit d247173. The design was put on GitHub alone, 13 seconds before the one run (27
@@ -7652,41 +7654,46 @@ The lead had expected a no (60 of 100; for OPEN 32).
 **After the run** (`analysis/r767_after_the_run.py`, post hoc). Two reviewers counted from the text of the registration
 before they opened the program. One came to every number, the other to the same pairs but for a word below a broken
 line (DA-RO-PA, HT 38). Both met a point that the registration leaves out: *21F, as the corpus writes it, is read as
-QI. The program says so. (Without the two words with it 24 of 69 are alike, chance gives 17.1, D 0.10.) The outcome
-does not hang on single readings: without the 16 pairs that hang on a doubtful sign, division or word
-(`reports/r767/the_71_pairs.tsv`) 20 of 55 are alike, by chance 14.2 (D 0.11). Nor does it hang on forms of one word,
-such as SU-KI-RI-TA and SU-KI-RI-TE-I-JA: with each such family counted once it is 23 of 64, by chance 16.1 (D 0.12;
-the same rule takes the archives of Linear B to 0.32 to 0.36).
+QI. The program says so. (Without the two words with it 24 of 69 are alike, chance gives 17.1, D 0.10.) Without the 16
+pairs that hang on a doubtful sign, division or word (`reports/r767/the_71_pairs.tsv`) 20 of 55 are alike, by chance
+14.2 (D 0.11). The side count of clear readings alone, which was fixed beforehand, gives less: 19 of 54, by chance 14.3
+(D 0.07); and the table of J. Younger's marks that it uses (made by Zolden) lacks at least eleven of them; if these
+words are left out as well, it is 18 of 53 (D 0.05, just above the line for a no). The outcome does not hang on forms
+of one word, such as SU-KI-RI-TA and SU-KI-RI-TE-I-JA: with each such family counted once it is 23 of 64, by chance
+16.1 (D 0.12; the same rule takes the archives of Linear B to 0.32 to 0.36). A third reviewer counted all of this
+again.
 
 **What a surplus of 0.12 fits.** So many of 100 trials of Linear A's size have a D between 0.09 and 0.16 (post hoc; the
 middle of the languages' trials is about the share of the pairs that stand for two consonants):
 
-| written by Linear B's rule | |
+| | of 100 |
 |---|---:|
-| the tablets of Knossos, of Pylos | 0, 0 |
+| written by Linear B's rule: the tablets of Knossos, of Pylos | 0, 0 |
 | with a tenth of the text misread | 3, 3 |
 | with a fifth | 9, 8 |
 | with a third | 21, 17 |
-| other languages, two consonants in 30% of the pairs or more | 0.6 |
+| other languages, two consonants in 30% of the pairs or more | 0.5 |
 | in 15 to 30% | 24 |
-| in fewer | 22 |
-| **other languages, written in six other ways** | 14 (8 to 17) |
+| in fewer | 23 |
+| **written in six other ways** | 15 (8 to 17) |
+| **words without such clusters** | 19 |
 
-So it fits few clusters written by the rule about as well as clusters written in another way, and hardly many clusters
-written by it, unless a good part of the sound values were wrong: "unlikely" in the sentence holds if a tenth of the
-text is misread; with a fifth 9 to 11 of 100 samples have 0.15 or less, with a third 24 to 27.
+So it fits few clusters written by the rule, somewhat less often clusters written in another way, or none at all (lists
+without any come out OPEN in 41 to 46 of 100 cases). It hardly fits many clusters written by the rule with the sounds
+of Linear B. But "unlikely" in the sentence hangs on that: 0.15 or less, which is rare if a tenth of the text is
+misread, is found in 9 to 11 of 100 samples if a fifth is, in 24 to 27 if a third is, in 8 to 9 if half of the *e* and
+*o* were written *i* and *a*, and in 7 to 13 if *q* and *d* were no stops.
 
 **What it does not say.** *No single word is shown to hold a cluster:* chance gives 18 of the 26 like pairs. *It does
 not take back §58.* That count compares how often each consonant and each vowel occurs, and not which follow each
-other; so "built like the names of Cretan places" was too wide, and the front pages now speak of the same mixture of
-sounds. Here 9 of the 14 pairs of the 77 places are alike (by chance 4.7) and 17 of the 49 of the accounts (12.5): too
-few to say whether the two differ. *Nor does 0.12 put Linear A between two languages:* lists of Greek alone, in Linear
-B, have 0.14 (names of persons at Pylos) to 0.47 (words of the accounts).
+other; so "built like the names of Cretan places" was too wide, and the front pages now speak of much the same mixture
+of sounds. Here 9 of the 14 pairs of the 77 places are alike (by chance 4.7) and 17 of the 49 of the accounts (12.5):
+too few to say whether the two differ. *Nor does 0.12 put Linear A between two languages:* lists of Greek alone, in
+Linear B, have 0.14 (names of persons at Pylos) to 0.47 (words of the accounts).
 
 **Weak spots.** The count takes *q* and *d* for stops. The printed list names one word of each front (KI-RI-SI stands
 for KI-RI-TA₂ too, KI-RE-TA₂ for KI-RE-ZA, KU-RU-KU for KU-RU-MA). Of the 71 pairs 50 were looked at in the printed
-edition, the others in J. Younger's marks. These lack a dot of the edition (under RI on HT 23a), so that our table of
-doubtful signs is not complete either.
+edition, the others in J. Younger's marks and in SigLA only.
 
 **What could decide it.** More texts; or names whose sounds are known from elsewhere and hold such a cluster. The only
 one at hand is SU-KI-RI-TA, probably Sybrita, and SigLA reads it SU-KI-RA-TA.

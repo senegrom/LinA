@@ -4,23 +4,27 @@ R767, AFTER THE RUN -- WHAT THE SMALL SURPLUS HANGS ON, AND WHAT IT FITS (post h
 
 The registered count (r767_two_consonants.py, docs/R767_TWO_CONSONANTS_REGISTRATION.md) found the same vowel in 26 of
 71 pairs of a stop and r or s in the words of Linear A, where chance gives 18. The surplus D, 0.12, lies between its
-two lines, 0.05 and 0.30: OPEN. Two reviewers counted this again with programs of their own and got the same. This
-script makes the numbers of their reviews that the documents use, once more and with code of its own. All of them were
+two lines, 0.05 and 0.30: OPEN. Three reviewers counted this again with code of their own and got the same. This script
+makes the numbers of their reviews that the documents use, once more and with code of its own. All of them were
 asked for after the outcome was known. The registered files are read and not changed; nothing here changes the label.
 
 1. without_doubtful_pairs(): reports/r767/the_71_pairs.tsv has every tested pair with its documents and says which ones
    hang on a doubtful sign, division or word. The rules for that were written down before the count without these
    pairs, but by a reader who had seen which pairs are alike. Beside it: without the two words with *21F, which the
    program takes for QI. (The registration's text does not say so; the program that it holds by its hash does.)
+   clear_readings(): the registered side count without the words that J. Younger marks reads his marks from Zolden's
+   table (data/external/zolden/underdots.tsv). At least eleven of them are missing there, as his pages show; the count
+   is made without these words as well.
 2. each_family_once(): forms of one word, such as SU-KI-RI-TA and SU-KI-RI-TE-I-JA, are not two cases. Pairs of the
    same two signs count once if the sign before them or the sign after them is the same as well ("close"), or if they
    stand at the beginning of their words ("main": both rules), or always ("every pair once"). The tested pairs and the
-   others alike; the three rules were written down before the first count with them. Beside it the same for the
-   archives of Linear B.
+   others alike, and a special sign counts as the plain one (TA2 as TA). The three rules were written down before the
+   first count with them. Beside it the same for the archives of Linear B.
 3. what_it_fits(): how often does a trial of Linear A's size have a D near its own, from 0.09 to 0.16? In samples of
-   the tablets of Knossos and Pylos, as they stand and with wrong sounds; and in the words of other languages, written
-   by Linear B's rule, as on Cyprus and in six other ways. It needs files that are not in the repository; --local
-   makes it and keeps it in reports/r767/what_it_fits.json.
+   the tablets of Knossos and Pylos, as they stand and with wrong sounds; in the words of other languages, written by
+   Linear B's rule, as on Cyprus and in six other ways; and in their words without such clusters. It needs files that
+   are not in the repository; --local makes it and keeps it in reports/r767/what_it_fits.json. rows_for_the_record()
+   makes the table of section 63 from it.
 
 Usage: r767_after_the_run.py            some seconds
        r767_after_the_run.py --local    some minutes; needs LINA_LINEARB_JS and LINA_NORTHEURALEX, as R767 does
@@ -42,6 +46,9 @@ OUT_RESULTS = ROOT / "analysis" / "r767_after_the_run_results.txt"
 SEED, NEAR = 76701, (0.09, 0.16)
 RULES = ("close", "main", "every pair once")
 E_AND_O = "half of the e written as i, half of the o as a"
+# words with a sign that J. Younger marks (his pages, last state of 2023) and Zolden's table does not have
+MARKS_MISSING = ("a-ra-tu-me", "a-sa-da-ka", "a-sa-su-ma-i-se", "ja-i-nwa-za", "je-ta-na", "ko-mu",
+                 "na-ma-ma-ti-ti-*319", "ni-ja-nu", "qi-ri-tu-qa", "ri-qe-ti-a-sa-sa-ra-*325", "ti-du")
 
 
 def _load(name: str, rel: str):
@@ -82,6 +89,16 @@ def without_doubtful_pairs(words: list, rows: list) -> dict:
     return {"all": told(x["tested"], x["others"]), "without_doubtful_pairs": told(kept, x["others"]),
             "doubtful": {"pairs": len(x["tested"]) - len(kept), "like": P.share(x["tested"])[0] - P.share(kept)[0]},
             "without_the_words_with_21F": told(sure, [p for p in x["others"] if "QI" not in named(p)])}
+
+
+def clear_readings(corpus: dict) -> dict:
+    doubtful, _ = _load("r758_for_after_the_run", "analysis/r758_clear_readings_alone.py").align(
+        corpus, P.R761.table(P.R761.MARKS))
+    clear, out = list(P.whole_words(corpus, doubtful)), {}
+    for name, words in (("as_registered", clear), ("without_the_eleven", [w for w in clear if w not in MARKS_MISSING])):
+        x = P.pairs(words)
+        out[name] = {"words": len(words), **told(x["tested"], x["others"])}
+    return out
 
 
 # ------------------------------------------------------------------------------------------------- 2, families of words
@@ -153,9 +170,7 @@ def in_linear_b(own: float, rng: random.Random, samples: int = 1000) -> dict:
 def in_languages(own: float, rng: random.Random, trials: int = 80) -> dict:
     """As R767's known cases: every language whose list has enough pairs, 80 trials each"""
     by_share, ways = {name: [] for name in P.SHARES}, {}
-    for way in P.WAYS:
-        if way == "no_clusters":
-            continue
+    for way in P.WAYS:                                                  # the last one, no_clusters, by Linear B's rule
         found = []
         for _, words in P.languages().values():
             signs = P.in_this_way(words, way)
@@ -175,6 +190,26 @@ def in_languages(own: float, rng: random.Random, trials: int = 80) -> dict:
 
 
 # ----------------------------------------------------------------------------------------------------------- the report
+def rows_for_the_record(fits: dict) -> list:
+    """The table of section 63: so many of 100 trials have a D near Linear A's"""
+    whole = lambda x: f"{round(x, 1):g}" if x < 1 else str(int(x + 0.5))
+    b, share = fits["linear_b"], fits["languages"]["by_the_rule_and_the_share_of_clusters"]
+    many, ways = [share[name] for name in P.SHARES[2:]], fits["languages"]["by_way"]
+    six, two = [ways[way]["near_it"] for way in P.SIX], lambda state: ", ".join(
+        whole(x["near_it"]) for x in b[state].values())
+    rows = [("written by Linear B's rule: the tablets of Knossos, of Pylos", two(P.AS_IT_IS)),
+            ("with a tenth of the text misread", two(P.A_TENTH)), ("with a fifth", two(P.A_FIFTH)),
+            ("with a third", two("a third of the text misread")),
+            ("other languages, two consonants in 30% of the pairs or more",
+             whole(sum(x["near_it"] * x["trials"] for x in many) / sum(x["trials"] for x in many))),
+            ("in 15 to 30%", whole(share["0.15 to 0.30"]["near_it"])),
+            ("in fewer", whole(share["under 0.15"]["near_it"])),
+            ("**written in six other ways**", f"{whole(fits['languages']['in_six_other_ways']['near_it'])} "
+                                              f"({whole(min(six))} to {whole(max(six))})"),
+            ("**words without such clusters**", whole(ways["no_clusters"]["near_it"]))]
+    return ["| | of 100 |", "|---|---:|", *(f"| {a} | {n} |" for a, n in rows)]
+
+
 def words_of_linear_a() -> list:
     return list(P.whole_words(json.loads(P.CORPUS.read_text(encoding="utf-8"))))
 
@@ -182,6 +217,7 @@ def words_of_linear_a() -> list:
 def build() -> dict:
     words = words_of_linear_a()
     return {"round": "r767", "post_hoc": True, **without_doubtful_pairs(words, table()),
+            "clear_readings": clear_readings(json.loads(P.CORPUS.read_text(encoding="utf-8"))),
             "each_family_once": each_family_once(words), "families_in_linear_b": in_the_archives()}
 
 
@@ -196,7 +232,10 @@ def results_lines(d: dict, fits: dict) -> list:
            f"DOUBTFUL READINGS (reports/r767/the_71_pairs.tsv): {d['doubtful']['pairs']} pairs, "
            f"{d['doubtful']['like']} of them alike",
            f"   without them: {in_a_line(d['without_doubtful_pairs'])}",
-           f"   without the words with *21F, read as QI: {in_a_line(d['without_the_words_with_21F'])}", "",
+           f"   without the words with *21F, read as QI: {in_a_line(d['without_the_words_with_21F'])}",
+           f"   clear readings alone, as registered: {in_a_line(d['clear_readings']['as_registered'])}",
+           "      without eleven words more that Younger marks and the table lacks: "
+           f"{in_a_line(d['clear_readings']['without_the_eleven'])}", "",
            "EACH FAMILY OF WORDS ONCE"]
     for rule, x in d["each_family_once"].items():
         out.append(f"   {rule}: {in_a_line(x)}")
@@ -212,6 +251,7 @@ def results_lines(d: dict, fits: dict) -> list:
     out += [f"      {name}: {say(x)}"
             for name, x in fits["languages"]["by_the_rule_and_the_share_of_clusters"].items()]
     out.append(f"   other languages, in six other ways: {say(fits['languages']['in_six_other_ways'])}")
+    out.append("   by the way of writing (WAYS in r767_two_consonants.py; no_clusters: words without such clusters)")
     return out + [f"      {way}: {say(x)}" for way, x in fits["languages"]["by_way"].items()]
 
 

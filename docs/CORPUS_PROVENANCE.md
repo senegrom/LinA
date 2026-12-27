@@ -388,7 +388,7 @@ into `data/intake/local/r746_layers`, as R743's does, and its run caches are und
 The rounds since, R747 to R763 and R765 to R767, changed no record of the corpus. Some of them
 read word lists or texts from elsewhere, through an environment variable; none
 of these is committed, and without them the committed reports stand and the
-tests that need them skip. R748, R751, R757, R761, R765 and R767 read the words of other
+tests that need them skip. R748, R751, R757, R761, R763 and R765 to R767 read the words of other
 languages in NorthEuraLex 0.9 (`LINA_NORTHEURALEX`), R754 five word lists of
 T. di Mino's kaphtor (`LINA_LEXICA`), R749 Younger's page of 2023
 (`LINA_R736_INPUTS`), and R747, R760, R761, R765 and R767 the digital texts of linearb.xyz

@@ -1340,7 +1340,7 @@ def sentences(d: dict) -> list:
                   and all(y in held["totals"] for y in (
                       "signs misread 0 of 551", "differ 2 of 189 (HT 27a, HT 113)", "printed breaks 84, of which 11"))),
          "R757 (reports/r757/held_against_the_print.tsv)"),
-        ("1", say(f"but the main results are the same without the {marked} items that J. Younger marks.†",
+        ("1", say(f"but the main results are the same without {marked} items that J. Younger marks.†",
                   the_same(k["clear"])), "R758"),
         ("1", f"comes to {u['everything_written']:,} items: numbers, single signs and words", "R747, R757"),
         ("1", f"Another {c['damaged_and_left_out']:,} items stand beside a break or hold a lost sign and are left out",
@@ -1604,7 +1604,7 @@ def sentences(d: dict) -> list:
                   [round(min(v), -2) for v in scale.values()] == [200, 1300, 2200]
                   and [round(max(v), -2) for v in scale.values()] == [300, 1600, 2200]), "R761"),
         ("4", f"With *o* apart from *u* the distance is {k['places_of_crete']['with_o_apart_from_u']}.†", "R761"),
-        ("4", say("the names of persons at Knossos that are not surely Greek are built like these places too (distance "
+        ("4", say("the names of persons at Knossos that are not surely Greek have it too (distance "
                   f"{k['places_of_crete']['persons_at_knossos']})", k["places_of_crete"]["persons_at_knossos"] < 250),
          "R761"),
         ("4", say(f"none of {k['places_of_crete']['all_sounds']['deals']:,} trials comes as near, and if only the "
@@ -1650,7 +1650,7 @@ def sentences(d: dict) -> list:
                       for a, b in ((" (R761, after its run)", ""), ("; w, j, q, d and z levelled",) * 2)
                       for q in ("Greek words", "Greek names"))), "R761, R765"),
         ("4", k["two_consonants"]["sentence"], "R767"),
-        ("4", say("The words may hold few such clusters or write them otherwise; no single word shows one, since chance "
+        ("4", say("The words may hold few or none, or write them otherwise; the count singles out no word, since chance "
                   f"gives {k['two_consonants']['expected']:.0f} of the {k['two_consonants']['like']}.",
                   k["two_consonants"]["label"] == "OPEN"
                   and k["two_consonants"]["expected"] > k["two_consonants"]["like"] / 2), "R767"),

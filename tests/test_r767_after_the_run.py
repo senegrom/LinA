@@ -72,6 +72,19 @@ class AfterTheRun(unittest.TestCase):
         x, y = self.d["all"], self.d["without_the_words_with_21F"]
         self.assertEqual((x["tested"] - y["tested"], x["like"] - y["like"]), (2, 2))
 
+    def test_the_clear_readings(self):
+        """The registered side count comes out again; the eleven words stand in it as clear ones, and one of them holds
+        a tested pair"""
+        x, y = self.d["clear_readings"]["as_registered"], self.d["clear_readings"]["without_the_eleven"]
+        before = self.registered["beside_it"]["clear readings alone"]
+        self.assertEqual([x[q] for q in ("words", "tested", "like", "others")],
+                         [before[q] for q in ("words", "tested", "like", "others")])
+        self.assertAlmostEqual(x["D"], before["D"], delta=.0006)
+        self.assertEqual((x["words"] - y["words"], x["tested"] - y["tested"], x["like"] - y["like"]), (11, 1, 1))
+        table = (ROOT / "data" / "external" / "zolden" / "underdots.tsv").read_text(encoding="utf-8")
+        self.assertNotIn("*21F-RI-TU-QA", table.replace("QI-RI", "*21F-RI"))
+        self.assertTrue(set(self.m.MARKS_MISSING) <= set(self.words))
+
     # ----------------------------------------------------------------------------------------------- families of words
     def test_families_by_hand(self):
         forms = "su-ki-ri-ta su-ki-ri-te-i-ja a-ki-ri-no"                      # ki-ri after su twice, once after a
@@ -109,7 +122,7 @@ class AfterTheRun(unittest.TestCase):
                 self.assertAlmostEqual(x["middle"], before["D"], delta=.03)
                 self.assertLessEqual(x["as_low_or_lower"], before["0.15 or less"] + 3)
         x = fits["languages"]
-        self.assertEqual(set(x["by_way"]), set(self.m.P.WAYS) - {"no_clusters"})
+        self.assertEqual(set(x["by_way"]), set(self.m.P.WAYS))
         self.assertEqual(sum(v["trials"] for v in x["by_the_rule_and_the_share_of_clusters"].values()),
                          x["by_way"]["linear_b"]["trials"])
         self.assertEqual(x["in_six_other_ways"]["trials"], sum(x["by_way"][way]["trials"] for way in self.m.P.SIX))
@@ -126,10 +139,12 @@ class AfterTheRun(unittest.TestCase):
     def test_the_numbers_in_the_record(self):
         """Section 63 has the numbers of the report"""
         text = (ROOT / "docs" / "REEVALUATION_2026_09.md").read_text(encoding="utf-8")
-        text = re.sub(r"\s+", " ", text[text.index("\n## 63. "):].split("\n## 64. ")[0])
+        text = text[text.index("\n## 63. "):].split("\n## 64. ")[0]
+        self.assertIn("\n".join(self.m.rows_for_the_record(self.fits)), text)
+        text = re.sub(r"\s+", " ", text)
         self.assertIn(re.sub(r"\s+", " ", self.registered["sentence"]), text.replace(" > ", " "))
         for x in (self.d["without_doubtful_pairs"], self.d["each_family_once"]["main"],
-                  self.d["without_the_words_with_21F"]):
+                  self.d["without_the_words_with_21F"], *self.d["clear_readings"].values()):
             self.assertIn(f"{x['like']} of {x['tested']}", text)
             self.assertIn(f"D {x['D']:.2f}", text)
 
