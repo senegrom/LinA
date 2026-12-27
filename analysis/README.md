@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r766` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r767` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -308,7 +308,7 @@ reevaluation's item D). The full corpus and 20 samples of Linear A's size are ru
 reproduced its own Linear A numbers.
 - R725 runs R528 on the in-repo Linear B lexicon.
   - Linear B shows a same-vowel excess in every sample, the footprint of its cluster spelling. Linear A shows
-    none.
+    none (over all neighbouring signs; for the clusters alone see R767).
   - Linear A's identical-onset deficit is half as strong as Linear B's.
   - Linear A lacks Linear B's avoidance of same-place onsets and repeated signs, and its word-final onsets are
     less selective than Linear B's.
@@ -1818,6 +1818,12 @@ minutes; `--local` needs lists that are not in the repository (`LINA_R765_LISTS`
 inscriptions on vessels are in the language of the accounts, which it cannot, and puts three older numbers of Linear A on a
 scale of known lists. It reads no word of Linear A. It takes a few minutes; `--local` needs the lists of
 `LINA_R765_LISTS`.
+
+`r767_two_consonants.py` (registered, pinned by its hash) asks whether Linear A writes a stop before *r* or *s* with the
+vowel of the next syllable, as Linear B does. Its one run has been made (OPEN); `--known-case` makes the known cases again
+in some minutes and needs `LINA_LINEARB_JS` and `LINA_NORTHEURALEX`. `r767_after_the_run.py` (post hoc) counts without
+doubtful readings and with each family of words once, and asks what the number fits; it takes some seconds, with
+`--local` some minutes.
 
 ## Cretan Hieroglyphic legacy guard
 

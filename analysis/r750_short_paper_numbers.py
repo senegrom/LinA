@@ -1126,6 +1126,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r761, after = report("r761/words_and_towns.json"), report("r761/after_the_run.json")
     regions = report("r763/places_by_region.json")
     r766 = report("r766/one_language_or_several.json")["local trials"]["archives"]
+    r767 = report("r767/two_consonants.json")
     r763 = regions["known_cases"]
     trials = {region: [v["right"] for q, v in regions["for_linear_a"].items() if q.startswith(f"{region}: moved")]
               for region in ("Crete", "mainland of Greece")}
@@ -1208,6 +1209,8 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
                 "Akkadian of scholars", "Akkadian as inflected", "Sumerian (ePSD2)", "Sumerian (Wiktionary)")),
             *(f"Hittite, 75% names | {front}" for front in (
                 "Hittite (Wiktionary), in Hattic's lengths", "Hittite (Sturtevant), in Hattic's lengths", "Hattic")))},
+        "two_consonants": {"sentence": r767["in_the_paper"], **{q: r767["decides"][q] for q in (
+            "label", "tested", "like", "expected")}},
         "accounts_of_knossos": {"recognised_as_greek": r765["accounts_as_they_stand"]["Knossos"]["as it is"],
                                 "sorted_lists": [v["as it is"]["recognised"] for v in
                                                  r765["greek_in_sorted_lists"].values()],
@@ -1646,6 +1649,11 @@ def sentences(d: dict) -> list:
                   all(alone[f"Linear A's accounts{a}"][q] > alone[f"Knossos, as they stand{b}"][q][2]
                       for a, b in ((" (R761, after its run)", ""), ("; w, j, q, d and z levelled",) * 2)
                       for q in ("Greek words", "Greek names"))), "R761, R765"),
+        ("4", k["two_consonants"]["sentence"], "R767"),
+        ("4", say("The words may hold few such clusters or write them otherwise; no single word shows one, since chance "
+                  f"gives {k['two_consonants']['expected']:.0f} of the {k['two_consonants']['like']}.",
+                  k["two_consonants"]["label"] == "OPEN"
+                  and k["two_consonants"]["expected"] > k["two_consonants"]["like"] / 2), "R767"),
         ("4", say("With A-TI-KA, on a roundel from Zakros whose division into words is disputed, or SA-MA-DA, which "
                   "Montecchi thinks possible on HT 88, it would be "
                   f"{word(single['with A-TI-KA']['words'])} (p = {single['with A-TI-KA']['p']:.3f} and "

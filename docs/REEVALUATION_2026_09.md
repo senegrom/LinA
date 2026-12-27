@@ -1184,7 +1184,8 @@ and 20 samples of Linear A's size, after the round has reproduced its own Linear
 (eddbb0b, 768cfd9) before their Linear B runs.
 
 The phonotactics separate the scripts. Linear B has a same-vowel excess in every sample, the footprint of its rule
-of writing a consonant cluster with the following vowel. Linear A has none. R528's "no vowel harmony" is therefore
+of writing a consonant cluster with the following vowel. Linear A has none (over all neighbouring signs; where the rule
+leaves its mark it is open: R767, §63). R528's "no vowel harmony" is therefore
 a powered negative against an effect of Linear B's size. Both scripts avoid identical onsets in adjacent
 syllables, but Linear B far more (0.35 of chance against 0.65). Linear B also avoids same-place onsets and
 repeated signs, where Linear A avoids neither. Linear A's word-final onsets are less selective than in any Linear B
@@ -1199,7 +1200,7 @@ Together with R687 (alternation structure, LA ≈ LB), R690 and R707 (the final-
 structured) and R692 (the directional entropy, LA lacking LB's asymmetry), the reference is now in place for the
 programme's structural statistics. The picture is consistent. Linear A was written with the same kind of
 standardised syllabic orthography as Linear B, but its sign sequences do not look like Linear B's writing of
-Greek: no same-vowel spelling footprint, weaker onset dissimilation, and no suffixal-inflection edges.
+Greek: no same-vowel surplus over all neighbouring signs (see §63), weaker onset dissimilation, and no suffixal-inflection edges.
 
 ## 23. Davis's Hieroglyphic–Linear A test against known answers (R727)
 
@@ -7320,8 +7321,8 @@ was known.
 
 **What it says.** Read with Linear B's sounds and without the last sign, the words of the accounts use consonants and
 vowels in the same shares as the names of Cretan places, and Greek is far away. That supports the sounds as a set, and
-the old view that these places have their names from the language of the accounts or from one built like it. It names
-no language, does not exclude a close relative or some admixture, and does not show that the words are names of places.
+the old view that these places have their names from the language of the accounts or from one built like it. *(Added with
+R767, §63: the count does not see which sounds follow each other.)* It names no language, does not exclude a close relative or some admixture, and does not show that the words are names of places.
 *(Added with R765, §61: by all four tables "not like Greek" hangs on how *e* and *o* were written; by the consonants
 alone Linear A's accounts are not like those of Knossos either way.)*
 
@@ -7612,3 +7613,82 @@ that one list is tried again and again. R702 read an older corpus by other rules
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*
+
+## 63. How does Linear A write two consonants in a row? (R767, registered)
+
+A syllabary has no sign for a consonant alone. Linear B and, as a rule, the syllabary of Cyprus write a stop before *r*
+(or *l*) and before *s* with the vowel of the next syllable, *ti-ri-po* for tripos, so that two neighbouring signs have
+the same vowel more often than by chance. Do the words of Linear A show this mark?
+
+**Who asked before.** B. Davis (2026, 5) holds that Minoan had such clusters, and that the way Linear A writes them
+"will form an important part of any eventual decipherment"; his section on it (220–224) was not at hand. G. Goi (2026)
+and this project (R418, R528; R725, registered) had counted like vowels over *all* neighbouring signs: 1.3 to 1.4 times
+chance in Linear B, 1.0 in Linear A. R528 asked this very question in June 2026, without a chance level.
+
+**The test** (`docs/R767_TWO_CONSONANTS_REGISTRATION.md`). The design, the program, its known cases and a sentence for
+every outcome were fixed in commit d247173. The design was put on GitHub alone, 13 seconds before the one run (27
+December 2026, 01:12:42 and 01:12:55 UTC). Tested are the pairs of a stop (*p, t, k, q, d*) and then *r* or *s*: 71 in
+the 541 words of texts of every kind, the last sign left out. K is the surplus of like vowels, from 0 (chance) to 1
+(all pairs alike), and D is this K less that of 221 other pairs of signs. The answer is yes from D 0.30 on, if p is
+below 0.01, and no up to 0.05. Samples of this size from the tablets of Knossos and Pylos get a yes in 89 and 90 of 100
+cases and never a no; words of other languages, written in six other ways, get a yes in 1 and a no in 60 to 64.
+
+**The outcome: OPEN.** The sentence that had been fixed for it:
+
+> Linear B and the syllabary of Cyprus as a rule write a stop before r or s with the vowel of the next syllable, so
+> that the two signs often have the same vowel. In the words of Linear A, read with Linear B's sounds and without their
+> last sign, 26 of 71 such pairs of signs do; chance gives 18 (p 0.0157, one-sided). On a scale from 0 (chance) to 1
+> (all pairs alike) that is 0.15, against 0.03 for pairs of other signs. The difference, 0.12 (95% −0.03 to 0.27), is
+> in known languages written by this rule about the share of such pairs that stand for two consonants in a row; the
+> archives of Linear B have 0.41 to 0.43. Whether the words of Linear A follow this rule could not be decided (a count
+> fixed beforehand: yes from 0.30 on if p is below 0.01, no up to 0.05). As many such clusters as in the archives of
+> Linear B, written by this rule, are unlikely: of 100 samples of this size from the tablets of Knossos and Pylos fewer
+> than 1 give 0.15 or less, and 1 to 2 if the signs of a tenth of the text have wrong values. With p, t and k alone (q
+> and d need not have been stops) the difference is 0.16 (45 pairs), in the words of the accounts alone 0.07 (49
+> pairs).
+
+The lead had expected a no (60 of 100; for OPEN 32).
+
+**After the run** (`analysis/r767_after_the_run.py`, post hoc). Two reviewers counted from the text of the registration
+before they opened the program. One came to every number, the other to the same pairs but for a word below a broken
+line (DA-RO-PA, HT 38). Both met a point that the registration leaves out: *21F, as the corpus writes it, is read as
+QI. The program says so. (Without the two words with it 24 of 69 are alike, chance gives 17.1, D 0.10.) The outcome
+does not hang on single readings: without the 16 pairs that hang on a doubtful sign, division or word
+(`reports/r767/the_71_pairs.tsv`) 20 of 55 are alike, by chance 14.2 (D 0.11). Nor does it hang on forms of one word,
+such as SU-KI-RI-TA and SU-KI-RI-TE-I-JA: with each such family counted once it is 23 of 64, by chance 16.1 (D 0.12;
+the same rule takes the archives of Linear B to 0.32 to 0.36).
+
+**What a surplus of 0.12 fits.** So many of 100 trials of Linear A's size have a D between 0.09 and 0.16 (post hoc; the
+middle of the languages' trials is about the share of the pairs that stand for two consonants):
+
+| written by Linear B's rule | |
+|---|---:|
+| the tablets of Knossos, of Pylos | 0, 0 |
+| with a tenth of the text misread | 3, 3 |
+| with a fifth | 9, 8 |
+| with a third | 21, 17 |
+| other languages, two consonants in 30% of the pairs or more | 0.6 |
+| in 15 to 30% | 24 |
+| in fewer | 22 |
+| **other languages, written in six other ways** | 14 (8 to 17) |
+
+So it fits few clusters written by the rule about as well as clusters written in another way, and hardly many clusters
+written by it, unless a good part of the sound values were wrong: "unlikely" in the sentence holds if a tenth of the
+text is misread; with a fifth 9 to 11 of 100 samples have 0.15 or less, with a third 24 to 27.
+
+**What it does not say.** *No single word is shown to hold a cluster:* chance gives 18 of the 26 like pairs. *It does
+not take back §58.* That count compares how often each consonant and each vowel occurs, and not which follow each
+other; so "built like the names of Cretan places" was too wide, and the front pages now speak of the same mixture of
+sounds. Here 9 of the 14 pairs of the 77 places are alike (by chance 4.7) and 17 of the 49 of the accounts (12.5): too
+few to say whether the two differ. *Nor does 0.12 put Linear A between two languages:* lists of Greek alone, in Linear
+B, have 0.14 (names of persons at Pylos) to 0.47 (words of the accounts).
+
+**Weak spots.** The count takes *q* and *d* for stops. The printed list names one word of each front (KI-RI-SI stands
+for KI-RI-TA₂ too, KI-RE-TA₂ for KI-RE-ZA, KU-RU-KU for KU-RU-MA). Of the 71 pairs 50 were looked at in the printed
+edition, the others in J. Younger's marks. These lack a dot of the edition (under RI on HT 23a), so that our table of
+doubtful signs is not complete either.
+
+**What could decide it.** More texts; or names whose sounds are known from elsewhere and hold such a cluster. The only
+one at hand is SU-KI-RI-TA, probably Sybrita, and SigLA reads it SU-KI-RA-TA.
+
+*Nothing here gives a value to a sign or a meaning to a word.*

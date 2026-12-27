@@ -30,13 +30,13 @@ made them.) No specialist has checked the work.
   external-evidence and controlled follow-up work `r617`–`r686` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Reevaluation and follow-up rounds:** `r687`–`r691` are the September 2026
-  reevaluation, and `r692`–`r766` are its follow-up rounds (`r722` was never
+  reevaluation, and `r692`–`r767` are its follow-up rounds (`r722` was never
   used). Each round is documented in
   [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
-- **`r757` is the last number and not a count.** `analysis/` holds files of 270
-  rounds. 481 older scripts that no current statement rests on were removed on
+- **`r767` is the last number and not a count.** `analysis/` holds files of some
+  280 rounds. 481 older scripts that no current statement rests on were removed on
   25 September 2026 (`r714`); git's history has them, before commit 364c7df.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.

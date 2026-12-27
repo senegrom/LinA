@@ -1,7 +1,7 @@
-"""The design, the script and the result of the registered rounds R751, R753 and R761 are the ones that were stored:
-the first two in the commits 86db499, 0110dfa and 3689db6, before the runs, the results after them. (The tests of R744,
-R745 and R748 hold their own files.) A round may not change what it was registered with, and its result is not made
-again on a later corpus."""
+"""The design, the script and the result of the registered rounds R751, R753, R761 and R767 are the ones that were
+stored: the first two in the commits 86db499, 0110dfa, 3689db6 and d247173, before the runs, the results after them.
+(The tests of R744, R745 and R748 hold their own files.) A round may not change what it was registered with, and its
+result is not made again on a later corpus."""
 import hashlib
 import unittest
 from pathlib import Path
@@ -40,6 +40,20 @@ HELD = {
         "2b8c69982f0a52e6c22a2094c0cd94bd21f73b76abc1a4566940e450a90e5f03",
     "analysis/r761_words_and_towns_results.txt":
         "382ee69cd5451f8b434ae64c3acadb8ffc715aaac110c4dc816b58124f29b98b",
+    "docs/R767_TWO_CONSONANTS_REGISTRATION.md":
+        "f31c2b7d18eaecf6465e5b38155f267c91bd7ff68d2f9482b9c74041a4223113",
+    "analysis/r767_two_consonants.py":
+        "bdf135d0fd9b302832b9313041e5fe564e3bbd051a7c0e623749d57fcbef0758",
+    "reports/r767/known_cases.json":
+        "64e7ae92eb60dad874a20bdf068c39c69207e178b02184f2acde3841a7a0ac73",
+    "reports/r767/known_cases.txt":
+        "ee8ee712b370f2078f887870f568f29a364690bac874bac520876ee150fdc3b9",
+    "reports/r767/living_languages.tsv":
+        "0320f42c9f6cf3b7f1f1ee88720b4cceaac718701066e04714665ddaf1a40597",
+    "reports/r767/two_consonants.json":
+        "7ee9dffa476f906a147c92daa6d1116db5a24671a863f4d00dda04fa7b256392",
+    "analysis/r767_two_consonants_results.txt":
+        "dedf93f7cbc9a6a54eb65c140d69e498bde310d433da08c314764681c1a6489a",
 }
 
 

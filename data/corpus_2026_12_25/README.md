@@ -73,7 +73,7 @@ strokes stands for at least four, which the edition draws but neither transcribe
   takes over from earlier reports: the older version or an earlier state of it. They are not made again on this one.
 - The other rounds up to R762: as each of them says, the older version, an earlier state of it or the digital text
   before our corrections.
-- The counts of `PAPER.md`, from 25 December 2026 on: this version.
+- R767, the counts of `PAPER.md` from 25 December on: this version.
 
 ## Credit and terms of use
 
