@@ -8,6 +8,8 @@ the rule and the sentences for every outcome.
 |---|---|---|
 | `hands.tsv` | every tablet of Linear A to which an editor gives a hand: its hand in each list, building and room; no goods and no text | the lists named below |
 | `known_cases.json` | what the count gives for made-up offices and for samples of Linear B; counts only | the program, with `--known-case` |
+| `scribes_and_goods.json` | the one run, 28 December 2026: the counts that decide, those beside them, and every hand with its tablets and their goods | the program, with `--registered` |
+| `after_the_run.json` | what the outcome rests on, counted after the run | `analysis/r772_after_the_run.py` |
 
 A *hand* is a scribe whom the editors tell from others by the writing. Nobody signed a tablet.
 

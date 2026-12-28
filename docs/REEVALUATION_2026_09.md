@@ -6479,6 +6479,11 @@ Linear B's lists of people with grain and figs, where the answer is known.
     access), rests on an examination of 22 tablets and many sealings, and prints F. Halbherr's drawing of HT 53 of
     1903, which shows more than the edition could read. The corpus has been held against it in single places only.
     Whether a round is made of it is for the user to decide.
+17. *Like pairs. Added on 2026-12-28 (R772, §68).* Of nine pairs of tablets of one hand at Haghia Triada eight share a
+    good, more than chance gives, while larger hands hardly show it. B. Montecchi (2019, 96) names eight pairs alike in
+    matter, form and find place, and takes HT 16 and 20 for pages of one document (202). Were such pairs written on one
+    occasion? Where they lay, how they are laid out, and whether one goes on where the other ends could tell. Seen: the
+    goods and hands of all these tablets.
 
 ## 47. Words in both scripts (R751, registered)
 
@@ -8035,5 +8040,117 @@ The 25 come from 11 branches, six of them Niger-Congo. Of §66's seven ancient l
 is partly a prefix there. How messy our list is, is a guess. **Seen of Linear A** beforehand: some twenty words in A-
 known from print, and one sentence of `PAPER_admin_system.md` (R461) that calls one beginning in A- frequent. No table
 of these signs was opened. (For R770 a reviewer had read R523's.)
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
+## 68. Did the scribes of Haghia Triada have fields of their own? (R772, registered)
+
+In the palaces of Linear B many scribes wrote about one matter, one about sheep, another about cloth. Was it so at
+Haghia Triada? Nobody signed a tablet, but editors tell the writers apart by their writing and call each a *hand*. If
+two tablets of one hand name the same goods much more often than chance gives, the scribes kept to a matter. The answer
+in short: such tablets are more alike than chance gives, but much less than at Knossos, and by the rule that was fixed
+beforehand even this is not certain.
+
+**Who said what before.** B. Montecchi (2019) answers no from reading the tablets: the scribes were no "professionisti
+specializzati" (81), and the same persons "sembrano occuparsi di prodotti diversi" (92). Montecchi also names eight
+pairs of tablets alike in matter, form and find place (96), six of them of one hand, and finds never more than two such
+tablets (209, 337). J. Younger's home page (2023) says that most scribes did not specialise, "except perhaps Hand 9
+recording people" (after I. Schoep 2002, 167 and 199, not at hand). We found this sentence only after the run, so that
+the registration does not have it. In Linear B, says T. G. Palaima after J.-P. Olivier, all but two of the 41 principal
+scribes of Knossos had a field, while at Pylos at least ten wrote about more than one.
+
+**The test** (`docs/R772_SCRIBES_AND_GOODS_REGISTRATION.md`). Two tablets are of one hand only if both L. Godart
+(GORILA V) and P. Militello (1989) say so; the two lists differ, and the choice between them could decide the outcome.
+W is how often a tablet shares a known good, or people, with the others of its hand. C is the same if the hands are
+dealt anew among the tablets of each building. E = (W − C) / (1 − C) is 0 for chance and 1 for always, and p says how
+often dealing gives as much. The line was p 0.01, with all hands and once more without hands 9 and 6, of which
+something was known beforehand. The design, the program, its known cases and a sentence for every outcome were fixed in
+commit d69caaf; the design was put on GitHub alone, eight seconds before the one run (28 December 2026, 05:18:11 and
+05:18:19 UTC).
+
+**The outcome: HANGS_ON_TWO_HANDS.** The sentence that had been fixed for it:
+
+> Editors tell the writers of unsigned tablets apart by their writing and call each a hand. Here two tablets of Haghia
+> Triada are of one hand only if both L. Godart (GORILA V) and P. Militello (1989) say so. Such tablets share a known
+> good (or people) in 65 of 100 cases, and in 46 if the hands are dealt anew among the tablets of each building (49
+> tablets; E = 0.35, where 0 is chance and 1 always; dealing gives as much in 26 of 10,000 trials). On tablets of three
+> lines or more it is 80 and 23 at Knossos, 65 and 32 at Pylos. That is more than chance, but only with two hands, 9
+> and 6, of which something was known. Without them it is 68 and 53, and dealing gives as much in 380 of 10,000 trials;
+> under 100 was needed. Perhaps too few tablets are left. B. Montecchi holds that the scribes were no specialised
+> professionals and seem to have dealt with different products (2019, 81 and 92). Of training and profession the count
+> says nothing. Half of the tablets have no hand, and hands are judgements of editors who knew the contents.
+
+The lead had expected OPEN (a chance of 28 in 100; for this outcome 20).
+
+**What has to stand beside the sentence** (`analysis/r772_after_the_run.py`, post hoc). Two reviewers counted the run
+again with programs of their own and came to the same numbers. What they found besides was counted once more:
+
+- *The label's name promises too much.* Hands 9 and 6 do not carry the likeness: they bring 3 of 100 of the surplus of
+  W over C. Without them the count loses 12 of its 49 tablets, and chance rises from 46 to 53, since most lists of
+  people are gone and grain stands on most of what is left in the Casa del Lebete. If other whole hands with twelve
+  tablets together are left out, the count misses its line in 39 of 100 cases as well, so that its failure says little
+  of these two. If all tablets stay in the deal and only the pairs of the other hands are counted, it is 68 and 43 (p
+  0.003).
+- *The likeness lies in the small hands.* Of nine hands with two tablets eight share a good (89 and 46, p 0.008). The
+  six hands with three or more have 50 and 45 (p 0.28). Each of the three lists of hands, Militello's, Godart's and
+  Montecchi's, shows the same. Montecchi had put three of the eight pairs together: HT 16 and 20 (for Montecchi, 202,
+  pages of one document), HT 93 and 102, HT 114 and 121.
+- *It is not one house against the other.* E is 0.11 in the villa and 0.58 in the Casa del Lebete. But in made-up
+  offices whose scribes behave alike in both houses the gap is as wide in 14 to 26 of 100.
+
+**What such a result fits.** We made offices with our 49 tablets, their hands and buildings, and goods drawn by a rule.
+The table says how many of 100 come out as strongly as ours, and how many as weakly. The last column counts those in
+which the likeness lies in the small hands alone (E 0.6 or more there, 0.2 or less in the others). Two numbers are
+those of two stacks from which the goods were drawn.
+
+| office | as strong as ours or stronger | as weak or weaker | in the small hands alone |
+|---|---:|---:|---:|
+| nobody has a field | 0 | 100 | 0 to 2 |
+| each scribe keeps to one matter in a third of the tablets | 1 to 2 | 98 to 99 | 2 to 4 |
+| in half | 10 to 14 | 86 to 90 | 5 to 7 |
+| in two thirds | 47 to 48 | 52 to 53 | 5 to 7 |
+| in four fifths | 86 to 87 | 13 to 14 | 3 |
+| in all tablets | 100 | 0 | 0 |
+| a quarter of the scribes have a field, the others none | 12 to 13 | 87 to 88 | 4 to 5 |
+| half of the scribes | 54 to 55 | 45 to 46 | 8 to 9 |
+| three quarters of the scribes | 93 to 94 | 6 to 7 | 4 |
+| only hands 9 and 6 have a field | 4 to 8 | 92 to 96 | 0 |
+| nobody has a field, but two tablets in a row are about one matter | 72 to 76 | 24 to 28 | 53 to 56 |
+| three in a row | 97 to 98 | 2 to 3 | 20 to 22 |
+| each scribe writes only lists of people or only lists of goods | 66 to 80 | 20 to 34 | 3 |
+| nobody has a field, but editors join tablets that share a good twice as easily | 44 | 56 | – |
+
+So with all hands counted chance alone does not fit, nor does a field in all tablets. Fields as clear as at Knossos do
+not fit either: of samples of like tablets from there 95 of 100 have E 0.63 or more, against our 0.35 (at Pylos 0.32 or
+more). What fits is a field for a part of the tablets or for some of the scribes; or no field, but two tablets written
+one after the other about one matter; or editors who went by the goods. The count cannot choose among these. That the
+likeness lies in the small hands speaks for the second, but this was seen first and asked afterwards.
+
+**Held against the print.** A reviewer compared all 57 tablets with the edition. Of the 104 goods 99 stand and five are
+doubted: people on HT 128 (GORILA V, 176, has a syllable there) and on HT 58, a vessel on HT 82, animals on HT 112 and
+on HT 20. Without the five it is 59 and 42 (p 0.005), and without the two hands 65 and 51 (p 0.04): the same label.
+
+**Weak spots.**
+
+- *Signs that nobody understands.* If they count as goods as well, \*304 above all, the count passes its line without
+  the two hands too (68 and 47, p 0.001). That was asked after the run and has no weight, but it shows how much hangs
+  on what we can read.
+- *The corpus.* HT 16 and HT 20 share cloth only since the correction of 25 December (R764). On the corpus before it E
+  is 0.31 and the label the same.
+- *The rules.* In two places the program reads otherwise than the text of the registration says: on HT 115 animals
+  should count as well, and on HT 128 people should not. By the letter it is 63 and 45 (p 0.004), with the same label.
+- *The hands.* Militello's list is known to us from Younger's page only, and GORILA V gives no reasons for Godart's. 57
+  of the 151 tablets have a hand in both lists; "half of the tablets have no hand", in the sentence, is true of
+  Militello's alone. Hands can be compared only on signs that both tablets have, and sometimes that is the sign for a
+  good (Montecchi 67, on HT 18 and 116).
+
+**What it does not say.** Not that these scribes had fields, and not that they had none. Nothing of training or
+profession, which is what Montecchi denies. Nor that hand 9 was the scribe for people and hand 2 the one for grain: the
+table of hands and goods, in the results of the run, invites this, but it was read after the run, and grain stands on
+18 of the 31 tablets of the Casa del Lebete anyway.
+
+**What could decide it.** Whether the like pairs were written on one occasion, as Montecchi thinks of HT 16 and 20.
+Where the tablets lay, how they are laid out and whether one goes on where the other ends could tell. That has not been
+asked.
 
 *Nothing here gives a value to a sign or a meaning to a word.*

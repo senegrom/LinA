@@ -1129,6 +1129,8 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r767, r768 = report("r767/two_consonants.json"), report("r768/fractions_by_goods.json")
     r769 = [y[n] for y in report("r769/trials.json")["runs"].values() for n in ("382", "64")]
     r770 = report("r770/beginnings_and_ends.json")
+    r772, after772 = report("r772/scribes_and_goods.json"), report("r772/after_the_run.json")
+    knossos = next(r for r in report("r772/known_cases.json")["long_tablets"]["rows"] if r["case"].startswith("Knossos"))
     r763 = regions["known_cases"]
     trials = {region: [v["right"] for q, v in regions["for_linear_a"].items() if q.startswith(f"{region}: moved")]
               for region in ("Crete", "mainland of Greece")}
@@ -1215,6 +1217,9 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
             "label", "tested", "like", "expected")}},
         "beginnings_and_ends": {"sentence": r770["in_the_paper"], "label": r770["decides"]["label"],
                                 "E": r770["decides"]["E"]},
+        "hands_and_goods": {"sentence": r772["in_the_paper"], "label": r772["decides"]["label"],
+                            "knossos": [round(100 * knossos[q]) for q in "WC"], "small_and_large_hands": [
+                                x["E"] for x in after772["small_and_large"]["the agreed hands"].values()]},
         "fractions_by_goods": {"p": r768["linear_a"]["dry_and_liquid"]["all"]["p"], "found_in_linear_b": [
             v["found_of_100"]["as they are"] for v in r768["linear_b"].values()]},
         "later_stage_found": {q: [min(v), max(v)] for q, v in {
@@ -1740,6 +1745,13 @@ def sentences(d: dict) -> list:
         ("4", f"In {last['as_much_or_more']} of {last['languages']} other languages, written as Linear B would write "
               "them, the last vowel stands out as much if the two shares are subtracted, in "
               f"{last['as_much_or_more_by_the_ratio']} if they are divided.†", "R757"),
+        ("2", k["hands_and_goods"]["sentence"], "R772"),
+        ("2", "On like tablets at Knossos it is {} and {} (R772, fixed beforehand).".format(
+            *k["hands_and_goods"]["knossos"]), "R772"),
+        ("2", say("The likeness lies in hands with two tablets;†",
+                  k["hands_and_goods"]["small_and_large_hands"][0] > 0.6
+                  and k["hands_and_goods"]["small_and_large_hands"][1] < 0.2), "R772"),
+        ("2", "who suspects, with Schoep 2002, a specialist only in hand 9, for people", "R772"),
         # ------------------------------------------------------------------------- 4, vessels, places, the formula
         ("4", say(f"{word(vessels['fit'])} of the {word(vessels['of'])} find a match among a hundred Akkadian words "
                   "that a dictionary explains by a vessel, but a hundred other Akkadian nouns match "

@@ -68,7 +68,7 @@ notes stay theirs.
 - **The field `scribe`** is that of lineara.xyz. Three-digit numbers are cut in it ('HT Wa Scribe 10' stands for 100,
   101 and 103 to 107, 'HT Wc Scribe 10' and '11' for 108 to 111), five roundels of Khania have 'H Wc Scribe 54' for
   'KH Wc Scribe 54', and about 75 records have none where J. Younger names one. Counts by scribe should not be made
-  from it.
+  from it; `reports/r772/hands.tsv` has the lists of the editors for the tablets.
 - **The fields `imageRightsURL` and `imageRights`** are those of lineara.xyz. 324 of the 1,468 links to GORILA open
   another page than the record's, mostly the page before; the right ones are in pull request 14 at mwenge/lineara.xyz
   (nearly all in commit 6). The photographs of KN Zg 57a and 58 are by Ph. Sapirstein (the field has "Saperstein");

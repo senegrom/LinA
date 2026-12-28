@@ -26,7 +26,7 @@ MONTHS = {"September", "October", "December"}
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
                       r"|22 December|of 25 (?:and 26 |to 2[78] )?December(?: 2026)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 771|[Ss]ection \d"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 772|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -137,7 +137,8 @@ class ShortPaper(unittest.TestCase):
             ("Corazza", "2021"),
             ("Davis", "2013"), ("Davis", "2025"), ("Dellert", "2020"), ("Duhoux", "1978"), ("Duhoux", "2001"),
             ("Firth", "2016"), ("Freo", "2024"), ("Godart", "1984"), ("Gordon", "1966"), ("Gurdzhi", "2026"),
-            ("Hallager", "1996"), ("Hooker", "1975"), ("Killen", "1969"), ("Mino", "2026"), ("Montecchi", "2019"),
+            ("Hallager", "1996"), ("Hooker", "1975"), ("Killen", "1969"), ("Militello", "1989"), ("Mino", "2026"),
+            ("Montecchi", "2019"),
             ("Packard", "1974"), ("Palaima", "1994"),
             ("Palmer", "1995"), ("Pope", "1960"), ("Schoep", "1999"), ("Schoep", "2002"), ("Schoep", "2025"),
             ("Steele", "2017"), ("Tsirkas", "2026"), ("Weingarten", "1987"), ("Zolden", "2026")])
@@ -601,6 +602,7 @@ class ShortPaper(unittest.TestCase):
                  ("committed/two_consonants/label", "NO_TRACE", "or write them otherwise"),
                  ("committed/two_consonants/expected", 9.4, "singles out no word"),
                  ("committed/beginnings_and_ends/E", -0.38, "articles or frequent name parts"),
+                 ("committed/hands_and_goods/small_and_large_hands", [0.4, 0.3], "lies in hands with two tablets"),
                  ("committed/one_tablet/missed_in_lists_of_persons", [0.4, 0.9, 1.0], "nor do lists of persons alone"),
                  ("committed/corrected_since_it_was_held_against_the_print", [], "one is corrected now"),
                  ("committed/counted_or_measured/known_case/COUNTED/goods/cloth", [4, 0], "Cloth is in neither group"),

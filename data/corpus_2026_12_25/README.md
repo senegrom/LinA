@@ -2,7 +2,7 @@
 
 `linear_a_2026_12_25.json` is the corpus of [`data/corpus_current/`](../corpus_current/README.md) with 26 changes in 24
 of its 1,721 records. The older version stays beside it as it is, byte for byte, because registered tests were made on
-it. The fields, the tokens and the marks are the same in both, and the older README explains them.
+it. Fields, tokens and marks are the same in both; the older README explains them.
 
 **Why.** In round R762 (`docs/REEVALUATION_2026_09.md`, section 56) the corpus was held against B. Montecchi's book
 *Contare a Haghia Triada* (Rome 2019). In 24 rows of the register (`reports/r762/montecchi_2019_readings.tsv`, class A)
@@ -74,7 +74,7 @@ strokes stands for at least four, which the edition draws but neither transcribe
   takes over from earlier reports: the older version or an earlier state of it.
 - The other rounds up to R762: the older version, an earlier state of it or the digital text before our corrections, as
   each says.
-- R767, R770, the counts of `PAPER.md` from 25 December on: this version.
+- R767, R770, R772, the counts of `PAPER.md` from 25 December on: this version.
 
 ## Credit and terms of use
 

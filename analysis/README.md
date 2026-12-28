@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r771` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r772` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1842,6 +1842,12 @@ asks what the value hangs on and which known lists have one like it; it takes so
 prefix from a mere first sound. They seldom do, and so they were not counted after Linear A's A-. It reads no word of
 Linear A. It prints the report in a second; `--local` makes the trials (three to four minutes, or part by part) and
 needs `LINA_R770_LISTS`.
+
+`r772_scribes_and_goods.py` (registered, pinned by its hash) asks whether two tablets of one hand at Haghia Triada name
+the same goods more often than chance gives. Its one run has been made (HANGS_ON_TWO_HANDS; the name promises more than
+the count shows, see section 68); `--known-case` makes the known cases again in some minutes and needs
+`LINA_R772_DAMOS` and `LINA_LINEARB_JS`. `r772_after_the_run.py` (post hoc) asks what the outcome rests on and which
+made-up offices come out like it; it takes half a minute.
 
 ## Cretan Hieroglyphic legacy guard
 
