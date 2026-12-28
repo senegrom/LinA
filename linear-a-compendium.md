@@ -278,7 +278,7 @@ What can be inferred from the script and its patterns:
 | **Morphology** | Agglutinative — copious use of prefixes and suffixes |
 | **Word order** | Verb-Subject-Object (VSO), like ancient Egyptian (Brent Davis, *Kadmos* 52, 2013). OVS has also been proposed. |
 | **Vowel system** | Possibly a three-vowel system (/a/, /i/, /u/); vowel frequencies: a = 39.3%, i = 25.7%, u = 18.1%, e = 14%, o = 2.9% — inconsistent with Indo-European or Afroasiatic |
-| **Affixation** | Significant prefixing — rules out PIE as a parent language (Davis) |
+| **Affixation** | Significant prefixing — rules out PIE as a parent language (Davis); whether there are prefixes is open by this project's count (R770) |
 | **Inflection** | Regular grammatical inflection observed in libation formula variants |
 | **No word-internal vowel alternation** | Rules out Afroasiatic verbal inflection patterns |
 

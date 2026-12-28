@@ -24,7 +24,7 @@ CITED = re.compile(r"\b([A-Z][a-zß]+)(?: and (?:others|[A-Z][a-zß]+))? \(?((?:
 MONTHS = {"September", "October", "December"}
 # what looks like a count in the paper's text and is none: tablets, signs, rounds, dates, works, sections
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
-                      r"|22 December|of 25 (?:and 26 |to 27 )?December(?: 2026)?|corpus_2026_12_25"
+                      r"|22 December|of 25 (?:and 26 |to 2[78] )?December(?: 2026)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
                       r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 770|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)

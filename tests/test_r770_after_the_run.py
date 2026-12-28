@@ -3,6 +3,7 @@ report comes from the committed program; the registered outcome stands unchanged
 import importlib.util
 import itertools
 import json
+import math
 import os
 import random
 import re
@@ -136,6 +137,25 @@ class AfterTheRun(unittest.TestCase):
         for key in ("E_without_them", "E_with_it"):
             self.assertLess(abs(x[key] - self.d["E"]), .02)
 
+    def test_a_pair_that_davis_names(self):
+        """KI-DA-RO is a word of the corpus, A-KI-DA-RO is not; with it there is one pair more at the front"""
+        x, pairs = self.d["a_pair_of_davis"], self.registered["pairs"]
+        self.assertEqual((x["KI-DA-RO_is_there"], x["A-KI-DA-RO_is_there"]), (True, False))
+        self.assertEqual(x["with_it"], [pairs["front"] + 1, pairs["end"]])
+        self.assertEqual(x["with_it_and_without_the_cup"], [pairs["front"] - 1, pairs["end"]])
+        few = self.m.a_pair_of_davis({w: set() for w in words_of("ki-da-ro sa-sa-ra-me a-sa-sa-ra-me ki-da-ro-ta")})
+        self.assertEqual((few["with_it"], few["with_it_and_without_the_cup"]), ([2, 1], [1, 1]))
+
+    def test_the_sign_a_itself(self):
+        """Two of four words begin with A by the reading rules, one of them with the sign A itself"""
+        raw = ["a-ra-ta", "au-ra-ta", "a3-ra-te", "ta-ra-te", "te-ra-te"]
+        words = [w for w in dict.fromkeys(map(self.m.P.plain, raw))]
+        self.assertEqual(len(words), 4)                                              # a-ra-ta and au-ra-ta are one word
+        self.assertEqual(self.m.in_a(words), 50)
+        self.assertEqual(self.m.a_alone(raw, words), 25)
+        for name, share in self.d["with_the_sign_A_itself"].items():
+            self.assertLessEqual(share, self.d["two_ends"][name]["of_100_words"], name)
+
     # ----------------------------------------------------------------------------------------------- the known lists
     def test_what_fits_goes_with_the_registered_cases(self):
         """The lists by name have together the share that the registered table gives"""
@@ -143,6 +163,8 @@ class AfterTheRun(unittest.TestCase):
         for kind, some in self.d["what_fits"]["as_high"].items():
             n = len(self.m.P.lists_of(self.known, kind, self.m.P.WITHOUT))
             self.assertAlmostEqual(sum(some.values()) / n, standing[kind][self.m.P.WITHOUT], delta=.05)
+        for kind, some in self.d["what_fits"]["little_inflection"].items():
+            self.assertAlmostEqual(sum(some.values()) / len(some), standing[kind][self.m.P.LITTLE], delta=.05)
         whole = self.d["what_fits"]["ancient_lists_whole"]
         self.assertEqual(len(whole), 7)
         self.assertEqual({name for name, e in whole.items() if e >= self.d["E"]},
@@ -151,8 +173,9 @@ class AfterTheRun(unittest.TestCase):
     def test_the_table_of_known_lists(self):
         """It is made for Linear A's own numbers, for every list that the registered table has"""
         x = self.d["two_ends"]["Linear A"]
-        self.assertEqual(self.lists["own"], {"first": x["first"], "last": x["last"], "five": x["five_with_a_consonant"],
-                                             "without": self.d["one_sign_less"]["without_A"]})
+        self.assertEqual(self.lists["own"], {
+            "first": x["first"], "last": x["last"], "five": x["five_with_a_consonant"], "in_a": x["of_100_words"],
+            "without": self.d["one_sign_less"]["without_A"]})
         self.assertEqual(set(self.lists["kinds"]), set(self.m.P.FOUR))
         for kind, sides in self.lists["kinds"].items():
             for side, row in sides.items():
@@ -182,13 +205,14 @@ class AfterTheRun(unittest.TestCase):
             for name, x in lists.items()}}
 
     def test_known_lists_on_two_made_up_languages(self):
-        own = {"first": 4.5, "last": 4.5, "without": .1, "five": 30}
+        own = {"first": 4.5, "last": 4.5, "without": .1, "five": 30, "in_a": 1}
         found = self.m.known_lists(own, self.made_up(), 6)["kinds"]
         for kind, sides in found.items():
             a, b = sides[self.m.P.WITH], sides[self.m.P.WITHOUT]
             self.assertEqual((a["lists"], b["lists"]), (1, 1))
             self.assertLess(a["first"], a["last"], kind)
             self.assertGreater(b["first"], b["last"], kind)
+            self.assertEqual([(row["words in A"], row["A begins as many"]) for row in (a, b)], [(0, 0), (0, 0)])
             three = [[row[key] for key in ("first signs as little varied", "last signs as varied",
                                            "five first signs take as few")] for row in (a, b)]
             self.assertEqual(three, [[100, 100, 0], [0, 0, 100]], kind)
@@ -198,30 +222,111 @@ class AfterTheRun(unittest.TestCase):
 
     @unittest.skipUnless(os.environ.get("LINA_R770_LISTS"), "needs the spelled lists, which are not in the repository")
     def test_a_few_draws_again(self):
-        """Ten draws of each list of persons and of places give the committed table within a few in a hundred"""
-        lists = {**self.m.P.the_lists(), "mixtures": {}, "ancient": {}}
-        found = self.m.known_lists(self.lists["own"], lists, 10)["kinds"]
-        for kind, sides in found.items():
+        """Twenty draws of each list (ten of the mixtures) give the committed table but for the luck of the draws; the
+        ancient lists and the places of Fiji, which are not drawn, give the same numbers"""
+        found = self.m.known_lists(self.lists["own"], self.m.P.the_lists(), 20)
+        self.assertEqual({k: found[k] for k in ("ancient", "places of Fiji in na-")},
+                         {k: self.lists[k] for k in ("ancient", "places of Fiji in na-")})
+        for kind, sides in found["kinds"].items():
             for side, row in sides.items():
+                luck = 150 / math.sqrt(row["lists"] * (20 if kind in ("persons", "places") else 10))
                 for key, x in self.lists["kinds"][kind][side].items():
-                    delta = .05 if key in ("first", "last") else 6
+                    delta = .05 if key in ("first", "last") else 1 if key == "words in A" else luck
                     self.assertAlmostEqual(row[key], x, delta=delta, msg=(kind, side, key))
 
     def test_the_numbers_in_the_record(self):
-        """Section 66 has the registered sentence word for word and the numbers of this report"""
+        """Section 66 has the registered sentence word for word, and every number of the report in its own phrase"""
         text = (ROOT / "docs" / "REEVALUATION_2026_09.md").read_text(encoding="utf-8")
         text = text[text.index("\n## 66. "):].split("\n## 67. ")[0]
         flat = re.sub(r"\s+", " ", text)
         self.assertIn(re.sub(r"\s+", " ", self.registered["sentence"]), flat.replace(" > ", " "))
-        d, shown = self.d, self.m.P.shown
-        for x in (d["one_sign_less"]["without_A"], *(y[k] for y in (d["two_places"][n] for n in (
-                "Haghia Triada", "found only elsewhere")) for k in ("E", "without_them")),
-                  d["small_faults"]["E_of_every_sign_without_them"], d["small_faults"]["E_without_them"],
-                  d["what_fits"]["ancient_lists_whole"]["Akkadian names of persons"]):
-            self.assertIn(shown(x), flat)
-        x = d["two_ends"]["Linear A"]
-        self.assertIn(f"{x['first']:.2f}", flat)
-        self.assertIn(f"{x['last']:.2f}", flat)
+        d, P, kinds, run = self.d, self.m.P, self.lists["kinds"], self.registered
+        e, a = P.shown, d["two_ends"]["Linear A"]
+        b = [d["two_ends"][f"Linear B, names of persons, {site}"] for site in P.SITES]
+        itself = [d["with_the_sign_A_itself"][f"Linear B, names of persons, {site}"] for site in P.SITES]
+        to = lambda some: f"{round(min(some))} to {round(max(some))}"
+        of = lambda side, key: to([k[side][key] for k in kinds.values()])
+        near = lambda name, side: to([k[side] for k in d["what_fits"]["within_0.10"][name].values()])
+        as_many = lambda kind, side, families: "{:.0f}".format(P.of_rows(
+            P.lists_of(self.known, kind, side), lambda r: r["as many at the front"], families))
+        both = lambda kind: " | ".join(f"{as_many(kind, side, False)} ({as_many(kind, side, True)})"
+                                       for side in (P.WITH, P.WITHOUT))
+        named = lambda side, key: to([P.of_rows(P.lists_of(self.known, k, side), lambda r: r[key]) for k in P.FOUR])
+        one, two, cup, small, fits = (d[k] for k in (
+            "one_sign_less", "two_places", "without_the_cup", "small_faults", "what_fits"))
+        here, there, beside = two["Haghia Triada"], two["found only elsewhere"], run["beside_it"]
+        first, last, all_words = "first signs as little varied", "last signs as varied", run["words"]["all"]
+        old = self.lists["ancient"].values()
+        self.assertLess(one["changes_by"], .08)
+        far = [(a["last"] - k["last"]) / (a["last"] - k["last"] + k["first"] - a["first"])
+               for k in (sides[P.WITHOUT] for sides in kinds.values())]
+        self.assertTrue(.48 < min(far) < .52 and .81 < max(far) < .85, far)                      # half to five sixths
+        modern = [kinds[kind][side]["words in A"] for kind in ("persons", "places") for side in (P.WITH, P.WITHOUT)]
+        self.assertTrue(all(7.5 <= x < 8.7 for x in modern), modern)                                          # some 8%
+        little = fits["little_inflection"].values()
+        of_little = lambda *names: [k[name] for k in little for name in names if name in k]
+        self.assertEqual((to(of_little("Fiji", "Madagascar")), max(of_little("Samoa")),
+                          max(of_little("Tonga", "Cambodia", "Senegal"))), ("30 to 100", 30, 0))
+        phrases = [
+            *(f"| {name} | {both(kind)} |" for name, kind in (
+                ("names of persons", "persons"), ("names of places", "places"),
+                ("three quarters names, a quarter of a text", "mixed"), ("words of a text", "texts"))),
+            f"ahead, {as_many('mixed', P.WITH, False)} to {as_many('mixed', P.WITHOUT, False)}, but not if every",
+            f"in the {run['decides']['words']} words of three signs or more with a known sound at both ends. The",
+            f"FEW_BEGINNINGS: E is {e(P.UP)} or more, also without", f"VOWELS_FIRST: E is {e(P.UP)} or more, but not",
+            f"FEW_ENDS: E is {e(P.DOWN)} or less.",
+            f"as in {named(P.WITH, P.BEGINNINGS)} of 100 modern lists from languages with prefixes",
+            f"as in {named(P.WITHOUT, P.ENDS)} of 100 suffixing lists",
+            f"we have {fits['hattic']['words']} words that count, too few for this test; they have "
+            f"{e(fits['hattic']['E'])}.)",
+            f"there are {cup['front']} at the front and {cup['end']} at the end",
+            "With it there would be {} and {}.".format(*d["a_pair_of_davis"]["with_it_and_without_the_cup"]),
+            f"Of the places in Fiji {self.lists['places of Fiji in na-']:.0f} of 100 begin with *na-*, and lists from "
+            "Fiji and Madagascar are as high in 30 to 100 of 100 cases",
+            f"Three of the {run['pairs']['front'] + run['pairs']['end']} pairs exist only if",
+            "lists from Samoa are as high in at most 30 cases, those from Tonga, Cambodia and Senegal in none",
+            f"Without the {one['words_in_A']} words that begin with A the value is {e(one['without_A'])};",
+            f"{of(P.WITHOUT, 'E as high without the commonest first sign')} of 100 suffixing ones are as high, and "
+            f"{of(P.WITH, 'E as low without the commonest first sign')} of those with prefixes as low",
+            f"The first signs have {a['first']:.2f} bits: they are as varied as if {a['first_as_so_many']:.0f} signs",
+            f"last ones have {a['last']:.2f} bits, as if there were {a['last_as_so_many']:.0f}.",
+            f"| of 100 modern lists with prefixes | {of(P.WITH, first)} | {of(P.WITH, last)} |",
+            f"| of 100 modern suffixing lists | {of(P.WITHOUT, first)} | {of(P.WITHOUT, last)} |",
+            f"| of the seven ancient lists of names | {sum(x['first'] <= a['first'] for x in old)} | "
+            f"{sum(x['last'] >= a['last'] for x in old)} |",
+            f"| of the two lists of persons in Linear B | {sum(x['first'] <= a['first'] for x in b)} | "
+            f"{sum(x['last'] >= a['last'] for x in b)} |",
+            f"have {b[0]['last']:.2f} bits at Knossos and {b[1]['last']:.2f} at Pylos",
+            f"it begins {a['of_100_words']:.0f}% of the words",
+            f"In Linear B *a* begins {itself[0]:.0f} and {itself[1]:.0f}% of the names of persons",
+            f"({b[0]['of_100_words']} and {b[1]['of_100_words']}% with the signs for",
+            f"in the seven ancient lists {to([x['words in A'] for x in old])}%.",
+            f"the five commonest first signs take {a['five_with_a_consonant']:.0f}%; so small a share is found in "
+            f"{of(P.WITH, 'five first signs take as few')} of 100 lists with prefixes and in "
+            f"{of(P.WITHOUT, 'five first signs take as few')} suffixing ones",
+            f"({e(here['E'])} and {e(there['E'])}) differ by more than chance (p = {two['p']:.4f})",
+            f"here {here['with_a_plain_vowel']} of {here['words']}, there {there['with_a_plain_vowel']} of "
+            f"{there['words']}",
+            f"the values are {e(here['without_them'])} and {e(there['without_them'])}, and if the shares are kept, "
+            f"p is {two['p_with_the_shares_of_vowels_kept']:.2f}",
+            "In modern lists of names it is some 8% on average", f"lie between 0 and {e(P.UP)} too",
+            f"two countries of {len(P.lists_of(self.known, 'places', P.WITHOUT))}, Ethiopia and Armenia",
+            f"which have {e(P.ancient(self.known)['Akkadian names of persons']['E'])} in lists as long as ours",
+            f"near by this number ({e(P.ancient(self.known)['Lycian names']['E'])})",
+            f"Within 0.10 of our value lie {near('every language once', P.WITH)} of 100 lists with prefixes and "
+            f"{near('every language once', P.WITHOUT)} suffixing ones, with every family counted once "
+            f"{near('every family once', P.WITH)} and {near('every family once', P.WITHOUT)}",
+            f"have {e(fits['ancient_lists_whole']['Akkadian names of persons'])} all together",
+            f"{e(beside['clear readings alone']['E'])} for clear readings alone",
+            f"{e(beside['every sign, also without a known sound']['E'])} for every sign, also those without",
+            f"{e(beside['each family of words once']['E'])} if like words",
+            f"there are {all_words - small['words_with_a_sign_for_a_vessel']} different words and not {all_words}",
+            f"with every sign the value is {e(small['E_of_every_sign_without_them'])} instead of "
+            f"{e(beside['every sign, also without a known sound']['E'])}",
+            f"(four words; without them {e(small['E_without_them'])})",
+            f"with it the value is {e(small['E_with_it'])}",
+            f"chance gives ({run['pairs']['front_by_chance']:.1f})"]
+        self.assertEqual([p for p in phrases if flat.count(p) != 1], [])
 
 
 if __name__ == "__main__":

@@ -45,7 +45,7 @@ database).
 | 27 | PYR1 | `*806+VIN` | `*316+RO+VIN`; \*806 was a number of the digital text |
 | 28 | ZA15a | `*363-KE-MA-SE` | `*364-KE-MA-SE` |
 
-Rows 5 and 22 are remarks and change nothing. HT21 has a graffito of crossing lines on its back. On PH11 our one row of
+Rows 5 and 22 are only remarks. HT21 has a graffito of crossing lines on its back. On PH11 our one row of
 strokes stands for at least four, which the edition draws but neither transcribes nor counts.
 
 ## What was not changed, and why
@@ -58,8 +58,8 @@ strokes stands for at least four, which the edition draws but neither transcribe
   index joins (rows 7 to 9); and the index takes the signs over the pig for a word (row 23), as those over the vessels
   of HT31, which stand here with `-`.
 - **For the next version:** on HT45b, third line, A 510 (doubtful; the edition's index) for A 509; on KHZc106 `MI-RA-`
-  and a doubtful sign for `SA-SA-RA-ME`, for which no source is known, and on KHWc2124 a form of O for `WA` (M. Del
-  Freo, *Ariadne* Supplement 5, 2024, 100–102).
+  and a doubtful sign (E. Hallager) for `SA-SA-RA-ME`, for which no source is known, and on KHWc2124 a form of O for
+  `WA` (both after M. Del Freo, *Ariadne* Supplement 5, 2024, 100–102).
 - **HT131b:** the 52 ½ at the head of a line is the end of a total; our programs take it for an entry.
 - **The same signs elsewhere.** The loom sign by itself keeps the label `WA` on KHWc2124, ZAZg34 and ARGZg1, and the man
   sign the label `VIR+[?]` in the groups of signs on HT72, HT128b and PEZb7.
@@ -72,8 +72,8 @@ strokes stands for at least four, which the edition draws but neither transcribe
 
 - The registered tests (R724, R733, R744, R745, R748, R751, R753, R761) and the long trials whose results the paper
   takes over from earlier reports: the older version or an earlier state of it.
-- The other rounds up to R762: as each of them says, the older version, an earlier state of it or the digital text
-  before our corrections.
+- The other rounds up to R762: the older version, an earlier state of it or the digital text before our corrections, as
+  each says.
 - R767, R770, the counts of `PAPER.md` from 25 December on: this version.
 
 ## Credit and terms of use

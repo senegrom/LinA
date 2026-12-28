@@ -2,7 +2,7 @@
 
 **The accounts can be followed; most words cannot be read.**
 
-*G. Heise. Working paper, 22 December 2026, corrected on 24 December 2026, with additions of 25 to 27 December. The analyses were run and the text was written with Claude, an AI system made by Anthropic; "we" means both. No specialist has checked it.*
+*G. Heise. Working paper, 22 December 2026, corrected on 24 December 2026, with additions of 25 to 28 December. The analyses were run and the text was written with Claude, an AI system made by Anthropic; "we" means both. No specialist has checked it.*
 
 This paper says only what holds today. A list in the project's repository names the source of nearly all our counts (section 7). A program checks that the text agrees with the list, not that the list is right. The first version, of 22 December, had wrong numbers in section 2 and made too much of a likeness with names in Linear B; what changed is told at the end of `FINDINGS.md`.
 
