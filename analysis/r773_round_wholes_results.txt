@@ -1,4 +1,95 @@
 R773 -- WERE ROUND WHOLES DIVIDED, AND DO ROUND AMOUNTS STAND TOGETHER? (registered)
 
-Not run yet. The design is registered in docs/R773_ROUND_WHOLES_REGISTRATION.md; the known cases stand in
-reports/r773/known_cases.json. The run on Linear A writes its result into this file.
+Two questions, two answers. Round: a multiple of ten; irregular: any other amount.
+
+FIRST QUESTION, the sums of the irregular amounts of a list: NOT_THE_RULE
+   a multiple of ten: 0 of 4 lists, by chance 0.3, p 1.0000
+   (15 lists pass the rule; the others of them have fewer than two irregular amounts, or fives alone)
+
+SECOND QUESTION, two amounts of ten or more on one tablet: TOGETHER_OR_BY_GOODS
+   W: alike, both round or both not, in so many of 100 cases; C: by chance; E = (W - C) / (1 - C)
+   dealt inside size and place: W 62, C 50, E 0.23, p 0.0014 (61 tablets, 183 amounts, 73 of them round)
+   dealt inside one kind of goods too: W 62, C 56, E 0.13, p 0.0310 (61 tablets, 183 amounts, 73 of them round)
+   without the tablets known before: W 58, C 49, E 0.16, p 0.0460 (41 tablets, 113 amounts, 50 of them round)
+
+HOW OFTEN THESE LABELS COME, of 100: made-up archives of Linear A's shape, then samples of Linear B
+  NOT_THE_RULE (first question)
+   nothing: every other amount is a ten: 72
+   three in ten lists are parts of round wholes: 13
+   half of the lists are: 4
+   half of them are, but one beside a lost line is not complete: 12
+   all lists are: 0
+   a third of the lists in fives: 47
+   half of the lists in fives: 29
+   half of the tablets round (85 of 100 tens), half not (25): 64
+   a third round (85), the others not (25): 76
+   half of the tablets 75 of 100 tens, half 30: 66
+   a fifth of the tablets 95 of 100 tens, the others 40: 69
+   only the goods differ, those that we can read: 69
+   and those that we cannot read: 64
+   fractions throughout on a tenth of the tablets more: 63
+   three scribes, each with a habit of their own: 67
+   ten scribes, each with a habit of their own: 68
+   the flocks of Knossos: 0
+   every other list a flock, the rest from all other lists: 0
+   the other lists of Knossos, with other sheep: 31
+   the other lists of Knossos, without sheep: 89
+   Pylos: 84
+  TOGETHER_OR_BY_GOODS (second question)
+   nothing: every other amount is a ten: 1
+   half of the tablets round (85 of 100 tens), half not (25): 5
+   a third round (85), the others not (25): 9
+   half of the tablets 75 of 100 tens, half 30: 8
+   a fifth of the tablets 95 of 100 tens, the others 40: 10
+   only the goods differ, those that we can read: 2
+   and those that we cannot read: 4
+   fractions throughout on a tenth of the tablets more: 0
+   three scribes, each with a habit of their own: 6
+   ten scribes, each with a habit of their own: 6
+   Knossos without the flocks: 10
+   the flocks of Knossos alone: 3
+   Pylos: 5
+   Pylos without the armour tablets: 7
+   Pylos without the coast tablets: 43
+   Pylos without both: 22
+
+THE SENTENCES
+The flocks of Knossos had round sizes: their irregular numbers (no multiples of ten) add up to a multiple of ten on 102 of 105 tablets, by chance on 12; in all lists of Knossos and Pylos but those of sheep at Knossos it is 12 of 101, by chance 9.7. In 0 of 4 lists of Linear A (one kind of goods on one side, undamaged, no fraction, no written total, two irregular amounts or more) these add up to a multiple of ten. Dealt anew they do so in 0.3, and as many or more come in 10,000 of 10,000 trials. If half of the lists were parts of round wholes, so few would come in at most 5 of 100 made-up archives. So that was not the rule in lists without a written total (of 20 known totals 9 are round). Single cases are not excluded, and some lists may have lost a line.
+
+Of two different amounts on one tablet of Linear A (ten or more, undamaged, without a fraction) both are multiples of ten or both are not in 62 of 100 cases. Dealt anew among the tablets of each place, inside classes of size, it is 50, and as much or more comes in 14 of 10,000 trials (61 tablets, 183 amounts; every amount weighs the same). At Knossos, without the flocks, it is 69 and 49, at Pylos 62 and 49, without two of its scribes 57 and 49. So round amounts tend to stand together, also without the tablets known before. Dealt inside one kind of goods too, as much or more comes in 310 of 10,000 trials, and under 100 was needed: the goods may be the reason, or too few amounts are left.
+
+IN THE PAPER
+In 0 of 4 lists without a total Linear A's irregular amounts (not round) add up to a multiple of ten, by chance in 0.3. So dividing round wholes, as in the flocks of Knossos, was not the rule there.
+
+In Linear A two amounts of one tablet (ten or more) are alike, both multiples of ten or both not, in 62 of 100 cases, by chance in 50. Inside one kind of goods this cannot be shown.
+
+BESIDE THE FIRST, without weight and without a label
+   KU-RO on the same side alone keeps a list out, and fives count: 0 of 9 lists, by chance 0.9, p 1.0000
+   no KU-RO on the tablet, no tablet known before, no list of fives alone: 0 of 6 lists, by chance 0.2, p 1.0000
+   and no line that is lost altogether: 0 of 3 lists, by chance 0.1, p 1.0000
+   a whole side, whatever the goods: 0 of 10 lists, by chance 0.8, p 1.0000
+   KU-RO's own numbers: 9 of 20 are multiples of ten; of the sums of their entries, dealt anew, 2.3, p 0.0001
+
+BESIDE THE SECOND, without weight and without a label
+   every pair of amounts weighs the same: W 62, C 53, E 0.20, p 0.0050
+   every tablet weighs the same: W 61, C 49, E 0.23, p 0.0065
+   with fractions, which are not round: W 65, C 53, E 0.24, p 0.0010 (66 tablets, 212 amounts, 75 of them round)
+   without the tablets with KU-RO: W 61, C 49, E 0.25, p 0.0070 (45 tablets, 124 amounts, 58 of them round)
+   Haghia Triada alone: W 63, C 50, E 0.26, p 0.0020 (48 tablets, 143 amounts, 54 of them round)
+   multiples of five instead of ten: W 58, C 49, E 0.17, p 0.0140 (61 tablets, 183 amounts, 94 of them round)
+   where no known sign stands: W 65, C 56, E 0.19, p 0.0220 (24 tablets, 74 amounts, 28 of them round)
+   without the tablets of one hand, the lowest E: hand 13 (Haghia Triada; GORILA V): W 61, C 51, E 0.20, p 0.0050 (60 tablets, 179 amounts, 69 of them round)
+   without the tablets of one hand, the highest E: hand 5 (Haghia Triada; GORILA V): W 63, C 50, E 0.25, p 0.0020 (59 tablets, 178 amounts, 71 of them round)
+
+THE LISTS whose irregular amounts add up to a multiple of ten (round ones are not shown)
+   none
+THE LISTS whose irregular amounts do not
+   HT1 (no known sign): 52 + 109 + 105 = 266
+   HT14 (olives): 13 + 14 = 27
+   KH7b (no known sign): 1 + 14 = 15
+   MA4a (other signs): 15 + 53 = 68
+
+THE TABLETS with three different amounts or more (in brackets: how many are round)
+   at least three quarters round: HT11 (3 of 4), HT31 (4 of 4), TY2 (8 of 9)
+   at most a third round: HT1 (1 of 4), HT6 (1 of 5), HT13 (0 of 3), HT14 (1 of 4), HT26 (0 of 3), HT32 (0 of 4), HT37 (0 of 3), HT89 (0 of 4), HT94 (1 of 4), HT97 (0 of 4), HT100 (0 of 3), HT102 (1 of 3), HT116 (2 of 6), HT119 (1 of 4), HT123+124 (1 of 5), HT127 (0 of 4), TY3 (0 of 3), ZA4 (1 of 3), ZA12 (0 of 3)
+   between: HT27 (4 of 9), HT34 (2 of 3), HT101 (2 of 3), HT120 (2 of 4), HT125 (2 of 3), MA4 (2 of 4), ZA6 (2 of 4)
