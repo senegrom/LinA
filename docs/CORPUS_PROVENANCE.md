@@ -385,7 +385,7 @@ Protonotariou-Deilaki 1990, for ARG Zg 1; and Macdonald and Schoep 1992 and Scho
 files the committed reports stand, and the test that needs Younger's page skips. R746's adoption writes its test layers
 into `data/intake/local/r746_layers`, as R743's does, and its run caches are under `LINA_R746_RUNS`.
 
-The rounds since, R747 to R763 and R765 to R770, changed no record of the corpus. Some of them
+The rounds since, R747 to R763 and R765 to R771, changed no record of the corpus. Some of them
 read word lists or texts from elsewhere, through an environment variable; none
 of these is committed, and without them the committed reports stand and the
 tests that need them skip. R748, R751, R757, R761, R763, R765 to R767 and R770 read the words of other
@@ -397,7 +397,7 @@ Pleiades (`LINA_PLEIADES`); the lists are committed. R765 has lists of words of 
 languages in `reports/r765/`; those that serve only as trials, there, in R766 and in
 R769, are not committed (`LINA_R765_LISTS`), nor are R769's own lists and texts of
 other languages (`LINA_R769_LISTS`) and R770's lists of names and words, from
-Wikidata, Wikipedia, GeoNames, Wiktionary and the sources above (`LINA_R770_LISTS`;
+Wikidata, Wikipedia, GeoNames, Wiktionary and the sources above (`LINA_R770_LISTS`, which R771 reads too;
 [`reports/r770/README.md`](../reports/r770/README.md)). For R757 36 sides were held against the printed page
 (`reports/r757/held_against_the_print.tsv`). The addresses, terms and hashes of
 all sources stand in the register,

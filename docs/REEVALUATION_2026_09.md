@@ -6427,8 +6427,10 @@ four wordings; they are mended and were not read again.
    A-PA-RA-NE tell nothing: languages that prefer endings give as many. R692's probe goes along with a plainer count, the
    variety of the last signs less that of the first; that one was registered and came out open (+0.38 bits, the line was
    +0.50). In '4 of 44 against 2 of 146' each side has a pair with SA-SA-RA-ME, a word that no edition at hand has (KH Zc
-   106, §39). *Not asked yet:* whether the signs that follow A- are such as begin words elsewhere, or such as stand
-   second (R523 prints them for the uncorrected corpus: not to be opened before a design is fixed).
+   106, §39). *Added on 2026-12-28 (R771, §67):* whether the signs that follow A- are such as begin words elsewhere, or such as stand
+   second, does not tell. In lists of names in known languages this finds 14 to 18 of 100 such prefixes and takes 6 to 7 of
+   100 mere first vowels for one. So it was not counted (R523 prints these signs for the uncorrected corpus: still not to
+   be opened).
 7. *HT 8* for the fraction sign read ⅛, and the order of the fraction signs in
 one number (§43, leads 2 and 3). *(For B, K and L2 see also §52, an observation
 at Khania.)* *(For E and F the wall
@@ -7970,9 +7972,59 @@ with an empty vowel, as in Cyprus, would not explain the value: they would make 
 another habit of the script does raise it: one sign stands for all words that begin with the same vowel.
 
 **What could decide it.** The tables of the first and of the last signs are printed now, so that no further count on
-them is blind. If A- is a prefix, the signs after it should be such as begin words, and not such as stand second. That
-has not been asked. (An old report, R523, prints for the uncorrected corpus which signs follow A-; whoever designs the
-test should leave it closed.) It would have to be tried first on languages with a frequent prefix and on others with a
-frequent first sign.
+them is blind. One idea was left: if A- is a prefix, the signs after it should be such as begin words, and not such as
+stand second. *The signs after A- do not decide it.* We tried the idea on known languages (R771, §67); nothing was
+counted on Linear A. In lists of names as long as ours a true prefix that is a plain vowel was found in 20 to 35 of 100,
+and a mere first vowel was taken for one in 8 to 10 (languages kept aside for the trial). In lists without such a prefix
+8 of 100 modern names begin with a-, and 14 to 25 of 100 ancient ones; in ours 17 of 100 words do. So not all of our
+words in A- can be expected to have one, and if half of them do, this count finds 5 to 9 of 100. (An old report, R523,
+prints for the uncorrected corpus which signs follow A-. It was left closed, and whoever tries another way should leave
+it closed too.)
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
+## 67. Is A- a prefix? The sign that follows it does not tell (R771)
+
+A- begins 66 of the 387 words that R770 counted. §66 ended with an idea: after a prefix should stand such signs as begin
+words, after a mere first sound such as stand second. We tried it on languages whose grammar gives the answer. It fails
+there. So we did not count which signs follow A- in Linear A.
+
+**The count.** A list has as many words as ours, and as long: 66 begin with the vowel, 275 with a consonant. W says
+whether the signs right after the vowel are like the first signs of the 275 words (1) or like their second signs (0).
+From 0.67 on a list passes: the vowel is taken for a prefix.
+
+**The known cases** (`analysis/r771_signs_after_a_prefix.py`, `reports/r771/`; not registered). In 25 lists of names a
+vowel is a prefix, such as *o-* in Akan names from Ghana or O' in Ireland, in 52 a mere first sound. The line was drawn
+on one half of the languages. We asked for 67 of 100 true prefixes and fewer than 5 false ones. So many of 100 lists
+pass (lowest and highest, if every list, every branch or every family of languages counts the same):
+
+| lists as long as ours | true prefix | mere first vowel |
+|---|---:|---:|
+| names of persons and places | 14 to 18 | 6 to 7 |
+| the same, only the languages kept aside for the trial | 20 to 35 | 8 to 10 |
+| half of the words in the vowel have no prefix | 5 to 9 | 4 to 7 |
+| names of two languages, a tenth of the signs misread, *e* read as *i* and *o* as *u* | 9 to 11 | 8 |
+| three quarters names, a quarter of a text | 2 to 6 | 7 to 10 |
+| words of texts and dictionaries | 20 to 26 | 6 to 11 |
+
+**Why it does not work.** On average W is about 0.3 for both kinds. *Languages with such a prefix mostly have others.*
+Then the second sign of the other words is a beginning too, that of the word behind the prefix. In 20 of the 25 lists
+five signs begin more than 40 of 100 words in a consonant, in 9 of the 52 others (in Linear A 32). *After a mere first
+vowel come sounds that also begin words.* In Turkish names *k* follows *a-* in 35 of 100; it begins 31 of 100 others and
+stands second in 17. In the accounts of Pylos, the list most like ours, a mere *a-* passes in 26 of 100. *Plain words in
+a- are common.* The middle one of 53 modern lists has 8 of 100, six ancient ones 14 to 25, Linear B's names 15 to 22; in
+Linear A A- begins 17. So even if it is a prefix, not all 66 words have it: perhaps 40, or only 6 if ancient names are
+the measure. *Long lists do no better:* of 29 prefixes in whole lists 18 have W 0.06 or less. *And the hits come from
+three countries,* Rwanda, Ghana and Ireland; without them 1 to 3 of 100 are found.
+
+**A better count, not good enough.** The first *two* signs after the vowel find 19 to 25 of 100 (4 to 5 false), in two
+languages, misread, 18 to 21 (11 to 12 false). A prefix that we made up, before words of lists without one, is found in
+70 to 74. In the five lists whose first signs are as varied as ours one sign finds 35 to 41, two find 49 to 50.
+
+**What it does not say.** Not that A- is a prefix, and not that it is none; nor that no other count can tell. **Weak
+spots.** The labels (`reports/r771/cases.tsv`) are ours, from grammars; no specialist has checked them. Many lists are
+of a country, not of one language. The 25 come from 11 branches, six of them Niger-Congo. How messy our list is, is a
+guess. **Seen of Linear A** beforehand: some twenty words in A- known from print, and one sentence of
+`PAPER_admin_system.md` (R461) that calls one beginning in A- frequent. No table of these signs was opened.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
