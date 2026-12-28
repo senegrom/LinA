@@ -7,6 +7,9 @@ add up to round wholes, as in the flocks of Knossos, and do round amounts stand 
 | File | What it holds | Where it comes from |
 |---|---|---|
 | `known_cases.json` | what both counts give for made-up archives and for samples of Linear B, and how much of Linear A is left for them; counts only | the program, with `--known-case` |
+| `round_wholes.json` | the one run, 28 December 2026: both answers, the counts beside them, and the lists and tablets by name | the program, with `--registered` |
+| `after_the_run.json` | what the outcomes rest on, and how round KU-RO's totals are, counted after the run | `analysis/r773_after_the_run.py` |
+| `totals_in_print.tsv` | the 20 numbers of KU-RO that the run counted, held against the printed edition after the run | GORILA I |
 
 An amount is *round* if it is a multiple of ten, else *irregular*.
 

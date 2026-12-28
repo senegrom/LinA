@@ -85,6 +85,7 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **Schoep, I.** "Tablets and Territories? Reconstructing Late Minoan IB Political Geography through Undeciphered Documents." *American Journal of Archaeology* 103 (1999), pp. 201–221.
 - **Schoep, I.** "The Impact of the Chronological Framework on the Study of Minoan and Mycenaean Writing and Sealing Practices." In *The Wor(l)ds of Linear A* (as above, 2025), pp. 137–150.
 - **Bennett, E.L. Jr.** "Linear A fractional retractation." *Kadmos* 19 (1980), pp. 12–23. DOI 10.1515/kadmos-1980-0104.
+- **Killen, J.T.** "The wool industry of Crete in the Late Bronze Age." *Annual of the British School at Athens* 59 (1964), pp. 1–15. (Only its notes were at hand, on the journal's page: R773.)
 - **Killen, J.T.** "The Minoan documents." *Bulletin of the Institute of Classical Studies* 16 (1969), pp. 162–165.
 - **Hooker, J.T.** "Problems and methods in the decipherment of Linear A." *Journal of the Royal Asiatic Society* 107 (1975), pp. 164–172. DOI 10.1017/S0035869X0013285X.
 - **Schrijver, P.** "Fractions and food rations in Linear A." *Kadmos* 53 (2014), pp. 1–44. DOI 10.1515/kadmos-2014-0001.

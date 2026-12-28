@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r772` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r773` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1848,6 +1848,13 @@ the same goods more often than chance gives. Its one run has been made (HANGS_ON
 the count shows, see section 68); `--known-case` makes the known cases again in some minutes and needs
 `LINA_R772_DAMOS` and `LINA_LINEARB_JS`. `r772_after_the_run.py` (post hoc) asks what the outcome rests on and which
 made-up offices come out like it; it takes some two minutes.
+
+`r773_round_wholes.py` (registered, pinned by its hash) asks whether the irregular amounts of a list add up to round
+wholes, as in the flocks of Knossos, and whether round amounts stand together on their tablets. Its one run has been
+made (NOT_THE_RULE, on four lists; TOGETHER_OR_BY_GOODS; what has to stand beside both is in section 69).
+`--known-case` makes the known cases again in about an hour and needs `LINA_LINEARB_JS` and `LINA_R772_DAMOS`.
+`r773_after_the_run.py` (post hoc) asks what the outcomes rest on and how round KU-RO's totals are if their end is
+clear in print; it takes a minute, and `--local` counts Linear B's written totals as well.
 
 ## Cretan Hieroglyphic legacy guard
 

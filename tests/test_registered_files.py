@@ -1,6 +1,6 @@
-"""The design, the script and the result of the registered rounds R751, R753, R761, R767, R770 and R772 are the ones
-that were stored: the first two in the commits 86db499, 0110dfa, 3689db6, d247173, b456aa4 and d69caaf, before the runs,
-the results after them.
+"""The design, the script and the result of the registered rounds R751, R753, R761, R767, R770, R772 and R773 are the
+ones that were stored: the first two in the commits 86db499, 0110dfa, 3689db6, d247173, b456aa4, d69caaf and d15b1d5,
+before the runs, the results after them.
 (The tests of R744, R745 and R748 hold their own files.) A round may not change what it was registered with, and its
 result is not made again on a later corpus."""
 import hashlib
@@ -79,6 +79,16 @@ HELD = {
         "c6ee246fbbabe7b86b6c196238574ec974ffec2af7020a2da8b9383fd9b85930",
     "analysis/r772_scribes_and_goods_results.txt":
         "306d647096a5f251051a420ce3aa1b2b3fe8e300ffd1983f8acbcecf6018c945",
+    "docs/R773_ROUND_WHOLES_REGISTRATION.md":
+        "d31df6dae0aee2be8d97ebb5dae80a891aad0c020f999cd183dda850381b5803",
+    "analysis/r773_round_wholes.py":
+        "0ba4796f6b22015b347f062b1870268e6871cfefb6088be2fbc709f7a32096c9",
+    "reports/r773/known_cases.json":
+        "ff0110b55c0f9dc86fed7f50d547c7ae4249c154101870f1c027087a8be64faa",
+    "reports/r773/round_wholes.json":
+        "d0f9bab9edba6f3c411874f54c9c72186ef80b668176d8ac2b2385c03c1fe2db",
+    "analysis/r773_round_wholes_results.txt":
+        "957a3fe83ade1c92f67937f025abaa571cf5cf7c3e829981ffcc1f3aae1594f4",
 }
 
 

@@ -1130,6 +1130,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r769 = [y[n] for y in report("r769/trials.json")["runs"].values() for n in ("382", "64")]
     r770 = report("r770/beginnings_and_ends.json")
     r772, after772 = report("r772/scribes_and_goods.json"), report("r772/after_the_run.json")
+    r773, after773 = report("r773/round_wholes.json"), report("r773/after_the_run.json")
     knossos, pylos = ([round(100 * r[q]) for q in "WC"]
                       for r in report("r772/known_cases.json")["long_tablets"]["rows"])
     r763 = regions["known_cases"]
@@ -1221,6 +1222,13 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
         "hands_and_goods": {"sentence": r772["in_the_paper"], "label": r772["decides"]["label"],
                             "knossos": knossos, "pylos": pylos, "small_and_large_hands": [
                                 x["E"] for x in after772["small_and_large"]["the agreed hands"].values()]},
+        "round_numbers": {"sentences": [r773["texts"][f"{q}_in_the_paper"] for q in ("first", "second")],
+                          "lists": r773["first"]["lists"],
+                          "still_allowed_of_100": after773["first"]["main_rule"]["still_allowed_of_100"],
+                          "clear_totals": [after773["totals"]["with_a_clear_end"][q] for q in ("round", "totals")],
+                          "by_chance": [after773["totals"]["with_a_clear_end"][q]["by_chance"]
+                                        for q in ("as_in_the_run", "fairer")],
+                          "off": sorted(after773["totals"]["miss_a_whole_list"].values())},
         "fractions_by_goods": {"p": r768["linear_a"]["dry_and_liquid"]["all"]["p"], "found_in_linear_b": [
             v["found_of_100"]["as they are"] for v in r768["linear_b"].values()]},
         "later_stage_found": {q: [min(v), max(v)] for q, v in {
@@ -1393,23 +1401,18 @@ def sentences(d: dict) -> list:
                   f"total is {x['HT 118, KU-RO and KI after it'][0]} (see below); on HT 127 the total is too large by "
                   f"{x['HT 127 b, the total less what stands above it']}", whole["disagree"] == ["HT118", "HT127b"]),
          "R753, R757"),
-        ("2", say("On HT 123+124 the olives make 93½, as the total says", x["HT 123+124 a, olives and their total"]
-                  == ["187/2", "187/2"]), "R757"),
-        ("2", say("a third has 100 and a break where the entries make 109",
-                  k["montecchi"]["sums"]["HT 116, the barley of the front, and of the total, which breaks off"]
-                  == ["109", "100"]), "R762"),
+        ("2", say("On three tablets (HT 116, HT 123+124, and ZA 15 from Zakros) five of them can be checked, and all "
+                  "five agree within one unit", x["HT 123+124 a, olives and their total"] == ["187/2", "187/2"]
+                  and add(x["HT 116 a, entries"]["*304"]) == add(x["HT 116 b, totals"]["*304"])
+                  and add(x["HT 116 a, entries"]["OLE"]) - add(x["HT 116 b, totals"]["OLE"]) == 1
+                  and add(x["ZA 15 a, entries"][:5]) == Fraction(157, 2)
+                  and add([*x["ZA 15 a, entries"][5:], x["ZA 15 b, before and after KU-RO"][0]]) == 17
+                  and x["ZA 15 b, before and after KU-RO"][1:] == ["78", "17"]), "R757"),
         ("2", say("On HT 131 it has 400 or more",
                   k["montecchi"]["sums"]["HT 131, PO-TO-KU-RO"]["book"].startswith("400 and a break")), "R762"),
         ("2", say("On HT 123 the numbers after KI-RO do not make the last one, which is damaged",
                   k["montecchi"]["sums"]["HT 123, the entries under KI-RO, and the KI-RO at the foot"]["book"]
                   == ["4 1/2 + 2X", "6 and a break"]), "R762"),
-        ("2", say("On HT 116 one sum is exact; a second is off by one",
-                  add(x["HT 116 a, entries"]["*304"]) == add(x["HT 116 b, totals"]["*304"])
-                  and add(x["HT 116 a, entries"]["OLE"]) - add(x["HT 116 b, totals"]["OLE"]) == 1), "R757"),
-        ("2", say("On ZA 15, from Zakros, the first five entries make 78½ and the other four 17, where KU-RO has 78 "
-                  "and 17", add(x["ZA 15 a, entries"][:5]) == Fraction(157, 2)
-                  and add([*x["ZA 15 a, entries"][5:], x["ZA 15 b, before and after KU-RO"][0]]) == 17
-                  and x["ZA 15 b, before and after KU-RO"][1:] == ["78", "17"]), "R757"),
         ("2", say(f"On HT 122 it has {x['HT 122, PO-TO-KU-RO']}, which, as J. Younger and Montecchi reckoned, is the "
                   f"totals "
                   f"{x['HT 122, KU-RO'][0]} and {x['HT 122, KU-RO'][1]} and the "
@@ -1746,6 +1749,14 @@ def sentences(d: dict) -> list:
         ("4", f"In {last['as_much_or_more']} of {last['languages']} other languages, written as Linear B would write "
               "them, the last vowel stands out as much if the two shares are subtracted, in "
               f"{last['as_much_or_more_by_the_ratio']} if they are divided.†", "R757"),
+        *(("2", sentence, "R773") for sentence in k["round_numbers"]["sentences"]),
+        ("2", say("But only these four could tell, and up to half of such lists may still be divided wholes.†",
+                  k["round_numbers"]["lists"] == 4 and 40 < k["round_numbers"]["still_allowed_of_100"] <= 50), "R773"),
+        ("2", say(f"Of the {k['round_numbers']['clear_totals'][1]} totals of KU-RO whose end is clear in print "
+                  f"{word(k['round_numbers']['clear_totals'][0])} are multiples of ten, by chance about two;†",
+                  all(1.5 < c < 2.5 for c in k["round_numbers"]["by_chance"])), "R773"),
+        ("2", say("three of these are off from their lists, by 1, 1 and 5",
+                  k["round_numbers"]["off"] == ["five less", "one less", "one more"]), "R773"),
         ("2", k["hands_and_goods"]["sentence"], "R772"),
         ("2", say("Whether each kept to certain goods is open.",
                   k["hands_and_goods"]["label"] in ("HANGS_ON_TWO_HANDS", "OPEN")), "R772"),

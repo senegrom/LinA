@@ -74,7 +74,7 @@ strokes stands for at least four, which the edition draws but neither transcribe
   takes over from earlier reports: the older version or an earlier state of it.
 - The other rounds up to R762: the older version, an earlier state of it or the digital text before our corrections, as
   each says.
-- R767, R770, R772, the counts of `PAPER.md` from 25 December on: this version.
+- R767, R770, R772, R773, the counts of `PAPER.md` from 25 December on: this version.
 
 ## Credit and terms of use
 
