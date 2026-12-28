@@ -432,6 +432,8 @@ def examples(layer: dict, r527, r490, signs: Signs) -> dict:
             "HT 104, words and whole numbers": whole, "HT 104, sum of the whole numbers": sum(n for _, n in whole),
             "HT 104, KU-RO": str(one("HT104", "KU-RO")),
             "HT 104, J": sum(g.count(J_SIGN) for g in layer["HT104"]["words"]),
+            "PE 1, people and grain by turns, J as 1/2": [str(value(r)) for r in rows(layer["PE1"], r490) if value(r)],
+            "PE 1, J": [g for g in layer["PE1"]["words"] if J_SIGN in g] == [J_SIGN],
             "HT 122, KU-RO": [str(one("HT122a", "KU-RO")), str(one("HT122b", "KU-RO"))],
             "HT 122, after the first KU-RO": [str(value(r)) for r in table["HT122a"][first + 1:]],
             "HT 122, PO-TO-KU-RO": str(one("HT122b", "PO-TO-KU-RO")),
@@ -1506,6 +1508,9 @@ def sentences(d: dict) -> list:
                   f"make {x['HT 104, sum of the whole numbers']}, so the two signs J make one",
                   x["HT 104, J"] == 2 and len(w104) == 3
                   and int(x["HT 104, KU-RO"]) == x["HT 104, sum of the whole numbers"] + 1), "R468, R750"),
+        ("2", say("On PE 1, from Petras, 72 people have 36 of a grain, and 50 or more have 26 and J: at the same share J "
+                  "is ½", x["PE 1, people and grain by turns, J as 1/2"] == ["50", "53/2", "72", "36"]
+                  and x["PE 1, J"]), "R743"),
         ("2", say("on HT 9 and HT 13 the totals of lists with J are off by ¾ and ½",
                   x["the total less the entries, HT 9 a and HT 13"] == ["3/4", "-1/2"]), "R757"),
         ("2", say("the first four numbers written there, 1, 1 J, 2 E and 3 E F, grow by half each time if E is ¼ and F "

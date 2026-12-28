@@ -9,7 +9,7 @@
 - 25 name no work that can be checked: web sites, files at academia.edu, and placeholders;
 - in the other 159 no mistake has been found, but page numbers, ISBNs and the remarks in brackets have not all been checked.
 
-50 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
+51 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
 
 The list is ordered by subjects: corpora, decipherment attempts old and new, single questions, the languages of the ancient Mediterranean that have been compared, methods, and archaeology. Some works stand under more than one subject.
 
@@ -390,6 +390,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Skelton, Christina** (2008). "Methods of Using Phylogenetic Systematics to Reconstruct the History of the Linear B Script." *Archaeometry* 50(1), 158–176. DOI: 10.1111/j.1475-4754.2007.00349.x.
 - **Skelton, Christina** (2009). "A New Description of the Linear B Script as a Cladistic Phylogenetic Tree." *Glotta* 85, 207–251. [not found, 23 December 2026] Perhaps meant: Skelton, Christina (2011). "Reconstructing the History of Linear B Using Phylogenetic Systematics." *Pasiphae* 5, 71–80.
 - **Dellert, Johannes et al.** (2020). "NorthEuraLex: A Wide-Coverage Lexical Database of Northern Eurasia." *Language Resources and Evaluation* 54(1), 273–301. DOI: 10.1007/s10579-019-09480-6. (The word lists of other languages with which this project has compared Linear A.)
+- **Tsipopoulou, Metaxia & Hallager, Erik** (1996). "Inscriptions with Hieroglyphs and Linear A from Petras, Siteia." *Studi Micenei ed Egeo-Anatolici* 37, 7–46.
 - **Tsirkas, Chris** (2026). *Auditing the Unread: A Corpus Validation Software Framework for Undeciphered Scripts, with a Demonstration on Linear A*. Version 0.9.a (August 2026). DOI: 10.5281/zenodo.21809415.
 - **Zolden** (2026). *Structure without Reading: A Reproducible Statistical Framework for Linear A*. Preprint, version 1.8 (July 2026). URL: https://github.com/Zolden/DecipherLinearA. Also in the deposit by Zolden and Claude (Anthropic), *Linear A: a reproducible statistical framework* (version 1.5). DOI: 10.5281/zenodo.21262274
 
@@ -573,7 +574,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 
 - **Citation format**: This bibliography follows a hybrid Chicago/SBL style, with year in parentheses after the author name, full title, and venue with pagination where known.
 - **DOI/URL**: Provided where available from the cited source.
-- **Coverage**: 371 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
+- **Coverage**: 372 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
 - **Caveat**: The decipherments by Best, La Marle, Aartun, Owens, Revesz and van Soesbergen have not been accepted by most specialists of the Aegean scripts; critical reviews (Rendsburg, Younger, Duhoux) stand beside them.
 - **Date conventions**: Entry dates reflect the original year of publication; revised editions are noted parenthetically.
 - **Updates**: Several works (notably van Soesbergen's multi-volume series and Bomhard's Nostratic *Comprehensive Introduction*) are continuously revised; the latest edition known at time of compilation is cited.

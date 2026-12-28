@@ -6836,6 +6836,15 @@ Schrijver (2014) argues from the same tablet for other values (B 1/6, K 1/16, L2
 these values the six places have four different shares (1/20, 1/24, 5/144, 1/32), so that their agreement holds with
 the values of Corazza and others only. Schrijver's article is still to be read.
 
+*Added on 2026-12-28.* *The article itself.* Corazza and others (2021) is at hand now and was read whole. It bears out
+what stands above: J = ½, E = ¼ and F = ⅛ are premises (3), the other values come from a search among 3.8 million sets
+of values that fit the premises (6–8), and those of H and A are "tentative" (8). KH 4 and KH 11 are not used, KH 7a
+only for B: 1/5 "is supported by the proportion B:4 = J:10", as R. Cash and E. Cash (2012) and Montecchi (2013) had
+suggested (9). For J the article has a second support that no document of the project had: on PE 1, from Petras, 72
+people stand before 36 of a grain, half a unit for each, and in the entry above it 50 people and a break before 26 and
+J. If the share is the same, J can only be ½, and the people are 53 (M. Tsipopoulou and E. Hallager 1996, 29, who say
+that the three strokes would stand in an unusual place). `PAPER.md` has it now.
+
 *Added on 2026-12-24 (R757, §53).* *The rest.* It is 47 places and not 48, since the broken total on HT 67 had been
 counted; the counts dealt anew give 3.6, p = 0.04 (0.06 for the undamaged places). "Cyperus" is the sign \*303. If it
 is a second grain, a twentieth of the unit for one man is the amount V 3 of \*121 that single entries of the Fn tablets
