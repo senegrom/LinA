@@ -6255,6 +6255,15 @@ before, says that an AI system ran the analyses and wrote the text, and that no 
    *Added on 2026-12-24 (R757):* three of the eleven are names of places. Six stand among the names of persons, four by
    the rules that the lists had before *da-i-pi-ta* and *ki-da-ro* were looked up, which is no more than chance gives.
    Zolden had published the same eleven words, with a like chance level, in July 2026.
+   *Added on 2026-12-28:* Packard's book itself could be read in part (71–115). The parallels are with *names* of the
+   Knossos tablets: 15 by Ventris's values, 3 on average by the shuffled ones; with other words of Knossos 3 and 0.8,
+   with the mainland 4 and 2.8 (90–91 and table 14). Packard says that pairs like DA-TA-RA and DA-TA-RE speak for a
+   common consonant "and certainly not that the vowels are a and e" (113), and has a count *against* a simple
+   transfer, which no document of the project had named: in Linear B nearly 60% of the signs *ja*, *je*, *jo* follow a
+   sign in *-i*, in Linear A 9 of 39 signs JA, as many as chance gives (103–104). M. Vrancianu has repeated it with
+   the same result (*aegean-scripts*, finding 003, 11 December 2026: 14 of 56 in Linear A, 76 of 122 in Linear B).
+   The paper says it now. And cyperus for \*303 was E. Peruzzi's proposal of 1960; Packard thinks a grain possible
+   (56, note).
 4. *What the "class" part holds.* R747 had divided everything written into numbers, read, assigned to a class, plain
    words and opaque. More than half of the class part, 765 of 1,429 tokens, are six signs on nodules and other
    sealings. KU, KA, SI, RO and ZE (535) are there as tags of a category or an office, which R749 leaves open; \*301

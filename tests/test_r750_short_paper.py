@@ -123,7 +123,7 @@ class ShortPaper(unittest.TestCase):
         self.assertGreater(len(sources), 80)
         self.assertEqual([x for x in sources if not re.fullmatch(
             r"R\d{3}(, R\d{3})*( \(reports/r75[78]/[a-z_]+\.tsv\))?"
-            r"|(Steele and Meißner|Anastasiadou|Gurdzhi|Zolden) 20\d\d",
+            r"|(Steele and Meißner|Anastasiadou|Gurdzhi|Zolden|Packard|Vrancianu) (19|20)\d\d",
             x)], [])
         for path in re.findall(r"`([\w/]+(?:\.(?:py|txt|md)|/))`", self.paper):
             self.assertTrue((ROOT / path).exists(), path)
@@ -142,8 +142,8 @@ class ShortPaper(unittest.TestCase):
             ("Montecchi", "2019"),
             ("Packard", "1974"), ("Palaima", "1994"),
             ("Palmer", "1995"), ("Pope", "1960"), ("Schoep", "1999"), ("Schoep", "2002"), ("Schoep", "2025"),
-            ("Steele", "2017"), ("Tsipopoulou", "1996"), ("Tsirkas", "2026"), ("Weingarten", "1987"),
-            ("Zolden", "2026")])
+            ("Steele", "2017"), ("Tsipopoulou", "1996"), ("Tsirkas", "2026"), ("Vrancianu", "2026"),
+            ("Weingarten", "1987"), ("Zolden", "2026")])
         for name, year in cited | {("Duhoux", "2020"), ("Davis", "2026")}:     # an entry's first author, with the year
             self.assertEqual(sum(name in x[:25] and year in x for x in entries), 1, name)
         for x in entries:                                            # a work that was not at hand is named in the text
@@ -318,7 +318,8 @@ class ShortPaper(unittest.TestCase):
                  "HT8b": rec("A-RU 5 / — / 5 / KA-PA 2 / PA-JA 3 / MA ¹⁄₂ / ¹⁄₂"), "KH1": rec("KA-PA 1", site="Khania")}
         got = self.m.examples(layer, self.r527, self.r490, self.m.Signs(layer, self.r490))
         self.assertEqual((got["HT 9 b, entries"], got["HT 9 b, KU-RO"]), (["2", "3"], "5"))
-        self.assertEqual((got["PE 1, people and grain by turns, J as 1/2"], got["PE 1, J"]), (["5", "5/2", "8", "4"], True))
+        self.assertEqual(got["PE 1, people and grain by turns, J as 1/2"], ["5", "5/2", "8", "4"])
+        self.assertIs(got["PE 1, J"], True)
         self.assertEqual(got["HT 8, the head of each list and what its entries make, the second without its last"],
                          [["10", "19/2"], ["5", "5"]])                        # 4 + ½ + 5, and 2 + 3
         self.assertIs(got["HT 110 a, a break after the 100"], True)

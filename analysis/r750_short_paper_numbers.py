@@ -1508,8 +1508,8 @@ def sentences(d: dict) -> list:
                   f"make {x['HT 104, sum of the whole numbers']}, so the two signs J make one",
                   x["HT 104, J"] == 2 and len(w104) == 3
                   and int(x["HT 104, KU-RO"]) == x["HT 104, sum of the whole numbers"] + 1), "R468, R750"),
-        ("2", say("On PE 1, from Petras, 72 people have 36 of a grain, and 50 or more have 26 and J: at the same share J "
-                  "is ½", x["PE 1, people and grain by turns, J as 1/2"] == ["50", "53/2", "72", "36"]
+        ("2", say("On PE 1, from Petras, 72 people have 36 of a grain, and 50 or more have 26 and J: at the same share "
+                  "J is ½", x["PE 1, people and grain by turns, J as 1/2"] == ["50", "53/2", "72", "36"]
                   and x["PE 1, J"]), "R743"),
         ("2", say("on HT 9 and HT 13 the totals of lists with J are off by ¾ and ½",
                   x["the total less the entries, HT 9 a and HT 13"] == ["3/4", "-1/2"]), "R757"),
@@ -1584,8 +1584,10 @@ def sentences(d: dict) -> list:
               f"{u['words_not_read']['ever_with_a_number_behind_them_in_their_row']} of them stand in an entry with a "
               "number at least once", "R747, R757"),
         # ------------------------------------------------------------------------------------------- 4, the sounds
-        ("4", "five times as many parallels among the words of the Knossos tablets as with shuffled sounds",
-         "Steele and Meißner 2017"),
+        ("4", "five times as many parallels among the names of the Knossos tablets as with shuffled sounds (15 to 3); "
+              "among the words of the mainland it has not clearly more (4 to 2.8)", "Packard 1974"),
+        ("4", "in Linear B *ja* mostly follows a sign in *-i* (62 of 100 places), in Linear A no more often than by "
+              "chance (14 of 56)", "Vrancianu 2026"),
         ("4", say(f"{word(len(both['found'])).capitalize()} words of three or more signs are written alike in the two "
                   "scripts, among them KI-DA-RO, DA-I-PI-TA and three names of places. If the consonants of the signs "
                   "are exchanged at random and the vowels kept, it is "
@@ -1696,14 +1698,14 @@ def sentences(d: dict) -> list:
         ("4", f"Chance gives about {round(five['last_vowel']['expected'])}, so that this is not shown either "
               f"(p = {five['last_vowel']['p']:.2f})", "R751"),
         ("4", say(f"{word(len(exact['whole']))} of the {word(len(both['found']))} stand in the accounts "
-                  f"and, by the digital lists, among the names of Linear B: {listed(exact['whole'])}; about "
+                  "and, by the digital lists, among the names of Linear B; about "
                   f"{word(round(again['whole_names']['all_rules']['expected']))} would be expected "
                   f"(p = {again['whole_names']['all_rules']['p']:.3f}).†",
                   again["whole_names"]["all_rules"]["found"] == exact["whole"]), "R696, R750, R751, R757"),
-        ("4", say(f"By the rules before that it is {word(len(again['whole_names']['the_first_rules']['found']))} "
+        ("4", say(f"by the rules before that it is {word(len(again['whole_names']['the_first_rules']['found']))} "
                   f"(p = {again['whole_names']['the_first_rules']['p']:.2f}).†", set(exact["whole"])
                   - set(again["whole_names"]["the_first_rules"]["found"]) == {"DA-I-PI-TA", "KI-DA-RO"}), "R757"),
-        ("4", say("calls it confirmed with six words where 0.7 were expected (p = 0.0002)",
+        ("4", say("found six words where 0.7 were expected (p = 0.0002)",
                   "p=0.0002" in table_of_zolden("onomasticon_confirmatory_damos")), "Zolden 2026"),
         ("4", say(f"by the first list of names as it stands the common words of {names['languages']} other languages "
                   f"hardly ever do so as clearly ({names['share_as_far_pct']}% of the samples; "
