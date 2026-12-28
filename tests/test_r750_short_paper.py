@@ -133,7 +133,7 @@ class ShortPaper(unittest.TestCase):
         entries = [flat(x) for x in works.split("\n- ")[1:]]
         cited = {(name, year) for name, year in CITED.findall(flat(text)) if name not in MONTHS}
         self.assertEqual(sorted(cited), [
-            ("Anastasiadou", "2025"), ("Bennett", "1950"), ("Bennett", "1980"), ("Bourdeau", "2026"),
+            ("Anastasiadou", "2025"), ("Bennett", "1950"), ("Bennett", "1980"), ("Bennett", "2026"), ("Bourdeau", "2026"),
             ("Corazza", "2021"),
             ("Davis", "2013"), ("Davis", "2025"), ("Dellert", "2020"), ("Duhoux", "1978"), ("Duhoux", "2001"),
             ("Firth", "2016"), ("Freo", "2024"), ("Godart", "1984"), ("Gordon", "1966"), ("Gurdzhi", "2026"),
@@ -592,7 +592,6 @@ class ShortPaper(unittest.TestCase):
                  ("committed/places_of_crete/persons_at_knossos", 900, "have it too (distance"),
                  ("committed/places_of_crete/usual_distances/related", [700, 900], "of related ones at"),
                  ("committed/places_of_crete/places_that_count", 79, "two more are counted here"),
-                 ("committed/trial_lists_recognised/Crete", [80, 95], "as unlike these as the tablets' lists are"),
                  ("committed/with_a_for_eta/p", 0.004, "for every eta of the mainland"),
                  ("committed/near_to_made_up_accounts/Akkadian, 75% names | Sumerian (ePSD2)", 20,
                   "another language of the same land"),

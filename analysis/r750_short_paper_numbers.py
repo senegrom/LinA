@@ -1529,8 +1529,8 @@ def sentences(d: dict) -> list:
         ("2", say("\\*301 and ZE stand mostly under other seals than KA, KU, RO and SI",
                   k["seals_shared"]["*301 with ZE"] > 0.5 and k["seals_shared"]["*301 with KA, KU, RO, SI"] < 0.1),
          "R749"),
-        ("2", "HT Wc 3024 has 6 (the digital text lacks it) and six impressions, a seventh having been covered with "
-              "clay, GO Wc 1 has 5 and five, and ZA Wc 2 may have 2 and two", "Anastasiadou 2025"),
+        ("2", "on two it equals the impressions, on a third perhaps, on two others it seems not to",      # HT Wc 3024
+         "Anastasiadou 2025"),                                # and GO Wc 1; ZA Wc 2; one from Malia and one from Phaistos
         ("2", f"On {sum(roundel.values()) - roundel['other']} of {sum(roundel.values())} discs stands a sign for "
               "goods, for an animal, for a person or for a vessel, on the others mostly a sign that is not understood",
          "R473, R750, R757"),
@@ -1648,14 +1648,11 @@ def sentences(d: dict) -> list:
                   k["places_of_crete"]["the_last_sign_alone"] > 2000
                   and k["places_of_crete"]["end_in_o"]["names of the places"][1]
                   == k["places_of_crete"]["places_that_count"] + 2), "R761"),
-        ("4", say("made-up lists as unlike these as the tablets' lists are were recognised in only {} to {} of 100 "
-                  "cases.†".format(*k["trial_lists_recognised"]["Crete"]),
-                  k["trial_lists_recognised"]["Crete"][1] < 80), "R763"),
         ("4", say("The names of the {} places are nearer to those of Cretan places in Greek and Roman sources than to "
-                  "those of mainland Greece (distance {} against {}, p = {:.4f}; the {} without a later counterpart {} "
-                  "against {}, p = {:.4f}).†".format(*(v for x in k["places_by_region"] for v in (
-                      x["names"], x["distance"]["Crete"], x["distance"]["mainland of Greece"],
-                      x["p"]["mainland of Greece"]))),
+                  "those of mainland Greece (distance {} against {}, p = {:.4f}).†".format(*(
+                      v for x in k["places_by_region"][:1] for v in (
+                          x["names"], x["distance"]["Crete"], x["distance"]["mainland of Greece"],
+                          x["p"]["mainland of Greece"]))),
                   all(x["p"]["mainland of Greece"] < 0.01 for x in k["places_by_region"])), "R763"),
         ("4", say(f"with *a* for every eta of the mainland p is {k['with_a_for_eta']['p']:.3f}.†",
                   0.01 < k["with_a_for_eta"]["p"] < 0.05), "R763"),
@@ -1714,9 +1711,8 @@ def sentences(d: dict) -> list:
         ("4", say("those found only at Knossos are not like those of Pylos by its measure, nor the other way "
                   f"round, in any of {sum(y['samples'] for y in real.values())} samples.†",
                   not any(y["p_below_0.01"] for y in real.values())), "R757"),
-        ("4", say(f"With these among the other words p rises from {names['p'][0]} to "
-                  f"{lists['first, six_entries_moved']['p']:.2f} (from {lists['second, as_printed']['p']:.3f} to "
-                  f"{lists['second, six_entries_moved']['p']:.2f} with the second list).†",
+        ("4", say(f"with these among the other words p rises from {names['p'][0]} to "
+                  f"{lists['first, six_entries_moved']['p']:.2f}.†",
                   abs(lists["first, as_printed"]["p"] - names["p"][0]) < 0.005 and mended["p"] > 0.01
                   and min(lists[f"{y}, six_entries_moved"]["p"] for y in ("first", "second")) > 0.01),
          "R704, R748, R757"),

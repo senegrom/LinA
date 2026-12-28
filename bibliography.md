@@ -97,6 +97,8 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **Gurdzhi, D.F.** *Erasures, not errors: arithmetic discrepancies in Linear A accounting tablets track scribal corrections*. Draft (June 2026), in the deposit *Erasures, not errors: machine-checked arithmetic and the correction record of the Linear A accounting tablets* (version 1.0, July 2026). DOI 10.5281/zenodo.21115703.
 - **Tsipopoulou, M. and Hallager, E.** "Inscriptions with Hieroglyphs and Linear A from Petras, Siteia." *Studi Micenei ed Egeo-Anatolici* 37 (1996), pp. 7–46. (The first edition of PE 1 and PE 2; read whole in R743.)
 - **Tsirkas, C.** *Auditing the Unread*. Version 0.9.a (August 2026). DOI 10.5281/zenodo.21809415.
+- **Vrancianu, M.** *aegean-scripts* (2026), github.com/marius-vrancianu/aegean-scripts. (Findings 001, a published Semitic decipherment held against made-up lists of roots; 002, the sums; 003, eight published claims on Linear A counted again, JA after signs in -i among them.)
+- **Bennett, K.** *linear-a-check* (September 2026), github.com/kbennett2000/linear-a-check. (The rules of T. di Mino's decipherment tried on made-up words.)
 - **Zolden.** *Structure without Reading: a Reproducible Statistical Framework for Linear A*. Preprint, version 1.8 (July 2026), at [github.com/Zolden/DecipherLinearA](https://github.com/Zolden/DecipherLinearA), which also has its lists of words and names in Linear B that this project uses, and in the deposit by Zolden and Claude (Anthropic), *Linear A: a reproducible statistical framework* (version 1.5). DOI 10.5281/zenodo.21262274.
 
 ## Digital Resources
