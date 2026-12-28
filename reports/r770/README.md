@@ -8,10 +8,13 @@ different signs than they end with? ("Fewer different signs" is short for less v
 |---|---|---|
 | `known_cases.json` | one row for each list of names, of words or of a text in a known language | the program, with `--known-case` |
 | `known_cases.txt` | the same in words: the tables of the registration, then every list | the same |
+| `beginnings_and_ends.json` | the one run on Linear A, 27 December 2026 | the program, with `--registered` |
+| `after_the_run.json` | what the value hangs on, counted after the run | `analysis/r770_after_the_run.py` |
+| `two_ends_of_known_lists.json` | the two ends of the known lists apart, held against Linear A's (after the run) | the same, with `--local` |
 
-Of Linear A they have only the number of its words by length, since the lists are drawn as long as its own, and two
-numbers that were known before (under `foreseen`). The run on Linear A writes `beginnings_and_ends.json` here and its
-report into `analysis/r770_beginnings_and_ends_results.txt`.
+Of Linear A the known cases have only the number of its words by length, since the lists are drawn as long as its own, and two
+numbers that were known before (under `foreseen`). The report of the run in words stands in
+`analysis/r770_beginnings_and_ends_results.txt`.
 
 ## The rows of `known_cases.json`
 

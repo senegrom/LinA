@@ -59,6 +59,7 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **Weingarten, J.** "Seal-use at LM IB Ayia Triada: A Minoan Elite in Action. I. Administrative considerations." *Kadmos* 26 (1987), pp. 1–43. DOI 10.1515/kadmos-1987-0102.
 - **Montecchi, B.** "Classification, Use, and Function of Hanging Nodules in the Neopalatial Administrative Practices (Minoan Crete)." *Archäologischer Anzeiger* 2017/1, pp. 1–18.
 - **Dellert, J. et al.** "NorthEuraLex: a wide-coverage lexical database of Northern Eurasia." *Language Resources and Evaluation* 54 (2020), pp. 273–301. (The word lists of the other languages with which the paper compares Linear A.)
+- **Dryer, M.S.** "Prefixing vs. Suffixing in Inflectional Morphology." Chapter 26 of M.S. Dryer and M. Haspelmath (eds.), *The World Atlas of Language Structures Online*. Max Planck Institute for Evolutionary Anthropology, Leipzig, 2013. [wals.info/chapter/26](https://wals.info/chapter/26). (Which languages prefer endings and which have as many prefixes: R770.)
 - **Duhoux, Y.** "Pre-Hellenic Language(s) of Crete." *Journal of Indo-European Studies* 26 (1998), pp. 1–39.
 - **Duhoux, Y.** "How Not to Decipher the Phaistos Disc: A Review." *American Journal of Archaeology* 104 (2000), pp. 597–600.
 - **Rendsburg, G.A.** "Someone Will Succeed in Deciphering Minoan: Cyrus H. Gordon and Minoan Linear A." *Biblical Archaeologist* 59 (1996), pp. 36–43.

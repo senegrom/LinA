@@ -4236,7 +4236,8 @@ CMS XI and XII), five rest on Younger's entries as R742 left them, and PE Zg 5 i
 écriture hiéroglyphique crétoise, en linéaire A et en linéaire B" (*Ariadne* Supplement 5, 2024), 102. It is a painted
 cup, found in 1974 at Khania in a context of LM IIIA1 and probably made at Knossos. With caution Del Freo gives MI-RA-
 and a doubtful sign (after E. Hallager 2016, 290–293); the corpus has SA-SA-RA-ME, for which no source is known. On the
-roundel KH Wc 2124 Del Freo has a form of O and not WA (100–101). Both are for the next layer.
+roundel KH Wc 2124 Del Freo has a form of O and not WA (100–101). Both are for the next layer. (*Added on 2026-12-28:*
+the version of 25 December, R764, has neither; two of R770's seven pairs with a sign at the front hang on SA-SA-RA-ME.)
 
 **Six contexts examined and left empty.** The layer has written a context three times, in step G11, each time where a
 source gives the date without reserve and in a value of the field: twice the date of the find context (PE Zg 6, PE Wy 5)
@@ -6422,6 +6423,12 @@ four wordings; they are mended and were not read again.
    signs in 59 of 364, p 0.43. On the current corpus it is 7 of 70 against 26 of 364, p 0.27, and 4 of 44 against 2 of
    146 if at least three signs must be left, p 0.03, a cut chosen afterwards. R523's 'rejected' should read 'not
    shown': it had no language with prefixes as a known case.
+   *Added on 2026-12-28 (R770, §66):* the known cases have been made. In lists of names pairs like PA-RA-NE and
+   A-PA-RA-NE tell nothing: languages that prefer endings give as many. R692's probe goes along with a plainer count, the
+   variety of the last signs less that of the first; that one was registered and came out open (+0.38 bits, the line was
+   +0.50). In '4 of 44 against 2 of 146' each side has a pair with SA-SA-RA-ME, a word that no edition at hand has (KH Zc
+   106, §39). *Not counted yet:* whether the signs that follow A- are such as begin words elsewhere, or such as stand
+   second.
 7. *HT 8* for the fraction sign read ⅛, and the order of the fraction signs in
 one number (§43, leads 2 and 3). *(For B, K and L2 see also §52, an observation
 at Khania.)* *(For E and F the wall
@@ -7806,5 +7813,130 @@ eye (C. D. Buck 1910, 261–265). No specialist has checked the lists; a reviewe
 same answer. **Seen beforehand:** the numbers of §58, §60 and §61; Montecchi's remark; in a search, three lines of
 `comprehensive_glossary` that set A-TA, -NA and -I beside Eteocretan forms; single forms in R. A. Brown's notes, whose
 pages gave the sizes. No count of a letter, no distance.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
+## 66. Do pairs like PA-RA-NE and A-PA-RA-NE show that Linear A has prefixes? (R770, registered)
+
+B. Davis (2025) and, as Davis reports, Y. Duhoux (1978) take such pairs of words as evidence of prefixes, above all of
+A-. Do languages that are known to have prefixes show more of them than others? And is there a count that tells the two
+kinds of language apart?
+
+**Who asked before.** L. Godart (1976) and M. Valério (2007) hold A- for a prefix as well; M. Anastasiadou (2025), who
+names them, advises caution. Zolden and C. Tsirkas (both 2026) find more such pairs than chance gives, at the beginning
+of words as at the end. Davis's book of 2026 looks for affixes by the frequencies of the signs, with Linear B as a
+control (chapter 4, not at hand). This project had asked five times (R510, R523, R627, R692, R705), never with a
+language with prefixes as a known case. We know of nobody who had tried the pairs on known languages.
+
+**The pairs** (no test: Linear A's numbers were known beforehand). Lists of names and words of known languages, written
+as Linear B would write them and as long as Linear A's, have as many pairs with the added sign at the front as at the
+end, or more (and five in all at least), in so many of 100 cases (in brackets with every family of languages counted
+once):
+
+| | languages with prefixes | languages that prefer endings |
+|---|---:|---:|
+| names of persons | 53 (50) | 49 (40) |
+| names of places | 36 (10) | 46 (45) |
+| three quarters names, a quarter of a text | 52 (16) | 21 (28) |
+| words of a text | 50 (26) | 1 (1) |
+
+So in names the pairs show nothing; names that share an ending give them by themselves. In running text they do tell,
+but most words of Linear A are probably names.
+
+**The test** (`docs/R770_BEGINNINGS_AND_ENDS_REGISTRATION.md`). Where many words share a few prefixes, words begin more
+alike than they end; where many share a few endings, it is the other way round. E is the variety (entropy, in bits) of
+the last signs less that of the first, in the 387 words of three signs or more with a known sound at both ends. From
++0.50 on, with and without the words that begin with a plain vowel, the label is FEW_BEGINNINGS: 27 to 55 of 100 modern
+lists from languages with prefixes get it and none from suffixing ones. If only the words in a plain vowel carry E over
+this line, it is VOWELS_FIRST. From −0.50 down it is FEW_ENDS: 29 to 66 of 100 suffixing lists, at most one with
+prefixes. All else is OPEN. The design, the program, its known cases and a sentence for every outcome were fixed in
+commit b456aa4; the design was put on GitHub alone, ten seconds before the one run (27 December 2026, 23:19:46 and
+23:19:56 UTC).
+
+**The outcome: OPEN.** The sentence that had been fixed for it:
+
+> Y. Duhoux and B. Davis take pairs of words such as PA-RA-NE and A-PA-RA-NE as evidence that Linear A has prefixes.
+> Tried on lists of names in known languages, written as Linear B would write them, such pairs do not show prefixes: in
+> about half of our modern lists of names from languages that prefer endings (suffixing languages) as many pairs have
+> the added sign at the front as at the end, or more. Linear A has 7 such pairs with one sign added at the front and 6
+> with one added at the end; of 100 modern lists 2 to 5 have about these two numbers in languages with prefixes and 3
+> to 8 in suffixing ones. (Seven ancient lists of names, Akkadian, Hebrew and Lycian ones among them, have more at the
+> end, as the accounts of Linear B do; but no ancient list of names from a prefixing language is at hand.) Davis also
+> concludes, from prefixes and suffixes in about equal numbers, that the language is not Afroasiatic. That does not
+> follow: of 53 such languages classified in the World Atlas of Language Structures 14 have about as many prefixes as
+> suffixes or more, all six Berber ones among them. (Davis's other reason, affixes of several syllables around a root
+> that never changes, is not touched here. And in running text, unlike in names, such pairs do tell: there 50 of 100
+> lists with prefixes (26 if every family counts once) have as many at the front as at the end, and 1 of 100 suffixing
+> ones.) A test fixed and published beforehand (R770) asked instead whether the words begin more alike than they end.
+> It takes the variety of the last signs less that of the first, in bits, in the 387 words of three signs or more that
+> have a known sound at both ends; at +1 the last signs are as varied as if twice as many were in use as at the
+> beginning. The value is +0.38 (95% +0.18 to +0.55), and +0.21 without the words that begin with a plain vowel. (In
+> Linear B the names of persons have −0.82 at Knossos and −0.66 at Pylos, the words of the tablets −0.51 and −0.25.) By
+> the rule fixed beforehand this decides nothing: the value lies between the two lines, −0.50 and +0.50. Of 100 modern
+> lists 0 to 3 from suffixing languages have a value as high or higher, and 30 to 55 from languages with prefixes one
+> as low or lower. The seven ancient lists of names, none from a prefixing language, lie between −0.34 and +0.44; one
+> of them has a value as high or higher. So by this rule it counts neither for prefixes nor against them. In the words
+> of the accounts alone the value is +0.33 (274 words).
+
+The lead had expected OPEN (78 of 100).
+
+**What has to stand beside the sentence:**
+
+- *Davis.* The example is Davis's own (2025, 46). Of Duhoux, whose study was not at hand, only the prefix A- is
+  reported, and by Duhoux's condition (affixes are likeliest where two words share four signs in a row, Davis 47)
+  PA-RA-NE would not count. Davis lays most weight on five pairs that fulfil it, with an exchanged sign or several
+  signs at an end, and on seven forms around I-\*301; these were not tried. Against Afroasiatic Davis gives first the
+  build of the verb (48), and means the languages of the region about 2000 BC; the 14 of 53 are, but for Coptic,
+  languages of today. Against Indo-European the step holds: it is one of 53, Irish.
+- *The pairs.* Two of the seven at the front need the word SA-SA-RA-ME, which no edition at hand has: on the painted
+  cup KH Zc 106 M. Del Freo (2024, 102) reads, with caution, MI-RA- and a doubtful sign (§39). Without it there are 5
+  at the front and 6 at the end, and E is the same. Of the six at the end three carry a doubt in print (DA-KU-SE-NE-TI,
+  RI-RU-MA-TI, A-RA-TU-ME). Three of the 13 pairs exist only if TA₂ and PA₃ count as the plain signs, and SU-KI-RI-TA
+  is probably the place Sybrita, so that its SU- is no prefix.
+- *What else gives such a value:* articles or a few frequent first parts of names (of the places in Fiji 37 of 100
+  begin with *na-*), and little inflection of any kind: a third of the lists from such languages or more have a value
+  as high.
+
+**After the run** (`analysis/r770_after_the_run.py`, post hoc). Two reviewers counted again with programs of their own,
+one of them everything, and came to the same numbers. What they found besides was then counted once more:
+
+- *Without A-.* Without the 66 words that begin with A the value is +0.14; no other sign moves it by more than 0.08.
+  But its place among the known lists stays: if each of these loses the words with its commonest first sign, 0 to 6 of
+  100 suffixing ones are as high, and 31 to 47 of those with prefixes as low.
+- *Both ends.* The first signs have 4.75 bits, as many as 27 equally common signs, the last ones 5.12 (35 signs). First
+  signs no more varied are found in 1 to 21 of 100 suffixing lists, in 57 to 83 with prefixes and in all seven ancient
+  ones; last signs as varied in 0 to 6, in 18 to 38 and in none of the ancient ones (nor if Linear A's list is cut to
+  their length), nor in the names of persons of Linear B (4.22 at Knossos, 4.01 at Pylos). So the ends of Linear A's
+  words are the unusual side rather than their beginnings.
+- *A- is no commoner than in Linear B's names:* it begins 17% of the words, and 18.5 and 21.5% of the names of persons
+  at Knossos and at Pylos. Nor does any other first sign stand out. Of the words that begin with a consonant the five
+  commonest first signs take 32%; no more is found in 1 to 6 of 100 lists with prefixes and in 12 to 32 suffixing ones.
+  The value leans towards prefixes, this away from them.
+- *Haghia Triada and the other places* (+0.05 and +0.73) differ by more than chance (p = 0.0004). But this is their
+  known difference in words that begin with a plain vowel (Firth 2016): here 30 of 190, there 82 of 197. Without these
+  words the values are +0.14 and +0.15, and if the shares are kept, p is 0.19. No dialect and no second language
+  follows.
+- *The "0 to 3 of 100"* are two countries of 24, Ethiopia and Armenia. Within 0.10 of our value lie 18 to 23 of 100
+  lists with prefixes and 0 to 6 suffixing ones, with every family counted once 7 to 38 and 0 to 6. The Akkadian names
+  of persons, which have +0.31 in lists as long as ours, have +0.46 all together.
+
+**Small faults of the rules,** none of which touches the label. Three words of HT 31 begin with \*815, a sign for a
+vessel, and should have been left out; the words are 572 and 420, and every sign has +0.28 instead of +0.25. \*21F is
+read as QI, which the registration does not say (four words; without them +0.37). TO-PA₃-DI (PK Zb 26, an unverified
+reading) was not read, because the file writes it with a plain 3; with it the value is +0.37. A "family" is a chain of
+words, each like the next but for one sign at an end; the largest has eleven (SI-DA-RE, KI-DA-TA, A-DA-RA and others),
+which are no forms of one word. And the table of marks of doubt lacks the dotted ME of A-RA-TU-ME, so that this word
+counts among the clear ones.
+
+**What it does not say.** Not that Linear A has prefixes, and not that it has none. That seven pairs are more than
+chance gives (0.6) is no argument, since about half of the known lists of names have more than chance gives, with
+prefixes or without. That the Lycian names lie near by this number (+0.44) names no language. The spelling cannot
+explain the value away: if final consonants were written with an empty vowel, as in Cyprus, it would be too low and not
+too high.
+
+**What could decide it.** The tables of the first and of the last signs are printed now, so that no further count on
+them is blind. If A- is a prefix, the signs after it should be such as begin words, and not such as stand second. That
+has not been counted; it would have to be tried first on languages with a frequent prefix and on others with a frequent
+first sign.
 
 *Nothing here gives a value to a sign or a meaning to a word.*

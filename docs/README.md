@@ -6,7 +6,7 @@ mention see [`../STATE.md`](../STATE.md) and [`../FINDINGS.md`](../FINDINGS.md).
 ## The record
 
 - [`REEVALUATION_2026_09.md`](REEVALUATION_2026_09.md): the record of the rounds
-  R687 to R769, in numbered sections; the latest stand at its end.
+  R687 to R770, in numbered sections; the latest stand at its end.
 - Designs that were fixed before a run and are not changed after it:
   [`R733`](R733_R525_NOTATION_REGISTRATION.md), the order of the entries read again;
   [`R744`](R744_COMMODITY_MIX_BY_DATE_REGISTRATION.md), early and late tablets;
@@ -17,7 +17,8 @@ mention see [`../STATE.md`](../STATE.md) and [`../FINDINGS.md`](../FINDINGS.md).
   scripts; [`R761`](R761_WORDS_AND_TOWNS_REGISTRATION.md), the words of the accounts beside the names of
   Cretan places; [`R753`](R753_TOTALS_WITHOUT_THE_WORD_REGISTRATION.md), totals without the
   word KU-RO; [`R767`](R767_TWO_CONSONANTS_REGISTRATION.md), two consonants in a
-  row. The designs of R721, R723, R724 (the names of gods) and R726 stand at
+  row; [`R770`](R770_BEGINNINGS_AND_ENDS_REGISTRATION.md), the beginnings of words against
+  their ends. The designs of R721, R723, R724 (the names of gods) and R726 stand at
   the heads of their scripts in `../analysis/`.
 - [`HISTORY.md`](HISTORY.md): the long front page as it stood until 23 December
   2026, with a list of what in it is wrong or withdrawn.

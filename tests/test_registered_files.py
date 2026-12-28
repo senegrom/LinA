@@ -1,5 +1,6 @@
-"""The design, the script and the result of the registered rounds R751, R753, R761 and R767 are the ones that were
-stored: the first two in the commits 86db499, 0110dfa, 3689db6 and d247173, before the runs, the results after them.
+"""The design, the script and the result of the registered rounds R751, R753, R761, R767 and R770 are the ones that were
+stored: the first two in the commits 86db499, 0110dfa, 3689db6, d247173 and b456aa4, before the runs, the results after
+them.
 (The tests of R744, R745 and R748 hold their own files.) A round may not change what it was registered with, and its
 result is not made again on a later corpus."""
 import hashlib
@@ -54,6 +55,18 @@ HELD = {
         "7ee9dffa476f906a147c92daa6d1116db5a24671a863f4d00dda04fa7b256392",
     "analysis/r767_two_consonants_results.txt":
         "dedf93f7cbc9a6a54eb65c140d69e498bde310d433da08c314764681c1a6489a",
+    "docs/R770_BEGINNINGS_AND_ENDS_REGISTRATION.md":
+        "539e2dd3f3420e0f48efea86bbacea08584f3065981dca7b2bfc4b17d0e11f6f",
+    "analysis/r770_beginnings_and_ends.py":
+        "e9764a313842f3028703c13ba9b95db51f470456b68edb13c39b4881fe9a85a0",
+    "reports/r770/known_cases.json":
+        "a88fd09dbbd71a405b5bc91fa9fba99ee0e69a43c2f2bf91b2f1ab24bee8a9a7",
+    "reports/r770/known_cases.txt":
+        "209742ebfca2f95f7d806cfc3b8b57d1055cf2f948f040dd98faee9df2202dcb",
+    "reports/r770/beginnings_and_ends.json":
+        "bd336246f835b642357b20c278c058384c78251198ddfe7b6e0c96dd1d7e0f6e",
+    "analysis/r770_beginnings_and_ends_results.txt":
+        "4174e27eb05a8fa10f78efd21258ddaa1caf50aba22617f81db0c53759f17158",
 }
 
 

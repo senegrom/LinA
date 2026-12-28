@@ -50,30 +50,31 @@ strokes stands for at least four, which the edition draws but neither transcribe
 
 ## What was not changed, and why
 
-- **Doubt and breaks.** The older version does not mark doubtful signs, and this one does not either; the notes in the
-  change log say which of the new readings the edition doubts. Three breaks that the edition prints beside a changed
-  place, and that our record lacks, are only noted (rows 8, 10 and 13).
+- **Doubt and breaks.** Like the older version this one does not mark doubtful signs; the change log says which of the
+  new readings the edition doubts. Three breaks that the edition prints beside a changed place, and that our record
+  lacks, are only noted (rows 8, 10 and 13).
 - **Where the edition has it both ways,** the notes say so: its table still has 452 on HT131b (row 15) and the two
   parts of the sign on PYR1 in two columns (row 27); volume I sets the signs for wine on HT27b apart, which the later
   index joins (rows 7 to 9); and the index takes the signs over the pig for a word (row 23), as those over the vessels
   of HT31, which stand here with `-`.
-- **HT45b, third line:** A 510 (doubtful) in the edition's index, A 509 in the file; for the next version.
+- **For the next version:** on HT45b, third line, A 510 (doubtful; the edition's index) for A 509; on KHZc106 `MI-RA-`
+  and a doubtful sign for `SA-SA-RA-ME`, for which no source is known, and on KHWc2124 a form of O for `WA` (M. Del
+  Freo, *Ariadne* Supplement 5, 2024, 100–102).
 - **HT131b:** the 52 ½ at the head of a line is the end of a total; our programs take it for an entry.
 - **The same signs elsewhere.** The loom sign by itself keeps the label `WA` on KHWc2124, ZAZg34 and ARGZg1, and the man
-  sign the label `VIR+[?]` in the groups of signs on HT72, HT128b and PEZb7. None of the 24 rows is about them.
+  sign the label `VIR+[?]` in the groups of signs on HT72, HT128b and PEZb7.
 - **What the book alone reads** (classes B to D of the register) is not in the text.
 - **The field `r710`** still has the notes to the older version. The changes settle its open variants at
   rows 6 to 11, 13 and 17, and its resolved variant on HT131b speaks of the older number.
-- **The supplement of 2024** to the edition (M. Del Freo and J. Zurbach) was not at hand. What it corrects would be the
-  next version.
+- **The supplement of 2024** to the edition (M. Del Freo and J. Zurbach) was not at hand.
 
 ## Which rounds used which version
 
 - The registered tests (R724, R733, R744, R745, R748, R751, R753, R761) and the long trials whose results the paper
-  takes over from earlier reports: the older version or an earlier state of it. They are not made again on this one.
+  takes over from earlier reports: the older version or an earlier state of it.
 - The other rounds up to R762: as each of them says, the older version, an earlier state of it or the digital text
   before our corrections.
-- R767, the counts of `PAPER.md` from 25 December on: this version.
+- R767, R770, the counts of `PAPER.md` from 25 December on: this version.
 
 ## Credit and terms of use
 

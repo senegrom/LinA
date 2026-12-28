@@ -1128,6 +1128,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r766 = report("r766/one_language_or_several.json")["local trials"]["archives"]
     r767, r768 = report("r767/two_consonants.json"), report("r768/fractions_by_goods.json")
     r769 = [y[n] for y in report("r769/trials.json")["runs"].values() for n in ("382", "64")]
+    r770 = report("r770/beginnings_and_ends.json")
     r763 = regions["known_cases"]
     trials = {region: [v["right"] for q, v in regions["for_linear_a"].items() if q.startswith(f"{region}: moved")]
               for region in ("Crete", "mainland of Greece")}
@@ -1212,6 +1213,8 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
                 "Hittite (Wiktionary), in Hattic's lengths", "Hittite (Sturtevant), in Hattic's lengths", "Hattic")))},
         "two_consonants": {"sentence": r767["in_the_paper"], **{q: r767["decides"][q] for q in (
             "label", "tested", "like", "expected")}},
+        "beginnings_and_ends": {"sentence": r770["in_the_paper"], "label": r770["decides"]["label"],
+                                "E": r770["decides"]["E"]},
         "fractions_by_goods": {"p": r768["linear_a"]["dry_and_liquid"]["all"]["p"], "found_in_linear_b": [
             v["found_of_100"]["as they are"] for v in r768["linear_b"].values()]},
         "later_stage_found": {q: [min(v), max(v)] for q, v in {
@@ -1764,6 +1767,10 @@ def sentences(d: dict) -> list:
                   and near["Hittite (Sturtevant), in Hattic's lengths"] < near["Hattic"] + 10), "R766"),
         ("5", say("Nor could it tell whether later Eteocretan inscriptions continue Linear A's language.†",
                   all(v[1] < 10 for v in k["later_stage_found"].values())), "R769"),
+        ("5", k["beginnings_and_ends"]["sentence"].removeprefix("; "), "R770"),
+        ("5", say("Prefixes, articles or frequent name parts would explain it.",
+                  k["beginnings_and_ends"]["label"] in ("OPEN", "FEW_BEGINNINGS") and k["beginnings_and_ends"]["E"] > 0),
+         "R770"),
         ("5", "their endings speak against Greek, and against any language whose names would show endings as regular "
               "in this script", "R690, R706"),
         ("5", f"{word(len(several)).capitalize()} of them stand with "
