@@ -1,24 +1,33 @@
-# The twenty numbers of KU-RO that R773's run counted, held against the printed edition (GORILA I) on 28 December 2026, after the run. `print`: the number as the edition's table has it;
-# "[" broken off there; a dot under a digit is named under `mark`. `end`: whether the last digit is safe. `entries`: the sum of the entries above it, as the run read them; `agrees`: with the list as
-# the edition has it. Pages are those of the book. reports/r758/doubtful_numerals_in_print.tsv has the same dots and breaks.
-record	number	round	print	mark	end	entries	agrees	page	note
-HT102	1060	yes	1060[	dots under the thousand and the hundreds; a break behind	doubtful	1070	ten less	169	the third pair of tens stands on the edge of the break; to its right the clay is whole: a ten may be lost (Montecchi 2019, 117), hardly units
-HT117a	10	yes	10		clear	10	yes	197	ten names with one each
-HT118	30	yes	30		clear	50	five less	201	the run adds two columns; the first makes 35, the second (KI) 15
-HT119	160	yes	160		clear	159	one more	203
-HT11a	10	yes	10		clear	6	list not whole	23	the first entry is broken in front
-HT11b	180	yes	180	a dot under the tens	clear	180	yes	23	every entry is round: 40, 30, 50, 30, 30
-HT123+124b	20	yes	20	over a new erasure, "unités?"	doubtful	27	no	213	two dots, as this scribe writes tens on the other side
-HT39	100	yes	100[	dots under all digits; a break behind	broken off	28	list not whole	75	the left half of one circle on the broken edge
-HT94a	110	yes	110		clear	111	one less	151
-HT100	97	no	97		clear	93	list not whole	165	traces of a lost entry, "compatible with" 4 and a fraction
-HT104	95	no	95		clear	94	yes	171	with the two halves of its entries 95
-HT109	129	no	129		clear	8	list not whole	177
-HT122a	31	no	31		clear	22	list not whole	207
-HT122b	65	no	65		clear	15	list not whole	209
-HT127b	156	no	156		clear	13	list not whole	219
-HT127b	292	no	292		clear	122	no	219	156 and the four entries and an erased 14 make 292
-HT25b	52	no	52		clear	52	yes	45
-HT27a	355	no	355	dots under the tens and the units	doubtful	322	list not whole	49	strokes for units are there: not round in any case
-HT89	87	no	87	a dot under the tens	clear	87	yes	141
-HT9b	24	no	24		clear	24	yes	19
+# KU-RO's whole numbers of ten or more, held against the printed edition (GORILA I and III) on 28 December 2026, after R773's run. `counted`: "run", one of the twenty that the run counted; "left out",
+# right behind KU-RO, but the digital text has a break beside it or nothing above it; "further goods", a total of a second or third kind of goods under the same KU-RO; "KU-RA", the word of ZA 20, KU-RO but
+# for a vowel (R760). Those with a break behind them on HT 67, 74, 110a, 116b (a third kind of goods) and 131b (PO-TO-KU-RO), all of them round to the eye, are not listed. `print`: the number as the edition's
+# table has it; "[" broken off there; a dot under a digit is named under `mark`. `end`: whether the last digit is safe. `entries`: the sum of the whole numbers above it, as the run read them; `agrees`: with the
+# list as the edition has it. Pages are those of the book. reports/r758/doubtful_numerals_in_print.tsv has the same dots and breaks.
+record	number	round	print	mark	end	entries	agrees	page	counted	note
+HT102	1060	yes	1060[	dots under the thousand and the hundreds; a break behind	doubtful	1070	ten less	169	run	the third pair of tens stands on the edge of the break; to its right the clay is whole: a ten may be lost (Montecchi 2019, 117), hardly units
+HT117a	10	yes	10		clear	10	yes	197	run	ten names with one each
+HT118	30	yes	30		clear	50	five less	201	run	the run adds two columns; the first makes 35, the second (KI) 15
+HT119	160	yes	160		clear	159	one more	203	run	
+HT11a	10	yes	10		clear	6	list not whole	23	run	the first entry is broken in front
+HT11b	180	yes	180	a dot under the tens	clear	180	yes	23	run	every entry is round: 40, 30, 50, 30, 30
+HT123+124b	20	yes	20	over a new erasure, "unités?"	doubtful	27	no	213	run	two dots, as this scribe writes tens on the other side
+HT39	100	yes	100[	dots under all digits; a break behind	broken off	28	list not whole	75	run	the left half of one circle on the broken edge
+HT94a	110	yes	110		clear	111	one less	151	run	
+HT100	97	no	97		clear	93	list not whole	165	run	traces of a lost entry, "compatible with" 4 and a fraction
+HT104	95	no	95		clear	94	yes	171	run	with the two halves of its entries 95
+HT109	129	no	129		clear	8	list not whole	177	run	
+HT122a	31	no	31		clear	22	list not whole	207	run	
+HT122b	65	no	65		clear	15	list not whole	209	run	
+HT127b	156	no	156		clear	13	list not whole	219	run	
+HT127b	292	no	292		clear	122	no	219	run	156 and the four entries and an erased 14 make 292
+HT25b	52	no	52		clear	52	yes	45	run	
+HT27a	355	no	355	dots under the tens and the units	doubtful	322	list not whole	49	run	strokes for units are there: not round in any case
+HT89	87	no	87	a dot under the tens	clear	87	yes	141	run	
+HT9b	24	no	24		clear	24	yes	19	run	
+HT85a	66	no	]66	a break before the number	clear	66	yes	131	left out	the digital text has the break behind the word
+HT25b	16	no	16	a dot under the tens	clear		list not whole	45	left out	nothing is left of its list
+ZA15b	78	no	78		clear		half less	185	left out	its list stands on the other side: 78 1/2
+HT116b	15	no	15	a dot under the units	doubtful		yes	195	further goods	its list stands on the other side
+HT116b	17	no	17		clear		one less	195	further goods	its list stands on the other side: 18, or 17 if one stroke is a crack (Montecchi 2019)
+ZA15b	17	no	17		clear		yes	185	further goods	its list stands on both sides
+ZA20	130	yes	130		clear	26	list not whole	193	KU-RA	the tablet is broken off above

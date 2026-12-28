@@ -8177,17 +8177,20 @@ together they make a round one, since every flock had a set size. Is it so in th
 amounts keep to tablets of their own, as in Linear B, where herds are round and counted people are not? *Round* is a
 multiple of ten here, *irregular* any other number. The answer in short: hardly any list can tell, and in those that
 can no round whole is seen. Round amounts do stand together somewhat more often than chance gives, perhaps because of
-the goods. More of the totals under KU-RO are round than chance gives, but fewer than the run had counted: a number
-that is broken off looks round.
+the goods. More of the totals under KU-RO seem to be round than chance gives, but fewer than the run had counted: a
+number that is broken off looks round.
 
 **Who said what before.** J. Sundwall saw in 1936 that the flocks add up, and J. T. Killen explained it in 1964. For
 Linear A Killen (1969, after B. Montecchi 2019, 183) saw a divided whole of this kind on HT 118: what was given and
 what was missing (KI) make 25, 10 and 5. M. Pope (1960, after Killen 1964) thought that totals of 100 or 50 were at
-times reduced by 5 per cent. J. Younger's pages (2023) call the total of HT 119 "rounded off", find "most of the
-numbers" of HT 101 "arranged around the number 10", and take the "large round numbers" of HT 90 for assessments.
-Montecchi infers from regular amounts that they were set beforehand (94) and names five tablets with a wrong total
-(92). For Linear A the registration has only Pope and Montecchi's inference; the rest was looked up after the run. We
-know of no count of round totals in print. Our own R526 had made one in June 2026.
+times reduced by 5 per cent. J. Younger's pages take the 20 of HT 2 for "the total of the next two numbers", 17 and 3,
+think that TY 2 may have made 1,500 or 2,000 together, call the total of HT 119 "rounded off", and say since March 2010
+that "some numbers cluster around the unit 10" (so on HT 101) and that large, round ones "may imply assessments or
+contributions" (so on HT 90). Y. Duhoux (2001, after Montecchi 193) took the multiples of ten on HT 31 for a store just
+filled up. Montecchi infers from regular amounts that they were set beforehand (94), thinks of a tax on a base of ten
+for HT 86 and 95, so that the 7 on HT 95 would lack three (121), and names five tablets with a wrong total (92). For
+Linear A the registration has only Pope and Montecchi's inference; the rest was looked up after the run. We know of no
+count of round totals in print. Our own R526 had made one in June 2026.
 
 **The test** (`docs/R773_ROUND_WHOLES_REGISTRATION.md`). It asks in how many lists the irregular amounts add up to a
 multiple of ten, and how often two amounts of one tablet are alike, both round or both irregular. Both are held against
@@ -8205,24 +8208,29 @@ run (28 December 2026, 12:23:05 and 12:23:15 UTC).
 > 100 made-up archives. So that was not the rule in lists without a written total (of 20 known totals 9 are round).
 > Single cases are not excluded, and some lists may have lost a line.
 
-What has to stand beside it (found after the run):
+What has to stand beside it (found after the run by two reviewers and a last reader, and counted again by
+`analysis/r773_after_the_run.py`; the totals as printed stand in `reports/r773/totals_in_print.tsv`):
 
 - *Four lists are the fewest with which this label can come, and one of the four is hardly one.* On KH 7 a 1 stands
-  behind the sign \*304+PA and a 14 behind SI. Nobody knows either sign, and so the rule takes them for one kind of
-  goods. Without this list three are left, and the label would have been OPEN. Only HT 1 is a list as the flocks are,
-  with three irregular amounts under one heading. HT 14 has two amounts of olives under two headings, MA 4 one amount
-  for each of four kinds of hides, two of them irregular. In print all their numbers stand as counted.
+  behind the sign \*304+PA and a 14 behind SI. Nobody knows what either stands for, and so the rule takes them for one
+  kind of goods. Without this list three are left, and the label would have been OPEN, unless MA 6 came in for it: 941
+  and 45 hides, one behind a broken sign, a list for two reviewers' own programs (they do not add up either). HT 1
+  looks most like a flock, with three irregular amounts under one heading; but each has a word of its own, and the
+  KI-RO of 197 before them does not count (with it the sum is not round either). HT 14 has two amounts of olives under
+  two headings, MA 4 one amount for each of four kinds of hides, two of them irregular. In print all their numbers
+  stand as counted.
 - *None is also what chance gives.* So few come in 78 of 100 cases if none of the lists is a divided whole, in 19 if
   three in ten are, in 5 if half are. The count speaks against a custom that most lists follow and against nothing
   less: up to half of such lists may still be divided wholes. The looser rules beside it, 0 of 9 lists and 0 of 10
   whole sides, leave a share of up to about a fifth.
 - *All 15 lists that pass the rule say a little more.* Nine of them have one irregular amount and so cannot add up to a
   round one either; a list of round amounts alone always does. Two of the 15 add up, HT 18 and KH 10, both of round
-  amounts alone, where chance gives three. So at most about a fifth of them are round wholes, if nothing is lost of
-  these lists.
-- *What comes nearest to a flock stands outside the count,* since lists with a total or KI-RO were left out. On HT 118
-  what was given and what was missing make 25, 10 and 5 (above); on HT 34 a 70 and a KI-RO of 30 make the 100 before
-  them. Both were found by looking for such cases.
+  amounts alone, where chance gives three. So at most two of them are round wholes, if nothing is lost of these lists;
+  of such lists in general at most about a fifth.
+- *What comes nearest to a flock stands outside the count,* since tablets with KU-RO, rows with KI-RO and damaged
+  amounts were left out. On HT 118 what was given and what was missing make 25, 10 and 5 (above; so fives); on HT 34 a
+  70 and a KI-RO of 30 make the 100 before them; on HT 2 a 20 stands before 17 and 3 (J. Younger; in print the 20 and
+  the 3 break off). All were found by looking for such cases.
 - *"9 of 20" is too many*, see below.
 
 The lead had expected this label or OPEN (44 of 100 each).
@@ -8238,48 +8246,54 @@ The lead had expected this label or OPEN (44 of 100 each).
 
 What has to stand beside it (found after the run):
 
-- *"Also without the tablets known before" sits on the line:* p was 0.046, and under 0.05 was needed. The edition
-  prints five of the amounts as broken off (HT 27: 90, 20, 43; HT 58: 41; ZA 6: 15); the digital text has that break at
-  the beginning of the next row, where the program does not look. Without them p is 0.048, without those that Younger
-  marks as doubtful as well 0.056, and by the rule the label would then be OPEN. The first dealing does not move (62
-  and 50).
-- *What it rests on.* No single tablet carries it (E is 0.20 to 0.25 without any one of them), but Haghia Triada does:
-  the 13 tablets from elsewhere show nothing by themselves (p 0.18). Dealt inside one kind of goods, about half of the
-  surplus is left. Of all single entries 3 of 23 with people are round, 1 of 8 with olives and 4 of 12 with oil, but 26
-  of 42 with grain and 9 of 15 with wine. In print the three tablets that are nearly all round stand as counted: TY 2
-  with 8 of 9 amounts, HT 31 with 4 of 4, HT 11 with 3 of 4.
+- *"Also without the tablets known before" sits on the line:* p was 0.046, and under 0.05 was needed. Without any one
+  of 17 of the 41 left it would be 0.05 or more. The edition prints at least five amounts as broken off (HT 27: 90, 20,
+  43; HT 58: 41; ZA 6: 15), unseen by the program. Without them p is 0.047, without those that Younger marks as
+  doubtful as well 0.056, and by the rule the label would then be OPEN. Over all tablets little changes (61 and 49).
+- *What it rests on.* The surplus over chance, E, is 0.23 on a scale from 0 to 1 (all amounts of a tablet alike). No
+  single tablet carries it (E is 0.20 to 0.25 without any one of them), but Haghia Triada does: the 13 tablets from
+  elsewhere show nothing by themselves (p 0.18). Dealt inside one kind of goods, about half of the surplus is left. Of
+  all single entries 3 of 23 with people are round, 1 of 8 with olives and 4 of 12 with oil, but 26 of 42 with grain
+  and 9 of 15 with wine. In print the three tablets that are nearly all round stand as counted: TY 2 with 8 of 9
+  amounts, HT 31 with 4 of 4, HT 11 with 3 of 4.
 
 The lead had expected TOGETHER (42 of 100; this label 8).
 
 **The totals under KU-RO.** The run counted them without a label: nine of 20 are multiples of ten, where the sums of
-their entries, dealt anew, give 2.3 (p 0.0001). But 129 looks like 100 if its end is broken off. So we held the twenty
-against the printed edition, GORILA I (a reading made for R758 agrees at every one):
+their entries, dealt anew, give 2.3 (p 0.0001). But 129 looks like 100 if its end is broken off. So we held them
+against the printed edition, GORILA I (a reading made for R758 agrees at every one of the twenty):
 
 | the end of the number | round totals | irregular totals |
 |---|---|---|
-| clear | HT 11a 10, 11b 180, 94a 110, 117a 10, 118 30, 119 160 | HT 9b 24, 25b 52, 89 87, 100 97, 104 95, 109 129, 122a 31, 122b 65, 127b 156, 292 |
+| clear | HT 11a 10, 11b 180, 94a 110, 117a 10, 118 30, 119 160 | HT 9b 24, 25b 52, 89 87, 100 97, 104 95, 109 129, 122a 31, 122b 65, 127b 156, 292; left out by the run: HT 25b 16, 85a 66, ZA 15b 78 |
 | in doubt | HT 102 1060[ (a break), 123+124b 20 (over an erasure) | HT 27a 355 |
 | broken off | HT 39 100[ (half of one circle is left) | |
 
-With a clear end it is 6 of 16. Dealt as in the run it would be 1.8 (p 0.005); by a fairer chance, in which round
-entries stay where they are and a list that is not whole gets an unknown digit more, it would be 2.4 (p 0.009). So
-KU-RO's numbers are round nearly as often as single entries are (128 of 259), and mere sums would not be. But no list
-among the six looks like a flock. On HT 11b every entry is round itself. On HT 117 ten names have a one each. On HT 11a
-the list is not whole. On the three others the entries do not make the total, as Montecchi and Younger had seen: 111
-for 110 on HT 94, 159 for 160 on HT 119, 35 for 30 on HT 118. The irregular totals of whole lists agree (HT 9b, 25b,
-89, 104), but for HT 127b, where an entry was erased. So of the six that agree two are round, of the three that miss
-their list all three: a lead, no more. On HT 102 a ten may be lost in the break, as Montecchi thinks
-(117), or a 10 was not to count (Younger); the total is round either way. So scribes may have rounded, or a round
-number was fixed first and the entries came near it. Three tablets do not tell which. Nor does Linear B: it has only 16
-sound totals over two entries or more, and five of these are round, by chance two or three.
+Of these twenty 16 have a clear end, and six of them are round. Dealt as in the run it would be 1.8 (p 0.005); by a
+fairer chance (round entries stay round, and what a broken list has lost can be any number) it would be 2.4 (p 0.008).
+But the run had left out three more numbers right behind KU-RO whose end is clear in print, since the digital text has
+a break beside them or no entry above them: 66 on HT 85a, exactly its list, 16 on HT 25b and 78 on ZA 15b. None is
+round; of all 19 six are, by the fairer chance 2.7 (p 0.02). Under the same KU-RO two further goods have a clear 17
+each (HT 116b, ZA 15b): with these it is 6 of 21 (p 0.03). With the 130 of KU-RA on ZA 20, perhaps the same word, the
+19 become 7 of 20 (p 0.005). So KU-RO's numbers may be round more often than mere sums would be, though less often than
+single entries are (128 of 259); it hangs on single numbers, and by our line of 0.01 it is not shown. And no list among
+the six looks like a flock. On HT 11b every entry is round itself. On HT 117 ten names have a one each. On HT 11a the
+list is not whole. On the three others the entries do not make the total, as Montecchi and Younger had seen: 111 for
+110 on HT 94, 159 for 160 on HT 119, 35 for 30 on HT 118. The irregular totals of whole lists agree (HT 9b, 25b, 85a,
+89, 104; 127b with an entry that was erased), but for two with a fraction: 31¾ for 31 on HT 9a, 130½ for 131 on HT 13.
+So of the seven that agree two are round, and of the five that miss their list three: hardly a lead. On HT 102 a ten
+may be lost in the break, as Montecchi thinks (117), or a 10 was not to count (Younger); the total is round either way.
+So scribes may have rounded, or a round number was fixed first and the entries came near it, or it is chance. Three
+tablets do not tell which. Nor does Linear B: by our reading it has only 16 sound totals over two entries or more, and
+five of these are round, by chance two or three.
 
-R526 had said that the totals are round only because their entries are. That was wrong: irregular entries seldom have a
-round sum. `PAPER_admin_system.md` now says so.
+R526 had said that the totals are round only because their entries are. That does not follow: irregular entries seldom
+have a round sum. `PAPER_admin_system.md` now says so.
 
 **What it does not say.** Not that an amount was planned or counted: the tax of Pylos is irregular though a formula set
-it. Not that no round whole was ever divided: HT 118 may be one, and lists with KI-RO, with a total or over several
-goods were left out. And not why round amounts stand together: kinds of lists, habits of scribes and goods without a
-known sign look alike.
+it. Not that no round whole was ever divided: HT 118 may be one, and tablets with KU-RO and rows with KI-RO were left
+out. And not why round amounts stand together: kinds of lists, habits of scribes and goods without a known sign look
+alike.
 
 **What could tell more.** Only new lists. Nearly every undamaged list of Linear A with two irregular amounts is used up
 here; the supplement to the edition (2024) may have some.

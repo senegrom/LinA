@@ -606,7 +606,7 @@ class ShortPaper(unittest.TestCase):
                  ("committed/hands_and_goods/small_and_large_hands", [0.4, 0.3], "mostly in hands with two tablets"),
                  ("committed/hands_and_goods/label", "ONE_MATTER", "Whether each kept to certain goods"),
                  ("committed/round_numbers/still_allowed_of_100", 80, "up to half of such lists"),
-                 ("committed/round_numbers/by_chance", [1.8, 4.4], "whose end is clear in print"),
+                 ("committed/round_numbers/by_chance", 4.4, "whose end is clear in print"),
                  ("committed/round_numbers/off", ["one less"], "off from their lists"),
                  ("committed/one_tablet/missed_in_lists_of_persons", [0.4, 0.9, 1.0], "nor do lists of persons alone"),
                  ("committed/corrected_since_it_was_held_against_the_print", [], "one is corrected now"),

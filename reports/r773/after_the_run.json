@@ -51,25 +51,25 @@
     "tablets": 61,
     "amounts": 183,
     "W": 0.6164,
-    "C": 0.5044,
-    "E": 0.226,
-    "p": 0.0011
+    "C": 0.5043,
+    "E": 0.2262,
+    "p": 0.0008
    },
    "inside_goods": {
     "tablets": 61,
     "amounts": 183,
     "W": 0.6164,
-    "C": 0.558,
-    "E": 0.1321,
-    "p": 0.0297
+    "C": 0.5569,
+    "E": 0.1343,
+    "p": 0.0263
    },
    "not_known_before": {
     "tablets": 41,
     "amounts": 113,
     "W": 0.5752,
-    "C": 0.4909,
-    "E": 0.1656,
-    "p": 0.0442
+    "C": 0.4914,
+    "E": 0.1647,
+    "p": 0.0453
    },
    "label": "TOGETHER_OR_BY_GOODS"
   },
@@ -78,25 +78,25 @@
     "tablets": 60,
     "amounts": 177,
     "W": 0.6173,
-    "C": 0.5023,
-    "E": 0.231,
-    "p": 0.0013
+    "C": 0.5024,
+    "E": 0.2309,
+    "p": 0.0009
    },
    "inside_goods": {
     "tablets": 60,
     "amounts": 177,
     "W": 0.6173,
-    "C": 0.5638,
-    "E": 0.1228,
-    "p": 0.0441
+    "C": 0.5639,
+    "E": 0.1226,
+    "p": 0.0417
    },
    "not_known_before": {
     "tablets": 40,
     "amounts": 110,
     "W": 0.5697,
-    "C": 0.4862,
-    "E": 0.1626,
-    "p": 0.0483
+    "C": 0.4864,
+    "E": 0.1621,
+    "p": 0.0467
    },
    "label": "TOGETHER_OR_BY_GOODS"
   },
@@ -105,25 +105,25 @@
     "tablets": 56,
     "amounts": 159,
     "W": 0.608,
-    "C": 0.4909,
-    "E": 0.2299,
-    "p": 0.0028
+    "C": 0.4906,
+    "E": 0.2304,
+    "p": 0.0019
    },
    "inside_goods": {
     "tablets": 56,
     "amounts": 159,
     "W": 0.608,
-    "C": 0.549,
-    "E": 0.1308,
-    "p": 0.0358
+    "C": 0.5487,
+    "E": 0.1314,
+    "p": 0.0395
    },
    "not_known_before": {
     "tablets": 36,
     "amounts": 98,
     "W": 0.5578,
-    "C": 0.4724,
-    "E": 0.1618,
-    "p": 0.0561
+    "C": 0.4721,
+    "E": 0.1624,
+    "p": 0.0556
    },
    "label": "OPEN"
   },
@@ -180,31 +180,59 @@
   "E_without_any_one_tablet": [
    0.2,
    0.25
+  ],
+  "third_condition_fails_without_one_of": [
+   17,
+   41
   ]
  },
  "totals": {
   "all": {
    "totals": 20,
    "round": 9,
-   "as_in_the_run": {
-    "by_chance": 2.3,
-    "p": 0.0003
-   },
    "fairer": {
     "by_chance": 2.8,
+    "p": 0.0003
+   },
+   "as_in_the_run": {
+    "by_chance": 2.3,
     "p": 0.0001
    }
   },
-  "with_a_clear_end": {
+  "of_the_run_with_a_clear_end": {
    "totals": 16,
    "round": 6,
-   "as_in_the_run": {
-    "by_chance": 1.8,
-    "p": 0.005
-   },
    "fairer": {
     "by_chance": 2.4,
-    "p": 0.0085
+    "p": 0.0078
+   },
+   "as_in_the_run": {
+    "by_chance": 1.8,
+    "p": 0.0052
+   }
+  },
+  "all_with_a_clear_end": {
+   "totals": 19,
+   "round": 6,
+   "fairer": {
+    "by_chance": 2.7,
+    "p": 0.0191
+   }
+  },
+  "and_of_further_goods": {
+   "totals": 21,
+   "round": 6,
+   "fairer": {
+    "by_chance": 2.9,
+    "p": 0.0336
+   }
+  },
+  "and_KU_RA": {
+   "totals": 20,
+   "round": 7,
+   "fairer": {
+    "by_chance": 2.8,
+    "p": 0.0053
    }
   },
   "ends": {
@@ -227,7 +255,10 @@
      "HT127b 292",
      "HT25b 52",
      "HT89 87",
-     "HT9b 24"
+     "HT9b 24",
+     "HT85a 66",
+     "HT25b 16",
+     "ZA15b 78"
     ]
    },
    "doubtful": {
@@ -246,25 +277,17 @@
     "irregular": []
    }
   },
-  "round_by_agreement_if_the_end_is_clear": {
+  "round_ones_by_agreement_with_a_whole_list": {
    "agree": [
     2,
-    6
+    7
    ],
-   "agree with an erased entry": [
-    0,
-    1
-   ],
-   "list not whole": [
-    1,
-    6
-   ],
-   "miss a whole list": [
+   "miss": [
     3,
-    3
+    5
    ]
   },
-  "miss_a_whole_list": {
+  "round_and_off": {
    "HT118 30": "five less",
    "HT119 160": "one more",
    "HT94a 110": "one less"

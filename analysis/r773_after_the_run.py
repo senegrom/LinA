@@ -18,10 +18,11 @@ asked for after the outcome was known. The registered files are read and not cha
    does.
 2. round_together(): the third condition of the second label sat on its line. What is it without the amounts that the
    edition prints as broken off, where the digital text has the break at the beginning of the next row, and
-   without those that J. Younger marks as doubtful? Which goods are round, which irregular? And the other sites alone?
-3. the_totals(): KU-RO's 20 numbers as the edition prints them (reports/r773/totals_in_print.tsv). How many are round if
-   only those with a clear end count, and how many would be by chance: as the run dealt, and by a fairer chance, in
-   which round entries stay where they are and a list that is not whole gets an unknown digit more?
+   without those that J. Younger marks as doubtful? And without any one of the tablets? Which goods are round, which
+   irregular? And the other sites alone?
+3. the_totals(): KU-RO's 20 numbers as the edition prints them (reports/r773/totals_in_print.tsv), and those with a
+   clear end that the run had left out. How many are round, and how many would be by chance: as the run dealt, and by a
+   fairer chance, in which round entries stay where they are and a list that is not whole can have lost any digit?
 4. totals_of_linear_b(): the known case that was missing: written totals of Linear B over lists of two entries or more.
 
 Usage: r773_after_the_run.py            about a minute; keeps the counts of Linear B that stand in the report
@@ -43,11 +44,12 @@ ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT / "reports" / "r773"
 OUT_JSON, OUT_RESULTS = FOLDER / "after_the_run.json", ROOT / "analysis" / "r773_after_the_run_results.txt"
 PRINT = FOLDER / "totals_in_print.tsv"
-SEED, DEALS, MANY = 77301, 9999, 59999                   # MANY: for the third condition, which sits on its line of 0.05
+SEED, DEALS, MANY, FEW = 77301, 9999, 59999, 3999        # MANY: for the third condition, which sits on its line of 0.05
 SHARES = {"none": 0, "three in ten": .3, "half": .5}
 KH7B = ("KH7b", "no known sign")
 # amounts that the edition prints with a break behind them; the digital text has it at the beginning of the next row
 OPEN_IN_PRINT = {"HT27": (90, 20, 43), "HT58": (41,), "ZA6": (15,)}
+WITH_A_FRACTION = {"HT9a": ("31 3/4", "31"), "HT13": ("130 1/2", "131")}    # totals of whole lists, and what these make
 
 
 def _load(name: str, rel: str):
@@ -154,13 +156,16 @@ def round_together(corpus: dict, sides: dict, rng: random.Random) -> dict:
         goods[name][1] += 1
     elsewhere = P.together([v for v in tablets.values() if v[0].place != P.HT], rng, DEALS)
     left = [P.together([v for t, v in tablets.items() if t != gone], rng, 199)["E"] for gone in tablets]
+    unseen = {t: v for t, v in tablets.items() if t not in before}
+    over = [P.together([v for t, v in unseen.items() if t != gone], rng, FEW)["p"] >= P.LOOSE for gone in unseen]
     return {"as_in_the_run": conditions(tablets, before, rng),
             "without_those_open_in_print": conditions(clear, before, rng),
             "nor_those_marked_as_doubtful": conditions(doubtful, before, rng),
             "round_by_goods": dict(sorted(((k, v) for k, v in goods.items()), key=lambda x: -x[1][1])),
             "elsewhere": {**{k: elsewhere[k] for k in ("tablets", "amounts")},
                           **{k: round(elsewhere[k], 4) for k in "WCEp"}},
-            "E_without_any_one_tablet": [round(min(left), 2), round(max(left), 2)]}
+            "E_without_any_one_tablet": [round(min(left), 2), round(max(left), 2)],
+            "third_condition_fails_without_one_of": [sum(over), len(over)]}
 
 
 # ----------------------------------------------------------------------------------------------- 3. the written totals
@@ -207,31 +212,43 @@ def printed() -> dict:
 
 
 def the_totals(sides: dict, rng: random.Random) -> dict:
-    found, table = lists_under_totals(sides), printed()
-    if {x[:2] for x in found} != set(table):
+    found, table = {x[:2]: x[2] for x in lists_under_totals(sides)}, printed()
+    if set(found) != {k for k, r in table.items() if r["counted"] == "run"}:
         raise SystemExit("R773: the totals of the run are not those of totals_in_print.tsv")
 
-    def some(keep) -> dict:
-        now = [x for x in found if keep(table[x[:2]])]
-        seen, lists = sum(n % 10 == 0 for _, n, _ in now), [v for _, _, v in now]
-        broken = [table[x[:2]]["agrees"] == "list not whole" for x in now]
-        return {"totals": len(now), "round": seen, "as_in_the_run": by_chance(lists, seen, rng),
-                "fairer": by_chance(lists, seen, rng, True, broken)}
+    def above(record: str) -> list:
+        """The entries above the first total of a side"""
+        rows = [row.kind for row in sides[record].rows]
+        return [a.n for row in sides[record].rows[:rows.index("total")] if row.kind == "entry" for a in row.amounts]
+
+    def some(counted: tuple, ends: tuple = ("clear",)) -> dict:
+        """A total whose list is not whole, or not on its side, can come out with any last digit."""
+        now = [(k, r) for k, r in table.items() if r["counted"] in counted and r["end"] in ends]
+        broken = [k not in found and k[0] != "HT85a" or r["agrees"] == "list not whole" for k, r in now]
+        lists = [found.get(k) or (above(k[0]) if k[0] == "HT85a" else [0]) for k, _ in now]
+        seen = sum(n % 10 == 0 for (_, n), _ in now)
+        return {"totals": len(now), "round": seen, "fairer": by_chance(lists, seen, rng, True, broken),
+                **({"as_in_the_run": by_chance(lists, seen, rng)} if counted == ("run",) else {})}
 
     ends = collections.defaultdict(lambda: {"round": [], "irregular": []})
     for (record, n), r in table.items():
-        ends[r["end"]]["round" if n % 10 == 0 else "irregular"].append(f"{record} {n}")
-    agree, name = collections.defaultdict(lambda: [0, 0]), {"yes": "agree", "no": "agree with an erased entry"}
-    miss = {}
+        if r["counted"] in ("run", "left out"):
+            ends[r["end"]]["round" if n % 10 == 0 else "irregular"].append(f"{record} {n}")
+    whole, off = {"agree": [0, 0], "miss": [0, len(WITH_A_FRACTION)]}, {}
     for (record, n), r in table.items():
-        if r["end"] == "clear":
-            kind = name.get(r["agrees"], "list not whole" if "whole" in r["agrees"] else "miss a whole list")
-            agree[kind] = [agree[kind][0] + (n % 10 == 0), agree[kind][1] + 1]
-            miss |= {f"{record} {n}": r["agrees"]} if kind == "miss a whole list" else {}
+        if r["counted"] in ("run", "left out") and r["end"] == "clear" and r["entries"]:
+            kind = "agree" if r["agrees"] == "yes" else "miss" if re.search("less|more", r["agrees"]) else None
+            if kind:
+                whole[kind] = [whole[kind][0] + (n % 10 == 0), whole[kind][1] + 1]
+            if kind == "miss" and n % 10 == 0:
+                off[f"{record} {n}"] = r["agrees"]
     entries = [n for _, n in single_entries(sides)]
-    return {"all": some(lambda r: True), "with_a_clear_end": some(lambda r: r["end"] == "clear"),
+    return {"all": some(("run",), ("clear", "doubtful", "broken off")), "of_the_run_with_a_clear_end": some(("run",)),
+            "all_with_a_clear_end": some(("run", "left out")),
+            "and_of_further_goods": some(("run", "left out", "further goods")),
+            "and_KU_RA": some(("run", "left out", "KU-RA")),
             "ends": {k: ends[k] for k in ("clear", "doubtful", "broken off")},
-            "round_by_agreement_if_the_end_is_clear": dict(sorted(agree.items())), "miss_a_whole_list": miss,
+            "round_ones_by_agreement_with_a_whole_list": whole, "round_and_off": off,
             "single_entries": [sum(n % 10 == 0 for n in entries), len(entries)]}
 
 
@@ -300,8 +317,8 @@ def results_lines(d: dict) -> list:
                              f"{m['inside_goods']['p']:.4f}, without the tablets known before "
                              f"{m['not_known_before']['p']:.4f} ({m['all']['tablets']} tablets, {m['all']['amounts']} "
                              f"amounts; W {100 * m['all']['W']:.0f}, C {100 * m['all']['C']:.0f})")
-    chance = lambda m: (f"by chance as in the run {m['as_in_the_run']['by_chance']} (p {m['as_in_the_run']['p']:.4f}), "
-                        f"by a fairer chance {m['fairer']['by_chance']} (p {m['fairer']['p']:.4f})")
+    chance = lambda m: ", ".join(f"by {name} {m[key]['by_chance']} (p {m[key]['p']:.4f})" for name, key in (
+        ("chance as in the run", "as_in_the_run"), ("a fairer chance", "fairer")) if key in m)
     comes = x["main_rule"]["comes_of_100_if_so_many_are_wholes"]
     return ["R773, AFTER THE RUN -- WHAT DO THE TWO OUTCOMES REST ON, AND ARE KU-RO'S TOTALS ROUND? (post hoc)", "",
             "THE FIRST QUESTION: irregular amounts that add up to a multiple of ten",
@@ -322,16 +339,21 @@ def results_lines(d: dict) -> list:
                 f"{k} {a} of {n}" for k, (a, n) in y["round_by_goods"].items()),
             f"   outside Haghia Triada: {y['elsewhere']['tablets']} tablets, E {y['elsewhere']['E']:.2f}, p "
             f"{y['elsewhere']['p']:.2f}",
-            "   E without any one tablet: {:.2f} to {:.2f}".format(*y["E_without_any_one_tablet"]), "",
+            "   E without any one tablet: {:.2f} to {:.2f}".format(*y["E_without_any_one_tablet"]),
+            "   p without the tablets known before is 0.05 or more without any one of {} of these {}".format(
+                *y["third_condition_fails_without_one_of"]), "",
             "KU-RO'S NUMBERS (ten or more, whole)",
-            f"   all that the run counted: {z['all']['round']} of {z['all']['totals']} round; {chance(z['all'])}",
-            f"   those with a clear end in print: {z['with_a_clear_end']['round']} of "
-            f"{z['with_a_clear_end']['totals']}; {chance(z['with_a_clear_end'])}",
+            *(f"   {name}: {z[key]['round']} of {z[key]['totals']} round; {chance(z[key])}" for name, key in (
+                ("all that the run counted", "all"),
+                ("of these with a clear end in print", "of_the_run_with_a_clear_end"),
+                ("all with a clear end in print", "all_with_a_clear_end"),
+                ("those and the ones of further goods", "and_of_further_goods"),
+                ("those and KU-RA's on ZA 20", "and_KU_RA"))),
             *(f"   {end}: round {', '.join(v['round']) or 'none'}; not {', '.join(v['irregular']) or 'none'}"
               for end, v in z["ends"].items()),
-            "   those with a clear end and their entries, round ones of all: " + ", ".join(
-                f"{k} {a} of {n}" for k, (a, n) in z["round_by_agreement_if_the_end_is_clear"].items())
-            + " (" + ", ".join(f"{k}: {v}" for k, v in z["miss_a_whole_list"].items()) + ")",
+            "   round ones among those that agree with a whole list: {} of {}; among those that miss one: {} of "
+            "{}".format(*(n for v in z["round_ones_by_agreement_with_a_whole_list"].values() for n in v))
+            + " (" + ", ".join(f"{k}: {v}" for k, v in z["round_and_off"].items()) + ")",
             f"   single entries, for comparison: {z['single_entries'][0]} of {z['single_entries'][1]} round", "",
             "LINEAR B, written totals over two entries or more (" + ", ".join(
                 f"{k} {n}" for k, n in b["sites"].items()) + ")",

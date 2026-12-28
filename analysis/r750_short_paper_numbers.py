@@ -1225,10 +1225,10 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
         "round_numbers": {"sentences": [r773["texts"][f"{q}_in_the_paper"] for q in ("first", "second")],
                           "lists": r773["first"]["lists"],
                           "still_allowed_of_100": after773["first"]["main_rule"]["still_allowed_of_100"],
-                          "clear_totals": [after773["totals"]["with_a_clear_end"][q] for q in ("round", "totals")],
-                          "by_chance": [after773["totals"]["with_a_clear_end"][q]["by_chance"]
-                                        for q in ("as_in_the_run", "fairer")],
-                          "off": sorted(after773["totals"]["miss_a_whole_list"].values())},
+                          "clear_totals": [after773["totals"]["all_with_a_clear_end"][q] for q in ("round", "totals")],
+                          "by_chance": after773["totals"]["all_with_a_clear_end"]["fairer"]["by_chance"],
+                          "p": after773["totals"]["all_with_a_clear_end"]["fairer"]["p"],
+                          "off": sorted(after773["totals"]["round_and_off"].values())},
         "fractions_by_goods": {"p": r768["linear_a"]["dry_and_liquid"]["all"]["p"], "found_in_linear_b": [
             v["found_of_100"]["as they are"] for v in r768["linear_b"].values()]},
         "later_stage_found": {q: [min(v), max(v)] for q, v in {
@@ -1750,11 +1750,11 @@ def sentences(d: dict) -> list:
               "them, the last vowel stands out as much if the two shares are subtracted, in "
               f"{last['as_much_or_more_by_the_ratio']} if they are divided.†", "R757"),
         *(("2", sentence, "R773") for sentence in k["round_numbers"]["sentences"]),
-        ("2", say("But only these four could tell, and up to half of such lists may still be divided wholes.†",
+        ("2", say("But by these four alone up to half of such lists may still be divided wholes.†",
                   k["round_numbers"]["lists"] == 4 and 40 < k["round_numbers"]["still_allowed_of_100"] <= 50), "R773"),
-        ("2", say(f"Of the {k['round_numbers']['clear_totals'][1]} totals of KU-RO whose end is clear in print "
-                  f"{word(k['round_numbers']['clear_totals'][0])} are multiples of ten, by chance about two;†",
-                  all(1.5 < c < 2.5 for c in k["round_numbers"]["by_chance"])), "R773"),
+        ("2", say(f"Of the {k['round_numbers']['clear_totals'][1]} whole numbers of KU-RO (ten or more) whose end is "
+                  f"clear in print {word(k['round_numbers']['clear_totals'][0])} are multiples of ten, by chance two or "
+                  f"three (p = {k['round_numbers']['p']:.2f});†", 2 < k["round_numbers"]["by_chance"] < 3), "R773"),
         ("2", say("three of these are off from their lists, by 1, 1 and 5",
                   k["round_numbers"]["off"] == ["five less", "one less", "one more"]), "R773"),
         ("2", k["hands_and_goods"]["sentence"], "R772"),

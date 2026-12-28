@@ -8,6 +8,7 @@ import random
 import re
 import tempfile
 import unittest
+from fractions import Fraction
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -113,16 +114,40 @@ class AfterTheRun(unittest.TestCase):
 
     def test_the_table_of_the_print(self):
         table = self.m.printed()
-        self.assertEqual(len(table), 20)
+        kinds = [r["counted"] for r in table.values()]
+        self.assertEqual({k: kinds.count(k) for k in kinds}, {"run": 20, "left out": 3, "further goods": 3, "KU-RA": 1})
         self.assertEqual({r["end"] for r in table.values()}, {"clear", "doubtful", "broken off"})
         for (record, n), r in table.items():
             self.assertEqual(r["round"], "yes" if n % 10 == 0 else "no", record)
             self.assertTrue(r["page"].isdigit(), record)
             self.assertIn(re.sub(r"\D", "", r["print"]), str(n))
             self.assertEqual("[" in r["print"], record in ("HT102", "HT39"), record)
+            self.assertFalse("[" in r["print"] and r["end"] == "clear", record)
+        clear = lambda *some: sum(r["end"] == "clear" and r["counted"] in some for r in table.values())
+        z = self.d["totals"]
+        self.assertEqual([z[k]["totals"] for k in ("of_the_run_with_a_clear_end", "all_with_a_clear_end",
+                                                   "and_of_further_goods", "and_KU_RA")],
+                         [clear("run"), clear("run", "left out"), clear("run", "left out", "further goods"),
+                          clear("run", "left out", "KU-RA")])
         corpus = json.loads(self.P.CORPUS.read_text(encoding="utf-8"))
         found = {x[:2]: sum(x[2]) for x in self.m.lists_under_totals(self.P.read(corpus, True))}
-        self.assertEqual(found, {k: int(r["entries"]) for k, r in table.items()})
+        self.assertEqual(found, {k: int(r["entries"]) for k, r in table.items() if r["counted"] == "run"})
+        for record, n in table:                                      # all of them stand behind the word in the corpus
+            before, *after = " ".join(corpus[record]["transliteratedWords"]).split("KU-R")
+            self.assertIn(str(n), re.findall(r"\d+", " ".join(after)), record)
+            if record == "HT85a":
+                self.assertEqual(sum(map(int, re.findall(r"(?<=[A-Z\d] )\d+(?= )", before))), n)
+
+    def test_the_two_totals_with_a_fraction(self):
+        """31 3/4 over entries that make 31, and 130 1/2 over 131"""
+        corpus, value = json.loads(self.P.CORPUS.read_text(encoding="utf-8")), {"³⁄₄": .75, "¹⁄₂": .5, "¹⁄₄": .25}
+        for record, (total, entries) in self.m.WITH_A_FRACTION.items():
+            numbers = [float(x) if x.isdigit() else value[x] for x in " ".join(
+                corpus[record]["transliteratedWords"]).split("KU-RO")[0].split() if x.isdigit() or x in value]
+            self.assertEqual(sum(numbers), float(entries), record)
+            whole, part = total.split()
+            last = " ".join(corpus[record]["transliteratedWords"]).split("KU-RO")[1].split()
+            self.assertEqual([last[0], value[last[1]]], [whole, float(Fraction(part))], record)
 
     def test_the_totals_of_linear_b_are_read(self):
         """A total with its list above it, one with its list below it; one over a single entry, one that is broken and
@@ -132,13 +157,14 @@ class AfterTheRun(unittest.TestCase):
         some = [record("PY Vn 10", "AXIS 50 / AXIS 50 / to-so AXIS 100 / AXIS 7 / to-so AXIS 17"),
                 record("KN As 40", "to-so VIR 12 / VIR 5 / VIR 7"),
                 record("KN As 41", "VIR 5 / VIR 7 / to-so VIR 12 ["),
-                record("KN As 42", "VIR 1 / VIR 2 / to-so VIR 3"), record("KH X 1", "VIR 5 / VIR 7 / to-so VIR 12")]
+                record("KN As 42", "VIR 1 / VIR 2 / to-so VIR 3"), record("KH X 1", "VIR 5 / VIR 7 / to-so VIR 12"),
+                record("KN As 43", "VIR 4 / VIR 6 / to-so VIR 10")]
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "texts.js"
             path.write_text(f"var x = new Map({json.dumps(some)});", encoding="utf-8")
             found = self.m.totals_of_b(path, Path(folder))
         self.assertEqual([(site, n, sorted(near)) for site, _, n, near in found],
-                         [("PY", 100, [50, 50]), ("KN", 12, [5, 7])])
+                         [("PY", 100, [50, 50]), ("KN", 12, [5, 7]), ("KN", 10, [4, 6])])
 
     # --------------------------------------------------------------------------------------------------- the documents
     def test_the_numbers_in_the_record(self):
@@ -149,7 +175,9 @@ class AfterTheRun(unittest.TestCase):
         for which in ("first", "second"):
             self.assertIn(self.run_["texts"][which], flat.replace(" > ", " "))
         x, y, z, b = (self.d[k] for k in ("first", "second", "totals", "linear_b"))
-        comes, all_, clear = x["main_rule"]["comes_of_100_if_so_many_are_wholes"], z["all"], z["with_a_clear_end"]
+        comes, all_ = x["main_rule"]["comes_of_100_if_so_many_are_wholes"], z["all"]
+        ours, clear, more, kura = (z[k] for k in ("of_the_run_with_a_clear_end", "all_with_a_clear_end",
+                                                  "and_of_further_goods", "and_KU_RA"))
         goods, run, words = y["round_by_goods"], self.run_["written_totals"], ("none", "one", "two", "three", "four",
                                                                                "five", "six", "seven", "eight", "nine")
         third = lambda key: f"{y[key]['not_known_before']['p']:.3f}"
@@ -172,9 +200,15 @@ class AfterTheRun(unittest.TestCase):
                                                             for n in goods[k])),
             f"{words[run['tens']]} of {run['totals']} are multiples of ten, where the sums of their entries, dealt "
             f"anew, give {run['by_chance']:.1f} (p {run['p']:.4f})",
-            f"With a clear end it is {clear['round']} of {clear['totals']}. Dealt as in the run it would be "
-            f"{clear['as_in_the_run']['by_chance']} (p {clear['as_in_the_run']['p']:.3f})",
-            f"it would be {clear['fairer']['by_chance']} (p {clear['fairer']['p']:.3f})",
+            f"Of these twenty 16 have a clear end, and {words[ours['round']]} of them are round. Dealt as in the run "
+            f"it would be {ours['as_in_the_run']['by_chance']} (p {ours['as_in_the_run']['p']:.3f})",
+            f"it would be {ours['fairer']['by_chance']} (p {ours['fairer']['p']:.3f})",
+            f"of all {clear['totals']} {words[clear['round']]} are, by the fairer chance "
+            f"{clear['fairer']['by_chance']} (p {clear['fairer']['p']:.2f})",
+            f"with these it is {more['round']} of {more['totals']} (p {more['fairer']['p']:.2f})",
+            f"{kura['round']} of {kura['totals']} (p {kura['fairer']['p']:.3f})",
+            "Without any one of {} of the {} left it would be 0.05 or more".format(
+                *y["third_condition_fails_without_one_of"]),
             "single entries are ({} of {})".format(*z["single_entries"]),
             f"it has only {b['lists']} sound totals over two entries or more, and {words[b['round']]} of these are "
             "round, by chance two or three"]
@@ -185,14 +219,12 @@ class AfterTheRun(unittest.TestCase):
         for some in (x["as_designed"], x["whole_sides"], x["all_lists_round_amounts_too"]):
             self.assertAlmostEqual(some["still_allowed_of_100"], 20, delta=1)                     # "about a fifth"
         self.assertTrue(1.5 < b["as_in_the_run"]["by_chance"] < 2.5 < b["fairer"]["by_chance"] < 3.5)
-        agree = z["round_by_agreement_if_the_end_is_clear"]
-        self.assertEqual((agree["agree"], agree["miss a whole list"]), ([2, 6], [3, 3]))
-        self.assertEqual(z["miss_a_whole_list"], {
-            "HT118 30": "five less", "HT119 160": "one more", "HT94a 110": "one less"})
+        self.assertEqual(z["round_ones_by_agreement_with_a_whole_list"], {"agree": [2, 7], "miss": [3, 5]})
+        self.assertIn("So of the seven that agree two are round, and of the five that miss their list three", flat)
         cells = {"clear": "clear", "doubtful": "in doubt", "broken off": "broken off"}
         for end, name in cells.items():
             row = next(line for line in text.split("\n") if line.startswith(f"| {name} |"))
-            numbers = re.findall(r"\d+(?=\[|[,|( ]|$)", re.sub(r"HT |\b\d+(?:\+\d+)?[ab]? (?=\d)", "", row))
+            numbers = re.findall(r"\d+(?=[\[,;|( ]|$)", re.sub(r"HT |\b\d+(?:\+\d+)?[ab]? (?=\d)", "", row))
             want = [re.sub(r"\D", "", k.split()[1]) for kind in z["ends"][end].values() for k in kind]
             self.assertEqual(sorted(want, key=int), sorted((n for n in numbers if n in want), key=int), name)
 
