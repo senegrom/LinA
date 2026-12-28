@@ -5,16 +5,17 @@ R772, AFTER THE RUN -- WHAT DOES THE OUTCOME "HANGS ON TWO HANDS" REST ON? (post
 The registered count (r772_scribes_and_goods.py, docs/R772_SCRIBES_AND_GOODS_REGISTRATION.md) asked whether two tablets
 in one handwriting name the same goods more often than chance gives. At Haghia Triada they do so in 65 of 100 cases, by
 chance in 46 (p 0.0026). Without the hands 9 and 6, of which something was known beforehand, it is 68 and 53 (p 0.038),
-and the line was 0.01: HANGS_ON_TWO_HANDS. Two reviewers counted it again and found the same. This script makes the
-numbers of their reviews that the documents use, with code of its own. All of them were asked for after the outcome was
-known. The registered files are read and not changed, and nothing here changes the label.
+and the line was 0.01: HANGS_ON_TWO_HANDS. A reviewer counted it again with a program of their own and found the same;
+another held the goods against the print. This script makes the numbers of the reviews that the documents use, with code
+of its own. All of them were asked for after the outcome was known. The registered files are read and not changed, and
+nothing here changes the label.
 
 W, C, E and p are those of the registration: W is how often a tablet shares a known good (or people) with the others of
 its hand, C the same if the hands are dealt anew among the tablets of each building, E = (W - C) / (1 - C).
 
 1. who_carries_it(): W - C is a sum over the pairs of tablets of one hand. How much of it does each hand bring?
 2. as_many_left_out(): without the hands 9 and 6 twelve of the 49 tablets are gone. How often does the count miss its
-   line if other whole hands with twelve tablets together are left out? And if any twelve tablets are?
+   line if other sets of whole hands with twelve tablets together are left out? And if any twelve tablets are?
 3. all_in_the_deal(): and if all 49 tablets stay in the deal, and only the pairs of the other hands are counted?
 4. small_and_large(): the hands with two tablets apart from those with three or more, for the agreed hands and for each
    of the three lists by itself.
@@ -26,9 +27,12 @@ its hand, C the same if the hands are dealt anew among the tablets of each build
 6. against_the_print(): a reviewer held the goods of all 57 agreed tablets against the edition. Five are doubted in
    print. What is the count without them?
 7. small_faults(): two places where the program reads otherwise than the text of the registration says; the corpus as it
-   was before the correction of 25 December 2026; signs for goods that nobody understands, counted as well.
+   was before the correction of 25 December 2026; signs for goods that nobody understands, counted as well, all of them
+   and one kind alone.
+8. finer(): the side count of the registration in which one good is drawn from each tablet, for the parts of 4, without
+   the hands 9 and 6, and for hand 9 alone.
 
-Usage: r772_after_the_run.py         some thirty seconds
+Usage: r772_after_the_run.py         one to two minutes
 """
 from __future__ import annotations
 
@@ -48,6 +52,7 @@ FOLDER = ROOT / "reports" / "r772"
 OUT_JSON, OUT_RESULTS = FOLDER / "after_the_run.json", ROOT / "analysis" / "r772_after_the_run_results.txt"
 OLDER = ROOT / "data" / "corpus_current" / "linear_a_current.json"                   # as it was before 25 December 2026
 SEED, DEALS, SAMPLES = 77202, 9999, 1000
+MANY = 39999                                                # deals for the numbers that stand in the text of section 68
 TWO = ("9/9", "6/6")                                                               # hands of Militello / of GORILA V
 SMALL, LARGE = 0.6, 0.2                                    # "the likeness in the small hands alone": E there, elsewhere
 # doubted in print; the pages are those of GORILA V and of B. Montecchi, Contare a Haghia Triada (2019)
@@ -81,26 +86,26 @@ def pairs_of(tablets: list, keep=lambda hand, number: True) -> list:
     return [(i, j, 2 / (counted * (len(ii) - 1))) for ii in some for i, j in itertools.combinations(ii, 2)]
 
 
-def alike(tablets: list) -> list:
-    return [[int(not a.goods.isdisjoint(b.goods)) for b in tablets] for a in tablets]
+def alike(tablets: list, how=P.share) -> list:
+    return [[how(a.goods, b.goods) for b in tablets] for a in tablets]
 
 
 def count(tablets: list, rng: random.Random, keep=lambda hand, number: True, deals: int = DEALS,
-          line: float = 0) -> dict:
+          line: float = 0, how=P.share) -> dict:
     """W, C, E and p for the pairs that keep() passes; all tablets stay in the deal. With a line the dealing stops as
-    soon as p cannot fall below it any more."""
-    pairs, same = pairs_of(tablets, keep), alike(tablets)
+    soon as p cannot fall below it any more. how: P.share, a good in common, or P.drawn, one good drawn from each."""
+    pairs, same = pairs_of(tablets, keep), alike(tablets, how)
     if not pairs:
         return {"tablets": 0, "hands": 0, "W": 0.0, "C": 0.0, "E": 0.0, "p": 1.0}
     houses = collections.defaultdict(list)
     for i, t in enumerate(tablets):
         houses[t.place].append(i)
     chance = P.by_deals(same, [t.place for t in tablets], pairs)
-    w = lambda now: math.fsum(k for i, j, k in pairs if same[now[i]][now[j]])
-    seen, now, as_high = w(range(len(tablets))), list(range(len(tablets))), 1
+    w = lambda now: math.fsum([k * same[now[i]][now[j]] for i, j, k in pairs])
+    seen, now, as_high, lot = w(range(len(tablets))), list(range(len(tablets))), 1, lambda _: rng.random()
     for _ in range(deals):
         for ii in houses.values():
-            for i, x in zip(ii, rng.sample(ii, len(ii))):
+            for i, x in zip(ii, sorted(ii, key=lot)):
                 now[i] = x
         as_high += w(now) >= seen - 1e-9
         if as_high >= line * (deals + 1) > 0:
@@ -114,10 +119,21 @@ def others(hand: str, number: int) -> bool:
     return hand not in TWO
 
 
+def finer(tablets: list, rng: random.Random) -> dict:
+    """The side count of the registration in which one good is drawn from each tablet, for the same parts"""
+    of = lambda some, keep=lambda hand, number: True: count(some, rng, keep, MANY, how=P.drawn)
+    five = without_goods(tablets, {name: good for name, (good, _) in DOUBTED.items()})
+    return {"all hands": of(tablets), "without hands 9 and 6": of([t for t in tablets if t.hand not in TWO]),
+            "hands with two tablets": of(tablets, lambda hand, number: number == 2),
+            "hands with three or more": of(tablets, lambda hand, number: number > 2),
+            "hand 9 alone": of(tablets, lambda hand, number: hand == TWO[0]),
+            "hands with three or more, without the doubted goods": of(five, lambda hand, number: number > 2)}
+
+
 # ------------------------------------------------------------------------------------------------------ the two hands
-def who_carries_it(tablets: list) -> dict:
+def who_carries_it(tablets: list, how=P.share) -> dict:
     """The part of each hand in W - C, in points of 100, the largest first; and the share of the hands 9 and 6"""
-    same, place, part = alike(tablets), [t.place for t in tablets], collections.Counter()
+    same, place, part = alike(tablets, how), [t.place for t in tablets], collections.Counter()
     for i, j, k in pairs_of(tablets):
         part[tablets[i].hand] += 100 * k * (same[i][j] - P.by_deals(same, place, [(i, j, 1)]))
     whole = sum(part.values())
@@ -126,24 +142,26 @@ def who_carries_it(tablets: list) -> dict:
             "their_share_of_100": round(100 * sum(part[h] for h in TWO) / whole)}
 
 
-def as_many_left_out(tablets: list, rng: random.Random, trials: int = SAMPLES, deals: int = 999) -> dict:
-    """How often p misses the line of 0.01 if other whole hands, or any tablets, are left out, as many tablets as the
-    hands 9 and 6 have"""
-    size = collections.Counter(t.hand for t in tablets)
+def as_many_left_out(tablets: list, rng: random.Random, trials: int = SAMPLES, look: int = 999) -> dict:
+    """How often p misses the line of 0.01 if other sets of whole hands, or any tablets, are left out, as many tablets
+    as the hands 9 and 6 have. 999 deals are a first look. For the whole hands the 9,999 deals of the registered run
+    decide, unless p lies far below the line: 999 alone put 38 to 40 of 100 sets over it, 9,999 or more 35 or 36."""
+    size, again = collections.Counter(t.hand for t in tablets), random.Random(f"{SEED} near the line")
     gone, hands = sum(size[h] for h in TWO), [h for h in size if size[h] > 1]
     whole = [set(some) for k in range(1, len(hands) + 1) for some in itertools.combinations(hands, k)
              if sum(size[h] for h in some) == gone and set(some) != set(TWO)]
-    missed = lambda left: count(left, rng, deals=deals, line=P.LINE)["p"] >= P.LINE
+    first = lambda left: count(left, rng, deals=look, line=P.LINE)["p"]
+    missed = lambda left: first(left) >= P.LINE / 4 and count(left, again, line=P.LINE)["p"] >= P.LINE
     of = lambda some: round(100 * statistics.mean(some))
     return {"tablets": gone, "of": len(tablets), "sets_of_whole_hands": len(whole), "missed_without_whole_hands": of(
         [missed([t for t in tablets if t.hand not in some]) for some in whole]), "missed_without_any_tablets": of(
-        [missed(rng.sample(tablets, len(tablets) - gone)) for _ in range(trials)])}
+        [first(rng.sample(tablets, len(tablets) - gone)) >= P.LINE for _ in range(trials)])}
 
 
 # --------------------------------------------------------------------------------------------------- small and large
-def small_and_large(tablets: list, rng: random.Random) -> dict:
-    return {"hands with two tablets": count(tablets, rng, lambda hand, number: number == 2),
-            "hands with three or more": count(tablets, rng, lambda hand, number: number > 2)}
+def small_and_large(tablets: list, rng: random.Random, deals: int = DEALS) -> dict:
+    return {"hands with two tablets": count(tablets, rng, lambda hand, number: number == 2, deals),
+            "hands with three or more": count(tablets, rng, lambda hand, number: number > 2, deals)}
 
 
 class Shape:
@@ -254,10 +272,10 @@ def what_it_fits(tablets: list, truth: dict, stacks: dict, samples: int = SAMPLE
 
 # -------------------------------------------------------------------------------------- the print, and small faults
 def label_of(tablets: list, rng: random.Random, large: set) -> dict:
-    """The registered label for these goods, with the two counts that it rests on; twice the deals of the registered
+    """The registered label for these goods, with the two counts that it rests on; with more deals than the registered
     run, since these numbers are compared with it"""
-    some, deals = [t for t in tablets if t.goods], 2 * DEALS + 1
-    whole, rest = count(some, rng, deals=deals), count([t for t in some if t.hand not in TWO], rng, deals=deals)
+    some = [t for t in tablets if t.goods]
+    whole, rest = count(some, rng, deals=MANY), count([t for t in some if t.hand not in TWO], rng, deals=MANY)
     four = count([t for t in some if t.hand in large], rng, deals=0)
     return {"label": P.label(whole, rest, four["E"]), "all": {k: whole[k] for k in "WCEp"},
             "without_two": {k: rest[k] for k in "WCEp"}}
@@ -296,10 +314,13 @@ def small_faults(corpus: dict, older: dict, rows: list, tablets: list, rng: rand
     known = {t.name: t.goods for t in tablets}
     more = {t: known.get(t, frozenset()) | not_understood(sides[t]) for t in ours}
     letter = {**known, "HT115": known["HT115"] | {"animals"}, "HT128": known["HT128"] - {"people"}}
+    alone = lambda part: {t: known.get(t, frozenset()) | {x for x in not_understood(sides[t]) if part in x}
+                          for t in ours}
     return {"by_the_letter_of_the_registration": label_of(of(letter), rng, large),
             "on_the_corpus_before_25_december": label_of(of(before), rng, large),
             "with_goods_that_nobody_understands": {"tablets": sum(map(bool, more.values())), **label_of(
-                of(more), rng, large)}}
+                of(more), rng, large)}, "with_one_kind_of_these_alone": {part: label_of(of(alone(part)), rng, large)
+                                                                         for part in ("*304", "*305", "QA2")}}
 
 
 # --------------------------------------------------------------------------------------------------------- the report
@@ -323,9 +344,10 @@ def build(samples: int = SAMPLES) -> dict:
             "tablets_of_haghia_triada": len(of_haghia_triada), "with_a_hand_in_both_lists": len(P.agreed(rows)),
             "casa": {"tablets": len(grain), "with_grain": sum("grain" in t.goods for t in grain),
                      "with_people": sum("people" in t.goods for t in grain)},
-            "who_carries_it": who_carries_it(tablets), "as_many_left_out": as_many_left_out(tablets, rng, samples),
-            "all_in_the_deal": count(tablets, rng, others),
-            "small_and_large": {"the agreed hands": small_and_large(tablets, rng), **{name: small_and_large(
+            "who_carries_it": {**who_carries_it(tablets), "their_share_by_the_finer_count": who_carries_it(
+                tablets, P.drawn)["their_share_of_100"]}, "as_many_left_out": as_many_left_out(tablets, rng, samples),
+            "all_in_the_deal": count(tablets, rng, others, MANY),
+            "small_and_large": {"the agreed hands": small_and_large(tablets, rng, MANY), **{name: small_and_large(
                 listed(who), rng) for name, who in (("Militello's", "militello"), ("those of GORILA V", "gorila5"),
                                                     ("Montecchi's", "montecchi"))}},
             "what_it_fits": what_it_fits(tablets, P.hands_of(rows, "militello"), {
@@ -333,7 +355,7 @@ def build(samples: int = SAMPLES) -> dict:
                     t.goods for t in tablets]}, samples),
             "against_the_print": against_the_print(tablets, rng, large),
             "small_faults": small_faults(corpus, json.loads(OLDER.read_text(encoding="utf-8")), rows, tablets, rng,
-                                         large)}
+                                         large), "finer": finer(tablets, rng)}
 
 
 def span(some) -> str:
@@ -351,14 +373,16 @@ def results_lines(d: dict) -> list:
            f"WHO CARRIES THE SURPLUS of {who['surplus']} points of 100 (hand of Militello / of GORILA V)",
            "   " + ", ".join(f"{h} {x:+.1f}" for h, x in who["of_each_hand"].items()),
            f"   hands 9 and 6 together {who['of_9_and_6']:+.1f} points, {who['their_share_of_100']} of 100 of the "
-           "surplus", "",
+           f"surplus (by the finer count below {who['their_share_by_the_finer_count']} of 100)", "",
            f"IF AS MANY TABLETS, {left['tablets']} OF {left['of']}, ARE LEFT OUT OTHERWISE the count misses its line "
-           f"in {left['missed_without_whole_hands']} of 100 cases for other whole hands (all "
-           f"{left['sets_of_whole_hands']} sets), in {left['missed_without_any_tablets']} for any tablets by lot",
+           f"in {left['missed_without_whole_hands']} of 100 cases for other sets of whole hands (all "
+           f"{left['sets_of_whole_hands']} sets), in {left['missed_without_any_tablets']} for any by lot (999 deals)",
            f"IF ALL TABLETS STAY IN THE DEAL, the pairs of the other {d['all_in_the_deal']['hands']} hands have "
            f"{line(d['all_in_the_deal'])}", "", "SMALL AND LARGE HANDS"]
     for name, two in d["small_and_large"].items():
         out += [f"   {name}, {part}: {line(x)} ({x['tablets']} tablets, {x['hands']} hands)" for part, x in two.items()]
+    out += ["", "A FINER COUNT, registered as a side count: one good drawn from each tablet"]
+    out += [f"   {name}: {line(x)} ({x['tablets']} tablets, {x['hands']} hands)" for name, x in d["finer"].items()]
     out += ["", f"WHAT IT FITS: of 100 offices with our {d['tablets']} tablets and hands ({fits['samples']} of each "
                 "kind; the lowest and the highest of two stacks of goods)",
             "   as strong as ours or stronger; as weak or weaker; the likeness in the small hands alone; as wide a gap "
@@ -379,6 +403,7 @@ def results_lines(d: dict) -> list:
             f"   with signs for goods that nobody understands "
             f"({small['with_goods_that_nobody_understands']['tablets']} tablets): "
             f"{named(small['with_goods_that_nobody_understands'])}",
+            *(f"      of these only {part}: {named(x)}" for part, x in small["with_one_kind_of_these_alone"].items()),
             f"   {d['with_a_hand_in_both_lists']} of {d['tablets_of_haghia_triada']} tablets of Haghia Triada have a "
             "hand in both lists",
             f"   in the Casa del Lebete grain stands on {d['casa']['with_grain']} and people on "

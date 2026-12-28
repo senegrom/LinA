@@ -114,6 +114,18 @@ class AfterTheRun(unittest.TestCase):
             self.assertGreater(v["hands with two tablets"]["E"], .6, name)
             self.assertLess(v["hands with three or more"]["E"], .3, name)
 
+    def test_the_finer_count(self):
+        """One good drawn from each: grain+oil and oil share a half; for all hands it is the registered side count"""
+        some = self.office("x:a:grain+oil x:a:oil y:a:figs y:a:grain")
+        x = self.m.count(some, random.Random(8), deals=0, how=self.m.P.drawn)
+        self.assertEqual((x["W"], x["C"]), (.25, round(1 / 6, 6)))                     # a half in two of the six pairs
+        self.assertEqual(self.m.who_carries_it(some, self.m.P.drawn)["surplus"], 8.3)
+        mine, side = self.d["finer"]["all hands"], self.registered["beside_it"]["one good drawn from each tablet"]
+        for k in "WCE":
+            self.assertAlmostEqual(mine[k], side[k], places=5)
+        self.assertAlmostEqual(mine["p"], side["p"], delta=.001)
+        self.assertEqual([v["hands"] for v in self.d["finer"].values()], [15, 13, 9, 6, 1, 6])
+
     def test_the_shape_agrees_with_the_count(self):
         """E of all parts, for our tablets with goods exchanged by lot"""
         rng, shape = random.Random(6), self.m.Shape(self.ours)
@@ -205,6 +217,9 @@ class AfterTheRun(unittest.TestCase):
         fits, prt, faults = d["what_it_fits"]["offices"], d["against_the_print"], d["small_faults"]
         alike = [x["as wide a gap between the houses"] for k in self.m.ALIKE_IN_BOTH_HOUSES for x in fits[k].values()]
         five, un = prt["without_the_five"], faults["with_goods_that_nobody_understands"]
+        finer, one = d["finer"], faults["with_one_kind_of_these_alone"]
+        self.assertEqual({part: x["label"] for part, x in one.items()}, {
+            "*304": decides["label"], "*305": self.m.P.LESS, "QA2": self.m.P.LESS})
         old, letter = faults["on_the_corpus_before_25_december"], faults["by_the_letter_of_the_registration"]
         for x in (*prt["without_one"].values(), five, old, letter):
             self.assertEqual(x["label"], decides["label"])
@@ -218,12 +233,20 @@ class AfterTheRun(unittest.TestCase):
             f"only the pairs of the other hands are counted, it is {two(rest)} (p {rest['p']:.3f})",
             f"Of nine hands with two tablets eight share a good ({two(small)}, p {small['p']:.3f})",
             f"The six hands with three or more have {two(large)} (p {large['p']:.2f})",
+            f"({two(finer['all hands'])}, p {beside['one good drawn from each tablet']['p']:.4f})",
+            f"without hands 9 and 6 too ({two(finer['without hands 9 and 6'])}, p "
+            f"{finer['without hands 9 and 6']['p']:.3f}), though by it these two bring "
+            f"{d['who_carries_it']['their_share_by_the_finer_count']} of 100 of the surplus",
+            f"the hands with three or more tablets share in it "
+            f"({two(finer['hands with three or more'])}, p {finer['hands with three or more']['p']:.3f}; without the "
+            f"five goods doubted below {finer['hands with three or more, without the doubted goods']['p']:.2f}), above "
+            f"all hand 9 ({two(finer['hand 9 alone'])})",
             f"E is {e(beside['the villa alone']['E'])} in the villa and "
             f"{e(beside['the Casa del Lebete alone']['E'])} in the Casa",
             f"the gap is as wide in {span(alike)} of 100",
             f"We made offices with our {d['tablets']} tablets",
-            *(f"| {name} | {of(name, 'as strong')} | {of(name, 'as weak')} | " + (
-                "–" if name in self.m.EDITORS else of(name, "in the small hands alone")) + " |" for name in names),
+            *(f"| {name} | {of(name, 'as strong')} | {of(name, 'as weak')} | {of(name, 'in the small hands alone')} |"
+              for name in names),
             f"95 of 100 have E {e(long['Knossos'])} or more, against our {e(decides['all']['E'])} (at Pylos "
             f"{e(long['Pylos'])} or more)",
             f"A reviewer compared all {d['with_a_hand_in_both_lists']} tablets with the edition. Of the {prt['goods']} "
@@ -231,7 +254,8 @@ class AfterTheRun(unittest.TestCase):
             f"Without the five it is {two(five['all'])} (p {five['all']['p']:.3f}), and without the two hands "
             f"{two(five['without_two'])} (p {five['without_two']['p']:.2f})",
             f"without the two hands too ({two(un['without_two'])}, p {un['without_two']['p']:.3f})",
-            f"On the corpus before it E is {e(old['all']['E'])} and the label the same",
+            f"On the corpus before it E is {e(old['all']['E'])} and p {old['all']['p']:.3f}, just under the line: the "
+            "same label",
             f"By the letter it is {two(letter['all'])} (p {letter['all']['p']:.3f}), with the same label",
             f"{d['with_a_hand_in_both_lists']} of the {d['tablets_of_haghia_triada']} tablets have a hand in both "
             "lists",

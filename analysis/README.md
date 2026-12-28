@@ -1847,7 +1847,7 @@ needs `LINA_R770_LISTS`.
 the same goods more often than chance gives. Its one run has been made (HANGS_ON_TWO_HANDS; the name promises more than
 the count shows, see section 68); `--known-case` makes the known cases again in some minutes and needs
 `LINA_R772_DAMOS` and `LINA_LINEARB_JS`. `r772_after_the_run.py` (post hoc) asks what the outcome rests on and which
-made-up offices come out like it; it takes half a minute.
+made-up offices come out like it; it takes some two minutes.
 
 ## Cretan Hieroglyphic legacy guard
 
