@@ -30,7 +30,7 @@ them. By a search on the web these were borne out: the prefixes of Akan, of the 
 Karimojong, and the Abkhaz article; for Beti-Fang and Mbochi nothing was found. Left out were cases that we cannot
 judge, and first signs that are an accident of the spelling, such as French *ou* for *w*. A reviewer who had made labels
 of their own called one case wrong: 67 of the 124 different names of persons in Turkey that begin with *o-* have *Öz-*
-("own") before a free word, a first part like the Irish O'. This case is `partly` now. The names in Yoruba, which share
+("own") before a free word, a first part like the Irish O'. This case is `partly` now. (The change came after the trial, in which all 100 lists of it had passed.) The names in Yoruba, which share
 a few first parts, and the lists of DR Congo and Mozambique, countries of many languages, seemed doubtful cases to them;
 these have kept their labels.
 

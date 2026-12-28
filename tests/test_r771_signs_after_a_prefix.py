@@ -905,9 +905,9 @@ class TheDocuments(TheReport):
         some = self.a[kind]
         return f"{some[0]:.0f} to {some[-1]:.0f}" if kind != "modern names" else f"{some['quartiles'][1]:.0f}"
 
-    def at_pylos(self) -> int:
+    def accounts(self, place: str) -> int:
         return next(r["words"][1] for r in self.d["cases"]
-                    if (r["list"], r["p"]) == ("ancient|Linear B, all words of the accounts, Pylos", "a"))
+                    if (r["list"], r["p"]) == (f"ancient|Linear B, all words of the accounts, {place}", "a"))
 
     def test_section_67(self):
         m, two, varied = self.m, {"count": "two signs"}, {"group": self.m.VARIED}
@@ -925,7 +925,7 @@ class TheDocuments(TheReport):
             f"From {self.d['lines']['W']:.2f} on a list passes",
             f"In {lists} lists of names a vowel is a prefix, such as *o-* in Akan names from Ghana or O' in Ireland, "
             f"in {others} a mere first sound.",
-            "We asked for 67 of 100 true prefixes and fewer than 5 false ones.",
+            "Two in three true prefixes should pass, and fewer than 5 of 100 mere vowels.",
             f"| names of persons and places {self.both('names')}",
             f"| the same, only the languages kept aside for the trial {self.both('names', half='B')}",
             f"| half of the words in the vowel have no prefix {self.both('half plain')}",
@@ -937,7 +937,8 @@ class TheDocuments(TheReport):
             f"consonant, in {self.many_in_five('plain')} of the {others} others (in Linear A {m.FIVE}).",
             f"In Turkish names *k* follows *a-* in {k[0]} of 100; it begins {k[1]} of 100 others and stands second in "
             f"{k[2]}.",
-            f"In the accounts of Pylos, the list most like ours, a mere *a-* passes in {self.at_pylos()} of 100.",
+            f"In the accounts of Pylos a mere *a-* passes in {self.accounts('Pylos')} of 100, in those of Knossos in "
+            f"{self.accounts('Knossos')}.",
             f"The middle one of {self.a['modern names']['lists']} modern lists has {self.in_a('modern names')} "
             f"of 100, six ancient ones {self.in_a('ancient names')}, Linear B's names {self.in_a('Linear B, names')}; "
             f"in Linear A A- begins {self.a['Linear A']:.0f}.",
@@ -947,8 +948,10 @@ class TheDocuments(TheReport):
             f"after the vowel find {self.span('names', **two)} of 100 ({self.span('names', 'plain', **two)} false), in "
             f"two languages, misread, {self.span('messy', **two)} ({self.span('messy', 'plain', **two)} false).",
             f"before words of lists without one, is found in {self.span('made up, all', 'plain')}.",
-            f"In the five lists whose first signs are as varied as ours one sign finds {self.span('names', **varied)}, "
-            f"two find {self.span('names', **varied, **two)}.",
+            f"In the five lists whose first signs are about as varied as ours one sign finds "
+            f"{self.span('names', **varied)}, two find {self.span('names', **varied, **two)} (each "
+            f"{self.span('names', 'plain', **varied, **two)} false); but in names of two languages, misread, two find "
+            f"{self.span('messy', **varied, **two)} ({self.span('messy', 'plain', **varied, **two)} false).",
             f"The {lists} come from {branches} branches, six of them Niger-Congo.",
             # what must stay in it, whatever the numbers
             "So we did not count which signs follow A- in Linear A.",
@@ -965,8 +968,9 @@ class TheDocuments(TheReport):
             self.text("docs/REEVALUATION_2026_09.md", "*Added on 2026-12-28 (R771, §67):*", " 7. *HT 8*"))
         self.all_in((
             "*The signs after A- do not decide it.*", "nothing was counted on Linear A.",
-            f"was found in {self.span('names', half='B')} of 100, and a mere first vowel was taken for one in "
-            f"{self.span('names', 'plain', half='B')} (languages kept aside for the trial).",
+            f"was found in {self.span('names')} of 100, and a mere first vowel was taken for one in "
+            f"{self.span('names', 'plain')} (in the languages kept aside for the trial in "
+            f"{self.span('names', half='B')} and in {self.span('names', 'plain', half='B')}).",
             f"{self.in_a('modern names')} of 100 modern names begin with a-, and {self.in_a('ancient names')} of "
             f"100 ancient ones; in ours {self.a['Linear A']:.0f} of 100 words do.",
             f"if half of them do, this count finds {self.span('half plain')} of 100."),
@@ -981,7 +985,8 @@ class TheDocuments(TheReport):
             f"aside for the trial in {self.span('names', half='B')} and in {self.span('names', 'plain', half='B')}.",
             f"{self.span('half plain')} are found, in names of two languages, misread, {self.span('messy')} "
             f"({self.span('messy', 'plain')} false).",
-            f"in the accounts of Pylos a mere *a-* passes in {self.at_pylos()} of 100 draws.",
+            f"in the accounts of Pylos a mere *a-* passes in {self.accounts('Pylos')} of 100 lists, in those of "
+            f"Knossos in {self.accounts('Knossos')}.",
             f"{self.in_a('modern names')} of 100 in the middle one of {self.a['modern names']['lists']} modern "
             f"lists of names, {self.in_a('ancient names')} in six ancient ones, {self.a['Linear A']:.0f} in Linear "
             "A.",
