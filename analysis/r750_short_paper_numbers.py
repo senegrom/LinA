@@ -1133,6 +1133,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r770 = report("r770/beginnings_and_ends.json")
     r772, after772 = report("r772/scribes_and_goods.json"), report("r772/after_the_run.json")
     r773, after773 = report("r773/round_wholes.json"), report("r773/after_the_run.json")
+    r774, after774 = report("r774/phaistos_disk.json"), report("r774/after_the_run.json")
     knossos, pylos = ([round(100 * r[q]) for q in "WC"]
                       for r in report("r772/known_cases.json")["long_tablets"]["rows"])
     r763 = regions["known_cases"]
@@ -1224,6 +1225,10 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
         "hands_and_goods": {"sentence": r772["in_the_paper"], "label": r772["decides"]["label"],
                             "knossos": knossos, "pylos": pylos, "small_and_large_hands": [
                                 x["E"] for x in after772["small_and_large"]["the agreed hands"].values()]},
+        "phaistos_disk": {"sentence": r774["in_the_paper"], "lost": after774["one_pair"]["lost"],
+                          "words": [after774["worth"][q]["word"] for q in (
+                              "our corpus", "our corpus with the two readings of 2024",
+                              "J. Younger's pages, with the two readings of 2024")]},
         "round_numbers": {"sentences": [r773["texts"][f"{q}_in_the_paper"] for q in ("first", "second")],
                           "lists": r773["first"]["lists"],
                           "still_allowed_of_100": after773["first"]["main_rule"]["still_allowed_of_100"],
@@ -1797,6 +1802,10 @@ def sentences(d: dict) -> list:
         ("5", say("Nor could it tell whether later Eteocretan inscriptions continue Linear A's language.†",
                   all(v[1] < 10 for v in k["later_stage_found"].values())), "R769"),
         ("5", k["beginnings_and_ends"]["sentence"].removeprefix("; "), "R770"),
+        ("5", k["phaistos_disk"]["sentence"], "R774"),
+        ("5", say("But that hangs on two readings of Linear A that the supplement of 2024 has given up (Davis); without "
+                  "them the test decides nothing.†", k["phaistos_disk"]["words"] == ["for", "neither", "neither"]
+                  and k["phaistos_disk"]["lost"] == ["ma-ra2", "ti-ra2"]), "R774"),
         ("5", say("Prefixes, articles or frequent name parts would explain it.",
                   k["beginnings_and_ends"]["label"] in ("OPEN", "FEW_BEGINNINGS") and k["beginnings_and_ends"]["E"] > 0),
          "R770"),

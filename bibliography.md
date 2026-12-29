@@ -51,7 +51,8 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 ## Key Articles and Chapters
 
 - **Davis, B.** "Syntax in Linear A: The Word-Order of the 'Libation Formula'." *Kadmos* 52 (2013), pp. 35–52. DOI 10.1515/kadmos-2013-0003.
-- **Davis, B.** "The Phaistos Disk: A New Way of Viewing the Language Behind the Script." *Oxford Journal of Archaeology* 37(4) (2018), pp. 373–410.
+- **Davis, B.** "The Phaistos Disk: A New Way of Viewing the Language Behind the Script." *Oxford Journal of Archaeology* 37(4) (2018), pp. 373–410. (Not at hand; after the next work: R774.)
+- **Davis, B.** "Syllabotactic Investigation into the Text on the Phaistos Disk." *Annual of the British School at Athens*, First View (2 December 2026), pp. 1–34. DOI 10.1017/S0068245426100446. (R774 tries its argument and that of 2018 on known languages; note 11 names two readings of Linear A that the supplement of 2024 has given up.)
 - **Davis, B.** "Investigations into the Language(s) Behind Cretan Hieroglyphic and Linear A." In *Cretan Hieroglyphic* (as above, 2024), pp. 165–190. DOI 10.1017/9781009490122.010.
 - **Davis, B.** "Recent Linguistics-Based Advances in the Study of Linear A." In *The Wor(l)ds of Linear A* (as above, 2025), pp. 43–60. (Older records of this project call it Davis 2026.)
 - **Corazza, M., Ferrara, S., Montecchi, B., Tamburini, F. and Valério, M.** "The mathematical values of fraction signs in the Linear A script." *Journal of Archaeological Science* 125 (2021), 105214 (online 2020). DOI 10.1016/j.jas.2020.105214.
@@ -63,10 +64,12 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **Dryer, M.S.** "Prefixing vs. Suffixing in Inflectional Morphology." Chapter 26 of M.S. Dryer and M. Haspelmath (eds.), *The World Atlas of Language Structures Online*. Max Planck Institute for Evolutionary Anthropology, Leipzig, 2013. [wals.info/chapter/26](https://wals.info/chapter/26). (Which languages prefer endings and which have as many prefixes: R770.)
 - **Duhoux, Y.** "Pre-Hellenic Language(s) of Crete." *Journal of Indo-European Studies* 26 (1998), pp. 1–39.
 - **Duhoux, Y.** "How Not to Decipher the Phaistos Disc: A Review." *American Journal of Archaeology* 104 (2000), pp. 597–600.
+- **Duhoux, Y.** "Les langues du linéaire A et du disque de Phaestos." *Minos* 18 (1983), pp. 33–68. (Eleven look-alikes on p. 34, note 2: R774.)
 - **Rendsburg, G.A.** "Someone Will Succeed in Deciphering Minoan: Cyrus H. Gordon and Minoan Linear A." *Biblical Archaeologist* 59 (1996), pp. 36–43.
 - **Rendsburg, G.A.** "On Jan Best's 'Decipherment' of Minoan Linear A." *JANES* (Journal of the Ancient Near Eastern Society) 14 (1982), pp. 79–87.
 - **Nepal, A. and Perono Cacciafoco, F.** "Minoan Cryptanalysis: Computational Approaches to Deciphering Linear A and Assessing Its Connections with Language Families from the Mediterranean and the Black Sea Areas." *Information* 15(2):73 (2024). DOI 10.3390/info15020073.
 - **Revesz, P.Z.** "Establishing the West-Ugric Language Family with Minoan, Hattic and Hungarian by a Decipherment of Linear A." *WSEAS Transactions on Information Science and Applications* 14 (2017), pp. 306–335.
+- **Revesz, P.Z.** "Experimental evidence for a left-to-right reading direction of the Phaistos Disk." *Mediterranean Archaeology and Archaeometry* 22(1) (2022), pp. 79–96. DOI 10.5281/zenodo.6311386. (P. 92 on Davis 2018: R774.)
 - **Luo, J., Cao, Y. and Barzilay, R.** "Neural Decipherment via Minimum-Cost Flow: From Ugaritic to Linear B." *Proceedings of ACL* (2019). arXiv:1906.06718.
 - **Gordon, C.H.** "The Semitic Language of Minoan Crete." In Y.L. Arbeitman and A.R. Bomhard (eds.), *Bono Homini Donum*. Benjamins, Amsterdam, 1981, pp. 761–782. DOI 10.1075/cilt.16.47gor.
 - **Palmer, L.R.** "Luvian and Linear A." *Transactions of the Philological Society* 57 (1958), pp. 75–100.
@@ -92,9 +95,13 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 
 ## Preprints and Discussions of 2026
 
+- **Belhassen, N.** *The Phaistos Disk and the limits of statistical language identification: a re-examination of syllabotactic evidence*. Preprint (13 December 2026). DOI 10.5281/zenodo.25138680. (R774.)
 - **Bourdeau, D.** Issue 15 at [github.com/mwenge/lineara.xyz](https://github.com/mwenge/lineara.xyz/issues/15) (October 2026), on the seals and the signs of the nodules of Haghia Triada.
+- **Correll, N.** *What information theory says about the Phaistos Disc, and which finds could make it readable*. Preprint, version 1 (27 December 2026). DOI 10.5281/zenodo.25675598. The count of Davis 2018 is in [github.com/correll/linear-a-atlas](https://github.com/correll/linear-a-atlas), `data/disc_davis.json` (7 December 2026). (R774.)
 - **di Mino, T.** *Ya Diktu: Grammar of the Minoan Peak Sanctuary Libation Formula*. Preprint, version 2.7 (December 2026). DOI 10.5281/zenodo.24841119. Programs and word lists: [github.com/plasma-ai/kaphtor](https://github.com/plasma-ai/kaphtor).
 - **Gurdzhi, D.F.** *Erasures, not errors: arithmetic discrepancies in Linear A accounting tablets track scribal corrections*. Draft (June 2026), in the deposit *Erasures, not errors: machine-checked arithmetic and the correction record of the Linear A accounting tablets* (version 1.0, July 2026). DOI 10.5281/zenodo.21115703.
+- **Michailidis, P.** *The Phaistos Disc: What Can Be Measured in a Text That Cannot Be Read*. Report (21 December 2026). DOI 10.5281/zenodo.25486449. (R774.)
+- **Šimerda, F.** *Do the anchors of Davis's Phaistos Disk syllabary beat a permutation null? Code and results* (7 December 2026). DOI 10.5281/zenodo.24910158. (The article itself is not in the deposit. It counts the test of 2018 with and without the two readings that were given up: R774.)
 - **Tsipopoulou, M. and Hallager, E.** "Inscriptions with Hieroglyphs and Linear A from Petras, Siteia." *Studi Micenei ed Egeo-Anatolici* 37 (1996), pp. 7–46. (The first edition of PE 1 and PE 2; read whole in R743.)
 - **Tsirkas, C.** *Auditing the Unread*. Version 0.9.a (August 2026). DOI 10.5281/zenodo.21809415.
 - **Vrancianu, M.** *aegean-scripts* (2026), github.com/marius-vrancianu/aegean-scripts. (Findings 001, a published Semitic decipherment held against made-up lists of roots; 002, the sums; 003, eight published claims on Linear A counted again, JA after signs in -i among them.)

@@ -8317,3 +8317,113 @@ alike.
 here; the supplement to the edition (2024) may have some.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
+
+## 70. Is the Phaistos Disk in Linear A's language? Two arguments tried on known languages (R774, registered)
+
+The Phaistos Disk is a clay disc from Crete with 241 stamped signs, in a script of its own that nobody can read. B.
+Davis argues from pairs of neighbouring signs that its language is Linear A's or a very close one, and says openly that
+this is no proof. The first argument (2018): fourteen signs of the Disk look like signs of Linear A (*look-alikes*),
+and they stand side by side in its words as those do in Linear A's, more often than by chance. How much more is one
+number, here the *value*; 2 is Davis's bar, and the Disk had 2.2. The second (2026): if every sign of the Disk is
+matched with one of Linear A so that it fits as well as possible, 94% of the Disk's pairs occur there. We tried both on
+languages that we know. The answer in short: the first can tell one language from two, but weakly, and it speaks for
+the view only with two readings of Linear A that the edition gave up in 2024; without them it decides nothing. The
+second finds what fitting finds in other languages too. So the question is open, as it was.
+
+**Who asked before.** "We found no published examination of Davis 2018 or 2026", says the registration. That is wrong.
+We had not looked well enough and noticed it at 19:12 UTC, two minutes after the run had begun; the design was public
+by then, and nothing was changed. Y. Duhoux had compared the two languages in 1983. P. Z. Revesz (2022, 92) objected
+that Davis does not say how the signs were matched and that the eye "can introduce subtle bias errors". And there were
+
+- F. Šimerda (7 December 2026), who counted the first argument again: 2.32 on the old readings, 1.64 without the two
+  that were given up. So the weak spot of our run, below, had been found three weeks before it. Of texts made of Linear
+  A's own words 65 to 70 of 100 reach 2.
+- N. Correll (7 to 27 December): 16 of 23 pairs, the same as in our run (p 0.027). If fifteen look-alikes are kept and
+  the other signs fitted, 89 of 100 texts of Linear A pass Correll's test, 19 Greek ones, and the Disk does not.
+  Another count there speaks for Davis: what is fitted on half of the Disk's words does as well on the other half as in
+  texts of Linear A, and better than in Greek ones (43, 42 and 33%).
+- N. Belhassen (13 December) makes 112 to 115 of the Disk's 115 pairs occur without any look-alike; P. Michailidis (21
+  December) fits whole words, and the Disk does no better than shuffled texts. Both add that this does not refute
+  Davis.
+
+None of the four has been through peer review, and all worked with the same AI system as we do, so that agreement with
+them is no independent check. New here are, as far as we know now, only the many languages, and texts that copy the
+Disk closely.
+
+**The test** (`docs/R774_PHAISTOS_DISK_REGISTRATION.md`). The look-alikes make 23 pairs with each other, and a pair
+*occurs* if a word of Linear A has the same two signs side by side. The value says how many more occur than if the
+fourteen are dealt anew, in units of the usual ups and downs of chance (standard deviations). By Davis's rule 2 or more
+strongly suggests one language, less strongly suggests two. We cut texts in known languages to the Disk's shape, let
+some of their signs play the look-alikes, and held each text against names in its own language and in others. For the
+second argument a program seeks the matches with which most pairs occur. The design, the program, its known cases (half
+of the languages) and a sentence for every outcome were fixed in commit 4422dee; the design was put on GitHub alone, 22
+seconds before the one run on the other half (28 December 2026, 19:09:46 and 19:10:08 UTC).
+
+**The outcome: TELLS, and ADDS_LITTLE.** The sentence that had been fixed for it, and one on the steps by which Davis
+made the matches (the *values* of signs in them are what the signs stand for):
+
+> B. Davis (2018, 2026) argues from pairs of signs, without claiming proof, that the Phaistos Disk is in Linear A's
+> language. On 25 to 26 known languages (R774) the test of 2018 can tell: 41 of 100 texts reach its bar, 2, against
+> names in their language, 16 against others. Today the Disk has 2.12 (2.2 in 2018); with signs rightly matched, such a
+> value comes 1.6 to 4.2 times as often in the same language as in another. That speaks for one language. The 94% of
+> 2026 come from fitting: where language and values are right, only 55 to 67% of the pairs occur in such lists. What
+> fitting adds, a computer finds for 19 to 30 of 100 texts in other languages; what it finds for the Disk, for 24 to 28
+> of 100 made like it. Neither test gives a sign its value.
+
+> With Davis's steps of 2026, imitated by rule, 88% of the Disk's pairs occur in Linear A; of 100 texts made like it,
+> 24 in other languages and 30 to 45 in the language of their list do as well.
+
+The lead had expected both labels, but for the Disk a value of 1.2 to 1.9, which would have decided nothing.
+
+**What has to stand beside it: "Today" is wrong, and the value hangs on two readings** (found after the run). Of the 16
+pairs that occur on our list two have lost their only places, as Davis says (2026, note 11). *ma-ra₂* stood on a silver
+pin from Archanes (ARKH Zf 9), where the supplement to the edition (M. Del Freo and J. Zurbach 2024) now has *ru-ra₂*.
+*ti-ra₂* stood on two spindle whorls from Troy (TRO Zg 1 and 2). That they are Linear A was L. Godart's reading (1994);
+J. Younger marks every sign of them as doubtful, and the supplement leaves the first out as spurious. (It is not at
+hand; its table of contents has a heading for metal from Archanes and none for Troy.) Our corpus still has all three,
+and the design took for granted that it had not.
+
+| list of Linear A | pairs of 23 | value | as often in the same language as in another | by the rule |
+|---|---:|---:|---:|---|
+| ours, as in the run | 16 | 2.12 | 1.6 to 4.2 times | speaks for one language |
+| ours without the two readings | 14 | 1.42 | 1.0 to 1.2 times | decides nothing |
+| Younger's pages, as in the run | 17 | 2.51 | 2.1 to 5.0 times | speaks for one language |
+| Younger's pages without the two | 15 | 1.81 | 1.5 to 2.9 times | decides nothing, by a hair |
+
+One pair more or less moves the value by about a third. Stricter lists of ours (whole words alone, words without a
+doubtful sign) give 1.3 to 1.7 with the two readings and about 1 without them, and the list of SigLA, which has
+neither, 1.4 (so Šimerda). So without the two readings no list that we know of reaches 2. Even in the run the word hung
+by a thread: for one of the four kinds of texts the number is 1.58, where 1.5 was the line, and if languages and texts
+are drawn again, "speaks for" comes in 58 of 100 draws. Who held one language as likely as two would after 2.12 hold it
+for 61 to 81 of 100, after 1.42 for 50 to 54: as before. Davis (2026) repeats the 2.2 and does not count it again.
+
+- *This does not speak against Davis.* By the rule of 2018 a value under 2 strongly suggests two languages. That does
+  not hold: of 100 known texts in the language of their list 59 miss the bar, of 100 made of Linear A's own words 28.
+- *"With signs rightly matched"* is the greatest "if". With five of the fourteen wrong the test no longer tells, and
+  Davis's own solution of 2026 matches three of them otherwise (12, 25 and 45), among them the one for *ra₂*, on which
+  both lost readings hang. If each had been chosen from two with an eye on the pairs, 47 of 100 texts in other
+  languages would reach 2. But eight are Duhoux's of 1983, long before Davis counted pairs (so Correll, after Davis's
+  book); they make too few pairs to say anything alone. It would help most if others matched the signs without knowing
+  the pairs, as Correll says.
+- *Backwards* the Disk still has 1.74, as few texts do: under 1 of 100 made of Linear A's own words, 5 in other
+  languages. And the value rests more on signs that have many partners in both scripts than on who stands beside whom:
+  if only the latter is dealt anew, 16 pairs or more occur in 21 of 100 trials.
+- *The other readings* we held against the edition (`reports/r774/readings_in_print.tsv`). Twelve pairs are safe, six
+  of them in one inscription each. In two the edition itself doubts a sign: *ma-ma*, scratched on a wall of Haghia
+  Triada (HT Zd 155; Younger would rather read NA-MA-TI-TI), and *ma-pi* (ZA 21a, before a break). *ti-i*, which only
+  Younger's pages have (ZA 6b), ends in a sign that the edition lists apart, and Younger doubts that it belongs there.
+- *The 94%.* Davis's count is right: with the matches of 2026 107 of the 115 pairs occur on our list, 108 on Younger's.
+  But outside the look-alikes the program finds as much as Davis found for the Disk, 88 of 93 pairs, for 77 to 83 of
+  100 texts made like it in other languages. Davis calls the fit an artificial exercise and says that the Disk can
+  behave like Linear A. That stands.
+
+**What it does not say.** Not that the Disk is in Linear A's language, and not that it is in another. Not that Davis
+was wrong in 2018: the readings were given up six years later. "One language" can also be a near relative, or one with
+Linear A's mixture of sounds. The known texts are modern, cut from one document, and their lists are names. What could
+tell more is the supplement, which we have not seen: it may bring pairs that raise the value again, or take more away.
+
+**If one sentence is to be quoted from here,** it is this: Tried on known languages, the better of the two arguments
+can tell a little, but on today's readings of Linear A it leaves open whether the Phaistos Disk is in its language.
+("Speaks for one language" should not be quoted without the two readings.)
+
+*Nothing here gives a value to a sign or a meaning to a word.*

@@ -1,6 +1,6 @@
-"""The design, the script and the result of the registered rounds R751, R753, R761, R767, R770, R772 and R773 are the
-ones that were stored: the first two in the commits 86db499, 0110dfa, 3689db6, d247173, b456aa4, d69caaf and d15b1d5,
-before the runs, the results after them.
+"""The design, the script and the result of the registered rounds R751, R753, R761, R767, R770, R772, R773 and R774 are
+the ones that were stored: the first two in the commits 86db499, 0110dfa, 3689db6, d247173, b456aa4, d69caaf, d15b1d5
+and 4422dee, before the runs, the results after them.
 (The tests of R744, R745 and R748 hold their own files.) A round may not change what it was registered with, and its
 result is not made again on a later corpus."""
 import hashlib
@@ -89,6 +89,20 @@ HELD = {
         "d0f9bab9edba6f3c411874f54c9c72186ef80b668176d8ac2b2385c03c1fe2db",
     "analysis/r773_round_wholes_results.txt":
         "957a3fe83ade1c92f67937f025abaa571cf5cf7c3e829981ffcc1f3aae1594f4",
+    "docs/R774_PHAISTOS_DISK_REGISTRATION.md":
+        "ecf9c411e0864bc1a99aab21d2f79db848a24fe129fcecef1ada5d997025b3bb",
+    "analysis/r774_phaistos_disk.py":
+        "c62fd7bd9b10d6da1d859facd64debd959e5f5a0046a47d565848399ad0de259",
+    "reports/r774/disk.tsv":
+        "ccc1473efd17612197562addf800a3c1cb8554543101b3c5989bcefc4a824e42",
+    "reports/r774/languages.tsv":
+        "e58e705509baecbedfa63383eb4777f81f0a6635a3d28b255ffac0690a6a0529",
+    "reports/r774/known_cases.json":
+        "f337c9dd446caf514de79b8f80cd92d8040667797f69790c4f125e8b05eb7138",
+    "reports/r774/phaistos_disk.json":
+        "75b3467d1d942d863ca2603da1a9ea707272e14bb8df75bf666d18867857f809",
+    "analysis/r774_phaistos_disk_results.txt":
+        "872cd0e375214121e38368335ad713c7f922f7c83cedfda4d708cade7ff62c85",
 }
 
 

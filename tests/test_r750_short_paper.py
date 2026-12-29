@@ -7,6 +7,7 @@ import json
 import random
 import re
 import types
+import unicodedata
 import unittest
 from fractions import Fraction
 from pathlib import Path
@@ -24,9 +25,9 @@ CITED = re.compile(r"\b([A-Z][a-zß]+)(?: and (?:others|[A-Z][a-zß]+))? \(?((?:
 MONTHS = {"September", "October", "December"}
 # what looks like a count in the paper's text and is none: tablets, signs, rounds, dates, works, sections
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
-                      r"|22 December|of 25 (?:and 26 |to 2[78] )?December(?: 2026)?|corpus_2026_12_25"
+                      r"|22 December|of 25 (?:and 26 |to 2[789] )?December(?: 2026)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 773|[Ss]ection \d"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 774|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -134,8 +135,8 @@ class ShortPaper(unittest.TestCase):
         cited = {(name, year) for name, year in CITED.findall(flat(text)) if name not in MONTHS}
         self.assertEqual(sorted(cited), [
             ("Anastasiadou", "2025"), ("Bennett", "1950"), ("Bennett", "1980"), ("Bennett", "2026"), ("Bourdeau", "2026"),
-            ("Corazza", "2021"),
-            ("Davis", "2013"), ("Davis", "2025"), ("Dellert", "2020"), ("Duhoux", "1978"), ("Duhoux", "2001"),
+            ("Corazza", "2021"), ("Correll", "2026"),
+            ("Davis", "2013"), ("Davis", "2018"), ("Davis", "2025"), ("Dellert", "2020"), ("Duhoux", "1978"), ("Duhoux", "2001"),
             ("Firth", "2016"), ("Freo", "2024"), ("Godart", "1984"), ("Gordon", "1966"), ("Gurdzhi", "2026"),
             ("Hallager", "1996"), ("Hooker", "1975"), ("Killen", "1964"), ("Killen", "1969"),
             ("Militello", "1989"), ("Mino", "2026"),
@@ -145,11 +146,13 @@ class ShortPaper(unittest.TestCase):
             ("Steele", "2017"), ("Tsipopoulou", "1996"), ("Tsirkas", "2026"), ("Vrancianu", "2026"),
             ("Weingarten", "1987"), ("Zolden", "2026")])
         for name, year in cited | {("Duhoux", "2020"), ("Davis", "2026")}:     # an entry's first author, with the year
-            self.assertEqual(sum(name in x[:25] and year in x for x in entries), 1, name)
+            many = 2 if (name, year) == ("Davis", "2026") else 1                        # an article and the book
+            self.assertEqual(sum(name in x[:25] and year in x for x in entries), many, name)
         for x in entries:                                            # a work that was not at hand is named in the text
             if x.startswith("\\*"):
                 self.assertTrue(any(name in x[:40] for name, _ in cited), x[:60])
-        names = [re.sub(r"^(\\\*)?([A-Z]\.[- ]?)*", "", x).lower().split(",")[0] for x in entries]
+        plain = lambda x: "".join(c for c in unicodedata.normalize("NFD", x) if not unicodedata.combining(c))
+        names = [plain(re.sub(r"^(\\\*)?([A-Z]\.[- ]?)*", "", x)).lower().split(",")[0] for x in entries]
         self.assertEqual(names, sorted(names))
 
     # --------------------------------------------------------------------------------------------- the counts by hand
@@ -609,6 +612,8 @@ class ShortPaper(unittest.TestCase):
                  ("committed/hands_and_goods/small_and_large_hands", [0.4, 0.3], "mostly in hands with two tablets"),
                  ("committed/hands_and_goods/label", "ONE_MATTER", "Whether each kept to certain goods"),
                  ("committed/round_numbers/still_allowed_of_100", 80, "up to half of such lists"),
+                 ("committed/phaistos_disk/words", ["for", "for", "neither"], "that hangs on two readings"),
+                 ("committed/phaistos_disk/lost", ["ma-ra2"], "that hangs on two readings"),
                  ("committed/round_numbers/by_chance", 4.4, "whose end is clear in print"),
                  ("committed/round_numbers/off", ["one less"], "off from their lists"),
                  ("committed/one_tablet/missed_in_lists_of_persons", [0.4, 0.9, 1.0], "nor do lists of persons alone"),

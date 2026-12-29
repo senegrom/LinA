@@ -6,7 +6,7 @@ mention see [`../STATE.md`](../STATE.md) and [`../FINDINGS.md`](../FINDINGS.md).
 ## The record
 
 - [`REEVALUATION_2026_09.md`](REEVALUATION_2026_09.md): the record of the rounds
-  R687 to R773, in numbered sections; the latest stand at its end.
+  R687 to R774, in numbered sections; the latest stand at its end.
 - Designs that were fixed before a run and are not changed after it:
   [`R733`](R733_R525_NOTATION_REGISTRATION.md), the order of the entries read again;
   [`R744`](R744_COMMODITY_MIX_BY_DATE_REGISTRATION.md), early and late tablets;
@@ -20,8 +20,9 @@ mention see [`../STATE.md`](../STATE.md) and [`../FINDINGS.md`](../FINDINGS.md).
   row; [`R770`](R770_BEGINNINGS_AND_ENDS_REGISTRATION.md), the beginnings of words against
   their ends; [`R772`](R772_SCRIBES_AND_GOODS_REGISTRATION.md), the scribes of Haghia
   Triada and the goods on their tablets; [`R773`](R773_ROUND_WHOLES_REGISTRATION.md), round wholes
-  and round amounts. The designs of R721, R723, R724 (the names of gods) and R726 stand at
-  the heads of their scripts in `../analysis/`.
+  and round amounts; [`R774`](R774_PHAISTOS_DISK_REGISTRATION.md), two arguments about the
+  Phaistos Disk. The designs of R721, R723, R724 (the names of gods) and R726 stand at the
+  heads of their scripts in `../analysis/`.
 - [`HISTORY.md`](HISTORY.md): the long front page as it stood until 23 December
   2026, with a list of what in it is wrong or withdrawn.
 

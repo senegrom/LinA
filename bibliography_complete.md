@@ -9,7 +9,7 @@
 - 25 name no work that can be checked: web sites, files at academia.edu, and placeholders;
 - in the other 159 no mistake has been found, but page numbers, ISBNs and the remarks in brackets have not all been checked.
 
-53 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
+63 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
 
 The list is ordered by subjects: corpora, decipherment attempts old and new, single questions, the languages of the ancient Mediterranean that have been compared, methods, and archaeology. Some works stand under more than one subject.
 
@@ -128,11 +128,14 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Davis, Brent** (2024). "Investigations into the Language(s) Behind Cretan Hieroglyphic and Linear A." In M. Civitillo, S. Ferrara & T. Meissner (eds.), *Cretan Hieroglyphic*. Cambridge: Cambridge University Press, pp. 165–190. DOI: 10.1017/9781009490122.010.
 - **Davis, Brent** (2025). "Recent Linguistics-Based Advances in the Study of Linear A." In Salgarella & Petrakis 2025, pp. 43–60. (Older records of this project call it Davis 2026.)
 - **Davis, Brent** (2026). *The Undeciphered Aegean Scripts: Linguistic Investigations into the Languages They Encode*. Cambridge: Cambridge University Press. DOI: 10.1017/9781009562331. (With chapters on the sounds, the affixes and the word order of Linear A. It was not at hand.)
+- **Davis, Brent** (2026). "Syllabotactic Investigation into the Text on the Phaistos Disk." *Annual of the British School at Athens*, First View (2 December 2026), 1–34. DOI: 10.1017/S0068245426100446. (Open access; tried on known languages in R774.)
+- **Montecchi, Barbara; Streccioni, Matilde & Ferrara, Silvia** (2024). "A Linear A Offspring or a Multi-Source Creation?" *Pasiphae* 18, 271–282. (On the signs of the Phaistos Disk. Not at hand.)
 
 ### Yves Duhoux — Methodological Works
 
 - **Duhoux, Yves** (1977). *Le disque de Phaestos: archéologie, épigraphie, édition critique, index*. Louvain: Peeters / Bibliothèque des Cahiers de l'Institut de Linguistique de Louvain.
 - **Duhoux, Yves** (1978). "Une analyse linguistique du Linéaire A." In Y. Duhoux (ed.), *Études minoennes I: le linéaire A*, BCILL 14. Louvain-la-Neuve: Peeters, pp. 65–129.
+- **Duhoux, Yves** (1983). "Les langues du linéaire A et du disque de Phaestos." *Minos* 18, 33–68. (With look-alikes of the two scripts, p. 34, note 2.)
 - **Duhoux, Yves** (1989). "Le linéaire A: problèmes de déchiffrement." In Y. Duhoux, T. G. Palaima & J. Bennet (eds.), *Problems in Decipherment*, BCILL 49. Louvain-la-Neuve: Peeters, pp. 59–119.
 - **Duhoux, Yves; Palaima, Thomas G. & Bennet, John** (eds.) (1989). *Problems in Decipherment*. BCILL 49. Louvain-la-Neuve: Peeters.
 - **Duhoux, Yves** (1998). "Pre-Hellenic Language(s) of Crete." *Journal of Indo-European Studies* 26, 1–39.
@@ -163,6 +166,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Revesz, Peter Z.** (2016). "Bioinformatics Evolutionary Tree Algorithms Reveal the History of the Cretan Script Family." *International Journal of Applied Mathematics and Informatics* 10, 67–76.
 - **Revesz, Peter Z.** (2017). "Establishing the West-Ugric Language Family with Minoan, Hattic and Hungarian by a Decipherment of Linear A." *WSEAS Transactions on Information Science and Applications* 14, 306–335.
 - **Revesz, Peter Z.; Rashid, M. Parvez & Tuyishime, Yves** (2019). "The Design and Implementation of AIDA: Ancient Inscription Database and Analytics System." In *IDEAS '19: Proceedings of the 23rd International Database Applications & Engineering Symposium*. ACM, pp. 1–6. DOI: 10.1145/3331076.3331117.
+- **Revesz, Peter Z.** (2022). "Experimental Evidence for a Left-to-Right Reading Direction of the Phaistos Disk." *Mediterranean Archaeology and Archaeometry* 22(1), 79–96. DOI: 10.5281/zenodo.6311386.
 - **Nepal, Aaradh & Perono Cacciafoco, Francesco** (2024). "Minoan Cryptanalysis: Computational Approaches to Deciphering Linear A and Assessing Its Connections with Language Families from the Mediterranean and the Black Sea Areas." *Information* 15(2), 73. MDPI. DOI: 10.3390/info15020073. URL: https://www.mdpi.com/2078-2489/15/2/73
 - **Revesz, Peter Z.** (2024). *Breakthrough Decipherment of Minoan Linear A and Cretan Hieroglyphs*. LinkedIn / preprint compilation.
 
@@ -394,6 +398,10 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Tsirkas, Chris** (2026). *Auditing the Unread: A Corpus Validation Software Framework for Undeciphered Scripts, with a Demonstration on Linear A*. Version 0.9.a (August 2026). DOI: 10.5281/zenodo.21809415.
 - **Vrancianu, Marius** (2026). *aegean-scripts*. Findings 001 to 004. github.com/marius-vrancianu/aegean-scripts.
 - **Bennett, K.** (2026). *linear-a-check*. github.com/kbennett2000/linear-a-check.
+- **Belhassen, Nicolas** (2026). *The Phaistos Disk and the Limits of Statistical Language Identification: A Re-examination of Syllabotactic Evidence*. Preprint, 13 December 2026. DOI: 10.5281/zenodo.25138680.
+- **Correll, Nikolaus** (2026). *What Information Theory Says about the Phaistos Disc, and Which Finds Could Make It Readable*. Preprint, version 1, 27 December 2026. DOI: 10.5281/zenodo.25675598.
+- **Michailidis, Petros** (2026). *The Phaistos Disc: What Can Be Measured in a Text That Cannot Be Read*. Report, 21 December 2026. DOI: 10.5281/zenodo.25486449.
+- **Šimerda, Filip** (2026). *Do the Anchors of Davis's Phaistos Disk Syllabary Beat a Permutation Null? Code and Results*. 7 December 2026. DOI: 10.5281/zenodo.24910158.
 - **Zolden** (2026). *Structure without Reading: A Reproducible Statistical Framework for Linear A*. Preprint, version 1.8 (July 2026). URL: https://github.com/Zolden/DecipherLinearA. Also in the deposit by Zolden and Claude (Anthropic), *Linear A: a reproducible statistical framework* (version 1.5). DOI: 10.5281/zenodo.21262274
 
 ### General Decipherment Theory
@@ -475,6 +483,8 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Pernier, Luigi** (1909). "The Phaistos Disc." *Memoirs of the American Academy in Rome* 1, 47–87. [not found, 23 December 2026] The first volume of the *Memoirs* is of 1915–1916. Of 1908 there is: Pernier, Luigi. "Un singolare monumento della scrittura pittografica cretese." *Rendiconti della R. Accademia dei Lincei* 17, 642–651.
 - **Levi, Doro** (1929). "Aspetti del primo discovro del disco di Phaestos." *Annuario della Scuola Archeologica di Atene* 13/14, 9–42. [not found, 23 December 2026] Of that year there is: Levi, Doro (1929). "Le cretule di Haghia Triada e di Zakro." *Annuario della Scuola Archeologica di Atene* 8–9 (1925–1926), 71–201.
 - **Godart, Louis** (1995). *The Phaistos Disc: The Enigma of an Aegean Script*. Itanos Publications.
+- **Godart, Louis** (1994). "Les écritures crétoises et le bassin méditerranéen." *Comptes rendus des séances de l'Académie des Inscriptions et Belles-Lettres* 1994, 707–731. (With two spindle whorls from Troy as Linear A, TRO Zg 1 and 2. Not at hand; after A. Fol and R. Schmitt, *Praehistorische Zeitschrift* 75, 2000, 59, and J. Younger's pages.)
+- **Timm, Torsten** (2003–2019). *Der Diskos von Phaistos*. Web pages. http://kereti.de/phaistosEngl.html. (Ten look-alikes of the Disk and Linear A.)
 
 ---
 
@@ -576,7 +586,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 
 - **Citation format**: This bibliography follows a hybrid Chicago/SBL style, with year in parentheses after the author name, full title, and venue with pagination where known.
 - **DOI/URL**: Provided where available from the cited source.
-- **Coverage**: 374 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
+- **Coverage**: 384 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
 - **Caveat**: The decipherments by Best, La Marle, Aartun, Owens, Revesz and van Soesbergen have not been accepted by most specialists of the Aegean scripts; critical reviews (Rendsburg, Younger, Duhoux) stand beside them.
 - **Date conventions**: Entry dates reflect the original year of publication; revised editions are noted parenthetically.
 - **Updates**: Several works (notably van Soesbergen's multi-volume series and Bomhard's Nostratic *Comprehensive Introduction*) are continuously revised; the latest edition known at time of compilation is cited.

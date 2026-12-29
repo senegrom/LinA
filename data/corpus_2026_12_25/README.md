@@ -66,15 +66,15 @@ strokes stands for at least four, which the edition draws but neither transcribe
 - **What the book alone reads** (classes B to D of the register) is not in the text.
 - **The field `r710`** still has the notes to the older version. The changes settle its open variants at
   rows 6 to 11, 13 and 17, and its resolved variant on HT131b speaks of the older number.
-- **The supplement of 2024** to the edition (M. Del Freo and J. Zurbach) was not at hand.
+- **The supplement of 2024** (M. Del Freo and J. Zurbach) was not at hand; what we know of it, and a slip on PH16a:
+  `docs/CORPUS_PROVENANCE.md`.
 
 ## Which rounds used which version
 
 - The registered tests (R724, R733, R744, R745, R748, R751, R753, R761) and the long trials whose results the paper
   takes over from earlier reports: the older version or an earlier state of it.
-- The other rounds up to R762: the older version, an earlier state of it or the digital text before our corrections, as
-  each says.
-- R767, R770, R772, R773, the counts of `PAPER.md` from 25 December on: this version.
+- The other rounds up to R762: that, or the digital text before our corrections, as each says.
+- R767, R770, R772, R773, R774, the counts of `PAPER.md` from 25 December on: this version.
 
 ## Credit and terms of use
 

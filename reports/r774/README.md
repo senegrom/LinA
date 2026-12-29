@@ -9,7 +9,9 @@ which B. Davis finds support that the Phaistos Disk is in Linear A's language?
 | `disk.tsv` | the text of the Disk in A. Evans's numbers; which signs look like signs of Linear A, after B. Davis and Y. Duhoux; the 45 values that Davis finds | the works named below |
 | `languages.tsv` | the 57 known languages: half, source of the text, lists of names, family | made for this round, before any text or list was opened |
 | `known_cases.json` | what the counts give for half A of the languages, for Linear B and for Linear A's own words: rates and values, no word of a text or a list | the program, with `--known-case` |
-| `phaistos_disk.json` | the one run, on half B and on the Disk (not made yet) | the program, with `--registered` |
+| `phaistos_disk.json` | the one run, on half B and on the Disk (28 December 2026) | the program, with `--registered` |
+| `after_the_run.json` | on which readings of Linear A the Disk's own value rests, and what it is worth with and without them, counted after the run | `analysis/r774_after_the_run.py` |
+| `readings_in_print.tsv` | the 17 pairs of the look-alikes that occur, with their inscriptions and what the edition, J. Younger and SigLA have there (after the run) | GORILA I, III and IV; the works named below |
 
 ## `disk.tsv`
 

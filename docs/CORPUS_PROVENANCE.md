@@ -385,7 +385,7 @@ Protonotariou-Deilaki 1990, for ARG Zg 1; and Macdonald and Schoep 1992 and Scho
 files the committed reports stand, and the test that needs Younger's page skips. R746's adoption writes its test layers
 into `data/intake/local/r746_layers`, as R743's does, and its run caches are under `LINA_R746_RUNS`.
 
-The rounds since, R747 to R763 and R765 to R773, changed no record of the corpus. Some of them
+The rounds since, R747 to R763 and R765 to R774, changed no record of the corpus. Some of them
 read word lists or texts from elsewhere, through an environment variable; none
 of these is committed, and without them the committed reports stand and the
 tests that need them skip. R748, R751, R757, R761, R763, R765 to R767 and R770 read the words of other
@@ -669,6 +669,15 @@ descriptions, not from the edition itself:
 [EFA publication page](https://editions.efa.gr/?id=1050&r=publication) (255 pp.).
 **1,534 is the target document total** any completed crosswalk must reconcile
 to.
+
+Two changes of readings are known at second hand (R774). By B. Davis (*Annual of
+the British School at Athens*, First View, December 2026, note 11) the supplement
+has RU-RA₂ where Younger and our text have MI-DA-MA-RA₂ on the silver pin ARKH
+Zf 9, and leaves out TRO Zg 1, a spindle whorl from Troy, as spurious. Its free
+table of contents has metal from Arkhanes (p. 128) and no heading for Troy, not
+even among the doubtful pieces. Our corpus still has all three (TRO Zg 2 is the
+other whorl). And on PH 16a it has TI-NA after Younger, where the edition has the
+sign A 320 before NA (GORILA I, 307; so SigLA).
 
 The repository has provenance and crosswalk schemas ready, but it does **not**
 claim the 107-document reconciliation is complete. `r617` therefore compares the

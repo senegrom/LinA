@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r773` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r774` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1855,6 +1855,13 @@ made (NOT_THE_RULE, on four lists; TOGETHER_OR_BY_GOODS; what has to stand besid
 `--known-case` makes the known cases again in about an hour and needs `LINA_LINEARB_JS` and `LINA_R772_DAMOS`.
 `r773_after_the_run.py` (post hoc) asks what the outcomes rest on and how round KU-RO's totals are if their end is
 clear in print; it takes a minute, and `--local` counts Linear B's written totals as well.
+
+`r774_phaistos_disk.py` (registered, pinned by its hash) tries on known languages what two arguments of B. Davis are
+worth, by which the Phaistos Disk would be in Linear A's language. Its one run has been made (TELLS, ADDS_LITTLE; the
+Disk's value hangs on two readings that the supplement of 2024 gave up, see section 70). `--known-case` makes the known
+cases again in about three quarters of an hour and needs `LINA_R770_LISTS`, `LINA_R774_DECLARATION` and
+`LINA_R736_INPUTS`. `r774_after_the_run.py` (post hoc) asks on which readings that value rests; it takes half a minute, and
+`--local` counts J. Younger's pages as well (`LINA_R736_INPUTS`).
 
 ## Cretan Hieroglyphic legacy guard
 
