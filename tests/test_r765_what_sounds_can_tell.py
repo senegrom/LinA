@@ -427,6 +427,8 @@ class TheDocuments(Base):
         cls.d = json.loads(cls.m.OUT_JSON.read_text(encoding="utf-8"))
         text = flat("docs/REEVALUATION_2026_09.md")
         cls.section = text[text.index("## 61. "):].partition("*Nothing here gives a value to a sign or")[0]
+        # the note of R776 has the numbers of other projects
+        cls.section = re.sub(r"\*Added on 2026-12-29 \(R776\):\*.*?\(17 September\)\. ", "", cls.section)
 
     def said(self) -> dict:
         """{document: what it says with a number, made from the report}"""

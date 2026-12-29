@@ -74,6 +74,10 @@ counts nothing. Their hashes stand in the registration.
 
 ## What to know before using the numbers
 
+- One of the registered tests, `test_the_steps_of_2026`, draws forty words in the order of a Python set, which changes with
+  every start, and holds two searches against each other that are both short. In one of 200 such draws the cruder one
+  found one pair more (counted on 29 December 2026), and then the test fails. Its file is fixed by the registration and
+  stays as it is; start it again. The program, its results and the longer searches of the run are not touched by it.
 - A known text is a piece of one document, the Declaration, in a modern language, written as Linear B would write it.
   The lists are names from one country. Neither is Linear A.
 - "Values that mean nothing" are the values of the Disk's own look-alikes, given to signs of a known text.

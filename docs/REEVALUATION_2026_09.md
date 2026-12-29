@@ -8600,13 +8600,13 @@ may have dealt with few of these places.)
 
 **What we lack, the best first.** (1) Seven words of Linear A that end in *-RE* or *-RU* have a name in *-ro* at
 Knossos, where made-up words give 0.9 (Correll, 14 December): the likeness was picked after the pairs had been seen,
-and has to be tried on other languages. (2) L. Godart and A. Sacconi (2025, after the abstract) take the writer of six
-tablets of Zakros for that of the jar ZA Zb 3, which has a word like the first of the formula: a sign that accounts and
-formula are in one language. (3) B. Davis and M. Valério (2020) have nineteen words of the lists in one circular order,
-and nobody has asked what chance would give. (4) Goods of one hand are as alike in two rooms as in one (IMBaron), which
-could part "a field of one's own" from "one occasion" (§68). (5) New texts: SigLA has grown to 827 entries since our
-copy, most of the new ones after the supplement of 2024, and A. Catino's register (CC BY 4.0) has the editors' marks of
-doubt that our text lacks.
+and has to be tried on other languages (done the same day: §72). (2) L. Godart and A. Sacconi (2025, after the
+abstract) take the writer of six tablets of Zakros for that of the jar ZA Zb 3, which has a word like the first of the
+formula: a sign that accounts and formula are in one language. (3) B. Davis and M. Valério (2020) have nineteen words
+of the lists in one circular order, and nobody has asked what chance would give. (4) Goods of one hand are as alike in
+two rooms as in one (IMBaron), which could part "a field of one's own" from "one occasion" (§68). (5) New texts: SigLA
+has grown to 827 entries since our copy, most of the new ones after the supplement of 2024, and A. Catino's register
+(CC BY 4.0) has the editors' marks of doubt that our text lacks.
 
 **What the projects agree on.** Linear B's sounds hold roughly for Linear A; KU-RO closes lists with their sum; the
 formula keeps one order; the words do not end like Linear B's; no language can be recognised. Nearly all of this stood
@@ -8619,5 +8619,99 @@ known.
 M. Facchetti (1996), B. Davis and M. Valério (2020), A. Krawiec's article on the fraction signs (*Pasiphae* 20, 2026;
 new values for D, A and K) and most articles of *Pasiphae* are known by their first pages or through others. None of
 the projects has been written to.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
+## 72. Do names of the accounts come back at Knossos with a Greek ending? (R778, counted afterwards)
+
+DI-DE-RU stands in the accounts of Haghia Triada, and *di-de-ro* is a shepherd on the later Greek tablets of Knossos.
+Is this one name, to which Greek scribes gave their own ending? There are more such pairs. The answer in short: among
+words whose last sign begins with *r* there are three times as many as chance gives, nine for three. But this group was
+picked because it stands out, and the other consonants show nothing of the kind. If only the consonant was free to
+pick, about one in a hundred lists without any shared name has as striking a group, or fewer; if the vowel, the place
+and the kind of word were free as well, about two, by the strictest count four. Our line is one, and the group was seen
+before it was tested. So it is a lead, the best so far that some names lived on, and not shown.
+
+**Who said what before.** Lists of such pairs go back to the 1950s (Goold and Pope 1955, Landau 1958, Gordon 1966; not
+at hand). D. W. Packard (1974, 90–92) gave the rule: leave the last vowel or a suffix of Linear B aside, "since a
+non-Greek name might be accommodated to a Greek inflectional pattern". Six of our nine pairs stand there, a seventh on
+p. 105. P. M. Steele and T. Meißner (2017) say it of every consonant: names in *-Cu* "tend to end in -Co in Linear B",
+those in *-Ce* likewise. N. Correll counted (14 December 2026): seven words in *-re* or *-ru* for 0.9 by made-up words,
+other endings seven for 6.9, Pylos one for 0.3. Zolden (2026) had 16 names for 6.7, not confirmed on another digital
+edition, our R751 (§47) 21 words with any last vowel for 15.
+
+**The count** (`analysis/r778_names_at_knossos.py`, `reports/r778/`). A word of three or four plain signs counts if
+Knossos has it with *-o* in place of its own last vowel and Linear B does not have the word itself. The rule was
+written down before the count, but Correll's was known. A reviewer counted with a program of their own before opening
+ours and found the same: nine pairs in *r* and one other, TA-NA-TE and *ta-na-to*. Elsewhere in Linear B it is one in
+*r* (A-TA-RE, *a-ta-ro*, Pylos).
+
+| chance level | in *r* (found: 9) | all others (found: 1) |
+|---|---:|---:|
+| the signs dealt anew place by place | 1.6 | 4.4 |
+| each word keeps its beginning, the last signs are dealt anew | 3.1 | 6.3 |
+| the same, times what words of 106 languages have beyond it (1.15) | 3.6 | 7.3 |
+| made-up words with Linear A's own neighbours | 2.5 to 3.2 | 5.8 to 7.6 |
+| the words stay, the sounds are dealt anew among signs about equally common | 1.0 | 2.5 |
+
+The second line is the fair one: 19 words begin like a Knossos word in *-ro*, twice as many as single signs would give,
+and only the last sign is in question here. Nine for 3.1 has p 0.002, if nothing had been picked.
+
+**How much was free to pick?** Packard had asked for names of Knossos, and Greek names end in *-os*; so one may say
+that only the consonant was picked. A sceptic will say that all was. So many of 100 lists without any shared name have
+as striking a group:
+
+| what may be picked | made-up lists of Linear A's own words | words of 106 other languages |
+|---|---:|---:|
+| the consonant | 0.7 | 0.1 |
+| and the last vowel in Linear B | 1.8 | 2.6 |
+| and the place: all, Knossos, elsewhere | 1.1 | 1.5 |
+| and names or not, there alone or there as well | 2.2 | 2.1 |
+
+(The reviewer spelled the 106 languages in a way of their own as well and has 1.3, 4.2, 2.9 and 4.1 in the last
+column.)
+
+**What speaks for it.** All nine words are clear in print at least once, with a number, a divider or a line end on both
+sides (`reports/r778/nine_words.tsv`). Both digital lists of Linear B have all nine; seven are names of men, for 2.3 by
+chance (p 0.003 unpicked).
+
+**What speaks against it.**
+
+- *Only r.* All consonants together have ten pairs for 9.4. The others are few partly by the rule: with words that
+  Linear B also has as they stand it is four for 6.9, and 13 for 10.0 in all. If the others had pairs at the rate of
+  *r*, there would be some 27 more. As a general rule the Greek ending is not borne out.
+- *Words that came later say nothing.* Packard did not yet have the tablets of Zakros, Khania and Petras. The older
+  words have seven for 1.9, the 73 later ones two for 1.2, where 2.8 would be expected if the older share held.
+- *Two of the nine are hardly pairs.* *ku-pa-ro* is cyperus, while KU-PA-RI stands beside 50 people. *si-ki-ro* stands
+  once, and nobody knows what it is; Packard had argued the very value SI from this pair and others (105).
+- *The lists do not tell persons from other things.* All nine have an amount. In a list of ones stand two of them, and
+  29 of 160 other words. Under KI-RO it is three, and nine of 160 (p 0.02, one of three questions asked).
+
+| word | in Linear A | in Linear B, all at Knossos | chance in 100 |
+|---|---|---|---:|
+| A-RA-NA-RE | HT 1: 105, under KI-RO | *a-ra-na-ro*, a man (As 1516) | 0.3 |
+| TE-JA-RE | HT 117a: 1, one of ten names under KI-RO | *te-ja-ro*, in a list of ones (V 479; X 5525, 8661) | 0.5 |
+| DI-DE-RU | HT 86a, 95a, 95b: 20, 10, 10 | *di-de-ro*, a shepherd (Dv 1504; Dl 9016) | 0.9 |
+| QA-QA-RU | HT 93a, 118, 122b: 5, 6, 2 | *qa-qa-ro*, a man (As 604) | 1.3 |
+| PA-JA-RE | HT 8b, 29, 88, ZA 10b: 1⅛, 2, 1, 1 | *pa-ja-ro*, a man (As 1519) | 3 |
+| KA-SA-RU | HT 10b: 6 | *ka-sa-ro*, a shepherd (Dv 1450; C 912) | 4 |
+| KU-PA-RI | PE 1: beside 50 people | *ku-pa-ro*, cyperus (Ga 465, 517, 519) | 6 |
+| SI-KI-RA | HT 8a: ¼ | *si-ki-ro*, unknown (U 8210) | 7 |
+| A-TI-RU | ZA 4a: 4 | *a-ti-ro*, a shepherd (Dc 1272) | 12 |
+
+(The last column: how many words of Linear A, of 100 such cases, would make this pair if their signs were dealt anew.
+The tablets of Knossos were seen in the digital copy only, not in the printed edition.)
+
+**What it says, and what not.** Perhaps four to six of the nine are the same names, or fewer, since the group was
+picked; nobody can say which; the first four are the least likely by chance. That other sounds give few such pairs
+speaks for the sounds of these signs, as Packard said of the names of Knossos. It does not say whether the last vowel
+is an ending or only another vowel, nor that the accounts name persons only, and nothing of the language: names travel.
+
+**What could tell more.** Nothing at hand: 18 words of two signs (five by chance), two longer ones and six broken ones
+are too few. Of ten new words in *-re* or *-ru* four would show it (p 0.005), but new texts have to bring them.
+
+**If one sentence is to be quoted from here,** it is this: Seven words in the accounts of Linear A look, but for the
+last vowel, like names of men on the later Greek tablets of Knossos; two or three such likenesses would come by chance,
+so a few names may have lived on, but this neither reads the script nor tells its language.
 
 *Nothing here gives a value to a sign or a meaning to a word.*

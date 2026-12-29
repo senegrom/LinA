@@ -73,7 +73,7 @@ strokes stands for at least four, which the edition draws but neither transcribe
 - The registered tests (R724, R733, R744, R745, R748, R751, R753, R761) and the long trials whose results the paper
   takes over from earlier reports: the older version or an earlier state of it.
 - The other rounds up to R762: that, or the digital text before our corrections, as each says.
-- R767, R770, R772 to R774, R776, the counts of `PAPER.md` from 25 December on: this version.
+- R767, R770, R772 to R774, R776, R778, the counts of `PAPER.md` from 25 December on: this version.
 
 ## Credit and terms of use
 

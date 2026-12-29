@@ -27,7 +27,7 @@ MONTHS = {"September", "October", "December"}
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
                       r"|22 December|of 25 (?:and 26 |to 2[789] )?December(?: 2026)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 776|[Ss]ection \d"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 778|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -620,6 +620,9 @@ class ShortPaper(unittest.TestCase):
                  ("committed/recounted/by_size/without/p", 0.05, "from large to small amounts"),
                  ("committed/recounted/in_linear_b/middle 95 of 100", [15, 44], "of the accounts are"),
                  ("committed/recounted/known_places/words of the accounts", 90, "is such a name"),
+                 ("committed/names_at_knossos/pairs/others", ["A", "B", "C", "D", "E", "F", "G"], "stand at Knossos with"),
+                 ("committed/names_at_knossos/names/in_r", 5, "are men there"),
+                 ("committed/names_at_knossos/looks/and names or not", [0.0015, 0.4], "only a lead"),
                  ("committed/round_numbers/by_chance", 4.4, "whose end is clear in print"),
                  ("committed/round_numbers/off", ["one less"], "off from their lists"),
                  ("committed/one_tablet/missed_in_lists_of_persons", [0.4, 0.9, 1.0], "nor do lists of persons alone"),

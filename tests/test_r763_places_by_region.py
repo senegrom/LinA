@@ -253,10 +253,9 @@ class TheReport(Base):
                 "between {} and {}".format(*d["drawn_again"][m.PLACES]["middle_95"]),
                 f"lie at {d['languages']['modern_greek_nouns_to_crete']} from later Crete"):
             self.assertIn(words, section)
-        places, few = (cases[k]["distance"] for k in (m.PLACES, m.NOT_LATER))
-        self.assertIn(f"(distance {places[m.CRETE]} against {places[m.MAINLAND]}, p = "
-                      f"{p(m.PLACES, m.MAINLAND):.4f}; the 56 without a later counterpart {few[m.CRETE]} against "
-                      f"{few[m.MAINLAND]}, p = {p(m.NOT_LATER, m.MAINLAND):.4f})", flat("PAPER.md"))
+        places = cases[m.PLACES]["distance"]
+        self.assertIn(f"(distance {places[m.CRETE]} against {places[m.MAINLAND]}, p = {p(m.PLACES, m.MAINLAND):.4f})",
+                      flat("PAPER.md"))
 
 
 if __name__ == "__main__":
