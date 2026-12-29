@@ -261,7 +261,7 @@ def results_lines(d: dict) -> list:
               + ", ".join(f"{s} ({a}, now {b})" for s, (a, b) in look[
                   "with another value in Davis's solution of 2026"].items()),
               "   without sign 45, the look-alike of ra2: " + told(look["without sign 45, the look-alike of ra2"]),
-              "   Duhoux's nine alone: " + told(look["Duhoux's nine alone"]),
+              "   Duhoux's nine alone: {occur} of {of} pairs occur, too few for a value".format(**look["Duhoux's nine alone"]),
               "", "OF 100 TEXTS IN THE LANGUAGE OF THEIR LIST SO MANY MISS THE BAR, 2: " + ", ".join(
                   f"{k} {v}" for k, v in d["miss the bar, of 100 texts"].items())]
     back = d["backwards"]

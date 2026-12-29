@@ -92,15 +92,31 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **Killen, J.T.** "The Minoan documents." *Bulletin of the Institute of Classical Studies* 16 (1969), pp. 162–165.
 - **Hooker, J.T.** "Problems and methods in the decipherment of Linear A." *Journal of the Royal Asiatic Society* 107 (1975), pp. 164–172. DOI 10.1017/S0035869X0013285X.
 - **Schrijver, P.** "Fractions and food rations in Linear A." *Kadmos* 53 (2014), pp. 1–44. DOI 10.1515/kadmos-2014-0001.
+- **Nakassis, D. and Pluta, K.** "Linear A and Multidimensional Scaling." In K. Polinger Foster and R. Laffineur (eds.), *Metron. Measuring the Aegean Bronze Age*. Aegaeum 24. Liège and Austin, 2003, pp. 335–342. (The words that tablets of Haghia Triada share, two by two.)
+- **Uchitel, A.** "HT 94." *Minos* 37–38 (2002–2003), pp. 81–88. (The tablets with people and food; the lists under KI-RO.)
+- **Krawiec, A.** "Linear A fractions. New values, new views." *Pasiphae* 20 (2026), pp. 353–390. (New values for D, A and K. Only its first page was at hand.)
+- **Salgarella, E., Bellinato, L. and Ferrara, S.** "On Aegean spices: decipherment prospects on Linear A and B spice-related signs." *Kadmos* 64 (2025), pp. 29–44. DOI 10.1515/kadmos-2025-0002. (Open access, CC BY 4.0. A sign made of two parts that stands only on HT 33, with 100 units, may mean the root of a spice plant, as a like sign of Linear B may on three tablets of Pylos: "compelling, if speculative". Our reading of the tablet agrees with theirs.)
 
 ## Preprints and Discussions of 2026
 
 - **Belhassen, N.** *The Phaistos Disk and the limits of statistical language identification: a re-examination of syllabotactic evidence*. Preprint (13 December 2026). DOI 10.5281/zenodo.25138680. (R774.)
+- **Acedo, A.** *Kurometry: Measuring Linear A* (21 September 2026). DOI 10.5281/zenodo.22877161. (Names that come back together: R776.)
 - **Bourdeau, D.** Issue 15 at [github.com/mwenge/lineara.xyz](https://github.com/mwenge/lineara.xyz/issues/15) (October 2026), on the seals and the signs of the nodules of Haghia Triada.
+- **Bourdeau, D.** *Linear A: how far the tablets can be read without knowing the language* (24 September 2026). Web page, archived that day: web.archive.org/web/20260924210729; reports at [github.com/dbourdeau/cyphersolver](https://github.com/dbourdeau/cyphersolver). (Before us: Linear A beside 104 languages, names of persons and places of Knossos, the share of the texts that can be followed, larger amounts first: R776.)
+- **Collins, T.** *glypheion* (December 2026), [github.com/tychocollins/glypheion](https://github.com/tychocollins/glypheion). (Totals without the word: none. R776.)
 - **Correll, N.** *What information theory says about the Phaistos Disc, and which finds could make it readable*. Preprint, version 1 (27 December 2026). DOI 10.5281/zenodo.25675598. The count of Davis 2018 is in [github.com/correll/linear-a-atlas](https://github.com/correll/linear-a-atlas), `data/disc_davis.json` (7 December 2026). (R774.)
+- **Correll, N.** *The Linear A Atlas: an open record of tested statements about an undeciphered script*. Preprint (December 2026). DOI 10.5281/zenodo.25705102. With [github.com/correll/linear-a-atlas](https://github.com/correll/linear-a-atlas), since 7 December 2026. (It lists the projects of 2026: R776.)
 - **di Mino, T.** *Ya Diktu: Grammar of the Minoan Peak Sanctuary Libation Formula*. Preprint, version 2.7 (December 2026). DOI 10.5281/zenodo.24841119. Programs and word lists: [github.com/plasma-ai/kaphtor](https://github.com/plasma-ai/kaphtor).
+- **Frostbyrne.** *Linear A, tested* (7 December 2026; version 1.0.4 of 18 December). DOI 10.5281/zenodo.24943390. (Experiment 7 is a known case for the sounds of signs sought through words of Linear B: R776.)
+- **Goi, G.** *What would it take to decipher Linear A? A simulation on Linear B* (6 December 2026). DOI 10.5281/zenodo.24895701. (Some 130 languages held against it: R776.)
+- **Goi, G.** *How rarely does Linear A name places? A quantitative comparison with Linear B archives*. Version 2 (10 December 2026). DOI 10.5281/zenodo.25055744. (R776.)
 - **Gurdzhi, D.F.** *Erasures, not errors: arithmetic discrepancies in Linear A accounting tablets track scribal corrections*. Draft (June 2026), in the deposit *Erasures, not errors: machine-checked arithmetic and the correction record of the Linear A accounting tablets* (version 1.0, July 2026). DOI 10.5281/zenodo.21115703.
+- **Howe, R.** *linear-a-b* (12 September 2026), [github.com/ruhowe/linear-a-b](https://github.com/ruhowe/linear-a-b). (Places of Knossos; words with several endings; the supplement of 2024 against the digital text: R776.)
+- **IMBaron.** *linear-a-research* (8 December 2026), [github.com/IMBaron/linear-a-research](https://github.com/IMBaron/linear-a-research). (Last signs beside those of Linear B: R776.)
+- **KLaci.** *decipher* (23 and 24 December 2026), [github.com/KLaci/decipher](https://github.com/KLaci/decipher). (The bar of Davis 2018 on word lists of 116 languages: R774; pairs like PA-RA-NE and A-PA-RA-NE in 93: R776.)
 - **Michailidis, P.** *The Phaistos Disc: What Can Be Measured in a Text That Cannot Be Read*. Report (21 December 2026). DOI 10.5281/zenodo.25486449. (R774.)
+- **Papanikolaou, C.** *Linear A: reading-route gates and power audits* (17 September 2026). DOI 10.5281/zenodo.22806889. (Greek is not recognised in the accounts of Knossos by its common words: R776.)
+- **Shandrokha, S.** *A Reproducible Multi-Language Statistical Test of Phonetic Readings for the Phaistos Disc*. Preprint, version 3 (16 August 2026). DOI 10.5281/zenodo.21965571. (Section 3.7 tries the test of Davis 2018 with other look-alikes: R774.)
 - **Šimerda, F.** *Do the anchors of Davis's Phaistos Disk syllabary beat a permutation null? Code and results* (7 December 2026). DOI 10.5281/zenodo.24910158. (The article itself is not in the deposit. It counts the test of 2018 with and without the two readings that were given up: R774.)
 - **Tsipopoulou, M. and Hallager, E.** "Inscriptions with Hieroglyphs and Linear A from Petras, Siteia." *Studi Micenei ed Egeo-Anatolici* 37 (1996), pp. 7–46. (The first edition of PE 1 and PE 2; read whole in R743.)
 - **Tsirkas, C.** *Auditing the Unread*. Version 0.9.a (August 2026). DOI 10.5281/zenodo.21809415.

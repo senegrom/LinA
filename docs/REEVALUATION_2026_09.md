@@ -790,6 +790,12 @@ Greek names are" is therefore a names-against-names result with a positive
 control. Rule adopted: future Linear A / Linear B typology compares Linear A
 name-slot words with Linear B names.
 
+*Added on 2026-12-29 (R776):* The like was in public before this section was (22 December 2026). N. Correll, 8
+December 2026: in Linear A the last sign of a word is as varied as the middle ones, in Linear B, its names included,
+less by 0.9 to 1.1 bits. IMBaron, the same day: last signs 5.5 bits in Linear A, 4.8 in Linear B, 4.5 in its lists of
+names. R. Howe, 12 September: words that share a beginning and take several endings, 1.5 times chance, in Linear B cut
+to the same size 1.6 to 2.1 times.
+
 R707 applies the rule to the remaining contrasts. R690 found Linear A's
 word-final vowel alternations flat and Linear B's structured, but its Linear B
 reference was the whole lexicon. Greek names alone are just as structured: A~O
@@ -5969,6 +5975,11 @@ at their meaning, and the seventh part stands on one stone. Without the two the 
 corpus, none inverted. On IO Za 2 a damaged word that begins with I-DA stands after SI-RU-TE. *KU-RO.* 16 of 27
 sections close (§16), and of 13 lists in which nothing is lost eleven agree (§46, point 7). *The words of account*
 outside Haghia Triada: 31 documents are expected by R547's pool, and 2 are found (§41).
+   *Added on 2026-12-29 (R776):* On IO Za 9 the two words run from one dot in opposite directions (GORILA V, 33;
+   Younger: "The two lines read outward from the corner"), and the edition writes U-NA-KA[ first. So this pair has no
+   order, and 66 pairs in 15 inscriptions are left. A. Catino and M. Navarre had noted it in October 2026. There is a
+   known case now: from as few pairs the order of Linear B's formula of land tenure is found in 80 to 93 of 100
+   samples, but nearly any set of frequent words has an order too (KLaci, 24 December 2026).
 
 **Leads.** Six better approaches came out of the reading.
 
@@ -6282,6 +6293,8 @@ before, says that an AI system ran the analyses and wrote the text, and that no 
    by custom 0.7, the six signs on sealings 19.5, signs and words of which only the kind can be guessed 10.3, words not
    understood 15.1, other signs and words, not understood, 7.4. Without the numbers 21% can be followed. On the tablets
    65% can be followed, on nodules and other sealings 2%, on roundels 37%. PA-I-TO is not read for certain: §47.
+   *Added on 2026-12-29 (R776):* D. Bourdeau had published such a count on 24 September 2026: 2,232 of 5,339 signs and
+   words, 41.8%, make sense without the language. KI-RO, three names of places and what is damaged are in that number.
 6. *What is counted.* A known sign for goods, people or vessels stands in the row, or in the nearest heading over it,
    in 592 of 1,478 rows with a number on tablets: 40%. "What is counted" can be followed there and nowhere else; the
    documents had not said so.
@@ -6316,6 +6329,12 @@ before, says that an AI system ran the analyses and wrote the text, and that no 
    numbers D. F. Gurdzhi had published in July 2026. Totals for a list on the other side are not in the count. ZA 15
    has 78 and 17 for its first five and its last four entries, which make 78½ and 17 (GORILA III, 183); on HT 116 one
    sum is exact, one is off by one, one is broken (J. Younger notes both).
+   *Added on 2026-12-29 (R776):* Gurdzhi's table is public since 10 June 2026, and it speaks of small misses: of six
+   lists that are off by ½ to 10 five have a corrected number, of eight exact ones none (p = 0.003). Four of the six,
+   HT 9a, 13, 94a and 119, are among our thirteen that agree within one unit. Two of the exact lists, HT 104 and 117a,
+   have an erasure in a line with a number, which Gurdzhi set aside after a look (GORILA I, 171 and 197); with them p
+   is 0.10. And on HT 102 the total itself is broken. So it is a good lead and not shown. Zolden had asked for
+   doubtful readings under totals that are off (12 of 18, July 2026), C. Tsirkas for damage (9 of 13, August 2026).
 8. *The order of an entry.* Of the four words that R478 finds after a commodity sign three are its own doing: it takes
    a word that holds the syllable NI for the sign of figs (MI-DA-NI on HT 41a, I-TI-TI-KU-NI on HT 96a, WA-DI-NI on HT
    Wc 3008), the fault that §43 had found in R490. By a plain rule (a word is two or more signs joined, one of them at
@@ -6611,6 +6630,10 @@ and \*86, stand in our corpus. The book was not at hand. It should be read befor
 A look at the signs that change with each other at the beginnings and ends of words, for prefixes and endings, gave
 nothing that stands out from chance (a work count). What would help these three ways is more text.
 
+*Added on 2026-12-29 (R776):* The third way has a known case. Frostbyrne (*Linear A, tested*, 7 December 2026,
+experiment 7) hid 52 signs of known sound one by one and sought them through words of Linear B: of 28 clear answers
+three were right. `PAPER.md` had said until today that there was none.
+
 ## 49. Totals without the word KU-RO (R753, registered)
 
 KU-RO's meaning is known by arithmetic alone: its number is the sum of a list. If other numbers are sums as well, the
@@ -6647,6 +6670,9 @@ second may only repeat the first. It is a single case and shows no habit.
 
 **What it says.** Totals without the word are not shown; if there are any, they are few or loose.
 
+*Added on 2026-12-29 (R776):* T. Collins had asked the same of the last rows of 40 whole lists on 16 December 2026,
+with the same answer: one fits within a half, where chance gives 0.6.
+
 **The design** was read twice by an independent reviewer before the registration, without the outcome. The first draft
 had counted six lists that were not whole, and its control had been told the word. After that the reviewer's points
 were small. Another reviewer counted the lists and the fits with other code after the run and found the same fit. One
@@ -6668,11 +6694,20 @@ the same. The script is pinned and stays as it is.
   of 32 pairs, a work count), so that a fixed order might mark a standing list. But the names of persons at Pylos keep
   theirs too by the same rule (162 of 240, a work count), and without HT 86 and HT 95 Linear A has only 17 such pairs.
   The test was dropped before its outcome was looked at.
+  *Added on 2026-12-29 (R776):* N. Correll made it on 14 December 2026: two words that come back together keep their
+  order in 52 of 109 cases, as by chance, in Linear B in 81 of 100 at Knossos and 74 at Pylos. G. M. Facchetti (1996)
+  had proposed a fixed order, which A. Uchitel doubts for Crete (2003, 82, note 4), and B. Davis and M. Valério (2020)
+  a circle of 19 words on 14 faces of tablets (neither at hand). Z. Patel (21 December 2026) finds that 2.3 million
+  circles fit and that this one has the fewest gaps, if the faces are read in the directions that Davis and Valério
+  give. Nobody has asked what chance would give.
 - *Totals in Cretan Hieroglyphic.* 22 documents have three numerals or more (a work count), most of them damaged: too
   few.
 - *Goods in step* (added on 2026-12-24, R757; a reviewer's count). At Pylos every town gives its goods in fixed
   proportions. In Linear A no two goods stand in a fixed proportion. By lists \*304 and oil have amounts of like size
   (12 lists, 0.5 to 3.0 times), but so have \*304 and figs (six lists, 1.0 to 2.3 times).
+  *Added on 2026-12-29 (R776):* The amounts do rise and fall together. N. Correll (8 December 2026) finds it for grain
+  and oil on 15 tablets (p = 0.002) and for three other pairs of goods, and calls it a fixed proportion; but the ratio
+  of grain to oil scatters by a factor of 2.8 to either side (HT 18 has 20 and 2, HT 28 has 5 and 3½).
 
 ## 50. The names of the vessels on HT 31, and a decipherment of 2026 (R754)
 
@@ -6734,6 +6769,12 @@ excluded either. Both stand in one word three times, in TA-NA-I-\*301-TI, TA-NA-
 chance would give 1.5, a work count. Added on 2026-12-24: that counts undamaged words only. With two words beside a
 break, A-NA-TI-\*301-WA-JA and NA-TU-\*301-NE, two of whose signs are doubtful, it is five, where chance would give
 about two.)
+
+*Added on 2026-12-29 (R776):* Three others tried the same five names. T. Collins (15 December 2026) finds trade words
+of the eastern Mediterranean (p = 0.0025), but that list holds the very words which scholars had set beside HT 31.
+KLaci (23 December) finds no surplus, since names of tools and weapons fit as well. N. Correll (26 December) finds
+"the match is stronger than chance", five of five where other words of Linear A give 1.8; but in Correll's own table
+nine of 15 other kinds of Akkadian nouns, animals and plants among them, fit four of the five. So the answer stays.
 
 ## 51. Counted or measured? The rows that do not say of what (R755)
 
@@ -7295,6 +7336,11 @@ next registration the lesson is that a trial of the tests gets a made-up corpus 
 104, whose three words all end in -TI (B. Montecchi 2019, 203). With them it is 47 of 1,181 pairs for 36.3 expected (p
 = 0.05), which shows why they had to be left out: what has been noticed is not a sample.
 
+*Added on 2026-12-29 (R776):* D. Bourdeau had asked it on 24 September 2026, with the same answer: with each word once
+and inside one place words of one tablet share their last sign hardly more often than chance gives (p = 0.085), and
+neighbouring words (21 pairs for 24) or a heading and the word after it (4 for 5) not at all. New here are the known
+cases.
+
 *Nothing here gives a value to a sign or a meaning to a word.*
 
 ## 58. The words of the accounts and the names of Cretan places (R761, registered)
@@ -7362,6 +7408,16 @@ alone Linear A's accounts are not like those of Knossos either way.)*
 **What was near it before.** Firth (2016, 399, table B2) finds the Cretan places 0.5% Greek, held against shepherds
 whose names are not Greek. B. Davis calls such names "most likely Minoan" (2024, 182). D. W. Packard (1974, after
 Steele and Meißner 2017) tried nine false decipherments among signs about equally common against words of Linear B.
+
+*Added on 2026-12-29 (R776):* Three had asked near questions in public before us. D. Bourdeau (24 September 2026):
+names of persons found only at Knossos are nearer to Linear A's words than those found only at Pylos (p = 0.0002;
+other words p = 0.32), and names of Cretan places are more like them than names of the mainland (p = 0.0055); without
+their endings the places of Knossos have *e* and *o* in 21% of the signs, those of Pylos in 42%, Linear A in 18%. R.
+Howe (12 September): of 32 places of Knossos, held against Linear A's words sign by sign, six likenesses for about one
+by chance. C. Papanikolaou (14 September, registered half an hour before): in the first vowel the words found only at
+Knossos are nearer to Linear A than those found only at Pylos (p = 0.0001), in the last they are not; Papanikolaou had
+meant the first as a blank trial. New in this section is how near the two lists lie, by a scale made from known
+languages.
 
 **What could follow.** Are the accounts near pre-Greek names in general, or near Cretan ones only? Later names of
 Cretan towns and pre-Greek names of the mainland, from printed lists in Greek letters and spelled as Linear B would,
@@ -7513,6 +7569,14 @@ on known cases, and not made. This section says why, and what the trials show of
 Most compare single words, as did our R317, R517 and R754 (see R718). R. J. Firth (2016) asks how Greek a list of names
 is, A. Nepal and F. Perono Cacciafoco (2024) compare words by their consonants. We have not found whole lists compared.
 
+*Added on 2026-12-29 (R776):* They had been compared. Zolden held Linear A's words against twelve lists in July 2026.
+(There Greek stands twice, at 0.65 by the tablets and at 1.05 by basic words, where the nearest language has 0.56 and
+Georgian 0.97: the kind of list weighs as much as the language.) A. Acedo took thirteen languages (21 September), D.
+Bourdeau 104 of NorthEuraLex in Linear B's spelling (24 September): no family is nearer than others, and Linear B
+itself finds Modern Greek only in the fifth place. G. Goi looked for whole words of some 130 languages and found none
+beyond chance (6 December). C. Papanikolaou stopped before Linear A, since common words did not show the accounts of
+Knossos to be Greek, and supposed the reason that this section measures: accounts consist of names (17 September).
+
 **Two designs.** By the fixed lines of the first the Greek of the tablets was not recognised. Its reviewer proposed the
 *rank*: how many of 70 unrelated living languages (for Akkadian or Ugaritic 104, with Latin) are at least as near to
 the words? By the second a language is recognised if its rank is within 3% and its distance 600 or less; *w*, *j* count
@@ -7660,6 +7724,10 @@ is one that they share.) G. Goi (2026) and this project (R418, R528; R725, regis
 *all* neighbouring signs: 1.3 to 1.4 times chance in Linear B, 1.0 in Linear A. R528 asked this very question in June
 2026, without a chance level.
 
+*Added on 2026-12-29 (R776):* D. Bourdeau (24 September 2026) and N. Correll (8 December) had made the count over all
+neighbouring signs too, with the same result, and both had drawn the conclusion: few clusters, or another way of
+writing them.
+
 **The test** (`docs/R767_TWO_CONSONANTS_REGISTRATION.md`). The design, the program, its known cases and a sentence for
 every outcome were fixed in commit d247173. The design was put on GitHub alone, 13 seconds before the one run (27
 December 2026, 01:12:42 and 01:12:55 UTC). Tested are the pairs of a stop (*p, t, k, q, d*) and then *r* or *s*: 71 in
@@ -7745,6 +7813,12 @@ and wet or dry weight" (the index of his pages, 14b). M. Corazza writes that "th
 change for different types of products" (thesis, Bologna 2023, 58). Neither gives a count. R451 made the table in June
 2026 and saw no division, but did not ask whether its count would have found one. So this is post hoc; new is the known
 case.
+
+*Added on 2026-12-29 (R776):* Four had counted it before us, and over all goods none saw a division: Zolden (July
+2026, p = 0.22), D. Bourdeau (24 September, 0.11), N. Correll (12 December, 0.06) and T. Collins (17 December, 0.26).
+Zolden found one pair of goods that differ: the signs which the digital text takes for thirds and sixths stand in none
+of 11 rows of grain and in 12 of 33 of oil (p = 0.02). The pair was picked after a look. But our own rows lean the
+same way: B, A and H stand in 2 of 23 with grain and in 13 of 41 with oil. So grain against oil alone is open.
 
 **The count** (`analysis/r768_fractions_by_goods.py`, `reports/r768/`). Of the 460 rows whose measured goods are known
 (§51 and §59) 173 have a sign for a fraction, 111 with dry goods, 62 with liquids. Each of the nine signs that stand
@@ -7856,6 +7930,12 @@ as a control (chapter 4, not at hand); by its introduction (p. 4) it confirms mo
 (2021) measured the beginnings and ends of words in New Testaments in 1,030 languages. This project had asked in six
 rounds (R510, R523, R627, R692, R705, R706), never with a language with prefixes as a known case. We know of nobody who
 had tried the pairs on known languages.
+
+*Added on 2026-12-29 (R776):* The last sentence was wrong when it was written. KLaci (*decipher*, 24 December 2026)
+had counted like pairs, together with words that differ in the first or the last sign only, in dictionaries of 93
+languages: more than chance gives at the end in 72 of them, at the front in 90. New here are lists of names, and
+languages with prefixes set apart. Nor does everybody find a surplus in Linear A: D. Bourdeau (24 September 2026) has
+11 pairs with A- where chance gives 11.0.
 
 **The pairs** (no test: Linear A's numbers were known beforehand). From names and words of known languages, written as
 Linear B would write them, we made lists with as many words of each length as Linear A has. The table says how many of
@@ -8077,6 +8157,16 @@ tablets (209, 337). J. Younger's home page (2023) says that most scribes did not
 recording people" (after I. Schoep 2002, 167 and 199, not at hand). We found this sentence only after the run, so that
 the registration does not have it. In Linear B, says T. G. Palaima, all but two of the 41 principal scribes of Knossos
 had a field (after J.-P. Olivier), while at Pylos at least ten of 25 wrote about more than one.
+
+*Added on 2026-12-29 (R776):* Two had counted it before us. D. Bourdeau (24 September 2026) takes it for shown that
+the scribes had departments (p = 0.001; one list of hands, no known case). N. Correll (9 December) set samples of
+Linear B beside it: two tablets of one hand agree in the kind of goods in 19 of 100 cases, of different hands in 13,
+at Knossos in 77 and 21, at Pylos in 63 and 19; without hand 9 nothing is left (14 December). So the question had been
+answered both ways. And set beside Linear B, both counts say that the scribes of Haghia Triada kept to goods less than
+those of Knossos. Of Pylos they disagree: by E ours lie inside the range of its samples (below), by Correll's measure
+under all of them. What R772 adds is a rule fixed beforehand, and tablets on which both lists of hands agree. IMBaron
+(8 December) compared rooms: goods of one hand are as alike in two rooms as in one (0.28 each), those of different
+hands less (0.18 and 0.20).
 
 **The test** (`docs/R772_SCRIBES_AND_GOODS_REGISTRATION.md`). Two tablets are of one hand only if both L. Godart
 (GORILA V) and P. Militello (1989) say so; the two lists differ, and the choice between them could decide the outcome.
@@ -8350,9 +8440,10 @@ argument with G. Owens's look-alikes on 34 words of Linear A (p 0.13 and 0.12). 
   Davis.
 
 None of the four has been through peer review, and all worked with the same AI system as we do, so that agreement with
-them is no independent check. KLaci (*decipher*, 23 December) had tried the rule itself on word lists of 116 languages
-against Linear A: 36 to 40 of 100 reach 2 with 175 pairs, 11 to 16 with 60. New here are, as far as we know now, names
-in place of dictionaries, texts in the language of their list beside others, and texts that copy the Disk closely.
+them is no independent check. KLaci (*decipher*, 23 December) had tried the bar on word lists of 116 other languages:
+held against Linear A, 36 to 40 of 100 pass it with 175 pairs of signs, 11 to 16 with 60. New here are, as far as we
+know now, many languages each held against its own list as well, names in place of dictionaries, and texts that copy
+the Disk closely.
 
 **The test** (`docs/R774_PHAISTOS_DISK_REGISTRATION.md`). The look-alikes make 23 pairs with each other, and a pair
 *occurs* if a word of Linear A has the same two signs side by side. The value says how many more occur than if the
@@ -8411,12 +8502,13 @@ give it 61 to 81 of 100, after 1.42 still 50 to 54. Davis (2026) repeats the 2.2
 
 - *This does not speak against Davis.* By the rule of 2018 a value under 2 strongly suggests two languages. That does
   not hold: of 100 known texts in the language of their list 59 miss the bar, of 100 made of Linear A's own words 28.
-- *"With signs rightly matched"* is the greatest "if". With five of the fourteen wrong the test no longer tells, and
-  Davis's own solution of 2026 matches three of them otherwise (12, 25 and 45), among them the one for *ra₂*, on which
-  both lost readings hang. If each had been chosen from two with an eye on the pairs, 47 of 100 texts in other
-  languages would reach 2. But Davis took all fourteen from others (so Correll, p. 7, after Davis's book): J. Younger
-  had noted them, and eight are Duhoux's of 1983, long before Davis counted pairs. These eight make too few pairs to
-  say anything alone. It would help most if others matched the signs without knowing the pairs, as Correll says.
+- *"With signs rightly matched"* is the greatest "if". With four of the fourteen wrong the test no longer tells (with
+  two it does), and Davis's own solution of 2026 matches three of them otherwise (12, 25 and 45), among them the one
+  for *ra₂*, on which both lost readings hang. If each had been chosen from two with an eye on the pairs, 47 of 100
+  texts in other languages would reach 2. But Davis took all fourteen from others (so Correll, p. 7, after Davis's
+  book): J. Younger had noted them, and eight are Duhoux's of 1983, long before Davis counted pairs. These eight make
+  too few pairs to say anything alone. It would help most if others matched the signs without knowing the pairs, as
+  Correll says.
 - *Read backwards* the Disk keeps 1.74, where texts in the language of their list fall from about 1.9 to 0.5 or less on
   average. So who stands beside whom counts for less than signs that have many partners in both scripts: if each gets
   others, but as many, 16 pairs or more occur in 21 of 100 trials.
@@ -8439,5 +8531,93 @@ that raise the value again, or take more away.
 **If one sentence is to be quoted from here,** it is this: Tried on known languages, the better of B. Davis's two
 arguments tells one language from two only weakly, and on today's readings it leaves open whether the Phaistos Disk and
 Linear A are in one language. ("Speaks for one language" should not be quoted without the two readings.)
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
+## 71. What other projects of 2026 have, held against ours (R776)
+
+In 2026 some thirty projects, most of them one person with an AI system, worked on Linear A and put what they found on
+GitHub and Zenodo. N. Correll's *Linear A Atlas* (December 2026) lists many of them, this one too. We had known eight,
+some only in part. On 28 and 29 December six readers held the others against our texts, and a seventh looked up every
+point at its source. This section says what came out: what was not new in ours, where others contradict us, two counts
+that we made again, and what we lack. No registered result changes.
+
+**What the short paper had called new.** Its summary named four things: the tests of the endings, the comparisons with
+a hundred other languages and with the names of Cretan places, and the count of what can be followed. *As it stood,
+none of the four was new.* D. Bourdeau had published three of them on 24 September 2026: Linear A beside 104 languages
+in Linear B's spelling, names of Cretan places that are more like its words than those of the mainland (p = 0.0055),
+and the share of the texts that makes sense without the language (41.8%). N. Correll and IMBaron had published on 8
+December that Linear A's words do not end as uniformly as those of Linear B, names included. G. Goi had held some 130
+languages against its words (6 December), R. Howe 32 places of Knossos (12 September). Our own rounds on these things
+are partly older (R706 is of 23 September), but nobody could read them before 22 December, when this repository was
+opened. What stays new, as far as we know, is how near the words of the accounts lie to the names of Cretan places, on
+a scale made from known languages (§58). The paper says so now.
+
+*Older works that we had missed.* A. Uchitel ("HT 94", *Minos* 37–38, 2003, 81–88) had put together the four tablets
+with people and food, and the lists of ones under KI-RO. D. Nakassis and K. Pluta (2003) had counted the words that the
+tablets of Haghia Triada share, two by two. D. W. Packard (1974, 81) had seen that A and U stand mostly at the
+beginning of words. Each is named now where it belongs; the notes "Added on 2026-12-29 (R776)" in the sections above
+have the details.
+
+**Where others contradict us,** or have a better count:
+
+| what we said | what holds |
+|---|---|
+| no order of size in the lists (R525) | wrong: see the first count below |
+| no known case for our third way to the sounds, words of Linear B (§48) | wrong: Frostbyrne hid 52 signs of known sound; of 28 clear answers three were right |
+| the sites share their signs | the common ones; 25 signs that only Linear A has stand at 3.0 sites on average, where 4.5 are expected (M. Vrancianu, after E. Salgarella) |
+| of 67 pairs of parts of the libation formula none is in the wrong order | 66; on IO Za 9 the two words run apart from one dot (GORILA V, 33), so that this pair has no order (A. Catino and M. Navarre) |
+| D. F. Gurdzhi: totals that are off go with corrected numbers | small misses do; four of these six lists are among our thirteen that agree |
+| no vowel harmony | none of the Turkish kind; one like the Finnish would show in 22 of 100 samples only (Goi) |
+| the scribes and their goods: open (§68) | open; Bourdeau had said yes, Correll no; all three counts agree that they kept to goods less than the scribes of Knossos |
+| the vessels on HT 31 decide nothing (§50) | stands: in Correll's own table nine of 15 other kinds of Akkadian nouns fit four of the five words as well |
+| fractions do not go by goods (§64) | stands over all goods, as four others had counted; grain against oil alone is open |
+
+**First count: larger amounts first.** Bourdeau and Correll had found that the lists of Haghia Triada put larger
+amounts before smaller ones, Bourdeau above all in lists with a written total. We counted it again
+(`analysis/r776_neighbours_recounted.py`; the rule was written down before, the outcome known from the others). A list
+is the amounts of one kind of goods on one side of a tablet, three or more. On tablets with a written total the earlier
+of two amounts is the larger in 75 of 100 pairs (27 lists on 18 tablets, p = 0.0001); by chance it is 50. On the other
+tablets of Haghia Triada it is 53 of 100 (49 lists, p = 0.26), elsewhere 54 (35 lists, p = 0.22). The difference
+between tablets with and without a total is hardly chance (p = 0.001; tablet by tablet p = 0.0034). It hangs on no
+single tablet, and not on the first amount alone (without it 65 of 100, p = 0.0046). In Linear B the lists of Knossos
+have 65 of 100, those of Pylos 70, there without a word for a total, and samples as thin as Haghia Triada's show it in
+92 and 100 of 100 cases.
+
+So a list with a total was put in order before it was written: it was made from other notes, or from one survey. The
+lists without a total show no such order and may have been written as things came in. That is a small step, but it is
+about how the office worked: some tablets are summaries, others are not. R525 (June 2026) had said "no meaningful
+within-tablet entry-sort"; it counted steps up and steps down alike and could not see a direction.
+
+**Second count: known places are rare.** The words of the accounts sound like the names of Cretan places (§58). Are
+they these places? Of the 79 that the tablets of Knossos name, two stand among the 421 words of the accounts, KA-PA and
+PA-I-TO, and neither is free of doubt; as many words from the tablets of Knossos hold 36 such names (95 of 100 samples:
+29 to 44). In all texts it is four of 578. So the accounts do not name the places that Knossos names later, or not by
+these names. Smaller places, persons, or plain words of the same language would all fit. Goi had asked this first (10
+December 2026): five known places in 930 words, where the rate of Knossos would give 52, that of Pylos 25, that of
+Mycenae 8. (When its tablets were written, Knossos ruled most of the island. Haghia Triada, some generations earlier,
+may have dealt with few of these places.)
+
+**What we lack, the best first.** (1) Seven words of Linear A that end in *-RE* or *-RU* have a name in *-ro* at
+Knossos, where made-up words give 0.9 (Correll, 14 December): the likeness was picked after the pairs had been seen,
+and has to be tried on other languages. (2) L. Godart and A. Sacconi (2025, after the abstract) take the writer of six
+tablets of Zakros for that of the jar ZA Zb 3, which has a word like the first of the formula: a sign that accounts and
+formula are in one language. (3) B. Davis and M. Valério (2020) have nineteen words of the lists in one circular order,
+and nobody has asked what chance would give. (4) Goods of one hand are as alike in two rooms as in one (IMBaron), which
+could part "a field of one's own" from "one occasion" (§68). (5) New texts: SigLA has grown to 827 entries since our
+copy, most of the new ones after the supplement of 2024, and A. Catino's register (CC BY 4.0) has the editors' marks of
+doubt that our text lacks.
+
+**What the projects agree on.** Linear B's sounds hold roughly for Linear A; KU-RO closes lists with their sum; the
+formula keeps one order; the words do not end like Linear B's; no language can be recognised. Nearly all of this stood
+in the handbooks. The agreement is no independent proof: all read one edition, mostly through one digital text with the
+same faults; many asked the same AI system, as we did, which knows the same handbooks; several use the same word lists.
+They part wherever somebody reads a word. What counts is a test that could have failed, tried on a case whose answer is
+known.
+
+**What was not looked at.** Works that touch tests of ours that are still to come were left closed at those places. G.
+M. Facchetti (1996), B. Davis and M. Valério (2020), A. Krawiec's article on the fraction signs (*Pasiphae* 20, 2026;
+new values for D, A and K) and most articles of *Pasiphae* are known by their first pages or through others. None of
+the projects has been written to.
 
 *Nothing here gives a value to a sign or a meaning to a word.*

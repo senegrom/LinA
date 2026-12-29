@@ -11,8 +11,7 @@ below.) The edition is GORILA: L. Godart and J.-P. Olivier, *Recueil des inscrip
 corrigenda in its volume V.
 
 **How.** For each row the printed page was looked at again (R764, by a run of Claude, an AI system made by Anthropic;
-no specialist has checked it), and what it shows went into the change log. A second run read the places blind and
-agrees. `analysis/r764_corpus_2026_12_25.py` makes the new file from the older one and the change log, and a test makes
+no specialist has checked it), and what it shows went into the change log. A second run, blind, agrees. `analysis/r764_corpus_2026_12_25.py` makes the new file from the older one and the change log, and a test makes
 it again byte for byte. Its sha256, with line ends LF, is
 `0267c034c34b6fbc376af305d82f40dba05f58b5eeabb826441539bd9c38bc85`.
 A changed record has one field more, `corrected_2026_12_25`: the numbers of its rows in the change log.
@@ -74,7 +73,7 @@ strokes stands for at least four, which the edition draws but neither transcribe
 - The registered tests (R724, R733, R744, R745, R748, R751, R753, R761) and the long trials whose results the paper
   takes over from earlier reports: the older version or an earlier state of it.
 - The other rounds up to R762: that, or the digital text before our corrections, as each says.
-- R767, R770, R772, R773, R774, the counts of `PAPER.md` from 25 December on: this version.
+- R767, R770, R772 to R774, R776, the counts of `PAPER.md` from 25 December on: this version.
 
 ## Credit and terms of use
 

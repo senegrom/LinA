@@ -1134,6 +1134,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r772, after772 = report("r772/scribes_and_goods.json"), report("r772/after_the_run.json")
     r773, after773 = report("r773/round_wholes.json"), report("r773/after_the_run.json")
     r774, after774 = report("r774/phaistos_disk.json"), report("r774/after_the_run.json")
+    r776 = report("r776/recounted.json")
     knossos, pylos = ([round(100 * r[q]) for q in "WC"]
                       for r in report("r772/known_cases.json")["long_tablets"]["rows"])
     r763 = regions["known_cases"]
@@ -1224,6 +1225,8 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
         "hands_and_goods": {"sentence": r772["in_the_paper"], "label": r772["decides"]["label"],
                             "knossos": knossos, "pylos": pylos, "small_and_large_hands": [
                                 x["E"] for x in after772["small_and_large"]["the agreed hands"].values()]},
+        "recounted": {q: r776[q] for q in ("by_size", "known_places")} | {
+            "in_linear_b": r776["linear_b"]["places"]},
         "phaistos_disk": {"sentence": r774["in_the_paper"], "lost": after774["one_pair"]["lost"],
                           "words": [after774["worth"][q]["word"] for q in (
                               "our corpus", "our corpus with the two readings of 2024",
@@ -1352,6 +1355,7 @@ def sentences(d: dict) -> list:
     near = {q.split(" | ")[1]: v for q, v in k["near_to_made_up_accounts"].items()}
     knossos, samples = k["accounts_of_knossos"], k["accounts_of_knossos"]["by_the_rule_of_r761"]
     linear_a, alone = samples["Linear A's accounts (R761, registered)"], knossos["by_the_consonants_alone"]
+    by_size, named, there = (k["recounted"][q] for q in ("by_size", "known_places", "in_linear_b"))
     return [
         ("Summary", say("in about four of ten rows with a number what is counted", 37 <= rows_["pct"] <= 43), "R750"),
         ("Summary", say("On the tablets about two in three of the undamaged signs and words are numbers, signs for "
@@ -1442,8 +1446,7 @@ def sentences(d: dict) -> list:
                   len(x["HT 118, names"]) == 4 and all((int(a) + int(b)) % 5 == 0 for a, b in with_ki)
                   and add(x["HT 118, KI beside the names"]) == Fraction(x["HT 118, KU-RO and KI after it"][1])),
          "R757"),
-        ("2", f"On HT 118 KU-RO has {x['HT 118, KU-RO and KI after it'][0]} where the entries have "
-              f"{add(x['HT 118, names'])}, and there is a break after the {x['HT 118, KU-RO and KI after it'][1]}",
+        ("2", f"On HT 118 a break follows the {x['HT 118, KU-RO and KI after it'][1]}, as one of the numbers on HT 30",
          "R757"),
         ("2", say(f"In {hidden['design']['lists']} whole lists we could test {t1['cases']} first or last numbers. "
                   f"{word(t1['fit']).capitalize()} is the sum of the others but for a small fraction, on HT 12, as J. "
@@ -1584,9 +1587,7 @@ def sentences(d: dict) -> list:
         ("3", say("Two words are understood, KU-RO and PO-TO-KU-RO, though only one tablet bears the second out. Three "
                   "names of places may be recognised, one of them in two forms", len(k["places_in_linear_b"]) == 3
                   and x["PO-TO-KU-RO stands on"] == ["HT 122", "HT 131"]), "R466, R750, R757"),
-        ("3", f"not understood are {u['words_not_read']['different']} different ones, and "
-              f"{u['words_not_read']['ever_with_a_number_behind_them_in_their_row']} of them stand in an entry with a "
-              "number at least once", "R747, R757"),
+        ("3", f"not understood are {u['words_not_read']['different']} different ones", "R747, R757"),
         # ------------------------------------------------------------------------------------------- 4, the sounds
         ("4", "five times as many parallels among the names of the Knossos tablets as with shuffled sounds (15 to 3); "
               "among the words of the mainland it has not clearly more (4 to 2.8)", "Packard 1974"),
@@ -1680,7 +1681,8 @@ def sentences(d: dict) -> list:
                       for a, b in ((" (R761, after its run)", ""), ("; w, j, q, d and z levelled",) * 2)
                       for q in ("Greek words", "Greek names"))), "R761, R765"),
         ("4", k["two_consonants"]["sentence"], "R767"),
-        ("4", say("The words may hold few or none, or write them otherwise; the count singles out no word, since chance "
+        ("4", say("The words may hold few or none, or write them otherwise (so D. Bourdeau and N. Correll 2026); the "
+                  "count singles out no word, since chance "
                   f"gives {k['two_consonants']['expected']:.0f} of the {k['two_consonants']['like']}.",
                   k["two_consonants"]["label"] == "OPEN"
                   and k["two_consonants"]["expected"] > k["two_consonants"]["like"] / 2), "R767"),
@@ -1780,8 +1782,20 @@ def sentences(d: dict) -> list:
         ("4", say("Linear B's own names of vessels, taken five at a time, would not be recognised as Greek in this way "
                   "either", greek_vessels["both_p_at_0.01_or_less"] == 0), "R754"),
         ("4", say("KA-PA, which heads four lists at Haghia Triada", x["KA-PA at the head of"] == 4), "R757"),
+        ("2", say("On tablets with a written total the lists run from large to small amounts (the earlier of two is the "
+                  "larger in {} of 100 pairs, on the other tablets of Haghia Triada in {}; so D. Bourdeau 2026): they "
+                  "were put in order first, from other notes.†".format(
+                      *(by_size[q]["larger first, of 100 pairs"] for q in ("with a written total", "without"))),
+                  by_size["with a written total"]["p"] < 0.01 and by_size["the same by tablets"]["p"] < 0.01
+                  and by_size["without"]["p"] > 0.1), "R776"),
+        ("4", say(f"{word(len(named['names among them']))} of the {named['words of the accounts']} different words of the "
+                  f"accounts are ({', '.join(named['names among them']).upper()}), where as many words of the tablets of "
+                  f"Knossos hold {there['names, on average']} (so G. Goi 2026).†",
+                  10 * len(named["names among them"]) < there["middle 95 of 100"][0]), "R776"),
+        ("Summary", say("hardly any of them is such a name",
+                        50 * len(named["names among them"]) < named["words of the accounts"]), "R776"),
         ("4", f"{f['digital_text']['inscriptions']} inscriptions have two or more of these parts, and of the "
-              f"{f['digital_text']['pairs']} pairs of parts none stands in the wrong order.†"
+              f"{f['digital_text']['pairs']} pairs of parts none stands in the wrong order (one, on IO Za 9, has none).†"
               if not f["digital_text"]["out_of_order"] else "NOT SO ANY MORE", "R462, R757"),
         ("4", say(f"{word(f['current']['inscriptions'])} inscriptions with {f['current']['pairs']} pairs are left, "
                   "again without an exception.†", not f["current"]["out_of_order"]), "R745, R757"),
@@ -1812,9 +1826,8 @@ def sentences(d: dict) -> list:
               "in this script", "R690, R706"),
         ("5", f"{word(len(several)).capitalize()} of them stand with "
               f"{word(min(n for y in several.values() for _, n, _ in y['people']))} to "
-              f"{max(n for y in several.values() for _, n, _ in y['people'])} people (" + word(sum(
-                  all(where == "heading" for *_, where in y["people"]) for y in several.values()))
-              + " of these by the heading of the list), so that none is simply the name of the one person counted.†",
+              f"{max(n for y in several.values() for _, n, _ in y['people'])} people, so that none is simply the name of the "
+              "one person counted.†",
          "R755, R757"),
         ("5", f"in Linear B {k['tried_on_linear_b']['lists_of_ones'][0]} of "
               f"{k['tried_on_linear_b']['lists_of_ones'][1]} such lists name persons.†", "R759"),
@@ -1824,7 +1837,7 @@ def sentences(d: dict) -> list:
                   and k["tried_on_linear_b"]["large_amounts_came_in"]["Pylos"] > 0.1), "R759"),
         ("5", say(f"At Haghia Triada there are {word(ones['at_haghia_triada'])} such lists with five entries or more, "
                   f"and KU-RO closes {word(len(ones['closed_with_the_number_of_the_entries']))} of them with the "
-                  "number of the entries: those under KI-RO, for Montecchi lists of missing people.†",
+                  "number of the entries: those under KI-RO, for Uchitel and Montecchi lists of missing people.†",
                   [y[0] for y in ones["lists"] if y[1] != HT] == ["PH(?)31a"]
                   and [y[0] for y in ones["lists"] if y[4]] == ones["closed_with_the_number_of_the_entries"]), "R757"),
         ("5", "The first tells few signs even in Linear B's much longer list", "R752"),

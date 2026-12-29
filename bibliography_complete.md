@@ -9,7 +9,7 @@
 - 25 name no work that can be checked: web sites, files at academia.edu, and placeholders;
 - in the other 159 no mistake has been found, but page numbers, ISBNs and the remarks in brackets have not all been checked.
 
-63 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
+81 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
 
 The list is ordered by subjects: corpora, decipherment attempts old and new, single questions, the languages of the ancient Mediterranean that have been compared, methods, and archaeology. Some works stand under more than one subject.
 
@@ -198,6 +198,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Schoep, Ilse** (1994). "Ritual, Politics and Script on Minoan Crete." *Aegean Archaeology* 1, 7–25.
 - **Davis, Brent E.** (2014). *Minoan Stone Vessels with Linear A Inscriptions*, Aegaeum 36, chapters 4 and 5 (pp. 143–278), on the language of the inscriptions. (A chapter "The Linear A 'Libation Formula' and Linear A Phonology", which this list had, has not been confirmed.)
 - **Younger, John G.** (2001–2013). "Presumably Religious Inscriptions." A page of Younger's Linear A texts, with all inscriptions that have the libation formula. URL: https://web.archive.org/web/20230609165708/http://people.ku.edu/~jyounger/LinearA/religioustexts.html (archived).
+- **Godart, Louis & Sacconi, Anna** (2025). "Les scribes des inscriptions votives et des vases du linéaire A." 16th International Colloquium on Mycenaean Studies, Madrid, 3–6 September 2025, Book of Abstracts, 50–52. (The writer of six tablets of Zakros is taken for that of the jar ZA Zb 3. See also their article in *Pasiphae* 19 (2025), 93–118.)
 
 ### Sign \*301 and Other Single Signs
 
@@ -206,6 +207,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Younger, John G.** (n.d.). "The Sign A301." In Younger's *Linear A* online folder. (Discussion of A301 in the libation formula.) [not found, 23 December 2026] In Younger's pages of 2023 the sign is treated among the ideograms (section 11) and in the libation formula (section 12).
 - **Salgarella, Ester** (2020). *Aegean Linear Script(s)*, section 2.2, "Linear A Structure", on how the signs are built and classed. (The table of contents has no chapter on sign \*301, which this list named.)
 - **Tomas, Helena** (2013). "Saving on Clay: The Linear B Practice of Cutting Tablets." In K. E. Piquette & R. D. Whitehouse (eds.), *Writing as Material Practice: Substance, Surface and Medium*. London: Ubiquity Press, pp. 175–191. DOI: 10.5334/bai.i.
+- **Salgarella, Ester; Bellinato, Laura & Ferrara, Silvia** (2025). "On Aegean Spices: Decipherment Prospects on Linear A and B Spice-Related Signs." *Kadmos* 64(1/2), 29–44. DOI: 10.1515/kadmos-2025-0002. (Open access.)
 
 ### The Sounds of the Signs
 
@@ -231,6 +233,8 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Montecchi, Barbara** (2013). "An Updating Note on Minoan Fractions, Measures, and Weights." *Annali dell'Istituto Italiano di Numismatica* 59, 9–26.
 - **Schrijver, Peter** (2014). "Fractions and Food Rations in Linear A." *Kadmos* 53(1/2), 1–44. DOI: 10.1515/kadmos-2014-0001.
 - **Corazza, Michele** (2023). *Computational Methods Applied to Undeciphered Scripts from the Aegean and Cyprus: Linear A and Cypro-Minoan*. PhD dissertation, University of Bologna. DOI: 10.48676/unibo/amsdottorato/10975. (Chapter 4 is the work of 2021 on the fraction signs; open access.)
+- **Kanta, Athanasia & Perna, Massimo** (2025). "New Light on the Fractional System in the Linear A Script." 16th International Colloquium on Mycenaean Studies, Madrid, 3–6 September 2025, Book of Abstracts, 56–57. (On KN Zg 58.)
+- **Krawiec, Andrew** (2026). "Linear A Fractions. New Values, New Views." *Pasiphae* 20, 353–390. (Only its first page was at hand.)
 
 ### Accounts and Totals
 
@@ -242,6 +246,8 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Tomas, Helena** (2011). "Linear A ≠ Linear B Tablet." In M. Andreadaki-Vlazaki & E. Papadopoulou (eds.), *Πεπραγμένα του Ι΄ Διεθνούς Κρητολογικού Συνεδρίου*, vol. A1. Chania, pp. 331–343.
 - **Hogan, Robert** (2025). "Creating a Network Graph from the Linear A Tablets." In Salgarella & Petrakis 2025, pp. 77–94.
 - **Gurdzhi, Dmitry Felix** (2026). *Erasures, Not Errors: Arithmetic Discrepancies in Linear A Accounting Tablets Track Scribal Corrections*. Draft of June 2026, with data and programs, in the deposit *Erasures, not errors: machine-checked arithmetic and the correction record of the Linear A accounting tablets* (version 1.0, July 2026). DOI: 10.5281/zenodo.21115703.
+- **Nakassis, Dimitri & Pluta, Kevin** (2003). "Linear A and Multidimensional Scaling." In K. Polinger Foster & R. Laffineur (eds.), *Metron: Measuring the Aegean Bronze Age*, Aegaeum 24. Liège and Austin, 335–342.
+- **Uchitel, Alexander** (2002–2003). "HT 94." *Minos* 37–38, 81–88.
 
 ### Personal Names and Onomastics
 
@@ -399,8 +405,20 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Vrancianu, Marius** (2026). *aegean-scripts*. Findings 001 to 004. github.com/marius-vrancianu/aegean-scripts.
 - **Bennett, K.** (2026). *linear-a-check*. github.com/kbennett2000/linear-a-check.
 - **Belhassen, Nicolas** (2026). *The Phaistos Disk and the Limits of Statistical Language Identification: A Re-examination of Syllabotactic Evidence*. Preprint, 13 December 2026. DOI: 10.5281/zenodo.25138680.
+- **Acedo, A.** (2026). *Kurometry: Measuring Linear A*. 21 September 2026. DOI: 10.5281/zenodo.22877161.
+- **Bourdeau, D.** (2026). *Linear A: How Far the Tablets Can Be Read without Knowing the Language*. Web page of 24 September 2026, archived that day: web.archive.org/web/20260924210729. Reports: github.com/dbourdeau/cyphersolver.
+- **Collins, T.** (2026). *glypheion*. December 2026. github.com/tychocollins/glypheion.
 - **Correll, Nikolaus** (2026). *What Information Theory Says about the Phaistos Disc, and Which Finds Could Make It Readable*. Preprint, version 1, 27 December 2026. DOI: 10.5281/zenodo.25675598.
+- **Correll, Nikolaus** (2026). *The Linear A Atlas: An Open Record of Tested Statements about an Undeciphered Script*. Preprint, December 2026. DOI: 10.5281/zenodo.25705102. github.com/correll/linear-a-atlas.
+- **Frostbyrne** (2026). *Linear A, Tested*. 7 December 2026, version 1.0.4 of 18 December. DOI: 10.5281/zenodo.24943390.
+- **Goi, G.** (2026). *What Would It Take to Decipher Linear A? A Simulation on Linear B*. 6 December 2026. DOI: 10.5281/zenodo.24895701.
+- **Goi, G.** (2026). *How Rarely Does Linear A Name Places? A Quantitative Comparison with Linear B Archives*. Version 2, 10 December 2026. DOI: 10.5281/zenodo.25055744.
+- **Howe, R.** (2026). *linear-a-b*. 12 September 2026. github.com/ruhowe/linear-a-b.
+- **IMBaron** (2026). *linear-a-research*. 8 December 2026. github.com/IMBaron/linear-a-research.
+- **KLaci** (2026). *decipher*. 23 and 24 December 2026. github.com/KLaci/decipher.
 - **Michailidis, Petros** (2026). *The Phaistos Disc: What Can Be Measured in a Text That Cannot Be Read*. Report, 21 December 2026. DOI: 10.5281/zenodo.25486449.
+- **Papanikolaou, C.** (2026). *Linear A: Reading-Route Gates and Power Audits*. 17 September 2026. DOI: 10.5281/zenodo.22806889.
+- **Shandrokha, Shiarhei** (2026). *A Reproducible Multi-Language Statistical Test of Phonetic Readings for the Phaistos Disc*. Preprint, version 3, 16 August 2026. DOI: 10.5281/zenodo.21965571.
 - **Šimerda, Filip** (2026). *Do the Anchors of Davis's Phaistos Disk Syllabary Beat a Permutation Null? Code and Results*. 7 December 2026. DOI: 10.5281/zenodo.24910158.
 - **Zolden** (2026). *Structure without Reading: A Reproducible Statistical Framework for Linear A*. Preprint, version 1.8 (July 2026). URL: https://github.com/Zolden/DecipherLinearA. Also in the deposit by Zolden and Claude (Anthropic), *Linear A: a reproducible statistical framework* (version 1.5). DOI: 10.5281/zenodo.21262274
 
@@ -586,7 +604,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 
 - **Citation format**: This bibliography follows a hybrid Chicago/SBL style, with year in parentheses after the author name, full title, and venue with pagination where known.
 - **DOI/URL**: Provided where available from the cited source.
-- **Coverage**: 384 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
+- **Coverage**: 402 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
 - **Caveat**: The decipherments by Best, La Marle, Aartun, Owens, Revesz and van Soesbergen have not been accepted by most specialists of the Aegean scripts; critical reviews (Rendsburg, Younger, Duhoux) stand beside them.
 - **Date conventions**: Entry dates reflect the original year of publication; revised editions are noted parenthetically.
 - **Updates**: Several works (notably van Soesbergen's multi-volume series and Bomhard's Nostratic *Comprehensive Introduction*) are continuously revised; the latest edition known at time of compilation is cited.
