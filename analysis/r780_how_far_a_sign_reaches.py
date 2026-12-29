@@ -19,6 +19,8 @@ very_good(): is it the very same good? The amounts seem to say so. But they say 
 their own for ANOTHER measured good, where the one above has surely stopped: they show the tablet, whose amounts are
 alike whatever they count. So the rows without a sign are set on a scale from such rows (0) to rows that repeat it (1).
 
+with_people(), added on 29 December 2026: the words that by this rule stand with two people or more.
+
 KNOWN CASES. linear_b(): R759's rows of Linear B, smaller units in the place of fractions. made_up(): lists on Linear
 A's own tablets of which a known part goes on.
 
@@ -350,6 +352,19 @@ def made_up(t: dict, on: float, real: float) -> list:
     return [round(sorted(got)[SETS // 2], 2), strong]
 
 
+def with_people(t: dict) -> dict:
+    """{word: [[side, number]]}: the whole words in rows without a known sign, below a sign for people, with a whole
+    number of two or more (R755 has those with a sign). Not HT 102, whose rows may count barley"""
+    out = collections.defaultdict(list)
+    for r in t["free"]:
+        if r["above"] and r["above"][1] == "people" and r["tablet"] != "HT102" and r["before"] == PLAIN and (
+                r["value"] > 1 and not r["fraction"]):
+            for w in r["text"].split():
+                if "-" in w and "+" not in w:
+                    out[w].append([r["side"], int(r["value"])])
+    return dict(sorted(out.items()))
+
+
 def build(rates: dict | None) -> dict:
     t = table(json.loads(CORPUS.read_text(encoding="utf-8")))
     reach, named = t["reach"], t["named"]
@@ -374,6 +389,7 @@ def build(rates: dict | None) -> dict:
             (named, "own"), (reach, "above"))] for x in (*R755.KINDS[M], *R755.KINDS[C])},
         "shares": dict(zip(("the kind goes on", "measured below measured goods", "below counted things"), shares)),
         "sign or tablet": sign_or_tablet(t), "the very good": very_good(t), "sums": {"lists": sums(t["rows"])},
+        "words that stand with several people by this rule": with_people(t),
         "linear_b": linear_b(rates or named_in_b()), "made-up lists": {
             name: made_up(t, on, shares[0][0]) for name, on in (("nothing goes on", 0), ("half goes on", 0.5))}}))
 

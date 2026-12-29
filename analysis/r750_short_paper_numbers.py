@@ -1233,8 +1233,9 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
                                                   "languages, spelled by a reviewer")},
         "below_a_sign": dict(zip(("measured", "people_and_animals"), r780["fractions"]["without cloth"])) | {
             "p": r780["p"]["without cloth"], "kind_goes_on": r780["shares"]["the kind goes on"],
+            "words": r780["words that stand with several people by this rule"],
             "same_good": r780["the very good"]["from another good (0) to the same (1), by the size"]},
-        "recounted": {q: r776[q] for q in ("by_size", "known_places")} | {
+        "recounted": {q: r776[q] for q in ("by_size", "by_names", "known_places")} | {
             "in_linear_b": r776["linear_b"]["places"]},
         "phaistos_disk": {"sentence": r774["in_the_paper"], "lost": after774["one_pair"]["lost"],
                           "words": [after774["worth"][q]["word"] for q in (
@@ -1346,6 +1347,7 @@ def sentences(d: dict) -> list:
                      k["places_of_crete"]["usual_distances"])
     measured = kinds["MEASURED"]
     several = k["counted_or_measured"]["with_people"]
+    below = {w: max(n for _, n in x) for w, x in k["below_a_sign"]["words"].items() if w not in several}
     t1, covered = hidden["current"]["T1"], hidden["design"]["controls"]["the_word_taken_for_any_other"]
     lists, single, last = again["names_by_list"], again["single_readings"], again["favourite_last_vowel"]
     real, second, one = again["real_names"], again["second_test"], again["first_test"]
@@ -1362,7 +1364,8 @@ def sentences(d: dict) -> list:
     near = {q.split(" | ")[1]: v for q, v in k["near_to_made_up_accounts"].items()}
     knossos, samples = k["accounts_of_knossos"], k["accounts_of_knossos"]["by_the_rule_of_r761"]
     linear_a, alone = samples["Linear A's accounts (R761, registered)"], knossos["by_the_consonants_alone"]
-    by_size, named, there = (k["recounted"][q] for q in ("by_size", "known_places", "in_linear_b"))
+    by_size, by_names, named, there = (k["recounted"][q] for q in (
+        "by_size", "by_names", "known_places", "in_linear_b"))
     ro, beneath = k["names_at_knossos"], k["below_a_sign"]
     free = [ro["looks"]["the consonant"][1] / 100, max(ro["languages, spelled by a reviewer"].values()) / 100]
     return [
@@ -1802,10 +1805,15 @@ def sentences(d: dict) -> list:
         ("4", say("KA-PA, which heads four lists at Haghia Triada", x["KA-PA at the head of"] == 4), "R757"),
         ("2", say("On tablets with a written total the lists mostly run from large to small amounts (the earlier of two "
                   "is the larger in {} of 100 pairs, on the other tablets of Haghia Triada in {}; so D. Bourdeau 2026): "
-                  "they were probably put in order first, from other notes or one survey.†".format(
+                  "perhaps they were put in order first, from other notes or one survey.†".format(
                       *(by_size[q]["larger first, of 100 pairs"] for q in ("with a written total", "without"))),
                   by_size["with a written total"]["p"] < 0.01 and by_size["the same by tablets"]["p"] < 0.01
                   and by_size["without"]["p"] > 0.1), "R776"),
+        ("2", say("For lists of names alone the difference is not shown ({} and {}; too few lists).†".format(
+                      *(by_names["names"][q]["larger first, of 100 pairs"] for q in (
+                          "with a written total", "without"))),
+                  min(by_names["names"][q]["p"] for q in ("with and without a total", "the same by tablets")) > 0.05
+                  and by_names["draws of as few lists from all that show the difference, of 100"] < 50), "R776"),
         ("4", say(f"{word(len(named['names among them']))} of the {named['words of the accounts']} different words of the "
                   f"accounts are ({', '.join(named['names among them']).upper()}), where as many words of the tablets of "
                   f"Knossos hold {there['names, on average']} (so G. Goi 2026).†",
@@ -1848,6 +1856,8 @@ def sentences(d: dict) -> list:
               f"{max(n for y in several.values() for _, n, _ in y['people'])} people, so that none is simply the name of the "
               "one person counted.†",
          "R755, R757"),
+        ("5", f"Below a sign for people {word(len(below))} more probably stand with {word(min(below.values()))} to "
+              f"{max(below.values())}.†", "R780"),
         ("5", f"in Linear B {k['tried_on_linear_b']['lists_of_ones'][0]} of "
               f"{k['tried_on_linear_b']['lists_of_ones'][1]} such lists name persons.†", "R759"),
         ("5", say("But in Linear B small amounts do not tell the direction: a line that works at Knossos fails at "

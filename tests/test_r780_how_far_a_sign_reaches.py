@@ -95,6 +95,11 @@ class TheRows(Base):
                           ("KU-PA[ 3", m.BROKEN)):
             self.assertEqual([r["before"] for r in self.table(f"GRA 5 / {row}")["reach"]], [what], row)
 
+    def test_words_that_stand_with_several_people(self):
+        t = self.table("VIR 9 / KU-PA 3 / KI-DA 1 / DA-RE *304 4 / DA-ME 2 ¹⁄₂ / JA-MA~ 5 / 6 / GRA 5 / KA-RU 7",
+                       "KI-RU 8 / VIR 2 / KU-PA 12", HT102="VIR 5 / MA-ZU 3")
+        self.assertEqual(self.m.with_people(t), {"KU-PA": [["HT900", 3], ["HT901", 12]]})
+
     def test_the_side_and_the_tablet(self):
         t = self.table(HT901a="KU-PA 3 / *304 1 / VIR 5 / 2", HT901b="KI-DA 7", HT154a="GRA 5", HT154b="KU-PA 4")
         first = {r["text"]: r["first"] for r in t["rows"]}
@@ -330,6 +335,13 @@ class TheDocuments(Base):
                 f"and {rows['sign in the heading']} stand under one", f"{known}, or {100 * known / rows['all']:.0f}%",
                 f"In {reach} more, {100 * reach / rows['all']:.0f}%", f"{measured} measured, {counted} counted"):
             self.assertIn(words, section)
+        more = {w: x for w, x in d["words that stand with several people by this rule"].items() if w != "DA-RE"}
+        old = json.loads((ROOT / "reports/r755/counted_or_measured.json").read_text(encoding="utf-8"))["with_people"]
+        self.assertEqual((len(more), len(old), set(old) & set(more), "DA-RE" in old), (14, 16, set(), True))
+        for w, ((where, n), *rest) in more.items():
+            self.assertFalse(rest)
+            listed = section[section.index("**Words beside several people.**"):]
+            self.assertRegex(listed, re.escape(w.replace("*", "\\*")) + rf" \({n}\)[^;.]* on {where[:2]} {where[2:].rstrip('ab')}")
         # what stands in words, and the bounds
         self.assertEqual((people[1][0], sum(x[-1] for x in lists), len(d["sums"]["lists"]) - len(lists)), (0, 11, 4))
         self.assertEqual(b["below people, animals, cloth"][:2], [30, 2])

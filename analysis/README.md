@@ -1864,8 +1864,9 @@ cases again in about three quarters of an hour and needs `LINA_R770_LISTS`, `LIN
 `--local` counts J. Younger's pages as well (`LINA_R736_INPUTS`).
 
 `r776_neighbours_recounted.py` (post hoc) makes two counts of other projects again: whether larger amounts stand first
-in a list, and how many words of the accounts are Cretan places that the tablets of Knossos name; `--local` makes the
-known cases in Linear B (`LINA_LINEARB_JS`, `LINA_R772_DAMOS`).
+in a list (since 29 December 2026 also in lists of names by themselves), and how many words of the accounts are Cretan
+places that the tablets of Knossos name; `--local` makes the known cases in Linear B (`LINA_LINEARB_JS`,
+`LINA_R772_DAMOS`).
 
 `r777_standing_round.py` (post hoc) asks how often one circle fits lists like those of B. Davis and M. Valério if their
 words are shuffled; it does not read the order of Linear A's words. `--local` makes the known cases of Linear B

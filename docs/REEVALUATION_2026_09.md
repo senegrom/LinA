@@ -8585,13 +8585,28 @@ of two amounts is the larger in 75 of 100 pairs (27 lists on 18 tablets, p = 0.0
 tablets of Haghia Triada it is 53 of 100 (49 lists, p = 0.26), elsewhere 54 (35 lists, p = 0.22). The difference
 between tablets with and without a total is hardly chance (p = 0.001; tablet by tablet p = 0.0034). It hangs on no
 single tablet, and not on the first amount alone (without it 65 of 100, p = 0.0046). In Linear B the lists of Knossos
-have 65 of 100, those of Pylos 70, there without a word for a total, and samples as thin as Haghia Triada's show it in
-92 and 100 of 100 cases.
+have 65 of 100, those of Pylos 70, and samples as thin as Haghia Triada's show it in 92 and 100 of 100 cases; but that
+is mostly an order of set items, such as rams before ewes (see the addition below).
 
-So a list with a total was put in order before it was written: it was made from other notes, or from one survey. The
-lists without a total show no such order and may have been written as things came in. That is a small step, but it is
-about how the office worked: some tablets are summaries, others are not. R525 (June 2026) had said "no meaningful
-within-tablet entry-sort"; it counted steps up and steps down alike and could not see a direction.
+So a list with a total was perhaps put in order before it was written, from other notes or from one survey, and the
+lists without a total were written as things came in. That would be a small step towards how the office worked: some
+tablets are summaries, others are not. R525 (June 2026) had said "no meaningful within-tablet entry-sort"; it counted
+steps up and steps down alike and could not see a direction.
+
+*Added on 2026-12-29:* The order of size at Knossos comes from the flocks (rams, ewes, missing sheep): without them its
+lists have 51 of 100. Linear B's lists of names, that is those in which two of three entries or more have a word and
+all these words differ, have 54 without the flocks (67 lists, p = 0.15). So the lists of names of Haghia Triada were
+counted by themselves (`by_names()` in the same program; a rule made after the first count). With a written total they
+have 69 of 100 (12 lists on 11 tablets, p = 0.003; without any one tablet 66 to 74), without one 62 (14 lists on 12
+tablets, p = 0.06). That the two differ is not shown (p = 0.21, tablet by tablet 0.31), nor is it excluded: as few
+lists drawn from all show the difference in only 30 of 100 draws. All other lists have 80 and 49 (p = 0.001). They are
+a mixed lot: people by classes, second goods, amounts that stand after the total and, without a total, often different
+goods whose signs nobody can read. So an order of size is shown for lists with a total, but not its reason. A list put
+in order from other notes would look like this, and so would one with the more important names first. B. Montecchi
+(2019, 207–209) takes a few tablets for fair copies by their layout, some with a total and some without. And a copy
+need not stand by size: at Pylos the tenants of the first plot on En 74 stand as on Eo 276, with the same shares, the
+largest in the third place. (By an oversight the first count took in what stands below the heading KI-RO on HT 37 and
+HT 88, against its own rule. Without it the figures are 74 and 54, p = 0.002, tablet by tablet 0.005.)
 
 **Second count: known places are rare.** The words of the accounts sound like the names of Cretan places (§58). Are
 they these places? Of the 79 that the tablets of Knossos name, two stand among the 421 words of the accounts, KA-PA and
@@ -8858,6 +8873,12 @@ if nothing goes on and 0.5 if half does; a result as strong as ours comes in non
 **How many rows.** Of 1,475 rows 526 have a known sign and 88 stand under one in a heading: 614, or 42%. In 281 more,
 19%, the kind is probable: 209 measured, 72 counted. In most of the others nothing stands above. The rule for headings,
 on which the 88 rest, had never been counted; the second line of the table is its first support (p 0.02).
+
+**Words beside several people.** *Added on 2026-12-29.* By this rule fourteen words stand with two people or more,
+besides the sixteen of §51: KA-NU-TI (25), PA-I-TO (6), MA-DI (5), NA-TI (4) and TA-TI (2) on HT 97a; RI-MI-SI (13),
+JA-\*345 (10), KO-JA (10), \*327-JU (8), KU-PA₃-NA-TU (7) and \*306-TU (2) on HT 119; RE-ZA (6) on HT 88, TA-RA (5) on
+HT 89, QA-QA-RU (2) on HT 122. Probably none of them is simply the name of the one person counted. For HT 89 and HT 119
+the sums above bear the rule out. J. Younger had taken the words on HT 85 and HT 122 for places that sent workers (§51).
 
 **What it says, and what not.** Measured or counted, not what; and nothing sure of a single row or a single sign, not
 of \*304 either. Part of it had been seen before the rule was written (§46, lead 12; the review of R779). On HT 102
