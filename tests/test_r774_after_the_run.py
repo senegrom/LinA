@@ -171,9 +171,9 @@ class AfterTheRun(unittest.TestCase):
                                    rf"{re.escape(times(x['times as often']))} \| ")
         rewired, miss = d["company"]["our corpus"], d["miss the bar, of 100 texts"]
         for phrase in (f"16 pairs or more occur in {rewired['of 100 rewirings as many']} of 100 trials",
-                       "after 2.12 hold it for {} to {} of 100".format(*worth["our corpus"][
+                       "after 2.12 give it {} to {} of 100".format(*worth["our corpus"][
                            "even odds become, of 100"]),
-                       "after 1.42 for {} to {}".format(*worth["our corpus with the two readings of 2024"][
+                       "after 1.42 still {} to {}".format(*worth["our corpus with the two readings of 2024"][
                            "even odds become, of 100"]),
                        f"of 100 known texts in the language of their list {miss[self.P.NAMES]} miss the bar, of 100 "
                        f"made of Linear A's own words {miss[self.P.OWN]}",

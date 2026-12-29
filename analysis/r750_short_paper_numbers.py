@@ -1185,7 +1185,6 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
         "held_against_the_print": {"sides": sum(len(r[1].split("; ")) for r in pages if " to " not in r[1]),
                                    "breaks_not_marked": sum(int(r[3]) for r in pages),
                                    "totals": " ".join(line[2:] for line in print_ if line[:1] == "#")},
-        "corrections_of_the_version": report("r764/corpus_2026_12_25.json")["change_log"]["changes"],
         "corrected_since_it_was_held_against_the_print": [
             q for q in ("HT27a", "HT113") if q in report("r764/corpus_2026_12_25.json")["changed_records"]],
         "clear": {q: r758[q] for q in ("in_print", "share", "counts_all", "counts_clear")}
@@ -1803,8 +1802,8 @@ def sentences(d: dict) -> list:
                   all(v[1] < 10 for v in k["later_stage_found"].values())), "R769"),
         ("5", k["beginnings_and_ends"]["sentence"].removeprefix("; "), "R770"),
         ("5", k["phaistos_disk"]["sentence"], "R774"),
-        ("5", say("But that hangs on two readings of Linear A that the supplement of 2024 has given up (Davis); without "
-                  "them the test decides nothing.†", k["phaistos_disk"]["words"] == ["for", "neither", "neither"]
+        ("5", say("But the test hangs on two readings of Linear A that, as Davis notes, the supplement of 2024 gave up; "
+                  "without them it decides nothing.†", k["phaistos_disk"]["words"] == ["for", "neither", "neither"]
                   and k["phaistos_disk"]["lost"] == ["ma-ra2", "ti-ra2"]), "R774"),
         ("5", say("Prefixes, articles or frequent name parts would explain it.",
                   k["beginnings_and_ends"]["label"] in ("OPEN", "FEW_BEGINNINGS") and k["beginnings_and_ends"]["E"] > 0),
@@ -1836,7 +1835,6 @@ def sentences(d: dict) -> list:
          "R744"),
         ("5", "We found no dates, and amounts come back on other tablets no more often than chance would explain",
          "R520, R522"),
-        ("7", f"That version has {k['corrections_of_the_version']} corrections more than the one before it", "R764"),
         ("Works cited", f"(the lists of the {names['languages']}, the {last['languages']}, the "
                         f"{k['places_of_crete']['languages']} and the {five['languages']} languages)",
          "R748, R751, R757, R761"),

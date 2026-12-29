@@ -575,7 +575,7 @@ Disputed. Yves Duhoux (1977): 1850–1600 BCE. Jeppesen (1963): after 1400 BCE. 
 
 ### Relationship to Linear A
 
-Unclear and disputed. Of 45 signs, no more than 10 roughly resemble Cretan Hieroglyphic forms. Some scholars argue the disc signs are older or alternate forms of Linear A glyphs; others see resemblances to Anatolian (Luwian) or Egyptian hieroglyphs. Brent Davis's statistical analysis (2018) argues the disc and Linear A encode "the same language" with high confidence. Some recent scholars argue Linear A, Cretan Hieroglyphics, and the Phaistos Disc are "three versions of the same Minoan script."
+Unclear and disputed. Of 45 signs, no more than 10 roughly resemble Cretan Hieroglyphic forms. Some scholars argue the disc signs are older or alternate forms of Linear A glyphs; others see resemblances to Anatolian (Luwian) or Egyptian hieroglyphs. Brent Davis's statistical analysis (2018) argues the disc and Linear A encode "the same language" with high confidence (tried on known languages in R774, it stays open: section 70 of `docs/REEVALUATION_2026_09.md`). Some recent scholars argue Linear A, Cretan Hieroglyphics, and the Phaistos Disc are "three versions of the same Minoan script."
 
 ### Forgery Debate
 

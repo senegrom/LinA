@@ -11,7 +11,7 @@ which B. Davis finds support that the Phaistos Disk is in Linear A's language?
 | `known_cases.json` | what the counts give for half A of the languages, for Linear B and for Linear A's own words: rates and values, no word of a text or a list | the program, with `--known-case` |
 | `phaistos_disk.json` | the one run, on half B and on the Disk (28 December 2026) | the program, with `--registered` |
 | `after_the_run.json` | on which readings of Linear A the Disk's own value rests, and what it is worth with and without them, counted after the run | `analysis/r774_after_the_run.py` |
-| `readings_in_print.tsv` | the 17 pairs of the look-alikes that occur, with their inscriptions and what the edition, J. Younger and SigLA have there (after the run) | GORILA I, III and IV; the works named below |
+| `readings_in_print.tsv` | the 17 pairs of the look-alikes that occur, with their inscriptions and what the edition, J. Younger and SigLA have there (after the run) | GORILA I, III, IV and V; the works named below |
 
 ## `disk.tsv`
 
