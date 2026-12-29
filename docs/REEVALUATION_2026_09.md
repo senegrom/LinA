@@ -6487,6 +6487,7 @@ Linear B's lists of people with grain and figs, where the answer is known.
 12. *Does a sign for goods hold for the rows after it?* Rows without a sign have a fraction in 2 of 26 cases after a
     sign for people or animals and in 36 of 94 after measured goods (seen; the numbers move with the rule). Linear B's
     lists are the known case. R666 tested only rows that have a sign of their own and could not see it.
+    *Done on 2026-12-29 (R780, §74):* the kind of thing goes on below a sign; that the very good does is not shown.
 13. *J. Weingarten's pairs* (1987): KA with KU and RO with SI, equally common, as two pairs of opposites, such as 'in'
     and 'out'. To be held against the seals by groups of nodules and not by single ones. Seen: in groups the signs of a
     pair share their seals most, in nodules they do not.
@@ -7143,6 +7144,9 @@ goes back to an earlier good. The step down makes no difference. After a heading
 for Linear A, the size of the numbers and the same word on another tablet, are too weak: with six such words on five
 tablets p cannot fall below 1/60. Linear B cannot tell either whether a sign in a heading holds for the rows below,
 since it has one such list only; the 88 rows that the paper reads by their heading rest on the usual assumption.
+*Added on 2026-12-29 (R780, §74):* a third witness, the fractions, tells the kind of thing: below foods and spices,
+people, animals and cloth it goes on in 85 of the 93 clear rows of Linear B (the "half" above is the very good). And
+the rule is older than Montecchi's book: D. W. Packard (1974), I. Schoep (2002) and J. Younger had it.
 
 **2. Does the ending of a word go with its place in the entry?** It would be the first sign of grammar. The rule chosen
 at Knossos (words in rows of measured goods against words in counted rows) finds a dependence there in 68% of the
@@ -7184,7 +7188,7 @@ the way** are two better questions, whose rules are fixed before anything is cou
 tablet end alike (R760), and are the words of the accounts built like the names of Cretan towns (R761)?
 
 **Left to count.** Where KU-RO adds up a row with a sign and a row without one, both count the same thing. Linear A has
-six such lists, with nine of the 86 rows.
+six such lists, with nine of the 86 rows. *(Added on 2026-12-29: the lists with people stand in §74, R780.)*
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 
@@ -8786,5 +8790,81 @@ the table: whatever it is, it could not decide the question.
 **If one sentence is to be quoted from here,** it is this: B. Davis and M. Valério may be right that nineteen words of
 the lists of Haghia Triada stand on one circle, but the lists are too few to tell: with their words shuffled a circle
 fits as well in 8 to 56 of 100 cases.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
+## 74. How far does a sign for goods reach? (R780, counted afterwards)
+
+Most rows of the accounts with a number do not say what is counted. Does the last sign above still hold for them? The
+answer in short: for the *kind* of thing, probably yes. Below a sign for grain, oil, wine, figs, olives or CYP the rows
+without a known sign have fractions about as often as the rows that name these goods; below a sign for people none of
+57 has one. So in 281 rows more, two of ten, it can probably be told whether something was measured or counted. That it
+is the very same good, figs below figs, is not shown. *What* is counted is known in four of ten rows, as before.
+
+**Who said what before.** The rule is old; §55 had named only one of its authors. D. W. Packard (1974, 40, 42, 61) saw
+that the scribes did not like to repeat a sign, and had our witness too: where the sign stands in the heading, "the
+fractions which often follow sign-groups in these lists are explained by the ideogram in the heading". I. Schoep (2002)
+has a type of tablet whose one sign "seems to apply to the entire list" (S. Nikoloudis in the review, *Minos* 37–38,
+463). J. Younger calls it the "continuity principle" (home page, state of 2023, section 18: HT 18, 19, 20). B.
+Montecchi (2019, 108) adds up the amounts by it. D. Bourdeau (24 September 2026) counted that lists of one good write
+its sign on 38 of 100 entries, those of Linear B on 82, but also that inside a tablet an amount without a sign is
+nearer to those of the good before it than to the others in 50 of 98 cases only. New is the count that follows.
+
+**The count** (`analysis/r780_how_far_a_sign_reaches.py`, `reports/r780/`; rows by R750, kinds and fractions by R755).
+The sign above is the last known one on the same side; a ruled line, a total or another word of account ends its reach.
+
+| rows with a number, and how many have a fraction | measured goods | people, animals, cloth |
+|---|---:|---:|
+| a known sign in the row | 156 of 407 | 5 of 73 |
+| a known sign in the heading of the list | 17 of 53 | 1 of 23 |
+| **no known sign; the last one above is for** | **76 of 209** | **5 of 72** |
+| of these: a whole word or nothing before the number | 28 of 69 | 1 of 19 |
+| a sign that nobody understands before it | 31 of 89 | 3 of 29 |
+| something broken before it | 17 of 51 | 1 of 24 |
+| to compare: a known sign for another good than the one above | 55 of 150 | 11 of 19 |
+
+If the kinds are dealt anew among the tablets, so great a difference as in the third line comes in one of 10,000 cases
+(at Haghia Triada alone p is 0.001; in the 88 rows with a whole word or nothing 0.015). It hangs on no single tablet
+(without ZA 8, which matters most, p is 0.0002) and does not fade down the list (from the fourth row on 15 of 35 and 0
+of 22). By the rates of the first line 94 of 100 rows below measured goods hold something measured (95%: 62 or more),
+and none below the counted things (up to 28). Each half stands by itself against the sides without any known sign,
+where 78 of 443 rows have a fraction (p 0.001; people alone 0.002).
+
+**Is it the sign, or only the tablet?** A tablet may have one matter from top to bottom, which the sign only tells. The
+numbers lean to the sign. Below people, animals or cloth the rows with another known sign of their own name measured
+goods in 17 of 19 cases, and 11 have a fraction; the rows without a sign are not like them. On the 16 tablets that name
+both kinds these still go with the last sign above (9 of 26 and 1 of 28; p 0.010, without HT 102 0.016). Above the
+first sign of a side the kinds differ less (17 of 51 and 5 of 23). But where only the other side of a tablet has signs,
+the rows follow those a little too (22 of 71 and 4 of 51, p 0.05). For what a row counts it comes to the same.
+
+**The very good is not shown.** The amounts seem to show it: by their size they fit the good above better than goods
+dealt anew among the tablets (p 0.007), as if it went on in 53 of 100 rows, and our first count took that for a proof.
+But 135 rows below a measured good have a sign of their own for *another* one. There the good above has surely stopped,
+and the same reckoning finds it all the same, in 60 of 100 (by the fractions p 0.0002). What it sees is the tablet,
+whose amounts are alike whatever they count. On a scale from such rows (0) to rows that repeat the sign above (1) the
+rows without a sign lie, by the size of their amounts, at 0.2, and anywhere from −0.5 to 0.8.
+
+**For people the sums tell it.** On HT 89, 94a and 119 KU-RO adds rows with the sign for a man and rows without it: 87
+for 87, 111 for 110, 159 for 160. Eleven of the 57 rows stand there. (Four more such lists are broken, had an entry
+erased or count barley.) Signs that nobody understands, such as \*86 and TI+A, are probably kinds of people in these
+sums, as Montecchi (162–164) and others had seen.
+
+**The known cases.** In Linear B 68 of 78 such rows below foods and spices have a smaller unit, below people, animals
+and cloth two of 30 (labels of R759; nothing between, "women, girls, boys" left out). By eye the kind goes on in 85 of
+93 clear rows, the very good in 56. The reckoning follows the kind, a little too high: Knossos 1.2 for 0.9, Pylos 0.7
+for 0.6, with the smiths below bronze, who got none, 0.4 for 0.35. On made-up lists with Linear A's tablets it gives 0
+if nothing goes on and 0.5 if half does; a result as strong as ours comes in none of 1,000 cases and in one of 100.
+
+**How many rows.** Of 1,475 rows 526 have a known sign and 88 stand under one in a heading: 614, or 42%. In 281 more,
+19%, the kind is probable: 209 measured, 72 counted. In most of the others nothing stands above. The rule for headings,
+on which the 88 rest, had never been counted; the second line of the table is its first support (p 0.02).
+
+**What it says, and what not.** Measured or counted, not what; and nothing sure of a single row or a single sign, not
+of \*304 either. Part of it had been seen before the rule was written (§46, lead 12; the review of R779). On HT 102
+our rule takes the man for the sign, though barley follows (Montecchi, 161); with its four rows below barley p stays.
+
+**If one sentence is to be quoted from here,** it is this: Where a row of a Linear A account has no sign that we know,
+it probably counts the same kind of thing as the last sign above it, something measured or people and animals; that it
+is the very same good is not shown.
 
 *Nothing here gives a value to a sign or a meaning to a word.*

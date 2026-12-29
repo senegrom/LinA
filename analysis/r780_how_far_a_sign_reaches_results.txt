@@ -1,0 +1,82 @@
+R780 -- HOW FAR DOES A SIGN FOR GOODS REACH? (post hoc)
+
+ROWS
+   all: 1475
+   no known sign, a word of account: 10
+   no known sign, none above: 549
+   sign in the row: 526
+   no known sign, MEASURED above: 209
+   sign in the heading: 88
+   no known sign, COUNTED above: 72
+   no known sign, OTHER above: 21
+
+FRACTIONS
+   sign in the row: [[156, 407], [5, 73]]
+   no known sign: [[76, 209], [5, 72]]
+   a whole word or nothing: [[28, 69], [1, 19]]
+   a sign that nobody understands: [[31, 89], [3, 29]]
+   something broken: [[17, 51], [1, 24]]
+   sign in the heading: [[17, 53], [1, 23]]
+   without cloth: [[76, 209], [2, 69]]
+   Haghia Triada: [[50, 137], [5, 60]]
+   HT 102 below barley: [[76, 213], [5, 68]]
+   fourth row and further down: [[15, 35], [0, 22]]
+
+P
+   no known sign: 0.00011
+   a whole word or nothing: 0.01457
+   a sign that nobody understands: 0.01092
+   something broken: 0.00536
+   sign in the heading: 0.02033
+   without cloth: 2e-05
+   Haghia Triada: 0.00092
+   HT 102 below barley: 0.00023
+   fourth row and further down: 0.00593
+   without the tablet that matters most: ["ZA8", 0.00023]
+
+GOOD BY GOOD [SIGN IN THE ROW, NO KNOWN SIGN]
+   grain: [[19, 92], [13, 47]]
+   oil: [[39, 112], [15, 44]]
+   wine: [[14, 47], [15, 44]]
+   figs: [[24, 57], [16, 40]]
+   olives: [[7, 24], [4, 7]]
+   spices: [[53, 75], [13, 27]]
+   people: [[2, 34], [0, 57]]
+   animals: [[1, 35], [2, 12]]
+   cloth: [[2, 4], [3, 3]]
+
+SHARES
+   the kind goes on: [0.93, 0.53, 1.48]
+   measured below measured goods: [0.94, 0.62, 1.39]
+   below counted things: [0.0, -0.26, 0.28]
+
+SIGN OR TABLET
+   a known sign for another good than the one above: [[55, 150], [11, 19]]
+   of these name a measured good: [135, 17]
+   tablets with both kinds (p: with and without HT 102): [16, [9, 26], [1, 28], 0.00983, 0.01573]
+   above the first sign of a side: [[17, 51], [5, 23]]
+   only the other side has signs, of one kind: [[22, 71], [4, 51], 0.05189]
+   no known sign on the side: [78, 443]
+   below measured goods against these, p: 0.00102
+   these against below people, p: 0.00173
+
+THE VERY GOOD
+   no known sign: {"rows": 209, "seems to go on, of 100": 53, "p by the size": 0.0075, "p by the fraction": 0.07525}
+   another good: {"rows": 135, "seems to go on, of 100": 60, "p by the size": 0.05725, "p by the fraction": 0.0002}
+   the same good: {"rows": 103, "seems to go on, of 100": 79, "p by the size": 5e-05, "p by the fraction": 0.00035}
+   from another good (0) to the same (1), by the size: [0.19, -0.51, 0.81]
+
+SUMS
+   lists: [["HT27a", 322.0, 355.0, 6], ["HT89", 87.0, 87.0, 1], ["HT94a", 111.0, 110.0, 3], ["HT100", 93.0, 97.0, 3], ["HT102", 1070.0, 1060.0, 4], ["HT119", 159.0, 160.0, 7], ["HT127b", 122.0, 292.0, 2]]
+
+LINEAR_B
+   below foods and spices: [78, 68, 76, 70, 53]
+   below people, animals, cloth: [30, 2, 17, 15, 3]
+   KN: [1.2, 0.9]
+   PY: [0.67, 0.6]
+   PY, metal and wool too: [0.39, 0.35]
+   rows with a sign: {"PY": {"MEASURED": [437, 535], "COUNTED": [0, 620], "METAL AND WOOL": [201, 211]}, "KN": {"MEASURED": [155, 245], "COUNTED": [0, 1366], "METAL AND WOOL": [23, 114]}}
+
+MADE-UP LISTS
+   nothing goes on: [0.01, 0]
+   half goes on: [0.51, 11]

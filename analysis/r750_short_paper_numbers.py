@@ -1136,6 +1136,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r774, after774 = report("r774/phaistos_disk.json"), report("r774/after_the_run.json")
     r776, r778 = report("r776/recounted.json"), report("r778/names_at_knossos.json")
     r777 = report("r777/standing_round.json")["either way"]
+    r780 = report("r780/how_far_a_sign_reaches.json")
     knossos, pylos = ([round(100 * r[q]) for q in "WC"]
                       for r in report("r772/known_cases.json")["long_tablets"]["rows"])
     r763 = regions["known_cases"]
@@ -1230,6 +1231,9 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
             "their sides, HT 85a and 85b as one list", "their fourteen sides")],
         "names_at_knossos": {q: r778[q] for q in ("pairs", "by_chance", "names", "looks",
                                                   "languages, spelled by a reviewer")},
+        "below_a_sign": dict(zip(("measured", "people_and_animals"), r780["fractions"]["without cloth"])) | {
+            "p": r780["p"]["without cloth"], "kind_goes_on": r780["shares"]["the kind goes on"],
+            "same_good": r780["the very good"]["from another good (0) to the same (1), by the size"]},
         "recounted": {q: r776[q] for q in ("by_size", "known_places")} | {
             "in_linear_b": r776["linear_b"]["places"]},
         "phaistos_disk": {"sentence": r774["in_the_paper"], "lost": after774["one_pair"]["lost"],
@@ -1359,7 +1363,7 @@ def sentences(d: dict) -> list:
     knossos, samples = k["accounts_of_knossos"], k["accounts_of_knossos"]["by_the_rule_of_r761"]
     linear_a, alone = samples["Linear A's accounts (R761, registered)"], knossos["by_the_consonants_alone"]
     by_size, named, there = (k["recounted"][q] for q in ("by_size", "known_places", "in_linear_b"))
-    ro = k["names_at_knossos"]
+    ro, beneath = k["names_at_knossos"], k["below_a_sign"]
     free = [ro["looks"]["the consonant"][1] / 100, max(ro["languages, spelled by a reviewer"].values()) / 100]
     return [
         ("Summary", say("in about four of ten rows with a number what is counted", 37 <= rows_["pct"] <= 43), "R750"),
@@ -1469,9 +1473,6 @@ def sentences(d: dict) -> list:
         ("2", say("In about four of ten rows with a number a known sign, CYP among them, stands in the row or in the "
                   "heading over it",
                   37 <= rows_["pct"] <= 43), "R750, R757"),
-        ("2", say("in Linear B it does so in half of the cases.†",
-                  0.45 < k["tried_on_linear_b"]["the_good_goes_on"][0] / k["tried_on_linear_b"]["the_good_goes_on"][1]
-                  < 0.55), "R759"),
         ("2", say("In about one of seven stands a sign that is not understood, such as \\*304 or DI; the others have "
                   "only a word or the bare number, or a broken sign", 13.5 <= rows_["a_sign_not_understood_pct"] <= 15.5
                   and rows_["before_the_number_in_the_others"]["a sign of the syllabary"] > 50), "R757"),
@@ -1486,6 +1487,16 @@ def sentences(d: dict) -> list:
         ("2", say(f"Of the {unnamed['rows']} rows without a known sign {unnamed['with_a_fraction']} have a fraction, "
                   "and most of these probably hold something measured.†",
                   unnamed["of_these_could_be_counted"] < unnamed["with_a_fraction"] / 3), "R755, R757"),
+        ("2", say("Below a sign for measured goods {} of {} have one, ".format(*beneath["measured"])
+                  + f"below people and animals {word(beneath['people_and_animals'][0])} of "
+                  f"{beneath['people_and_animals'][1]} (p below 0.001).†", beneath["p"] < 0.001), "R780"),
+        ("2", say("So the sign above probably still tells the kind of thing, measured or counted, in two more rows of "
+                  "ten, as Packard, Younger and Montecchi held", beneath["kind_goes_on"][1] > 0 and 0.17 < (
+                      beneath["measured"][1] + beneath["people_and_animals"][1]) / rows_["rows_with_a_number"] < 0.23),
+         "R780"),
+        ("2", say("That it is the same good is not shown; in Linear B it is in half of the cases.†",
+                  beneath["same_good"][1] < 0 and 0.45 < k["tried_on_linear_b"]["the_good_goes_on"][0]
+                  / k["tried_on_linear_b"]["the_good_goes_on"][1] < 0.55), "R759, R780"),
         ("2", say("On four tablets of Haghia Triada small amounts of CYP, figs and, where the sign is preserved, wine "
                   "follow the total of a list of people, on two of them after the word SA-RA₂.†",
                   sorted(d["people_and_food"]["followed_by_food"]) == ["HT100", "HT27a", "HT89", "HT94a"]

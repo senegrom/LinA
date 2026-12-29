@@ -27,7 +27,7 @@ MONTHS = {"September", "October", "December"}
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
                       r"|22 December|of 25 (?:and 26 |to 2[789] )?December(?: 2026)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 778|[Ss]ection \d"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 780|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -623,6 +623,10 @@ class ShortPaper(unittest.TestCase):
                  ("committed/names_at_knossos/pairs/others", ["A", "B", "C", "D", "E", "F", "G"], "stand at Knossos with"),
                  ("committed/names_at_knossos/names/in_r", 5, "are persons there"),
                  ("committed/names_at_knossos/languages, spelled by a reviewer", {"all": 0.8}, "only a lead"),
+                 ("committed/below_a_sign/p", 0.004, "Below a sign for measured goods"),
+                 ("committed/below_a_sign/kind_goes_on", [0.4, -0.1, 0.9], "still tells the kind of thing"),
+                 ("committed/below_a_sign/measured", [30, 60], "in two more rows of ten"),
+                 ("committed/below_a_sign/same_good", [0.7, 0.2, 1.2], "That it is the same good is not shown"),
                  ("committed/round_numbers/without_the_doubtful_one", [3, "NOT_THE_RULE"], "up to half of such lists"),
                  ("committed/again/names_by_list/second, as_printed/p", 0.02, "hardly ever do so as clearly"),
                  ("committed/again/favourite_last_vowel/as_much_or_more", 30, "need not be unusual"),

@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r778` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r780` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1874,6 +1874,10 @@ words are shuffled; it does not read the order of Linear A's words. `--local` ma
 `r778_names_at_knossos.py` (post hoc) asks whether words of the accounts come back at Knossos with *-o* in place of
 their last vowel, and how often a group as striking as the nine words in *r* comes by chance; `--local` makes the counts
 of the 106 other languages (`LINA_NORTHEURALEX`).
+
+`r780_how_far_a_sign_reaches.py` (post hoc) asks by the fractions whether a sign for goods still holds for the rows
+below it that have none: for the kind of thing (measured or counted) probably yes, for the very good that is not
+shown. `--local` makes the rates of Linear B (`LINA_LINEARB_JS`).
 
 ## Cretan Hieroglyphic legacy guard
 
