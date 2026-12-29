@@ -1135,6 +1135,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r773, after773 = report("r773/round_wholes.json"), report("r773/after_the_run.json")
     r774, after774 = report("r774/phaistos_disk.json"), report("r774/after_the_run.json")
     r776, r778 = report("r776/recounted.json"), report("r778/names_at_knossos.json")
+    r777 = report("r777/standing_round.json")["either way"]
     knossos, pylos = ([round(100 * r[q]) for q in "WC"]
                       for r in report("r772/known_cases.json")["long_tablets"]["rows"])
     r763 = regions["known_cases"]
@@ -1225,6 +1226,8 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
         "hands_and_goods": {"sentence": r772["in_the_paper"], "label": r772["decides"]["label"],
                             "knossos": knossos, "pylos": pylos, "small_and_large_hands": [
                                 x["E"] for x in after772["small_and_large"]["the agreed hands"].values()]},
+        "on_one_circle": [round(r777[q]["one entry set aside"]) for q in (
+            "their sides, HT 85a and 85b as one list", "their fourteen sides")],
         "names_at_knossos": {q: r778[q] for q in ("pairs", "by_chance", "names", "looks")},
         "recounted": {q: r776[q] for q in ("by_size", "known_places")} | {
             "in_linear_b": r776["linear_b"]["places"]},
@@ -1706,7 +1709,7 @@ def sentences(d: dict) -> list:
                   f"as DI-DE-RU and *di-de-ro*, where chance gives {word(round(ro['by_chance']['beginnings kept'][0]))}; "
                   "the other consonants show nothing.†", "DI-DE-RU" in ro["pairs"]["in_r"]
                   and len(ro["pairs"]["others"]) < ro["by_chance"]["beginnings kept"][1]), "R778"),
-        ("4", say("Seven of the nine are men there", (ro["names"]["in_r"], len(ro["pairs"]["in_r"])) == (7, 9)), "R778"),
+        ("4", say("Seven of the nine are persons there", (ro["names"]["in_r"], len(ro["pairs"]["in_r"])) == (7, 9)), "R778"),
         ("4", say("so that this is only a lead (p = {:.3f} to {:.2f})".format(*free), free[1] > 0.01), "R778"),
         ("4", say(f"{word(len(exact['whole']))} of the {word(len(both['found']))} stand in the accounts "
                   "and among the names of Linear B; about "
@@ -1847,6 +1850,8 @@ def sentences(d: dict) -> list:
                   "number of the entries: those under KI-RO, for Uchitel and Montecchi lists of missing people.†",
                   [y[0] for y in ones["lists"] if y[1] != HT] == ["PH(?)31a"]
                   and [y[0] for y in ones["lists"] if y[4]] == ones["closed_with_the_number_of_the_entries"]), "R757"),
+        ("5", "with each list shuffled a circle fits as well in {} to {} of 100 cases: too few lists to decide.†".format(
+            *k["on_one_circle"]), "R777"),
         ("5", "The first tells few signs even in Linear B's much longer list", "R752"),
         ("5", say("Early and late tablets differ above all in one sign, \\*180, which stands only on early ones, in "
                   "two rooms", len(k["dates"]["rooms"]) == 2 and not k["dates"]["late_with_it"]

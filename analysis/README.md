@@ -1867,6 +1867,10 @@ cases again in about three quarters of an hour and needs `LINA_R770_LISTS`, `LIN
 in a list, and how many words of the accounts are Cretan places that the tablets of Knossos name; `--local` makes the
 known cases in Linear B (`LINA_LINEARB_JS`, `LINA_R772_DAMOS`).
 
+`r777_standing_round.py` (post hoc) asks how often one circle fits lists like those of B. Davis and M. Valério if their
+words are shuffled; it does not read the order of Linear A's words. `--local` makes the known cases of Linear B
+(`LINA_LINEARB_JS`).
+
 `r778_names_at_knossos.py` (post hoc) asks whether words of the accounts come back at Knossos with *-o* in place of
 their last vowel, and how often a group as striking as the nine words in *r* comes by chance; `--local` makes the counts
 of the 106 other languages (`LINA_NORTHEURALEX`).

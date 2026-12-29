@@ -94,6 +94,7 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **Schrijver, P.** "Fractions and food rations in Linear A." *Kadmos* 53 (2014), pp. 1–44. DOI 10.1515/kadmos-2014-0001.
 - **Nakassis, D. and Pluta, K.** "Linear A and Multidimensional Scaling." In K. Polinger Foster and R. Laffineur (eds.), *Metron. Measuring the Aegean Bronze Age*. Aegaeum 24. Liège and Austin, 2003, pp. 335–342. (The words that tablets of Haghia Triada share, two by two.)
 - **Uchitel, A.** "HT 94." *Minos* 37–38 (2002–2003), pp. 81–88. (The tablets with people and food; the lists under KI-RO.)
+- **Davis, B. and Valério, M.** "Names and Designations of People in Linear A: A Contextual Study of Tablets HT 85 and 117." In B. Davis and R. Laffineur (eds.), *Νεώτερος* (as above, 2020), pp. 23–31. (Not at hand; their circle of nineteen words after Patel: R777.)
 - **Krawiec, A.** "Linear A fractions. New values, new views." *Pasiphae* 20 (2026), pp. 353–390. (New values for D, A and K. Only its first page was at hand.)
 - **Salgarella, E., Bellinato, L. and Ferrara, S.** "On Aegean spices: decipherment prospects on Linear A and B spice-related signs." *Kadmos* 64 (2025), pp. 29–44. DOI 10.1515/kadmos-2025-0002. (Open access, CC BY 4.0. A sign made of two parts that stands only on HT 33, with 100 units, may mean the root of a spice plant, as a like sign of Linear B may on three tablets of Pylos: "compelling, if speculative". Our reading of the tablet agrees with theirs.)
 
@@ -116,6 +117,7 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **KLaci.** *decipher* (23 and 24 December 2026), [github.com/KLaci/decipher](https://github.com/KLaci/decipher). (The bar of Davis 2018 on word lists of 116 languages: R774; pairs like PA-RA-NE and A-PA-RA-NE in 93: R776.)
 - **Michailidis, P.** *The Phaistos Disc: What Can Be Measured in a Text That Cannot Be Read*. Report (21 December 2026). DOI 10.5281/zenodo.25486449. (R774.)
 - **Papanikolaou, C.** *Linear A: reading-route gates and power audits* (17 September 2026). DOI 10.5281/zenodo.22806889. (Greek is not recognised in the accounts of Knossos by its common words: R776.)
+- **Patel, Z.** *The nineteen names* (21 December 2026), [github.com/Kapersky1337/nineteen-names](https://github.com/Kapersky1337/nineteen-names). (How many circles fit the lists of Davis and Valério 2020: R777.)
 - **Shandrokha, S.** *A Reproducible Multi-Language Statistical Test of Phonetic Readings for the Phaistos Disc*. Preprint, version 3 (16 August 2026). DOI 10.5281/zenodo.21965571. (Section 3.7 tries the test of Davis 2018 with other look-alikes: R774.)
 - **Šimerda, F.** *Do the anchors of Davis's Phaistos Disk syllabary beat a permutation null? Code and results* (7 December 2026). DOI 10.5281/zenodo.24910158. (The article itself is not in the deposit. It counts the test of 2018 with and without the two readings that were given up: R774.)
 - **Tsipopoulou, M. and Hallager, E.** "Inscriptions with Hieroglyphs and Linear A from Petras, Siteia." *Studi Micenei ed Egeo-Anatolici* 37 (1996), pp. 7–46. (The first edition of PE 1 and PE 2; read whole in R743.)

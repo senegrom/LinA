@@ -21,7 +21,7 @@ PAPER = ROOT / "PAPER.md"
 HEADLINE = "The accounts can be followed; most words cannot be read"
 LOST = "\U0001076B"                                                  # the digital text's mark for a lost sign
 # a work named in the text, with its year: "(Davis 2013)", "Steele and Meißner (2017)", "D. W. Packard (1974)"
-CITED = re.compile(r"\b([A-Z][a-zß]+)(?: and (?:others|[A-Z][a-zß]+))? \(?((?:19|20)\d\d)\b")
+CITED = re.compile(r"\b([A-Z][a-zßé]+)(?: and (?:others|[A-Z][a-zßé]+))? \(?((?:19|20)\d\d)\b")
 MONTHS = {"September", "October", "December"}
 # what looks like a count in the paper's text and is none: tablets, signs, rounds, dates, works, sections
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
@@ -145,7 +145,7 @@ class ShortPaper(unittest.TestCase):
             ("Packard", "1974"), ("Palaima", "1994"),
             ("Palmer", "1995"), ("Pluta", "2003"), ("Pope", "1960"), ("Schoep", "1999"), ("Schoep", "2002"), ("Schoep", "2025"),
             ("Steele", "2017"), ("Tsipopoulou", "1996"), ("Tsirkas", "2026"), ("Uchitel", "2003"),
-            ("Vrancianu", "2026"),
+            ("Valério", "2020"), ("Vrancianu", "2026"),
             ("Weingarten", "1987"), ("Zolden", "2026")])
         for name, year in cited | {("Duhoux", "2020"), ("Davis", "2026")}:     # an entry's first author, with the year
             many = 2 if (name, year) in {("Davis", "2026"), ("Correll", "2026")} else 1    # two works of one year
@@ -621,7 +621,7 @@ class ShortPaper(unittest.TestCase):
                  ("committed/recounted/in_linear_b/middle 95 of 100", [15, 44], "of the accounts are"),
                  ("committed/recounted/known_places/words of the accounts", 90, "is such a name"),
                  ("committed/names_at_knossos/pairs/others", ["A", "B", "C", "D", "E", "F", "G"], "stand at Knossos with"),
-                 ("committed/names_at_knossos/names/in_r", 5, "are men there"),
+                 ("committed/names_at_knossos/names/in_r", 5, "are persons there"),
                  ("committed/names_at_knossos/looks/and names or not", [0.0015, 0.4], "only a lead"),
                  ("committed/round_numbers/by_chance", 4.4, "whose end is clear in print"),
                  ("committed/round_numbers/off", ["one less"], "off from their lists"),

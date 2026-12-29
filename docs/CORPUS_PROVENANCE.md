@@ -391,7 +391,8 @@ of these is committed, and without them the committed reports stand and the
 tests that need them skip. R748, R751, R757, R761, R763, R765 to R767, R770 and R778 read the words of
 other languages in NorthEuraLex 0.9 (`LINA_NORTHEURALEX`), R754 five word lists of
 T. di Mino's kaphtor (`LINA_LEXICA`), R749 Younger's page of 2023
-(`LINA_R736_INPUTS`), and R747, R760, R761, R765, R767, R768, R772, R773 and R776 the digital texts of linearb.xyz
+(`LINA_R736_INPUTS`), and R747, R760, R761, R765, R767, R768, R772, R773, R776 and R777 the digital texts of
+linearb.xyz
 (`LINA_LINEARB_JS`). R772 has hands, find places and signs for goods of Linear B from DAMOS, Oslo, and R773 its doubtful digits (`LINA_R772_DAMOS`). R763 makes its lists of old names of places from the gazetteer
 Pleiades (`LINA_PLEIADES`); the lists are committed. R765 has lists of words of other
 languages in `reports/r765/`; those that serve only as trials, there, in R766 and in

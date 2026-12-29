@@ -9,7 +9,7 @@
 - 25 name no work that can be checked: web sites, files at academia.edu, and placeholders;
 - in the other 159 no mistake has been found, but page numbers, ISBNs and the remarks in brackets have not all been checked.
 
-81 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
+82 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
 
 The list is ordered by subjects: corpora, decipherment attempts old and new, single questions, the languages of the ancient Mediterranean that have been compared, methods, and archaeology. Some works stand under more than one subject.
 
@@ -418,6 +418,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **KLaci** (2026). *decipher*. 23 and 24 December 2026. github.com/KLaci/decipher.
 - **Michailidis, Petros** (2026). *The Phaistos Disc: What Can Be Measured in a Text That Cannot Be Read*. Report, 21 December 2026. DOI: 10.5281/zenodo.25486449.
 - **Papanikolaou, C.** (2026). *Linear A: Reading-Route Gates and Power Audits*. 17 September 2026. DOI: 10.5281/zenodo.22806889.
+- **Patel, Z.** (2026). *The Nineteen Names*. 21 December 2026. github.com/Kapersky1337/nineteen-names.
 - **Shandrokha, Shiarhei** (2026). *A Reproducible Multi-Language Statistical Test of Phonetic Readings for the Phaistos Disc*. Preprint, version 3, 16 August 2026. DOI: 10.5281/zenodo.21965571.
 - **Šimerda, Filip** (2026). *Do the Anchors of Davis's Phaistos Disk Syllabary Beat a Permutation Null? Code and Results*. 7 December 2026. DOI: 10.5281/zenodo.24910158.
 - **Zolden** (2026). *Structure without Reading: A Reproducible Statistical Framework for Linear A*. Preprint, version 1.8 (July 2026). URL: https://github.com/Zolden/DecipherLinearA. Also in the deposit by Zolden and Claude (Anthropic), *Linear A: a reproducible statistical framework* (version 1.5). DOI: 10.5281/zenodo.21262274
@@ -604,7 +605,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 
 - **Citation format**: This bibliography follows a hybrid Chicago/SBL style, with year in parentheses after the author name, full title, and venue with pagination where known.
 - **DOI/URL**: Provided where available from the cited source.
-- **Coverage**: 402 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
+- **Coverage**: 403 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
 - **Caveat**: The decipherments by Best, La Marle, Aartun, Owens, Revesz and van Soesbergen have not been accepted by most specialists of the Aegean scripts; critical reviews (Rendsburg, Younger, Duhoux) stand beside them.
 - **Date conventions**: Entry dates reflect the original year of publication; revised editions are noted parenthetically.
 - **Updates**: Several works (notably van Soesbergen's multi-volume series and Bomhard's Nostratic *Comprehensive Introduction*) are continuously revised; the latest edition known at time of compilation is cited.

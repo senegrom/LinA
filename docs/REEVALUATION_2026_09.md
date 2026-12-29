@@ -8603,10 +8603,10 @@ Knossos, where made-up words give 0.9 (Correll, 14 December): the likeness was p
 and has to be tried on other languages (done the same day: §72). (2) L. Godart and A. Sacconi (2025, after the
 abstract) take the writer of six tablets of Zakros for that of the jar ZA Zb 3, which has a word like the first of the
 formula: a sign that accounts and formula are in one language. (3) B. Davis and M. Valério (2020) have nineteen words
-of the lists in one circular order, and nobody has asked what chance would give. (4) Goods of one hand are as alike in
-two rooms as in one (IMBaron), which could part "a field of one's own" from "one occasion" (§68). (5) New texts: SigLA
-has grown to 827 entries since our copy, most of the new ones after the supplement of 2024, and A. Catino's register
-(CC BY 4.0) has the editors' marks of doubt that our text lacks.
+of the lists in one circular order, and nobody has asked what chance would give (done the same day: §73). (4) Goods of
+one hand are as alike in two rooms as in one (IMBaron), which could part "a field of one's own" from "one occasion"
+(§68). (5) New texts: SigLA has grown to 827 entries since our copy, most of the new ones after the supplement of 2024,
+and A. Catino's register (CC BY 4.0) has the editors' marks of doubt that our text lacks.
 
 **What the projects agree on.** Linear B's sounds hold roughly for Linear A; KU-RO closes lists with their sum; the
 formula keeps one order; the words do not end like Linear B's; no language can be recognised. Nearly all of this stood
@@ -8672,8 +8672,8 @@ as striking a group:
 column.)
 
 **What speaks for it.** All nine words are clear in print at least once, with a number, a divider or a line end on both
-sides (`reports/r778/nine_words.tsv`). Both digital lists of Linear B have all nine; seven are names of men, for 2.3 by
-chance (p 0.003 unpicked).
+sides (`reports/r778/nine_words.tsv`). Both digital lists of Linear B have all nine; seven are names of persons, six of
+them surely men, for 2.3 by chance (p 0.003 unpicked).
 
 **What speaks against it.**
 
@@ -8711,7 +8711,73 @@ is an ending or only another vowel, nor that the accounts name persons only, and
 are too few. Of ten new words in *-re* or *-ru* four would show it (p 0.005), but new texts have to bring them.
 
 **If one sentence is to be quoted from here,** it is this: Seven words in the accounts of Linear A look, but for the
-last vowel, like names of men on the later Greek tablets of Knossos; two or three such likenesses would come by chance,
-so a few names may have lived on, but this neither reads the script nor tells its language.
+last vowel, like names of persons on the later Greek tablets of Knossos; two or three such likenesses would come by
+chance, so a few names may have lived on, but this neither reads the script nor tells its language.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
+## 73. Do nineteen words of the lists stand on one circle? (R777, counted afterwards)
+
+B. Davis and M. Valério (2020) see an order in the lists of Haghia Triada. Nineteen words that come back in them stand
+on one circle: every list begins somewhere on it, follows it forwards or backwards, and leaves out what it does not
+need. It is an ingenious proposal; if it holds, the lists follow something that was there before them, a route or a
+roster. We asked how often a circle would fit if there were none. The answer in short: too often to tell. If the words
+are shuffled inside every list, one circle still fits all fourteen lists in 11 of 100 cases, and in 56 if one word may
+be set aside, as it is in the proposal. So these lists can neither show the circle nor rule it out.
+
+**Who said what before.** G. M. Facchetti (1996) proposed a fixed order, which A. Uchitel doubts for Crete (2003, 82,
+note 4). Z. Patel (*The nineteen names*, 21 December 2026) found that 2,317,926 circles fit the lists of Davis and
+Valério, and that theirs has the fewest gaps. N. Correll (14 December 2026) tried a straight order: two words that
+recur together keep theirs in 52 of 109 cases, as by chance. What chance gives for a circle nobody seems to have
+asked. The articles of 1996 and 2020 were not at hand; the table of 2020 is used after Z. Patel and should be checked.
+
+**Why four words are needed.** Two words fit every circle. So do three, if a list may run either way (three of the
+fourteen run backwards, says Patel: HT 6b, 10a and 13). Four words can stand on such a circle in three ways, five in
+12, six in 60. So two lists test it only if they have four words in common, and four agree by chance in one of three
+cases. The fourteen lists have two such pairs, and 1/3 of 1/3 is 11 of 100. That needs no computer. For one word set
+aside the lists were shuffled 100,000 times (`analysis/r777_standing_round.py`, `reports/r777/`).
+
+| lists | pairs with four common words or more | chance | of 100 | one word set aside |
+|---|---|---:|---:|---:|
+| fourteen sides of tablets, after Patel | HT 85a/122a, 9a/9b: four each | 1/9 | 11 | 56 |
+| the same, HT 85a and 85b as one list | HT 85/10a, 85/13, 9a/9b: four each; 85/122a: five | 1/324 | 0.3 | 8 |
+| whole tablets, chosen by a rule | HT 85/10, 85/122: four each | 1/9 | 11 | 88 |
+| the same with HT 86 | HT 85/10, 85/122: four each; 86/95: five | 1/108 | 0.9 | 17 |
+| by the rule, with joined spellings | HT 85/10, 85/13: four each; 85/122: five | 1/108 | 0.9 | 23 |
+
+(The rule: a word counts if it is whole and the only word of a row with a number; 47 words on 46 tablets come back. HT
+86 shares five words with HT 95, and one may be a copy.)
+
+**The best case for the proposal** is the second line. With the two sides of HT 85 as one list four pairs have to
+agree; chance gives that in 0.3 of 100 cases, and by Patel's account they do. That is worth remembering. But the
+circle was made from these very lists, which cannot test it, and two of the four pairs rest on spellings that Davis
+and Valério join, such as TE-KI and TE-KE; by exact ones it is 11 of 100 again. New tablets would be a real test.
+
+**What would be seen.** We cut lists with the words of those tablets (by the rule) out of made-up circles and put some
+entries in a wrong place. In so many of 100 cases they can be told from chance (p < 0.01):
+
+| of 100 entries out of place | 0 | 5 | 10 | 20 | 30 |
+|---|---:|---:|---:|---:|---:|
+| a circle, all lists in one direction | 100 | 53 | 29 | 9 | 3 |
+| a straight order, HT 86 counted too | 100 | 98 | 87 | 49 | 21 |
+
+A straight order would show, and Correll's count speaks against one. A circle in one direction would show only without
+a slip: a perfect fit comes in 0.7 of 100 shuffles, one with a slip at most in 18 of 100, and in Davis and Valério's
+table there is one (HT 10a runs against HT 85). A circle run either way cannot show at all: at best its p is 0.11.
+
+**The known case.** The towns of Pylos are named in one order, and lists as few as these show it: 9 tablets with 11
+towns can test a circle, one fits without a slip, and 50 of 52 pairs of towns keep their straight order. Persons keep
+one there only where a text was copied or a roster used again: 110 of 139 triples of names go the same way round in
+two lists, by chance half, but 51 of 51 in a land register and its draft, 20 of 20 in one roster, and 37 of 66 in the
+lists of smiths. At Knossos no lists can be tried.
+
+**What it says, and what not.** Not that Davis and Valério are wrong: lists as short as these often allow a circle,
+and one that fits is no evidence yet. An order, if one is found some day, would not tell persons from places, since
+both have one at Pylos. We have not counted in what order the words stand on the tablets, not even for the pairs in
+the table: whatever it is, it could not decide the question.
+
+**If one sentence is to be quoted from here,** it is this: B. Davis and M. Valério may be right that nineteen words of
+the lists of Haghia Triada stand on one circle, but the lists are too few to tell: with their words shuffled a circle
+fits as well in 8 to 56 of 100 cases.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
