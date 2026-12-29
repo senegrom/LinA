@@ -155,6 +155,8 @@ class TheDocuments(Base):
                     ("and the place: all, Knossos, elsewhere", "and the place"),
                     ("and names or not, there alone or there as well", "and names or not"))),
                 f"{d['beginnings that stand before -ro']['Knossos'][0]} words begin like a Knossos word in *-ro*",
+                "as well and has {}, {}, {} and {} in the last column".format(
+                    *d["languages, spelled by a reviewer"].values()),
                 f"for {d['names']['by_chance']} by chance (p {d['names']['p']}",
                 f"All consonants together have ten pairs for {d['all_consonants']['by_chance']}",
                 "some {} more".format(d["all_consonants"]["more_pairs_at_the_rate_of_r"]),

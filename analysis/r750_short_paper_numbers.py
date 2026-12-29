@@ -1228,7 +1228,8 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
                                 x["E"] for x in after772["small_and_large"]["the agreed hands"].values()]},
         "on_one_circle": [round(r777[q]["one entry set aside"]) for q in (
             "their sides, HT 85a and 85b as one list", "their fourteen sides")],
-        "names_at_knossos": {q: r778[q] for q in ("pairs", "by_chance", "names", "looks")},
+        "names_at_knossos": {q: r778[q] for q in ("pairs", "by_chance", "names", "looks",
+                                                  "languages, spelled by a reviewer")},
         "recounted": {q: r776[q] for q in ("by_size", "known_places")} | {
             "in_linear_b": r776["linear_b"]["places"]},
         "phaistos_disk": {"sentence": r774["in_the_paper"], "lost": after774["one_pair"]["lost"],
@@ -1238,10 +1239,8 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
         "round_numbers": {"sentences": [r773["texts"][f"{q}_in_the_paper"] for q in ("first", "second")],
                           "lists": r773["first"]["lists"],
                           "still_allowed_of_100": after773["first"]["main_rule"]["still_allowed_of_100"],
-                          "clear_totals": [after773["totals"]["all_with_a_clear_end"][q] for q in ("round", "totals")],
-                          "by_chance": after773["totals"]["all_with_a_clear_end"]["fairer"]["by_chance"],
-                          "p": after773["totals"]["all_with_a_clear_end"]["fairer"]["p"],
-                          "off": sorted(after773["totals"]["round_and_off"].values())},
+                          "without_the_doubtful_one": [after773["first"]["without_KH7b"][q]
+                                                       for q in ("lists", "label")]},
         "fractions_by_goods": {"p": r768["linear_a"]["dry_and_liquid"]["all"]["p"], "found_in_linear_b": [
             v["found_of_100"]["as they are"] for v in r768["linear_b"].values()]},
         "later_stage_found": {q: [min(v), max(v)] for q, v in {
@@ -1361,7 +1360,7 @@ def sentences(d: dict) -> list:
     linear_a, alone = samples["Linear A's accounts (R761, registered)"], knossos["by_the_consonants_alone"]
     by_size, named, there = (k["recounted"][q] for q in ("by_size", "known_places", "in_linear_b"))
     ro = k["names_at_knossos"]
-    free = [ro["looks"][q][1] / 100 for q in ("the consonant", "and names or not")]
+    free = [ro["looks"]["the consonant"][1] / 100, max(ro["languages, spelled by a reviewer"].values()) / 100]
     return [
         ("Summary", say("in about four of ten rows with a number what is counted", 37 <= rows_["pct"] <= 43), "R750"),
         ("Summary", say("On the tablets about two in three of the undamaged signs and words are numbers, signs for "
@@ -1447,12 +1446,12 @@ def sentences(d: dict) -> list:
                   and x["HT 30, the goods after KI-RO with both amounts"][1]), "R757"),
         ("2", say("stands beside three of the four words with "
                   f"{listed(x['HT 118, KI beside the names'])}, which with their own {listed(x['HT 118, names'][:3])} "
-                  f"makes {listed([str(int(a) + int(b)) for a, b in with_ki])} (J. T. Killen 1969, after Montecchi), "
+                  f"make {listed([str(int(a) + int(b)) for a, b in with_ki])} (J. T. Killen 1969, after Montecchi), "
                   f"and beside the total with {x['HT 118, KU-RO and KI after it'][1]}, the sum of the three",
                   len(x["HT 118, names"]) == 4 and all((int(a) + int(b)) % 5 == 0 for a, b in with_ki)
                   and add(x["HT 118, KI beside the names"]) == Fraction(x["HT 118, KU-RO and KI after it"][1])),
          "R757"),
-        ("2", f"On HT 118 a break follows the {x['HT 118, KU-RO and KI after it'][1]}, as one of the numbers on HT 30",
+        ("2", f"On HT 118 a break follows the {x['HT 118, KU-RO and KI after it'][1]}, on HT 30 one of the numbers",
          "R757"),
         ("2", say(f"In {hidden['design']['lists']} whole lists we could test {t1['cases']} first or last numbers. "
                   f"{word(t1['fit']).capitalize()} is the sum of the others but for a small fraction, on HT 12, as J. "
@@ -1477,8 +1476,7 @@ def sentences(d: dict) -> list:
                   "only a word or the bare number, or a broken sign", 13.5 <= rows_["a_sign_not_understood_pct"] <= 15.5
                   and rows_["before_the_number_in_the_others"]["a sign of the syllabary"] > 50), "R757"),
         ("2", say(f"people and animals nearly always come in whole numbers ({live[1]} of {live[0]} rows have a "
-                  f"fraction, {k['montecchi']['people_and_animals'][0]} of "
-                  f"{k['montecchi']['people_and_animals'][1]} by Montecchi's readings), grain, "
+                  "fraction), grain, "
                   "oil, wine, figs, olives and CYP do not "
                   f"({measured['with_a_fraction']} of "
                   f"{measured['rows']}).†", live[1] / live[0] < 0.06 < 0.3 < measured["with_a_fraction"]
@@ -1496,7 +1494,7 @@ def sentences(d: dict) -> list:
         ("2", say("fewer than one row in ten has all three.†", d["rows_with_all_three_pct"] < 10), "R757"),
         ("2", say(f"it does so in {r['word_first'][0]} of the {r['word_first'][1]} rows of tablets that have both and "
                   "no broken word (KU-RO, KI-RO and SA-RA₂ not counted as words), and outside Haghia Triada in all "
-                  f"{far[1]} ({sure[1]}, at {word(sure[2])} sites, without PH(?) 31 and PH 10).†",
+                  f"{far[1]} ({sure[1]}, at {word(sure[2])} sites, without two doubtful tablets).†",
                   sure[0] == sure[1] and far[0] == far[1] and r["not_word_first"] == ["HT88"]), "R750, R757"),
         ("2", say("the exception, HT 88, where a word follows the sign for figs",
                   r["not_word_first"] == ["HT88"] and x["HT 88, after the sign for figs"] == ["KI-KI-NA"]), "R750"),
@@ -1545,7 +1543,7 @@ def sentences(d: dict) -> list:
         ("2", "on two it equals the impressions, on a third perhaps, on two others it seems not to",      # HT Wc 3024
          "Anastasiadou 2025"),                                # and GO Wc 1; ZA Wc 2; one from Malia and one from Phaistos
         ("2", f"On {sum(roundel.values()) - roundel['other']} of {sum(roundel.values())} discs stands a sign for "
-              "goods, for an animal, for a person or for a vessel, on the others mostly a sign that is not understood",
+              "goods, animals, people or vessels, on the others mostly one that is not understood",
          "R473, R750, R757"),
         ("2", f"J, the commonest fraction sign, stands at {word(q['sites_with_j'])} of them", "R541, R750"),
         ("2", say(f"stand on {o['haghia_triada'][0]} of the {o['haghia_triada'][1]} sides of tablets with a number "
@@ -1581,7 +1579,7 @@ def sentences(d: dict) -> list:
               f"{row('nothing_known')}", "R747, R757"),
         ("3", f"The first three rows are what can be followed: {u['can_be_followed'][0]:,} of "
               f"{u['everything_written']:,} items, {u['can_be_followed'][1]}%. (It is "
-              f"{u['if_what_is_damaged_counts_too'][2]}% too if what stands beside a break is counted as well.) On the "
+              f"{u['if_what_is_damaged_counts_too'][2]}% too with what stands beside a break.) On the "
               f"tablets it is {sides['tablets'][2]}%, on nodules and other sealings "
               f"{sides['nodules and other sealings'][2]}%, on roundels {sides['roundels'][2]}%", "R747, R750, R757"),
         ("3", say(f"Most of the {u['can_be_followed'][0]:,} are numbers; without the numbers it is "
@@ -1590,9 +1588,10 @@ def sentences(d: dict) -> list:
         ("3", f"{d['fractions_among_the_numbers']['fractions']} of the numbers are fractions, and only the "
               f"{d['fractions_among_the_numbers']['j_alone']} that are J alone have a value that a total bears out",
          "R757"),
-        ("3", say("Two words are understood, KU-RO and PO-TO-KU-RO, though only one tablet bears the second out. Three "
-                  "names of places may be recognised, one of them in two forms", len(k["places_in_linear_b"]) == 3
-                  and x["PO-TO-KU-RO stands on"] == ["HT 122", "HT 131"]), "R466, R750, R757"),
+        ("3", say("Two words are understood, KU-RO and PO-TO-KU-RO, though only one tablet bears the second out.",
+                  x["PO-TO-KU-RO stands on"] == ["HT 122", "HT 131"]), "R466, R750, R757"),
+        ("4", say("Three names of three or more signs are written alike in Linear B", len(k["places_in_linear_b"]) == 3),
+         "R750, R757"),
         ("3", f"not understood are {u['words_not_read']['different']} different ones", "R747, R757"),
         # ------------------------------------------------------------------------------------------- 4, the sounds
         ("4", "five times as many parallels among the names of the Knossos tablets as with shuffled sounds (15 to 3); "
@@ -1611,8 +1610,8 @@ def sentences(d: dict) -> list:
                   f"{first['all']['all_others'][0]} of {first['all']['all_others'][1]:,}, as is to be expected of "
                   "vowels in a script whose other signs stand for a consonant with a vowel.†",
                   first["all"]["vowel_signs"] == 5), "R640, R757"),
-        ("4", say(f"On average the five do so in {first['all']['mean_share_of_the_vowels_pct']}% of their places; five "
-                  "common signs taken at random reach this in fewer than one of a thousand trials.†",
+        ("4", say("Five common signs taken at random stand there as often, on average, in fewer than one of a thousand "
+                  "trials.†",
                   first["all"]["p"] < 0.001), "R640, R757"),
         ("4", say("words that differ in one sign only, such as A-KA-RA and A-KA-RU, share the consonant of that sign "
                   f"{pairs(kept['linear_a'])} times as often as chance gives. By our line this is not quite shown "
@@ -1659,8 +1658,8 @@ def sentences(d: dict) -> list:
                   k["places_of_crete"]["the_last_sign_alone"] > 2000
                   and k["places_of_crete"]["end_in_o"]["names of the places"][1]
                   == k["places_of_crete"]["places_that_count"] + 2), "R761"),
-        ("4", say("The names of the {} places are nearer to those of Cretan places in Greek and Roman sources than to "
-                  "those of mainland Greece (distance {} against {}, p = {:.4f}).†".format(*(
+        ("4", say("These {} names are nearer to those of Cretan places in Greek and Roman sources than to mainland ones "
+                  "(distance {} against {}, p = {:.4f}).†".format(*(
                       v for x in k["places_by_region"][:1] for v in (
                           x["names"], x["distance"]["Crete"], x["distance"]["mainland of Greece"],
                           x["p"]["mainland of Greece"]))),
@@ -1688,15 +1687,14 @@ def sentences(d: dict) -> list:
                       for q in ("Greek words", "Greek names"))), "R761, R765"),
         ("4", k["two_consonants"]["sentence"], "R767"),
         ("4", say("The words may hold few or none, or write them otherwise (so D. Bourdeau and N. Correll 2026); the "
-                  "count singles out no word, since chance "
-                  f"gives {k['two_consonants']['expected']:.0f} of the {k['two_consonants']['like']}.",
+                  "count singles out no word.",
                   k["two_consonants"]["label"] == "OPEN"
                   and k["two_consonants"]["expected"] > k["two_consonants"]["like"] / 2), "R767"),
         ("4", say("With A-TI-KA, on a roundel from Zakros whose division into words is disputed, or SA-MA-DA, which "
                   "Montecchi thinks possible on HT 88, it would be "
                   f"{word(single['with A-TI-KA']['words'])} (p = {single['with A-TI-KA']['p']:.3f} and "
-                  f"{k['montecchi']['with_sa_ma_da']['p']:.3f}); without PA-I-TO, "
-                  f"whose last sign is doubtful, {word(single['without PA-I-TO']['words'])} "
+                  f"{k['montecchi']['with_sa_ma_da']['p']:.3f}); without PA-I-TO "
+                  f"{word(single['without PA-I-TO']['words'])} "
                   f"(p = {single['without PA-I-TO']['p']:.2f});†",
                   single["as_registered"]["words"] == five["linear_a"]),
          "R751, R757"),
@@ -1721,15 +1719,17 @@ def sentences(d: dict) -> list:
                   - set(again["whole_names"]["the_first_rules"]["found"]) == {"DA-I-PI-TA", "KI-DA-RO"}), "R757"),
         ("4", say("found six words where 0.7 were expected (p = 0.0002)",
                   "p=0.0002" in table_of_zolden("onomasticon_confirmatory_damos")), "Zolden 2026"),
-        ("4", say("By the first of two digital lists of names they do, and the common words of "
+        ("4", say("By either of two digital lists of names they do, and by the first the common words of "
                   f"{names['languages']} other languages hardly ever do so as clearly ({names['share_as_far_pct']}% of the "
                   "samples; R748, fixed beforehand)",
-                  names["verdict"] == "OTHER_LANGUAGES_DO_NOT_LEAN"), "R748"),
+                  names["verdict"] == "OTHER_LANGUAGES_DO_NOT_LEAN" and lists["second, as_printed"]["p"] < 0.01),
+         "R748, R757"),
         ("4", say("those found only at Knossos are not like those of Pylos by its measure, nor the other way "
                   "round.†",
                   not any(y["p_below_0.01"] for y in real.values())), "R757"),
-        ("4", say(f"if they count as other words, p is {lists['first, six_entries_moved']['p']:.2f} and not "
-                  f"{names['p'][0]}.†",
+        ("4", say(f"if they count as other words, p rises from {names['p'][0]} to "
+                  f"{lists['first, six_entries_moved']['p']:.2f}, by the second list from "
+                  f"{lists['second, as_printed']['p']:.3f} to {lists['second, six_entries_moved']['p']:.2f}.†",
                   abs(lists["first, as_printed"]["p"] - names["p"][0]) < 0.005 and mended["p"] > 0.01
                   and min(lists[f"{y}, six_entries_moved"]["p"] for y in ("first", "second")) > 0.01),
          "R704, R748, R757"),
@@ -1747,8 +1747,8 @@ def sentences(d: dict) -> list:
         ("4", say(f"no pair of vowels is preferred ({second['pairs']} pairs of words, {second['of_two_signs']} of "
                   f"them of two signs, p = {second['p']:.2f}).†", second["p"] > 0.2 and ends["vowels_p"] > 0.2
                   and second["pairs"] == ends["vowel_pairs"]), "R690, R711, R757"),
-        ("4", say("this count would have shown it in about nine of ten cases, and the preference for *a* and *o* alone "
-                  "in four to six of ten, if the vowels of the signs are those of Linear B.†",
+        ("4", say("this count would have shown it in about nine of ten cases, and Linear B's preference for *a* and *o* "
+                  "alone in four to six of ten, if the vowels of the signs are those of Linear B.†",
                   85 <= min(whole_table) and max(whole_table) <= 98 and 36 <= min(a_and_o) and max(a_and_o) <= 63),
          "R757"),
         ("4", say("So the words in the accounts do not end as the names of persons in Linear B do",
@@ -1765,17 +1765,14 @@ def sentences(d: dict) -> list:
                   f"{d['last_vowels']['linear_a_e'][3]}% of the other places in them.†",
                   24 <= d["last_vowels"]["linear_a_e"][2] <= 26 and last["linear_a"][1] == "E"
                   and last["linear_a_by_the_ratio"][1] == "E"), "R461, R510, R757"),
-        ("4", f"In {last['as_much_or_more']} of {last['languages']} other languages, written as Linear B would write "
-              "them, the last vowel stands out as much if the two shares are subtracted, in "
-              f"{last['as_much_or_more_by_the_ratio']} if they are divided.†", "R757"),
+        ("4", say(f"That need not be unusual: in {last['as_much_or_more']} of {last['languages']} other languages, spelled "
+                  "as in Linear B, one last vowel stands out as much by the difference of such shares, in "
+                  f"{last['as_much_or_more_by_the_ratio']} by their ratio.†",
+                  last["as_much_or_more"] > last["languages"] / 2), "R757"),
         *(("2", sentence, "R773") for sentence in k["round_numbers"]["sentences"]),
-        ("2", say("But by these four alone up to half of such lists may still be divided wholes.†",
-                  k["round_numbers"]["lists"] == 4 and 40 < k["round_numbers"]["still_allowed_of_100"] <= 50), "R773"),
-        ("2", say(f"Of the {k['round_numbers']['clear_totals'][1]} whole numbers of KU-RO (ten or more) whose end is "
-                  f"clear in print {word(k['round_numbers']['clear_totals'][0])} are multiples of ten, by chance two or "
-                  f"three (p = {k['round_numbers']['p']:.2f});†", 2 < k["round_numbers"]["by_chance"] < 3), "R773"),
-        ("2", say("three of these are off from their lists, by 1, 1 and 5",
-                  k["round_numbers"]["off"] == ["five less", "one less", "one more"]), "R773"),
+        ("2", say("But one of the four is doubtful, and without it this would be open; up to half of such lists may still "
+                  "be divided wholes.†", k["round_numbers"]["without_the_doubtful_one"] == [3, "OPEN"]
+                  and k["round_numbers"]["lists"] == 4 and 40 < k["round_numbers"]["still_allowed_of_100"] <= 50), "R773"),
         ("2", k["hands_and_goods"]["sentence"], "R772"),
         ("2", say("Whether each kept to certain goods is open.",
                   k["hands_and_goods"]["label"] in ("HANGS_ON_TWO_HANDS", "OPEN")), "R772"),
@@ -1792,9 +1789,9 @@ def sentences(d: dict) -> list:
         ("4", say("Linear B's own names of vessels, taken five at a time, would not be recognised as Greek in this way "
                   "either", greek_vessels["both_p_at_0.01_or_less"] == 0), "R754"),
         ("4", say("KA-PA, which heads four lists at Haghia Triada", x["KA-PA at the head of"] == 4), "R757"),
-        ("2", say("On tablets with a written total the lists run from large to small amounts (the earlier of two is the "
-                  "larger in {} of 100 pairs, on the other tablets of Haghia Triada in {}; so D. Bourdeau 2026): they "
-                  "were put in order first, from other notes.†".format(
+        ("2", say("On tablets with a written total the lists mostly run from large to small amounts (the earlier of two "
+                  "is the larger in {} of 100 pairs, on the other tablets of Haghia Triada in {}; so D. Bourdeau 2026): "
+                  "they were probably put in order first, from other notes or one survey.†".format(
                       *(by_size[q]["larger first, of 100 pairs"] for q in ("with a written total", "without"))),
                   by_size["with a written total"]["p"] < 0.01 and by_size["the same by tablets"]["p"] < 0.01
                   and by_size["without"]["p"] > 0.1), "R776"),
@@ -1827,7 +1824,8 @@ def sentences(d: dict) -> list:
         ("5", k["beginnings_and_ends"]["sentence"].removeprefix("; "), "R770"),
         ("5", k["phaistos_disk"]["sentence"], "R774"),
         ("5", say("But the test hangs on two readings of Linear A that, as Davis notes, the supplement of 2024 gave up; "
-                  "without them it decides nothing.†", k["phaistos_disk"]["words"] == ["for", "neither", "neither"]
+                  "without them it decides nothing.† The 94% are the Disk's pairs of signs found in Linear A once its "
+                  "unread signs were matched to fit", k["phaistos_disk"]["words"] == ["for", "neither", "neither"]
                   and k["phaistos_disk"]["lost"] == ["ma-ra2", "ti-ra2"]), "R774"),
         ("5", say("Prefixes, articles or frequent name parts would explain it.",
                   k["beginnings_and_ends"]["label"] in ("OPEN", "FEW_BEGINNINGS") and k["beginnings_and_ends"]["E"] > 0),

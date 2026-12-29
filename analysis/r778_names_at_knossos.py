@@ -58,6 +58,10 @@ KINDS = {                                                      # ten kinds of ta
     "no names, Knossos": lambda where, name: not name and HERE in where}
 LOOKS = {"the consonant": ((HERE,), "O"), "and the last vowel in Linear B": ((HERE,), VOWELS),
          "and the place": (("all", HERE, THERE), VOWELS), "and names or not": (tuple(KINDS), VOWELS)}
+# the same share as in languages(), by a reviewer who spelled the 106 languages in a way of their own (30 lists each, 29
+# December 2026); that spelling is not made again here
+SPELLED_ANEW = {"the consonant": 1.3, "and the last vowel in Linear B": 4.2, "and the place": 2.9,
+                "and names or not": 4.1}
 NO_ENTRY = {"KU-RO", "PO-TO-KU-RO", "KI-RO", "KU-RA"}
 # words that stand only on finds which D. W. Packard's book of 1974 did not yet have
 LATER = re.compile(r"ZA\d|ZA[WZ]|KH|PE|ARKH|SY|IO|THE|VRY|LACH|GO|POR|KY|SAM|MIL|TEL|PYR|SKO|MO|KNZg5")
@@ -400,6 +404,7 @@ def build(of_languages: dict | None) -> dict:
         "context": context(corpus, words, nine),
         "chance_of_each_pair_in_100": {w: round(100 * single[f"{w[:-1]}O"], 1) for w in nine},
         "looks": looks(words, targets, factor, rng), "languages": of_languages,
+        "languages, spelled by a reviewer": SPELLED_ANEW,
         "new_words": {"in -RE and -RU": len(new), "chance_of_one": round(chance_of_a_word, 3),
                       "four_of_ten_by_chance": round(binomial(10, 4, chance_of_a_word), 3),
                       "two_signs_in_r": sum(w.count("-") == 1 and cut(w)[1] == "R" and w[-1] != "O"
@@ -438,7 +443,8 @@ def results_lines(d: dict) -> list:
         f"   names alone, in r: {n['in_r']} for {n['by_chance']} (p {n['p']})", "",
         "IF THE GROUP IS PICKED FREELY: of 100 lists so many have as striking a group",
         *(f"   {k}: made-up lists {d['looks'][k][1]}, {g['languages']} languages {g['as_small'][k]} (families alike "
-          f"{g['as_small, families alike'][k]}); Linear A's least p {d['looks'][k][0]}" for k in LOOKS), "",
+          f"{g['as_small, families alike'][k]}), spelled by a reviewer {SPELLED_ANEW[k]}; Linear A's least p "
+          f"{d['looks'][k][0]}" for k in LOOKS), "",
         "BESIDE IT",
         "   beginnings that Knossos has before -ro: {}, by single signs {}; elsewhere {}, by single signs {}".format(
             *(x for place in (HERE, THERE) for x in d["beginnings that stand before -ro"][place])),

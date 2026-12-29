@@ -560,7 +560,8 @@ class TheDocuments(Base):
     def test_the_condition_stands_with_the_sentence_on_greek(self):
         """Wherever it is said that Linear A's accounts are not Greek ones like those of Knossos."""
         for name, words in {
-                "PAPER.md": "So with Linear B's sounds these are not Greek ones like those of Knossos, even if *e*",
+                "PAPER.md": "So Linear A's accounts, read with Linear B's sounds, are not Greek ones like those of Knossos, "
+                            "even if *e*",
                 "STATE.md": "no accounts in Greek like those of Knossos, if its signs have the sounds of Linear B. By "
                             "all that is counted this hangs on *e* and *o*",
                 "FINDINGS.md": "not accounts in Greek like those of Knossos, if its consonants have the sounds of "
