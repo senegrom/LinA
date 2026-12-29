@@ -9,7 +9,7 @@
 - 25 name no work that can be checked: web sites, files at academia.edu, and placeholders;
 - in the other 159 no mistake has been found, but page numbers, ISBNs and the remarks in brackets have not all been checked.
 
-82 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
+83 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
 
 The list is ordered by subjects: corpora, decipherment attempts old and new, single questions, the languages of the ancient Mediterranean that have been compared, methods, and archaeology. Some works stand under more than one subject.
 
@@ -413,6 +413,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Frostbyrne** (2026). *Linear A, Tested*. 7 December 2026, version 1.0.4 of 18 December. DOI: 10.5281/zenodo.24943390.
 - **Goi, G.** (2026). *What Would It Take to Decipher Linear A? A Simulation on Linear B*. 6 December 2026. DOI: 10.5281/zenodo.24895701.
 - **Goi, G.** (2026). *How Rarely Does Linear A Name Places? A Quantitative Comparison with Linear B Archives*. Version 2, 10 December 2026. DOI: 10.5281/zenodo.25055744.
+- **Goi, G.** (2026). *Same-Vowel Adjacent Syllables in Linear A: A Permutation Test*. Version 2, 22 December 2026. DOI: 10.5281/zenodo.25558310.
 - **Howe, R.** (2026). *linear-a-b*. 12 September 2026. github.com/ruhowe/linear-a-b.
 - **IMBaron** (2026). *linear-a-research*. 8 December 2026. github.com/IMBaron/linear-a-research.
 - **KLaci** (2026). *decipher*. 23 and 24 December 2026. github.com/KLaci/decipher.
@@ -605,7 +606,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 
 - **Citation format**: This bibliography follows a hybrid Chicago/SBL style, with year in parentheses after the author name, full title, and venue with pagination where known.
 - **DOI/URL**: Provided where available from the cited source.
-- **Coverage**: 403 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
+- **Coverage**: 404 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
 - **Caveat**: The decipherments by Best, La Marle, Aartun, Owens, Revesz and van Soesbergen have not been accepted by most specialists of the Aegean scripts; critical reviews (Rendsburg, Younger, Duhoux) stand beside them.
 - **Date conventions**: Entry dates reflect the original year of publication; revised editions are noted parenthetically.
 - **Updates**: Several works (notably van Soesbergen's multi-volume series and Bomhard's Nostratic *Comprehensive Introduction*) are continuously revised; the latest edition known at time of compilation is cited.

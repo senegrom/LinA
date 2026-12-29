@@ -8620,6 +8620,13 @@ M. Facchetti (1996), B. Davis and M. Valério (2020), A. Krawiec's article on th
 new values for D, A and K) and most articles of *Pasiphae* are known by their first pages or through others. None of
 the projects has been written to.
 
+**Tried and given up** (29 December). Do the words that come back keep the size of their amounts from list to list, as
+the districts of Pylos do for wine, pigs and tax, and the receivers of barley at Thebes? That would tell fixed dues or
+rations from amounts that change with the occasion. Correll had asked it of ten pairs of sides and left it open (p =
+0.05). A design was made and reviewed, and the test was not run: only 14 pairs of lists set a word beside the same
+goods, and the towns of Pylos themselves, on lists as few and as short as Linear A's, would look as if they kept
+nothing in 54 of 100 samples. Nothing of this was counted on Linear A.
+
 *Nothing here gives a value to a sign or a meaning to a word.*
 
 ## 72. Do names of the accounts come back at Knossos with a Greek ending? (R778, counted afterwards)
