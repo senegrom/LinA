@@ -616,6 +616,8 @@ class ShortPaper(unittest.TestCase):
                  ("committed/round_numbers/still_allowed_of_100", 80, "up to half of such lists"),
                  ("committed/phaistos_disk/words", ["for", "for", "neither"], "the test hangs on two readings"),
                  ("committed/phaistos_disk/lost", ["ma-ra2"], "the test hangs on two readings"),
+                 ("committed/signs_beside_a_sign/8", [79, 50], "A fourth, by the signs beside them"),
+                 ("committed/signs_beside_a_sign/8", [90, 80], "A fourth, by the signs beside them"),
                  ("committed/recounted/by_size/the same by tablets/p", 0.02, "from large to small amounts"),
                  ("committed/recounted/by_size/without/p", 0.05, "from large to small amounts"),
                  ("committed/recounted/by_names/names/the same by tablets/p", 0.02, "For lists of names alone"),

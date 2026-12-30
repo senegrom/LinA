@@ -6635,6 +6635,16 @@ nothing that stands out from chance (a work count). What would help these three 
 experiment 7) hid 52 signs of known sound one by one and sought them through words of Linear B: of 28 clear answers
 three were right. `PAPER.md` had said until today that there was none.
 
+*Added on 2026-12-29 (a fourth way, on known languages alone; post hoc):* D. Bourdeau (24 September 2026) and T.
+Collins (16 December) hid the sounds of Linear A's known signs and told them by the company that a sign keeps, the
+signs beside it: 42 and 26 of 100 vowels (20 and 21 by guessing), 15 and 20 of 100 consonants (7 and 6); in Linear B
+Bourdeau told 53 vowels. How good is this way for a sign as rare as the unread ones? In lists as long as Linear A's, of
+a hundred known languages, a sign with ten places, as many as the commonest unread sign has, shows the right vowel at
+the first guess in 57 of 100 cases and the right consonant in 25 (20 and 8 by guessing), if all other sounds are right.
+More text around it hardly helps, more places of its own do: with 80, so in a text at least eight times as long, it is
+80 and 50. If a sign can only have a syllable that no other sign has, it is 62 and 37 with ten places; but Linear A has
+45 signs without a sound and 15 such syllables. No sign of Linear A was tried.
+
 ## 49. Totals without the word KU-RO (R753, registered)
 
 KU-RO's meaning is known by arithmetic alone: its number is the sum of a list. If other numbers are sums as well, the
@@ -8878,7 +8888,8 @@ on which the 88 rest, had never been counted; the second line of the table is it
 besides the sixteen of §51: KA-NU-TI (25), PA-I-TO (6), MA-DI (5), NA-TI (4) and TA-TI (2) on HT 97a; RI-MI-SI (13),
 JA-\*345 (10), KO-JA (10), \*327-JU (8), KU-PA₃-NA-TU (7) and \*306-TU (2) on HT 119; RE-ZA (6) on HT 88, TA-RA (5) on
 HT 89, QA-QA-RU (2) on HT 122. Probably none of them is simply the name of the one person counted. For HT 89 and HT 119
-the sums above bear the rule out. J. Younger had taken the words on HT 85 and HT 122 for places that sent workers (§51).
+the sums above bear the rule out. J. Younger had taken the words on HT 85 and HT 122 for places that sent workers
+(§51).
 
 **What it says, and what not.** Measured or counted, not what; and nothing sure of a single row or a single sign, not
 of \*304 either. Part of it had been seen before the rule was written (§46, lead 12; the review of R779). On HT 102

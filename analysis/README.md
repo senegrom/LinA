@@ -1741,7 +1741,8 @@ files), and takes half a minute. The script and its test are pinned by the regis
 `r752_signs_without_a_sound.py` (post hoc) measures three ways to the signs that have only a number: from the signs a
 sign changes with (on Linear B, where the answers are known, down to Linear A's size), from near-equal words on tablets
 that share words, and from words of Linear B that agree in all the other signs. No sign gets a value. It takes about
-half a minute.
+half a minute. A fourth way was added on 29 December 2026, the company a sign keeps, on known languages alone: `--local`
+counts it in about two minutes and needs numpy and `LINA_R770_LISTS`.
 
 `r753_totals_without_the_word.py` (registered: `../docs/R753_TOTALS_WITHOUT_THE_WORD_REGISTRATION.md`) holds the first
 and the last number of every whole list without KU-RO against the sum of the others; near misses give the chance level.

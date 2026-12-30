@@ -1,5 +1,6 @@
-"""R752: the model of the partners and the two other counts on small cases, and the committed report made again
-(analysis/r752_signs_without_a_sound.py)."""
+"""R752: the model of the partners and the two other counts on small cases, and the committed report made again; the
+company of a sign (added on 29 December 2026) on made-up languages, and its numbers, which need local lists, as they
+stand in the report (analysis/r752_signs_without_a_sound.py)."""
 import importlib.util
 import json
 import math
@@ -22,8 +23,9 @@ class PartnerRoute(unittest.TestCase):
 
     def test_a_fresh_run_gives_the_committed_report(self):
         report = json.loads(REPORT.read_text(encoding="utf-8"))
-        self.assertEqual(json.loads(json.dumps(self.m.build())), report)
         self.assertEqual(RESULTS.read_text(encoding="utf-8"), "\n".join(self.m.results_lines(report)) + "\n")
+        del report["by_company"]                                              # part 4 needs lists that are not here
+        self.assertEqual(json.loads(json.dumps(self.m.build())), report)
         # the sentences of the documents: the partners carry something, R691's control fails still, and at Linear A's
         # size it is little but guessing
         rows = report["result"]["consonant"]
@@ -39,6 +41,51 @@ class PartnerRoute(unittest.TestCase):
         longer = {n: x for n, x in report["counterparts_in_linear_b"].items() if int(n) >= 4}
         self.assertEqual((sum(x["words"] for x in longer.values()), [x["meet"] for x in longer.values() if x["meet"]]),
                          (33, []))
+
+    def test_the_numbers_of_the_company(self):
+        """The sentences of the documents: ten places tell a vowel in 57 of 100 cases and a consonant in 25; more text
+        around the sign does not help, more places of its own do"""
+        rows = {(r["words"], r["places"]): r for r in json.loads(REPORT.read_text(encoding="utf-8"))["by_company"]}
+        first = {k: (round(r["vowel"][0]), round(r["consonant"][0])) for k, r in rows.items()}
+        self.assertEqual([first[541, n] for n in (5, 10, 20, 40)], [(50, 20), (57, 25), (66, 29), (73, 36)])
+        self.assertEqual([first[2164, n] for n in (10, 20, 40, 80)], [(57, 26), (66, 35), (74, 41), (79, 49)])
+        self.assertEqual([first[n, 10] for n in (541, 1082, 2164, 4328)], [(57, 25), (60, 26), (57, 26), (56, 29)])
+        self.assertEqual(first[4328, 80], (80, 50))                             # eight times the words and the places
+        self.assertEqual([rows[n, 10]["languages"] for n in (541, 1082, 2164, 4328)], [100, 49, 33, 10])
+        ten = rows[541, 10]
+        self.assertEqual((ten["signs"], ten["vowel"], ten["consonant"]), (3858, [57.2, 33.5, 27.0], [25.4, 6.6, 3.4]))
+        self.assertEqual([round(ten[f"{x}, one of 15 syllables"][0]) for x in ("vowel", "consonant")], [62, 37])
+
+    def test_the_company_in_made_up_languages(self):
+        """After a syllable the vowel goes one step on and the consonant five, in four of ten cases or in none: the way
+        finds the sounds in the one (with one side of the sign alone 70 to 75 of 100), and in the other no more than
+        guessing would (20 and 8)"""
+        r775 = self.m._load("t752_r775", "analysis/r775_sounds_inside.py")
+        rng = random.Random(1)
+
+        def language(habit: float) -> list:
+            words = []
+            for size in rng.choices((2, 3, 4, 5, 6), (3, 4, 2, 1, 1), k=1500):
+                w = [(rng.randrange(12), rng.randrange(5))]
+                for _ in range(size - 1):
+                    w.append(tuple((x + step) % n if rng.random() < habit else rng.randrange(n)
+                                   for x, step, n in zip(w[-1], (5, 1), (12, 5))))
+                words.append(tuple(r775.CONSONANTS[c] + r775.VOWELS[v] for c, v in w))
+            return words
+        some = [self.m.by_company({"made up": [language(habit) for _ in range(lists)]}, r775, (1,), (10, 40))
+                for habit, lists in ((0.4, 3), (0.0, 4))]
+        strict, none = ({r["places"]: r for r in rows} for rows in some)
+        self.assertEqual([strict[10][k] for k in ("words", "languages")], [541, 1])
+        for what, by_guessing in (("vowel", 20), ("consonant", 100 / 12)):
+            self.assertGreater(strict[10][what][0], 80)
+            self.assertGreater(strict[40][what][0], 95)
+            self.assertGreaterEqual(strict[10][f"{what}, one of 15 syllables"][0], strict[10][what][0])
+            self.assertLess(abs(none[10][what][0] - by_guessing), 8)
+            self.assertLess(none[10][what][1], 5)                                             # and hardly any is told
+        short = {"too few words": [language(0.4)[:300]]}
+        self.assertEqual(self.m.by_company(short, r775, (1,), (10,)), [])
+        lines = self.m.company_lines(some[0])
+        self.assertIn(f"541 words,   1 languages, 10 places ({strict[10]['signs']} signs): vowel ", lines[3])
 
     def test_r691s_rule_by_hand(self):
         row = {"signs": 20, "told": 10, "told_and_right": 8, "told_at_0.6": 16, "told_at_0.6_and_right": 12}

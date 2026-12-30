@@ -1137,6 +1137,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r776, r778 = report("r776/recounted.json"), report("r778/names_at_knossos.json")
     r777 = report("r777/standing_round.json")["either way"]
     r780 = report("r780/how_far_a_sign_reaches.json")
+    beside = {(r["words"] // 541, r["places"]): r for r in report("r752/signs_without_a_sound.json")["by_company"]}
     knossos, pylos = ([round(100 * r[q]) for q in "WC"]
                       for r in report("r772/known_cases.json")["long_tablets"]["rows"])
     r763 = regions["known_cases"]
@@ -1227,6 +1228,10 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
         "hands_and_goods": {"sentence": r772["in_the_paper"], "label": r772["decides"]["label"],
                             "knossos": knossos, "pylos": pylos, "small_and_large_hands": [
                                 x["E"] for x in after772["small_and_large"]["the agreed hands"].values()]},
+        # of 100 hidden signs of known languages [vowels, consonants] told at the first guess: ten places in a list as
+        # long as Linear A's, then twice, four and eight times both
+        "signs_beside_a_sign": {str(n): [round(beside[n, 10 * n][q][0]) for q in ("vowel", "consonant")]
+                                for n in (1, 2, 4, 8)},
         "on_one_circle": [round(r777[q]["one entry set aside"]) for q in (
             "their sides, HT 85a and 85b as one list", "their fourteen sides")],
         "names_at_knossos": {q: r778[q] for q in ("pairs", "by_chance", "names", "looks",
@@ -1368,6 +1373,8 @@ def sentences(d: dict) -> list:
         "by_size", "by_names", "known_places", "in_linear_b"))
     ro, beneath = k["names_at_knossos"], k["below_a_sign"]
     free = [ro["looks"]["the consonant"][1] / 100, max(ro["languages, spelled by a reviewer"].values()) / 100]
+    company = k["signs_beside_a_sign"]
+    enough = next((n for n, (vowels, _) in company.items() if vowels >= 80), "0")
     return [
         ("Summary", say("in about four of ten rows with a number what is counted", 37 <= rows_["pct"] <= 43), "R750"),
         ("Summary", say("On the tablets about two in three of the undamaged signs and words are numbers, signs for "
@@ -1871,7 +1878,9 @@ def sentences(d: dict) -> list:
                   and [y[0] for y in ones["lists"] if y[4]] == ones["closed_with_the_number_of_the_entries"]), "R757"),
         ("5", "with each list shuffled a circle fits as well in {} to {} of 100 cases: too few lists to decide.†".format(
             *k["on_one_circle"]), "R777"),
-        ("5", "The first tells few signs even in Linear B's much longer list", "R752"),
+        ("5", "The first tells few signs even in Linear B", "R752"),
+        ("5", say(f"A fourth, by the signs beside them, needs at least {word(int(enough))} times the text.†",
+                  enough != "0" and company[enough][1] < 80), "R752"),
         ("5", say("Early and late tablets differ above all in one sign, \\*180, which stands only on early ones, in "
                   "two rooms", len(k["dates"]["rooms"]) == 2 and not k["dates"]["late_with_it"]
                   and k["dates"]["verdict"] == "DIFFERENCE_CONFOUNDED"), "R744"),

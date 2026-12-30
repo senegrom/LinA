@@ -21,9 +21,13 @@ occur (R750). Here that way is measured with the right one, and two others besid
    they are dealt anew among the tablets.
 3. THE SAME WORD IN LINEAR B. A word of Linear A with one sign of unknown sound, and a word of Linear B that agrees in
    all the others: counterparts() lists them.
+4. THE COMPANY IT KEEPS. Added on 29 December 2026: by_company() hides signs of known languages and foretells vowel and
+   consonant from what stands before and after them. It runs with --local alone, since it takes R770's word lists, which
+   are not in the repository (LINA_R770_LISTS), and R775's program; of Linear A it has sizes, and tries no sign of it.
 
 What follows. How far each route reaches with the texts there are. No sign of Linear A gets a value here.
-Usage: r752_signs_without_a_sound.py    (standard library only; under a minute)
+Usage: r752_signs_without_a_sound.py            parts 1 to 3 (standard library only; under a minute)
+       r752_signs_without_a_sound.py --local    part 4 alone (numpy, the local lists; about two minutes)
 """
 from __future__ import annotations
 
@@ -209,6 +213,78 @@ def counterparts(words, other: set) -> dict:
     return dict(sorted(out.items(), key=lambda x: int(x[0])))
 
 
+# ----------------------------------------------------------------------------- part 4: known languages alone (--local)
+def by_company(lists: dict, r775, sizes=(1, 2, 4, 8), places=(5, 10, 20, 40, 80), left: int = 15) -> list:
+    """Every sign of known languages hidden in turn, all its places gone but a few: how often is its vowel, or its
+    consonant, told from what stands on either side (an end of the word; a plain vowel, and which; a sign with a
+    consonant, its vowel, its consonant)? For each syllable these shares are the shares in all x a factor of the
+    consonant x a factor of the vowel, fitted in turn on the other signs and shrunk to 1; the signs of one syllable may
+    differ (Dirichlet-multinomial). Every syllable is as likely before; `left`: or only so many are, the right one,
+    those that no sign has, and others by lot (Linear A's known signs leave 15 of the 60). Languages count alike."""
+    np, got = r775.np, collections.defaultdict(lambda: collections.defaultdict(list))
+    width, columns, lgamma = np.tile((3, 5, 5, 12), 2), np.arange(50), np.vectorize(math.lgamma)
+    alike = np.repeat((20, 10, 20, 40) * 2, width)           # the larger, the more alike are the signs of one syllable
+    whole = lambda x: np.repeat(np.add.reduceat(x, np.cumsum(width) - width, -1), width, -1)
+    lot, rng = random.Random(SEED), np.random.default_rng(SEED)
+
+    def side(s: str) -> list:                                          # the columns that a neighbour fills, of the 25
+        x = r775.sound(s)
+        return [0] if s in "<>" else [] if not x else [1, 3 + r775.VOWELS.index(x[1])] if not x[0] else [
+            2, 8 + r775.VOWELS.index(x[1]), 13 + r775.CONSONANTS.index(x[0])]
+
+    def syllables(t, c, v):                                             # what stands beside each of the 60, in shares
+        t = t / (1 + t[:, :3].sum(1) / 50)[:, None]                          # common signs do not drown the others
+        share, a, b = (t.sum(0) + 1e-9) / whole(t.sum(0) + 1e-9), np.ones((12, 50)), np.ones((5, 50))
+        for one, mine, other, its in ((a, c, b, v), (b, v, a, c)) * 6:
+            member, x = (mine == np.arange(len(one))[:, None]).astype(float), share * other[its]
+            one[:] = (member @ t + 20 * share) / (member @ (x * whole(t) / whole(x * one[mine])) + 20 * share)
+        p = share * np.repeat(a, 5, 0) * np.tile(b, (12, 1))
+        return p / whole(p)
+
+    for times, (language, pool) in itertools.product(sizes, [(k, x) for k, pools in lists.items() for x in pools]):
+        rows, at = r775.shared(r775.draw(pool, lot, {k: n * times for k, n in r775.LENGTHS.items()})), []
+        if len(rows) < 450 * times:                                                 # too few words, as in R775
+            continue
+        for w, last_counts in rows:
+            w = ("<", *w, ">") if last_counts else ("<", *w[:-1], "?")
+            at += [(*w[i - 1:i + 2], side(w[i - 1]) + [25 + k for k in side(w[i + 1])])
+                   for i in range(1, len(w) - 1) if side(w[i])[:1] == [2]]
+        before, sign, after = (np.array([y[k] for y in at]) for k in range(3))
+        x, (names, often) = np.array([np.isin(columns, y[3]) for y in at], float), np.unique(sign, return_counts=True)
+        c, v = (np.array([side(s)[k] - z for s in names]) for k, z in ((2, 13), (1, 8)))
+        cell, member = 5 * c + v, (sign == names[:, None]).astype(float)
+        for h in np.flatnonzero(often >= min(places)):
+            y = x * np.where(columns < 25, (before != names[h])[:, None], (after != names[h])[:, None])
+            p = syllables(member @ y * (names != names[h])[:, None], c, v)
+            some = sorted(range(60), key=lambda k: (k != cell[h], k in cell, rng.random()))
+            for n in (n for n in places if n <= often[h]):
+                own, result = y[rng.choice(np.flatnonzero(member[h]), n, replace=False)].sum(0), []
+                a, own = (alike * p)[:, own > 0], own[own > 0]
+                points = (lgamma(a + own) - lgamma(a)).sum(1)
+                for these in (some, some[:left]):
+                    q = np.exp(np.where(np.isin(np.arange(60), these), points - points[these].max(), -np.inf))
+                    for chance, right in ((q.reshape(12, 5).sum(0), v[h]), (q.reshape(12, 5).sum(1), c[h])):
+                        told, first = chance.max() >= TOLD * q.sum(), chance.argmax() == right
+                        result += [first, told, told and first]
+                got[times, n][language].append(result)
+    kinds = ("vowel", "consonant", f"vowel, one of {left} syllables", f"consonant, one of {left} syllables")
+    of_100 = lambda by: np.mean([np.mean(r, 0) for r in by.values()], 0).reshape(4, 3) * 100
+    return [{"words": times * sum(r775.LENGTHS.values()), "places": n, "languages": len(by),
+             "signs": sum(map(len, by.values())), **dict(zip(kinds, of_100(by).round(1).tolist()))}
+            for (times, n), by in got.items()]
+
+
+def company_lines(rows: list) -> list:
+    out = ["4. THE COMPANY A SIGN KEEPS, KNOWN LANGUAGES ALONE",
+           "Of 100 hidden signs: for how many the first guess is right (by guessing: the vowel 20, the consonant 8);",
+           "in brackets how many are told with a probability of 0.8 or more, and how many so and rightly"]
+    for r in rows:
+        some = [f"{k} {x[0]:.0f} ({x[1]:.0f}, {x[2]:.0f})" for k, x in r.items() if isinstance(x, list)]
+        out.append(f"   {r['words']:5,} words, {r['languages']:3} languages, {r['places']:2} places ({r['signs']:,} "
+                   f"signs): {'; '.join(some)}")
+    return out
+
+
 def build() -> dict:
     r687 = _load("r687_for_r752", "analysis/r687_grid_consistency_minimal_pairs.py")
     r750 = _load("r750_for_r752", "analysis/r750_short_paper_numbers.py")
@@ -276,11 +352,16 @@ def results_lines(d: dict) -> list:
     for n, one in d["counterparts_in_linear_b"].items():
         out.append(f"   {n} signs: {one['words']} words, {len(one['meet'])} meet something")
         out += [f"      {w}: {', '.join(t.lower() for t in there)}" for w, there in one["meet"].items()]
-    return out
+    return out + ["", *company_lines(d["by_company"])]
 
 
-def main() -> dict:
-    d = build()
+def main(local: bool = False) -> dict:
+    d = json.loads(OUT_JSON.read_text(encoding="utf-8"))                       # the other part stays as it was left
+    if local:
+        r775 = _load("r775_for_r752", "analysis/r775_sounds_inside.py")
+        d["by_company"] = by_company(r775.lists(1) | r775.lists(2), r775)
+    else:
+        d = {**build(), "by_company": d["by_company"]}
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
     OUT_JSON.write_bytes((json.dumps(d, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
     text = "\n".join(results_lines(d)) + "\n"
@@ -291,4 +372,4 @@ def main() -> dict:
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    main()
+    main("--local" in sys.argv[1:])
