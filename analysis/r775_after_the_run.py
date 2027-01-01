@@ -4,13 +4,13 @@ R775 AND R781, AFTER THE RUNS -- WHAT DO THE ANSWERS REST ON? (post hoc)
 
 The registered counts (r775_sounds_inside.py, r781_e_and_i_o_and_u.py) gave HOLD three times: signs that share a
 consonant in Linear B behave alike in the words of Linear A, signs that share a vowel do, and the signs for e and i, or
-o and u, are hardly mere variants. Three reviewers, each with a program of their own, asked what this rests on; a
-referee counted again where they disagreed. This script makes the numbers that sections 75 and 76 and the short paper
-use, with the functions of the registered programs, which it does not change. All of it was asked for after the
-outcomes were known, and nothing here changes a label. In brackets: which reviewer asked (1, 2, 3; R: the referee).
+o and u, are hardly mere variants. What does this rest on? Four reviewers and a referee counted with programs of their
+own (in brackets: who asked, 1 to 4 and R). This script makes the numbers of sections 75 and 76 and of the short paper
+with the functions of the registered programs. All was asked after the outcomes were known; no label changes.
 
 1. the_consonants(): do they hang on one sign or one word (3)? On N, which seldom begins a word, and Q, which often does
    (3)? Words found only outside Haghia Triada do not show them: are other parts of the words, as long, as weak (3)?
+   come_back(): do the habits that the consonants have at Haghia Triada come back in these words (4, after the lead)?
 2. habit(): a plain vowel (A, E, I, O, U) seldom follows a sign with i or u: in all words, at Haghia Triada, elsewhere,
    on clear readings, and in the pieces of broken words, which the run had left out (2). p: how often the difference is
    as great if the vowels are shuffled among the signs of each consonant.
@@ -27,8 +27,9 @@ outcomes were known, and nothing here changes a label. In brackets: which review
    more clearly than Linear A (3), the consonants as clearly (3), more than two kinds of vowels (1)? together(): how
    often do all answers of Linear A meet (2, 3)? by_neighbours(): does N. Correll's way see right vowels (3)?
    with_new_text(): what becomes of a HOLD of R781 if as many pieces of words are added as Linear A has (2)?
+   cut_in_two(): how often do the places of the consonants come back from one part of a list in the other (4)?
 
-Usage: r775_after_the_run.py                         two minutes on a quiet computer; keeps the known lists, and what
+Usage: r775_after_the_run.py                         three minutes on a quiet computer; keeps the known lists, and what
                                                      needs J. Younger's pages if they are missing (LINA_R736_INPUTS)
        r775_after_the_run.py --known-case [seconds]  the known lists, language by language (LINA_R770_LISTS), some ten
                                                      minutes in all; the next call goes on, or begins anew
@@ -58,10 +59,11 @@ spec.loader.exec_module(Q)
 m = Q.m                                                                                      # and R775's, as it uses it
 SEED = 77501
 # how often is shuffled: for the vowels, the consonants, the habit, what is granted, C. Tsirkas's count; to find the
-# sign or word that matters most; for a known list; the ways of R781 there, if over 10,000; and how many parts by lot
+# sign or word that matters most; for a known list; the ways of R781 there, if over 10,000; how many parts and halves
 TIMES = {"vowels": 199_999, "consonants": 199_999, "habit": 199_999, "granted": 4_000_000, "tsirkas": 99_999,
-         "one left out": 199, "known": 999, "ways": 1_999, "parts": 3_000}
-LISTS = {"clearer": 8, "together": 30, "by neighbours": 8, "with new text": 25}                       # of each language
+         "one left out": 199, "known": 999, "ways": 1_999, "parts": 3_000, "halves": 300}
+LISTS = {"clearer": 8, "together": 30, "by neighbours": 8, "with new text": 25, "cut in two": 8}      # of each language
+OF_ALL, AT_HT = ("clearer", "cut in two"), 302             # the parts with all languages; the words of Haghia Triada
 HIGH, O = (2, 4), 3                                                                     # i and u, and o, in m.VOWELS
 MARKS = {"PR Za 1": "se-to-i-ja", "KN Zc 6": "*34-ti-ri", "PH 2": "-tu-qi", "KH 11": "*349-to-i"}       # as words end
 RIGHT, THIRD, TENTH = m.in_words(m.RIGHT), "a third wrong", "a tenth of the signs wrong"
@@ -86,6 +88,8 @@ def shuffled(signs, question: str, times: int, rng, within=None) -> tuple:
 with_own = lambda own, deals: np.concatenate([own[None, :], deals])
 share = lambda x: float((x >= x[0] - 1e-9).mean())                                 # how many are as large as the first
 total = lambda x, among: ((x - among.mean(0)) / np.where(among.std(0) > 1e-12, among.std(0), 1)).sum(1)
+z = lambda x: (x - (e := x.sum(-1, keepdims=True) * x.sum(-2, keepdims=True) / x.sum((-1, -2), keepdims=True))) / (
+    np.sqrt(np.where(e > 0, e, 1)))                              # (O - E) / root of E in each cell of a stack of tables
 vowels = lambda signs, within=None: round(shuffled(signs, "vowels", TIMES["vowels"], 1, within)[0], 4)
 two_kinds = lambda signs: 2 * signs.consonant + np.isin(signs.vowel, HIGH)   # to shuffle inside a, e, o and inside i, u
 runs = lambda w, most: {w[i:i + n] for n in range(2, most + 1) for i in range(len(w) - n + 1)}
@@ -132,6 +136,22 @@ def broken_words(corpus: dict, words: list) -> list:
 
 
 # -------------------------------------------------------------------------------------- 1. the consonants, 2. the habit
+def come_back(one: list, two: list, signs, times: int, rng, within=None) -> dict:
+    """Do the habits that the consonants have in one part of the words (rows of R775) come back in the other? For R775's
+    two tables the sum over the cells of z in the one part times z in the other; p for each and for both. The same
+    shuffle goes for both parts, so that a sign's likeness to itself is in every sum. `signs`: those of all words"""
+    labels = with_own(signs.consonant, m.deal(signs.consonant, signs.vowel if within is None else within, times, rng))
+    parts, apart, sums = [m.tally((), rows=rows) for rows in (one, two)], 1 - np.eye(len(m.CONSONANTS)), []
+    parts = [(np.searchsorted(signs.names, x.names), m.damped(x, m.DAMP["consonants"])) for x in parts]
+    for some in np.array_split(labels, times // 2000 + 1):
+        after = [z(m.in_groups(x["next"], some[:, at], len(apart), True) * apart) * apart for at, x in parts]
+        place = [z(m.in_groups(x["place"], some[:, at], len(apart), False)) for at, x in parts]
+        sums.append(np.stack([(a * b).sum((1, 2)) for a, b in (after, place)], 1))
+    x = np.concatenate(sums)
+    p = {name: round(share(y), 5) for name, y in zip(("what follows", "place", "both"), (*x.T, total(x, x)))}
+    return {**p, "spreads above chance, place": round(float((x[0, 1] - x[:, 1].mean()) / x[:, 1].std()), 2)}
+
+
 def the_consonants(words: list, elsewhere: list, run: dict) -> dict:
     """p of the consonants without one sign or word, and with N and Q held; how many parts are as weak as `elsewhere`"""
     signs, rng, by = m.tally(words), np.random.default_rng([SEED, 2]), collections.defaultdict(list)
@@ -147,12 +167,22 @@ def the_consonants(words: list, elsewhere: list, run: dict) -> dict:
         part = m.tally([w for k, n in sizes.items() for w in rng.choice(by[k], n, False)])
         as_weak += p(part, 99, rng) > .08 and p(part, 999, rng) >= own             # most are clear after a few shuffles
     alone = np.where(held, 100 + np.arange(len(held)), signs.vowel)                    # N and Q are not shuffled at all
+    cut = lambda part: [m.shared([w for w in words if (w in part) == there]) for there in (False, True)]
+    back = lambda part, within=None, times=TIMES["consonants"] // 2: come_back(
+        *cut({*part}), signs, times, np.random.default_rng([SEED, 9]), within)
+    spread = lambda part: back(part, None, TIMES["ways"])["spreads above chance, place"]
+    halves = np.array([spread([w for k, n in sizes.items() for w in rng.choice(by[k], n, False)])
+                       for _ in range(TIMES["halves"])])
     return {"without any one sign, at most": weakest([m.tally(words, m.without(lambda s, x, one=one: s == one))
                                                       for one in signs.names]),
             "without any one word, at most": weakest([m.tally([w for w in words if w != one]) for one in words]),
             "N and Q left as they are": p(signs, TIMES["consonants"], within=alone),
             "outside Haghia Triada": {"p": own, "different words": len(elsewhere), "parts by lot": TIMES["parts"],
-                                      "as weak, of 1,000 parts by lot": round(1000 * as_weak / TIMES["parts"], 1)}}
+                                      "as weak, of 1,000 parts by lot": round(1000 * as_weak / TIMES["parts"], 1)},
+            "the habits of Haghia Triada come back there": {**back(elsewhere), "halves by lot": len(halves), (
+                "as far above chance, of 100 halves"): round(100 * float((halves >= spread(elsewhere)).mean()), 1)},
+            "the same, among similarly common signs": back(elsewhere, m.halves(signs, signs.vowel)),
+            "the same, N and Q left as they are": back(elsewhere, alone)}
 
 
 def habit(x: tuple) -> dict:
@@ -324,19 +354,31 @@ def with_new_text(make, rng, sums: dict, lengths: dict) -> dict:
     return out
 
 
+def cut_in_two(make, rng, sums: dict, lengths: dict) -> list:
+    """Lists cut in two by lot, as many words in the one part as at Haghia Triada: in how many do the places of the
+    consonants come back (p below 0.01), with right sounds, with a third of the signs wrong, with all wrong?"""
+    out = np.zeros(3, int)
+    for _ in range(LISTS["cut in two"]):
+        rng.shuffle(rows := m.shared(make()))
+        for k, wrong in enumerate((0, 1 / 3, 1)):
+            signs = m.exchanged(m.tally((), rows=rows), wrong, rng)
+            out[k] += come_back(rows[:AT_HT], rows[AT_HT:], signs, TIMES["known"], rng)["place"] < m.YES
+    return out.tolist()
+
+
 def known_case(of: dict, seconds: float, *given) -> dict:
     """{part: {language: what it gives}}; goes on with the languages that are not there; each has random numbers of its
     own, so that it comes out the same whenever it is made"""
-    begin, parts = time.time(), dict(zip(LISTS, (clearer, together, by_neighbours, with_new_text)))
+    begin, parts = time.time(), dict(zip(LISTS, (clearer, together, by_neighbours, with_new_text, cut_in_two)))
     jobs = [(part, language, pools) for part in parts for which, like in ((1, m.LIKE), (2, Q.LIKE_SECOND))
-            for language, pools in m.lists(which).items() if part == "clearer" or language in like]
+            for language, pools in m.lists(which).items() if part in OF_ALL or language in like]
     of = {} if all(language in of.get(part, {}) for part, language, _ in jobs) else of
     for part, language, pools in jobs:
         if language in of.setdefault(part, {}) or time.time() - begin > seconds:
             continue
         lot, turn = random.Random(f"{SEED} {part} {language}"), itertools.cycle(pools)
         rng = np.random.default_rng(lot.getrandbits(128))
-        make = (lambda: m.draw(next(turn), lot)) if part == "clearer" else Q.LikeLinearA(pools[0], rng)
+        make = (lambda: m.draw(next(turn), lot)) if part in OF_ALL else Q.LikeLinearA(pools[0], rng)
         of[part][language] = parts[part](make, rng, *given)
         print(f"{time.time() - begin:4.0f} s  {part}, {language}", flush=True)
     print("languages left:", sum(language not in of[part] for part, language, _ in jobs))
@@ -350,6 +392,8 @@ def rates(of: dict, high: float) -> dict:
     of_100 = lambda part, state: 100 * np.mean([x[state] for x in of[part].values()], 0) / LISTS[part]
     new = {kind: [p >= high for x in of["with new text"].values() for p in x[kind]] for kind in ("true", "lucky")}
     return {**{state: dict(zip(CLEARER, of_100("clearer", state).round(1).tolist())) for state in (RIGHT, THIRD)},
+            "the places of the consonants come back": dict(zip((RIGHT, THIRD, "all wrong"), np.round(
+                100 * np.mean([*of["cut in two"].values()], 0) / LISTS["cut in two"], 1).tolist())),
             "all answers together": {state: round(float(of_100("together", state)), 1)
                                      for state in next(iter(of["together"].values()))},
             "right vowels seen by the neighbours": round(100 * float(np.mean(
@@ -385,8 +429,9 @@ def build(kept: dict) -> dict:
 
 def results_lines(d: dict) -> list:
     """The report in words"""
-    of, said = lambda x: "{} of {}".format(*x), lambda x: "; ".join(f"{name}: {y}" for name, y in x.items())
-    line = lambda name, x: f"   {name}: {said(x) if isinstance(x, dict) else f'{x:.5f}'.rstrip('0').rstrip('.')}"
+    of, short = lambda x: "{} of {}".format(*x), lambda y: f"{y:.5f}".rstrip("0").rstrip(".")
+    said = lambda x: "; ".join(f"{name}: {short(y)}" for name, y in x.items())
+    line = lambda name, x: f"   {name}: {said(x) if isinstance(x, dict) else short(x)}"
     both, run = {key: d[key] | d["younger"][key] for key in ("habit", "vowels", "e_and_i_o_and_u")}, d["registered"]
     out = ["R775 AND R781, AFTER THE RUNS -- WHAT DO THE ANSWERS REST ON? (post hoc)", "",
            f"THE CONSONANTS, p (the run: {run['consonants']})", *itertools.starmap(line, d["consonants"].items()), "",

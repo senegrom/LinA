@@ -25,6 +25,8 @@ PROGRAM, FOLDER = ROOT / "analysis" / "r775_after_the_run.py", ROOT / "reports" 
 read = lambda rel: json.loads((ROOT / "reports" / rel).read_text(encoding="utf-8"))
 LOST = "\U0001076b"                                                                   # the digital text's lost sign
 IU, AEO, KLACI = "i, u", "a, e, o", "KLaci's number"
+BACK = THERE, COMMON, HELD = ("the habits of Haghia Triada come back there", "the same, among similarly common signs",
+                              "the same, N and Q left as they are")
 quiet = lambda: contextlib.redirect_stdout(io.StringIO())
 
 
@@ -106,6 +108,13 @@ class AfterTheRuns(unittest.TestCase):
         mine, theirs = (x["outside Haghia Triada"] for x in (mine, theirs))
         self.assertEqual({**mine, "parts by lot": 3000, lot: theirs[lot]}, theirs)
         self.near(mine[lot] / 1000, theirs[lot] / 1000, few["parts"])
+        for name in BACK:
+            mine, theirs, half = fresh["consonants"][name], d["consonants"][name], "as far above chance, of 100 halves"
+            self.assertEqual([*mine], [*theirs])
+            for key in ("what follows", "place", "both"):
+                self.near(mine[key], theirs[key], few["consonants"] // 2, f"{name}: {key}")
+            self.assertAlmostEqual(mine["spreads above chance, place"], theirs["spreads above chance, place"], delta=.4)
+            self.near(mine.get(half, 0) / 100, theirs.get(half, 0) / 100, few["halves"])
         mine, theirs = fresh["granted"], d["granted"]
         self.near(mine["two kinds of vowels"], theirs["two kinds of vowels"], few["vowels"])
         for name in ("as good as Linear B's, of 100", "HOLD, of 100"):
@@ -121,7 +130,8 @@ class AfterTheRuns(unittest.TestCase):
         self.assertEqual(a.OUT_RESULTS.read_text(encoding="utf-8"), "\n".join(a.results_lines(d)) + "\n")
         self.assertEqual(a.OUT_JSON.read_text(encoding="utf-8"), self.m.as_json(d))
         self.assertEqual({part: len(x) for part, x in d["by_language"].items()},
-                         {"clearer": 100, "together": 27, "by neighbours": 27, "with new text": 27})
+                         {"clearer": 100, "together": 27, "by neighbours": 27, "with new text": 27, "cut in two": 100})
+        self.assertEqual(a.AT_HT, self.run_["beside_it"]["Haghia Triada"]["words"])
 
     def test_the_registered_numbers_come_out_again(self):
         d, run, other = self.d, self.run_, self.run781
@@ -196,7 +206,8 @@ class AfterTheRuns(unittest.TestCase):
             asked.append((signs, within))
             return .5 if times < 1000 else signs.often.sum() / 1e5, signs.often.sum()
         for p, want in ((.5, 1000), (.51, 0)):
-            with mock.patch.dict(self.a.TIMES, {"parts": 7}), mock.patch.object(self.a, "shuffled", shuffled), \
+            with mock.patch.dict(self.a.TIMES, {"parts": 7, "halves": 1}), mock.patch.multiple(
+                    self.a, shuffled=shuffled, come_back=lambda *_: {"spreads above chance, place": 0}), \
                     mock.patch.object(self.m, "tally", wraps=self.m.tally) as tally:
                 got = self.a.the_consonants(words, elsewhere, run(p))
             self.assertEqual(got["outside Haghia Triada"], {"p": p, "different words": 60, "parts by lot": 7,
@@ -210,6 +221,31 @@ class AfterTheRuns(unittest.TestCase):
         held = np.array([name[0] in "nq" for name in signs.names])
         self.assertEqual(within[~held].tolist(), signs.vowel[~held].tolist())
         self.assertEqual((len({*within[held]}), min(within[held]) > 4), (held.sum(), True))     # each a group by itself
+
+    def test_what_is_held_against_what(self):
+        """The words found only elsewhere against the rest: with all shuffles, among similarly common signs, and with N
+        and Q held; and eight parts by lot, as long, of which two are as far above chance"""
+        words, asked, size = [*dict.fromkeys(self.knossos)][:200], [], lambda some: collections.Counter(
+            min(6, len(w.split("-"))) for w in some)
+        run = {"beside_it": {"found only elsewhere": {"consonants": 0}}}
+        elsewhere, signs = words[:60], self.m.tally(words)
+        there, rest = self.m.shared(elsewhere), self.m.shared(words[60:])
+
+        def come_back(one, two, signs, times, rng, within=None):
+            asked.append((one, two, times, within if within is None else within.tolist(), rng.random()))
+            return {"spreads above chance, place": 6.5 if two == there else len(asked)}
+        with mock.patch.dict(self.a.TIMES, {"parts": 1, "halves": 8}), mock.patch.multiple(
+                self.a, shuffled=lambda *_: (.5, 0), come_back=come_back), \
+                mock.patch.object(self.m, "shared", wraps=self.m.shared) as shared:
+            got = self.a.the_consonants(words, elsewhere, run)
+        held = [100 + i if s[0] in "nq" else v for i, (s, v) in enumerate(zip(signs.names, signs.vowel))]
+        self.assertEqual([x[:4] for x in asked[8:]], [(rest, there, *how) for how in (
+            (99_999, None), (1_999, None), (99_999, self.m.halves(signs, signs.vowel).tolist()),
+            (99_999, held))])
+        self.assertEqual({x[2:] for x in asked[:8]}, {asked[9][2:]})                 # the same luck for all: to compare
+        self.assertEqual([got[THERE][x] for x in ("halves by lot", "as far above chance, of 100 halves")], [8, 25])
+        parts = [x.args[0] for x in shared.call_args_list if len(x.args[0]) == 60]
+        self.assertEqual([size(x) for x in parts], [size(elsewhere)] * (1 + 8 + 4))
 
     def test_linear_b_by_hand(self):
         """Pylos once more, with plain loops"""
@@ -235,6 +271,46 @@ class AfterTheRuns(unittest.TestCase):
         self.assertEqual(self.a.two_kinds(signs).tolist(),
                          [2 * c + (v in (2, 4)) for c, v in zip(signs.consonant, signs.vowel)])
         self.assertEqual(self.a.share(np.array([3, 5, 3, 1])), .75)
+
+    def test_the_habits_that_come_back_by_every_way(self):
+        """Two parts of a small list with plain loops: each with its own weights, z in every cell of its two tables, the
+        sum of the products, for all 1,296 ways to deal the consonants"""
+        rows, signs = self.m.shared(self.small), self.m.tally(self.small)
+        ways, cut, x = every_way(signs.consonant, signs.vowel), (rows[::2], rows[1::2]), []
+
+        def tables(rows, of) -> list:
+            """{(consonant, next consonant): sum}, {(consonant, place): sum}, if the signs have the consonants `of`"""
+            words = [(w, w if last else w[:-1]) for w, last in rows]
+            places = [(s, 0 if i == 0 else 2 if i == len(w) - 1 else 1)
+                      for w, some in words for i, s in enumerate(some)]
+            d = {s: 1 / (1 + n / 50) for s, n in collections.Counter(s for s, _ in places).items()}
+            after, place = collections.Counter(), collections.Counter()
+            for s, t in (two for _, some in words for two in zip(some, some[1:])):
+                if of.get(s, 0) != of.get(t, 0) and s in of and t in of:
+                    after[of[s], of[t]] += d[s] * d[t]
+            for s, k in places:
+                if s in of:
+                    place[of[s], k] += d[s]
+            return [after, place]
+
+        def z(table) -> dict:
+            row, column = collections.Counter(), collections.Counter()
+            for (i, j), some in table.items():
+                row[i] += some
+                column[j] += some
+            by_chance = {(i, j): row[i] * column[j] / sum(table.values()) for i in row for j in column}
+            return {cell: (table[cell] - e) / math.sqrt(e) for cell, e in by_chance.items()}
+        for way in ways:
+            one, two = (map(z, tables(some, dict(zip(signs.names, way)))) for some in cut)
+            x.append([sum(y * b.get(cell, 0) for cell, y in a.items() if cell[0] != cell[1] or place)
+                      for place, (a, b) in enumerate(zip(one, two))])
+        x, share = np.array(x), self.a.share
+        with mock.patch.object(self.m, "deal", lambda *_: ways[1:]):
+            got = self.a.come_back(*cut, signs, len(ways) - 1, None)
+        self.assertEqual((len(ways), got), (1_296, {
+            "what follows": round(share(x[:, 0]), 5), "place": round(share(x[:, 1]), 5),
+            "both": round(share(self.a.total(x, x)), 5),
+            "spreads above chance, place": round((x[0, 1] - x[:, 1].mean()) / x[:, 1].std(), 2)}))
 
     def test_the_habit_by_hand_and_by_every_way(self):
         """ta-i, ti-a-ta, to-ka, ti-ka: after a and o in one of two places, after i in one of two"""
@@ -288,14 +364,16 @@ class AfterTheRuns(unittest.TestCase):
               "together": {"X": met, "Y": {**met, "five vowels": 0}},
               "by neighbours": {"X": [.01, .2], "Y": [.049, .05]},
               "with new text": {"X": {"true": [.002, .0657], "lucky": [.0658]},
-                                "Y": {"true": [], "lucky": [.5, .01, .01]}}}
+                                "Y": {"true": [], "lucky": [.5, .01, .01]}},
+              "cut in two": {"X": [8, 4, 0], "Y": [5, 0, 0]}}
         high = ", as high as Linear A's, of 100"
         self.assertEqual(a.rates(of, .0658), {
             a.RIGHT: dict(zip(a.CLEARER, (87.5, 50.0, 87.5))), a.THIRD: dict(zip(a.CLEARER, (12.5, 0.0, 12.5))),
+            "the places of the consonants come back": {a.RIGHT: 81.2, a.THIRD: 25.0, "all wrong": 0.0},
             "all answers together": {"five vowels": 5.0, "mere variants": 0.0},
             "right vowels seen by the neighbours": 50.0,
             "HOLDs of R781 after new text": {"true": 2, "true" + high: 0.0, "lucky": 4, "lucky" + high: 50.0},
-            "lists": {"clearer": 16, "together": 60, "by neighbours": 16}})
+            "lists": {"clearer": 16, "together": 60, "by neighbours": 16, "cut in two": 16}})
         self.assertEqual([a.rates({}, .1), a.rates({**of, "with new text": {}}, .1)], [{}, {}])
 
     def test_when_all_answers_meet(self):
@@ -315,30 +393,45 @@ class AfterTheRuns(unittest.TestCase):
     def test_the_known_lists_go_on_and_begin_anew(self):
         """A language that is there is not made again; when all are there, all are made anew"""
         made, words = [], [("ka", "ra"), ("ta", "ri", "ro")]
-        pool = "clearer", "together", "by_neighbours", "with_new_text"
+        pool = "clearer", "together", "by_neighbours", "with_new_text", "cut_in_two"
         part = lambda name: lambda make, rng, *given: made.append((name, set(make()), *given)) or len(made)
         with mock.patch.multiple(self.m, lists=lambda k: {"X": [words]} if k == 1 else {"Y": [words]}, LIKE=("X",)), \
                 mock.patch.multiple(self.Q, LIKE_SECOND=(), LikeLinearA=lambda some, rng: lambda: some), \
                 mock.patch.multiple(self.a, **{name: part(name) for name in pool}), quiet() as said:
             of = self.a.known_case({"clearer": {"X": "kept"}}, 9e9, "sums", "lengths")
             self.assertEqual(of, {"clearer": {"X": "kept", "Y": 1}, "together": {"X": 2}, "by neighbours": {"X": 3},
-                                  "with new text": {"X": 4}})
-            self.assertEqual(made, [(name, set(words), "sums", "lengths") for name in pool])
+                                  "with new text": {"X": 4}, "cut in two": {"X": 5, "Y": 6}})
+            self.assertEqual(made, [(name, set(words), "sums", "lengths") for name in (*pool, pool[-1])])
             self.assertEqual(self.a.known_case(of, -1, "sums", "lengths"), {k: {} for k in of})
-        self.assertEqual(re.findall(r"left: (\d)", said.getvalue()), ["0", "5"])
+        self.assertEqual(re.findall(r"left: (\d)", said.getvalue()), ["0", "7"])
+
+    def test_a_list_cut_in_two(self):
+        """As many words in the one part as Haghia Triada has; with right sounds, a third of them wrong, all wrong"""
+        words, asked = [*dict.fromkeys(self.knossos)][:600], []
+        rows, right = self.m.shared(words), self.m.tally(words)
+
+        def come_back(one, two, signs, times, rng):
+            asked.append((len(one), sorted(one + two) == sorted(rows), times,
+                          np.mean(signs.consonant != right.consonant)))
+            return {"place": .01 if len(asked) % 3 == 0 else .0099}
+        with mock.patch.object(self.a, "come_back", come_back):
+            self.assertEqual(self.a.cut_in_two(lambda: words, np.random.default_rng(1), None, None), [8, 8, 0])
+        self.assertEqual({x[:3] for x in asked}, {(302, True, 999)})
+        self.assertEqual(max(x[3] for x in asked[::3]), 0)
+        self.assertTrue(all(.2 < a[3] < .4 and b[3] > .8 for a, b in zip(asked[1::3], asked[2::3])))
 
     @unittest.skipUnless(os.environ.get("LINA_R770_LISTS"), "local lists of known languages")
     def test_one_language_of_each_part_is_made_again(self):
         """It comes out as in the report, whatever is made before it"""
         of = copy.deepcopy(self.d["by_language"])
         for part, language in (("clearer", "Yoruba"), ("together", "Irish"), ("by neighbours", "Akan"),
-                               ("with new text", "Uzbek")):
+                               ("with new text", "Uzbek"), ("cut in two", "Yoruba")):
             del of[part][language]
         with quiet() as said:
             of = self.a.known_case(of, 9e9, {q: x["sum"] for q, x in self.run_["decides"].items()},
                                    {int(n): k for n, k in self.d["lengths"].items()})
         self.assertEqual(json.loads(json.dumps(of)), self.d["by_language"])
-        self.assertEqual(said.getvalue().count(" s  "), 4)
+        self.assertEqual(said.getvalue().count(" s  "), 5)
 
     def test_the_neighbours_see_right_vowels(self):
         """Names of Knossos, with their own vowels and with vowels dealt anew among all signs"""
@@ -408,11 +501,15 @@ class AfterTheRuns(unittest.TestCase):
         both = lambda name: f"{of(habit[name][IU])}, {of(habit[name][AEO])}"
         rate = lambda state, what: f"{lists[state][self.a.CLEARER[what]]:.0f}"
         long = known["as long as 'found only elsewhere': all values right"]["consonants"]["HOLD"][0]
+        back, seen = d["consonants"], lists["the places of the consonants come back"]
         self.holds(
             self.section(75), run["for_the_record"], "counted again by `analysis/r775_after_the_run.py`",
             f"left as they are, p is still {d['consonants']['N and Q left as they are']:.4f}.",
             f"(p {parts['p']:.2f}; of known lists as long {long:.0f} of 100 do)",
             f"are as weak in only {parts['as weak, of 1,000 parts by lot']:.0f} of 1,000 cases",
+            f"(looked at afterwards, without a rule fixed before: p {back[THERE]['place']:.5f}, with *n* and *q* left "
+            f"as they are {back[HELD]['place']:.4f}; of known lists {seen[self.a.RIGHT]:.0f} of 100 show it, with all "
+            f"sounds wrong fewer than 1). What follows does not come back (p {back[THERE]['what follows']:.2f}).",
             f"with *i* or *u* in {of(habit['all words'][IU])} places, signs with *a*, *e* or *o* in "
             f"{of(habit['all words'][AEO])}.",
             "Mostly it is I or U ({1} and {0} times)".format(*habit["all words"]["before I or U"]),
@@ -440,8 +537,27 @@ class AfterTheRuns(unittest.TestCase):
         one = [p for name, p in vowels.items() if name.startswith("without the word of ")]
         self.assertEqual([len(one), sum(p >= .01 for p in one)], [6, 5])                                  # five words
         self.assertLess(max(d["consonants"][f"without any one {x}, at most"] for x in ("sign", "word")), .001)
+        self.assertLess(max(seen["all wrong"], 100 * back[COMMON]["place"]), 1)
         self.assertAlmostEqual(lists[self.a.RIGHT][self.a.CLEARER[1]], 50, delta=5)                       # about half
         self.assertAlmostEqual(lists["right vowels seen by the neighbours"], 75, delta=4)                # three of four
+
+    def test_the_same_places_in_both_parts(self):
+        """n and r seldom first, q and k often, at Haghia Triada and elsewhere, as section 75 says; and what the paper,
+        FINDINGS and STATE say of it"""
+        at_ht = {w for name, w in self.found if self.corpus[name]["site"] == "Haghia Triada"}
+        for some in (at_ht, {*self.words} - at_ht):
+            signs = self.m.tally([*some])
+            first = {c: signs.place[signs.consonant == i, 0].sum() / signs.often[signs.consonant == i].sum()
+                     for i, c in enumerate(self.m.CONSONANTS)}
+            usual = signs.place[:, 0].sum() / signs.often.sum()
+            self.assertLess(max(first["n"], first["r"]), .75 * usual)
+            self.assertGreater(min(first["q"], first["k"]), 1.3 * usual)
+        back, text = self.d["consonants"][THERE], lambda name: (ROOT / name).read_text(encoding="utf-8")
+        place, after = f"{back['place']:.5f}", f"{back['what follows']:.2f}"
+        seen = f"as at Haghia Triada (p = {place}; looked at afterwards, without a rule fixed before)"
+        self.holds(text("FINDINGS.md"), f"{seen}; what follows them does not come back (p = {after}).")
+        self.holds(text("STATE.md"), f"{seen}.",
+                   f"as at Haghia Triada, {place}, while what follows does not come back, {after}.)")
 
     def test_what_section_76_says(self):
         d, run, known = self.d, self.run781, read("r781/known_cases.json")
@@ -478,7 +594,7 @@ class AfterTheRuns(unittest.TestCase):
     def test_what_the_readme_says(self):
         """The note on the side count without doubtful readings"""
         text, vowels = " ".join((FOLDER / "README.md").read_text(encoding="utf-8").split()), self.d["vowels"]
-        self.holds(text, "`after_the_run.json`", "`six_places.tsv`",
+        self.holds(text, "`after_the_run.json`", "`six_places.tsv`", *(f"`{part}`" for part in self.d["by_language"]),
                    f"vowels: p {self.run_['beside_it']['without doubtful readings']['vowels']})",
                    f"Without the first p is {vowels['clear readings, the word of PR Za 1 left out']:.3f}, without all "
                    f"four {vowels['clear readings, all four left out']:.3f}", *self.a.MARKS)

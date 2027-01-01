@@ -1887,7 +1887,7 @@ section 75). `--known-case` makes the known cases again in some two hours and ne
 `LINA_R775_SOUNDS`, `LINA_R774_DECLARATION` and `LINA_LINEARB_JS`. `r781_e_and_i_o_and_u.py` (registered, pinned by its
 hash) asks with the same words whether the signs for *e* and *i*, or *o* and *u*, could be mere variants. Its one run has
 been made (HOLD, on six places; section 76); `--known-case` needs `LINA_R770_LISTS`. `r775_after_the_run.py` (post hoc)
-asks what these answers rest on; it takes two minutes, and `--known-case` makes its lists in known languages again in
+asks what these answers rest on; it takes three minutes, and `--known-case` makes its lists in known languages again in
 some ten minutes (`LINA_R770_LISTS`).
 
 `r782_loanwords_and_lenders.py` (post hoc) asks on known languages whether a count of sounds tells who lent a language

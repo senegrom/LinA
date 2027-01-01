@@ -52,7 +52,10 @@ Of Linear A the known cases have its sizes alone: how many words of each length,
 ## `after_the_run.json`
 
 - `consonants`: p without any one sign or word, and with N and Q left as they are; outside Haghia Triada the run's p,
-  and how many of 1,000 parts of all words, as long and drawn by lot, are as weak.
+  and how many of 1,000 parts of all words, as long and drawn by lot, are as weak. Do the habits that the consonants
+  have at Haghia Triada come back there? For each of the two tables the sum over the cells of z in the one part times z
+  in the other, z = (O - E) / root of E; p by the shuffle of the run, the same for both parts, so that a sign's likeness
+  to itself is in every sum; and how many of 100 halves of all words by lot are as far above chance by the place.
 - `habit`: how often a plain vowel follows the signs with *a*, *e*, *o* and those with *i*, *u*, of all places before a
   sign of known sound; the same for I or U alone; p: how often shuffled vowels make the difference as great. `linear_b`
   has the two counts for Linear B, and how often *j* follows a sign with *i*.
@@ -63,7 +66,9 @@ Of Linear A the known cases have its sizes alone: how many words of each length,
   behind them: `clearer`, how many of 8 lists show the vowels more clearly than Linear A, the consonants as clearly, and
   more than two kinds of vowels; `together`, in how many of 30 lists all answers of Linear A meet; `by neighbours`, p
   by N. Correll's way for each of 8 lists; `with new text`, R781's p after pieces of other words were added, for HOLDs
-  with right vowels and for HOLDs by luck. `lengths`: how many pieces of Linear A's broken words have each length.
+  with right vowels and for HOLDs by luck; `cut in two`, in how many of 8 lists, cut in two by lot, the places of the
+  consonants come back at p below 0.01, with right sounds, a third of the signs wrong, and all wrong. `lengths`: how
+  many pieces of Linear A's broken words have each length.
 - Words are named by their tablets alone: which signs follow a first A- is still to be counted, and nobody should see it
   here.
 

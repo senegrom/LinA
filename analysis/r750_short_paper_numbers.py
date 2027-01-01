@@ -1251,6 +1251,8 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
         "sounds_inside": {
             "sentence": r775["in_the_paper"], "labels": [r775["decides"][q]["label"] for q in ("consonants", "vowels")],
             "elsewhere": r775["beside_it"]["found only elsewhere"]["consonants"],
+            "the_places_come_back": [after775["consonants"][q]["place"] for q in (
+                "the habits of Haghia Triada come back there", "the same, N and Q left as they are")],
             "a_plain_vowel_follows": [after775["habit"]["all words"][q] for q in ("i, u", "a, e, o")],
             "without_the_habit": after775["vowels"]["without the places before a plain vowel"],
             "vowels_clearer": [after775["known_lists"][q]["vowels clearer than in Linear A"] for q in (
@@ -1640,8 +1642,9 @@ def sentences(d: dict) -> list:
         ("4", "in Linear B *ja* mostly follows a sign in *-i* (62 of 100 places), in Linear A no more often than by "
               "chance (14 of 56; so Packard, and again M. Vrancianu 2026)", "Vrancianu 2026"),
         ("4", k["sounds_inside"]["sentence"], "R775"),
-        ("4", say("Outside Haghia Triada the consonants do not show this.",
-                  k["sounds_inside"]["elsewhere"] > 0.05), "R775"),
+        ("4", say("In words from outside Haghia Triada alone the consonants do not show this, but they prefer the same "
+                  "places in the word.†", k["sounds_inside"]["elsewhere"] > 0.05
+                  and max(k["sounds_inside"]["the_places_come_back"]) < 0.01), "R775"),
         ("4", say("The vowels rest on one habit, seen first by KLaci (2026): as in Linear B, a plain vowel seldom "
                   "follows *-i* or *-u*.†", close[0] * 4 < close[1]
                   and k["sounds_inside"]["without_the_habit"] > 0.05), "R775"),

@@ -6504,6 +6504,11 @@ Linear B's lists of people with grain and figs, where the answer is known.
     of signs and their last signs the words of Haghia Triada and those of the other tablets are nearly as alike as two
     samples of one language, and far more alike than Linear A and Linear B; only the first signs differ (a reviewer's
     count). As this has been seen, a round could only confirm it, post hoc.
+    *Added on 2027-01-01 (R775):* KLaci (*decipher*, 24 December 2026) had published a part of this, after B. Davis
+    (2026): the pairs of signs inside the words of the west, the north centre and the east of Crete come back at Haghia
+    Triada and Phaistos more than those of any of 116 lists of other languages in the same signs (not so the east
+    centre). KLaci's claim as registered fell, since two of the regions share pairs with Greek Pylos too. And the
+    consonants stand in the same places of the word at Haghia Triada and elsewhere (§75).
 16. *A source that has not been used.* B. Montecchi, *Contare a Haghia Triada* (Incunabula Graeca 107, Rome 2019, open
     access), rests on an examination of 22 tablets and many sealings, and prints F. Halbherr's drawing of HT 53 of
     1903, which shows more than the edition could read. The corpus has been held against it in single places only.
@@ -8910,11 +8915,12 @@ with one vowel do too, but this rests on a single habit, which had been in print
 follows a sign with *i* or *u*, and often enough one with *a*, *e* or *o*. So two kinds of vowels are seen, not five.
 
 **Who asked before.** Five projects of 2026 (*p*: how often shuffled sounds do as well, by luck). Signs with one
-consonant keep like company: so N. Correll (p 0.003), D. Bourdeau (0.0005), T. Collins (0.001) and KLaci (0.015). For
-the vowels Bourdeau found it (0.04), but not Correll (0.35), Collins (0.25), KLaci (0.69) and J. Frąckiewicz (0.16).
-The habit stands in KLaci's notes of 24 December 2026: "Linear A also avoids a plain vowel sign after an I or U sign (6
-against 16.3 …), as Linear B does." Bourdeau had noted in September that I and U follow *a* more often than in Linear
-B, and had thought of diphthongs. D. W. Packard (1974) had shuffled sounds long before. All read one printed edition.
+consonant keep like company: so N. Correll (p 0.003), D. Bourdeau (0.0005), T. Collins (0.001) and KLaci (0.015), who
+also found that regions of Crete share pairs of signs (§46, point 15). For the vowels Bourdeau found it (0.04), but not
+Correll (0.35), Collins (0.25), KLaci (0.69) and J. Frąckiewicz (0.16). The habit stands in KLaci's notes of 24
+December 2026: "Linear A also avoids a plain vowel sign after an I or U sign (6 against 16.3 …), as Linear B does."
+Bourdeau had noted in September that I and U follow *a* more often than in Linear B, and had thought of diphthongs. D.
+W. Packard (1974) had shuffled sounds long before. All read one printed edition.
 
 **The test** (`docs/R775_SOUNDS_INSIDE_REGISTRATION.md`). As with cards, the vowels are dealt anew 9,999 times among
 the signs with one consonant, and the consonants among those with one vowel. How often do they sort the 50 signs, by
@@ -8939,8 +8945,11 @@ system, and counted again by `analysis/r775_after_the_run.py`):
 - *The consonants stand, above all at Haghia Triada.* No single consonant, sign or word carries them. That *n* seldom
   begins a word (Packard) and *q* often does (Bourdeau) was known; with the signs of these two left as they are, p is
   still 0.0005. About half of the lists in known languages with all sounds right show as much. But words found only
-  outside Haghia Triada do not show them (p 0.22; of known lists as long 54 of 100 do). That is more than small
-  numbers: as many words drawn by lot from all are as weak in only 4 of 1,000 cases. We do not know why.
+  outside Haghia Triada do not show them by themselves (p 0.22; of known lists as long 54 of 100 do). That is more than
+  small numbers: as many words drawn by lot from all are as weak in only 4 of 1,000 cases. We do not know why. Yet
+  their consonants stand in the same places of the word as at Haghia Triada, *n* and *r* seldom first, *q* and *k*
+  often (looked at afterwards, without a rule fixed before: p 0.00003, with *n* and *q* left as they are 0.0008; of
+  known lists 62 of 100 show it, with all sounds wrong fewer than 1). What follows does not come back (p 0.25).
 - *The vowels rest on one habit.* A plain vowel (A, E, I, O, U) follows signs with *i* or *u* in 8 of 395 places, signs
   with *a*, *e* or *o* in 47 of 498. Mostly it is I or U (2 and 36 times), as if *ai* and *au* were written. Without
   these places p is 0.17. In Linear B the shares are much the same (1 to 3 and 10 to 14 of 100), there because a *j* or
