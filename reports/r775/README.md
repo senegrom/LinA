@@ -8,6 +8,13 @@ asked it before, the count and the sentences for every outcome.
 |---|---|---|
 | `languages.tsv` | the 99 known languages beside Linear B: which set, what kind of list, its source, the family | made for this round, before the second set was counted |
 | `known_cases.json` | what the count gives for lists in known languages: rates, by language too; no word of a list | the program, with `--known-case` |
+| `sounds_inside.json` | the one registered run on Linear A, 1 January 2027, 02:40 UTC | the program, with `--registered` |
+| `test_as_registered.txt` | the test of this round as it was registered | commit eef4964 |
+
+The run had been announced for 30 December 2026, not before 08:00 UTC. It was made two days later, since the allowance
+of the AI system that does the work had run out; no file had changed. The registered test expected a run in 2026 and
+failed for that reason alone. So `tests/test_r775_sounds_inside.py` differs from the registered file in two places (the
+year, and where it looks for its own registered text), and `tests/test_registered_files.py` holds it to that.
 
 ## `known_cases.json`
 

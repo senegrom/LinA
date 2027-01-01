@@ -8,6 +8,10 @@ count and the sentences for every outcome.
 | File | What it holds | Where it comes from |
 |---|---|---|
 | `known_cases.json` | what the count gives for lists in known languages: rates, by language too; no word of a list | the program, with `--known-case`; the last two parts, `the reviewer's count` and `the last reader's count`, two others |
+| `e_and_i_o_and_u.json` | the one registered run on Linear A, 1 January 2027, 02:40 UTC, right after that of R775 | the program, with `--registered` |
+
+The run had been announced for 30 December 2026, not before 08:00 UTC. It was made two days later, since the allowance
+of the AI system that does the work had run out; no file had changed.
 
 ## `known_cases.json`
 

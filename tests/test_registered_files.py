@@ -1,8 +1,9 @@
-"""The design, the script and the result of the registered rounds R751, R753, R761, R767, R770, R772, R773 and R774 are
-the ones that were stored: the first two in the commits 86db499, 0110dfa, 3689db6, d247173, b456aa4, d69caaf, d15b1d5
-and 4422dee, before the runs, the results after them.
+"""The design, the script and the result of the registered rounds R751, R753, R761, R767, R770, R772, R773, R774, R775
+and R781 are the ones that were stored: the first two in the commits 86db499, 0110dfa, 3689db6, d247173, b456aa4,
+d69caaf, d15b1d5, 4422dee, eef4964 and b15b81b, before the runs, the results after them.
 (The tests of R744, R745 and R748 hold their own files.) A round may not change what it was registered with, and its
 result is not made again on a later corpus."""
+import difflib
 import hashlib
 import unittest
 from pathlib import Path
@@ -103,6 +104,30 @@ HELD = {
         "75b3467d1d942d863ca2603da1a9ea707272e14bb8df75bf666d18867857f809",
     "analysis/r774_phaistos_disk_results.txt":
         "872cd0e375214121e38368335ad713c7f922f7c83cedfda4d708cade7ff62c85",
+    "docs/R775_SOUNDS_INSIDE_REGISTRATION.md":
+        "6731d73ad76ab2c5ab42e40093b75d145ac57413ddb704a505c832422c0820ed",
+    "analysis/r775_sounds_inside.py":
+        "5810b42428bd2124ba7d89199bd639d37c48eb6a4cd113a937b54a41053700a5",
+    "reports/r775/languages.tsv":
+        "7579a77b9d4d84e0cf83e429ac2468b7ba463522ae49555e7b7109010b9f5576",
+    "reports/r775/known_cases.json":
+        "be77109cc3ef643d55a4acf0fffd2878876d1859acdb11c06792fe5e8b427111",
+    "reports/r775/test_as_registered.txt":
+        "62ddbda5aa6ce7cfa85c021fe74fdbfc87be9a284cf5c8910b877eba06a18753",
+    "reports/r775/sounds_inside.json":
+        "1a915a2feb6acc3de62adfea0478b683b7947c4a8192008ff77d25adb8cdf995",
+    "analysis/r775_sounds_inside_results.txt":
+        "1e706adfefdf5cffa014c9a516c142261f9b479641c95bf749728e097f29e57c",
+    "docs/R781_E_AND_I_O_AND_U_REGISTRATION.md":
+        "d89a219b417b93d3be26c425aefa631d704e0f78a282d9e1d8548818b13090a8",
+    "analysis/r781_e_and_i_o_and_u.py":
+        "f57013b27506ad74881cf67fbb5adefdd0d0270d6f206e731294bcfd3fabb6de",
+    "reports/r781/known_cases.json":
+        "e49a87c8e1c817802ca6c7b8fe96c4c6dfc73f31350651c4c36e4c1b5c52aaa1",
+    "reports/r781/e_and_i_o_and_u.json":
+        "bd48233c85a4bb9a551fed6a73102eec1a1084615d9cd9cd1949eb6d3b943636",
+    "analysis/r781_e_and_i_o_and_u_results.txt":
+        "d43a41cf9431179430f0466e1cd55746bc31d1ff4b1bea6d661a057ef9bd46b1",
 }
 
 
@@ -113,6 +138,15 @@ class RegisteredFiles(unittest.TestCase):
             with self.subTest(file=rel):
                 text = (ROOT / rel).read_bytes().replace(b"\r\n", b"\n")
                 self.assertEqual(hashlib.sha256(text).hexdigest(), want)
+
+    def test_what_was_changed_in_the_test_of_r775(self):
+        """It expected a run in 2026, and the run came on 1 January 2027: two lines differ from the registered file"""
+        was, now = ((ROOT / f).read_text(encoding="utf-8").split("\n") for f in (
+            "reports/r775/test_as_registered.txt", "tests/test_r775_sounds_inside.py"))
+        gone = [x[1:].strip() for x in difflib.unified_diff(was, now, n=0, lineterm="") if x[0] == "-" and x[:3] != "---"]
+        self.assertEqual(gone, ['self.assertTrue(text.startswith(NOT_RUN.split("\\n")[0] + "\\n\\nCounted from 2026-"))',
+                                "self.assertEqual({f: m.sha(ROOT / f) for f in fixed}, {f: pins[f] for f in fixed})"])
+        self.assertEqual(len(now) - len(was), 3)                                   # two lines of comment and one of code
 
 
 if __name__ == "__main__":
