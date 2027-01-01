@@ -1449,11 +1449,11 @@ def sentences(d: dict) -> list:
                   x["HT 110 a, entries and KU-RO"] == ["20", "1", "100"] and x["HT 110 a, a break after the 100"]),
          "R757"),
         ("2", say(f"In two the list is whole. On HT 118 the entries make {add(x['HT 118, names'])}, and the "
-                  f"total is {x['HT 118, KU-RO and KI after it'][0]} (see below); on HT 127 the total is too large by "
+                  f"total is {x['HT 118, KU-RO and KI after it'][0]}; on HT 127 the total is too large by "
                   f"{x['HT 127 b, the total less what stands above it']}", whole["disagree"] == ["HT118", "HT127b"]),
          "R753, R757"),
-        ("2", say("On three tablets (HT 116, HT 123+124, and ZA 15 from Zakros) five of them can be checked, and all "
-                  "five agree within one unit", x["HT 123+124 a, olives and their total"] == ["187/2", "187/2"]
+        ("2", say("On three tablets (HT 116, HT 123+124, ZA 15 from Zakros) five can be checked, and all agree within "
+                  "one unit", x["HT 123+124 a, olives and their total"] == ["187/2", "187/2"]
                   and add(x["HT 116 a, entries"]["*304"]) == add(x["HT 116 b, totals"]["*304"])
                   and add(x["HT 116 a, entries"]["OLE"]) - add(x["HT 116 b, totals"]["OLE"]) == 1
                   and add(x["ZA 15 a, entries"][:5]) == Fraction(157, 2)
@@ -1642,19 +1642,21 @@ def sentences(d: dict) -> list:
         ("4", "in Linear B *ja* mostly follows a sign in *-i* (62 of 100 places), in Linear A no more often than by "
               "chance (14 of 56; so Packard, and again M. Vrancianu 2026)", "Vrancianu 2026"),
         ("4", k["sounds_inside"]["sentence"], "R775"),
-        ("4", say("In words from outside Haghia Triada alone the consonants do not show this, but they prefer the same "
-                  "places in the word.†", k["sounds_inside"]["elsewhere"] > 0.05
+        ("4", say("In words found only outside Haghia Triada the consonants do not show this, but they prefer the same "
+                  "places in the word as there (*n* seldom first, *q* often).†", k["sounds_inside"]["elsewhere"] > 0.05
                   and max(k["sounds_inside"]["the_places_come_back"]) < 0.01), "R775"),
-        ("4", say("The vowels rest on one habit, seen first by KLaci (2026): as in Linear B, a plain vowel seldom "
-                  "follows *-i* or *-u*.†", close[0] * 4 < close[1]
+        ("4", say("They rest on one habit, which KLaci (2026) had seen: as in Linear B, a plain vowel seldom follows "
+                  "*-i* or *-u*, more often *-a* (PA-I-TO).†", close[0] * 4 < close[1]
                   and k["sounds_inside"]["without_the_habit"] > 0.05), "R775"),
-        ("4", say(f"In {k['sounds_inside']['vowels_clearer'][0]:.0f} of 100 lists of known languages, read with the right "
-                  "vowels, these show more clearly.†", k["sounds_inside"]["vowels_clearer"][0] > 90), "R775"),
+        ("4", say("The vowels show more weakly than the right ones do in "
+                  f"{k['sounds_inside']['vowels_clearer'][0]:.0f} of 100 lists of known languages: some may be wrong.†",
+                  k["sounds_inside"]["vowels_clearer"][0] > 90), "R775"),
         ("4", k["e_and_i_o_and_u"]["sentence"], "R781"),
-        ("4", say(f"But this hangs on {word(k['e_and_i_o_and_u']['pairs'])} pairs of signs; with the broken words p is "
-                  f"{k['e_and_i_o_and_u']['with_the_broken_words']:.2f}.†",
+        ("4", say(f"But this hangs on {word(k['e_and_i_o_and_u']['pairs'])} plain vowels after *-o*; with the broken "
+                  f"words p is {k['e_and_i_o_and_u']['with_the_broken_words']:.2f}.†",
                   k["e_and_i_o_and_u"]["without_them"] > 0.05 < k["e_and_i_o_and_u"]["with_the_broken_words"]), "R781"),
-        ("Summary", say("Linear A's own words bear out Linear B's consonants, the vowels only in part.",
+        ("Summary", say("Linear A's own words support the consonants that Linear B gives the signs, the vowels only in "
+                        "part.",
                         k["sounds_inside"]["labels"] == ["HOLD", "HOLD"]
                         and k["sounds_inside"]["vowels_clearer"][0] > 90), "R775"),
         ("4", say(f"{word(len(both['found'])).capitalize()} words of three or more signs are written alike in the two "
@@ -1666,11 +1668,10 @@ def sentences(d: dict) -> list:
                   and {"KI-DA-RO", "DA-I-PI-TA", *k["places_in_linear_b"]} <= set(both["found"])), "R683, R750, R757"),
         ("4", say("The signs that are plain vowels in Linear B stand at the beginning of a word in "
                   f"{first['all']['vowels'][0]} of {first['all']['vowels'][1]} places, the other signs in "
-                  f"{first['all']['all_others'][0]} of {first['all']['all_others'][1]:,}, as is to be expected of "
-                  "vowels in a script whose other signs stand for a consonant with a vowel.†",
+                  f"{first['all']['all_others'][0]} of {first['all']['all_others'][1]:,}, as is to be expected "
+                  "where the other signs stand for a consonant with a vowel.†",
                   first["all"]["vowel_signs"] == 5), "R640, R757"),
-        ("4", say("Five common signs taken at random stand there as often, on average, in fewer than one of a thousand "
-                  "trials.†",
+        ("4", say("Five common signs taken at random reach this in fewer than one of a thousand trials.†",
                   first["all"]["p"] < 0.001), "R640, R757"),
         ("4", say("Words that differ in one sign only, such as A-KA-RA and A-KA-RU, share its consonant "
                   f"{pairs(kept['linear_a'])} times as often as by chance: not quite shown "
@@ -1847,7 +1848,7 @@ def sentences(d: dict) -> list:
                   "either", greek_vessels["both_p_at_0.01_or_less"] == 0), "R754"),
         ("4", say("KA-PA, which heads four lists at Haghia Triada", x["KA-PA at the head of"] == 4), "R757"),
         ("4", say(f"{word(lot[0][0]).capitalize()} more places have a word with the same consonants but other vowels, "
-                  "such as KU-NI-SU for *ko-no-so* (Knossos); words made up by lot give about "
+                  "such as KU-NI-SU beside *ko-no-so* (Knossos); words made up by lot give about "
                   f"{word(round(sum(mean for _, mean, _ in lot) / len(lot)))}.†",
                   k["places_with_other_vowels"]["words"] == ["ku-ni-su"] and min(p for _, _, p in lot) > .05), "R783"),
         ("2", say("On tablets with a written total the lists mostly run from large to small amounts (the earlier of two "
@@ -1888,7 +1889,7 @@ def sentences(d: dict) -> list:
                   and near["Hittite (Sturtevant), in Hattic's lengths"] < near["Hattic"] + 10), "R766"),
         ("5", say("Nor could it tell whether later Eteocretan inscriptions continue Linear A's language.†",
                   all(v[1] < 10 for v in k["later_stage_found"].values())), "R769"),
-        ("5", say("Nor can it tell who lent Greek its pre-Greek words: known lenders are found in {:.0f} to {:.0f} of 100 "
+        ("5", say("Nor whether this lent Greek its pre-Greek words: known lenders are found in {:.0f} to {:.0f} of 100 "
                   "cases.†".format(*k["lenders_found"]), max(k["lenders_found"]) < 70), "R782"),
         ("5", k["beginnings_and_ends"]["sentence"].removeprefix("; "), "R770"),
         ("5", k["phaistos_disk"]["sentence"], "R774"),

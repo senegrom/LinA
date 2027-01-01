@@ -21,7 +21,9 @@ mention see [`../STATE.md`](../STATE.md) and [`../FINDINGS.md`](../FINDINGS.md).
   their ends; [`R772`](R772_SCRIBES_AND_GOODS_REGISTRATION.md), the scribes of Haghia
   Triada and the goods on their tablets; [`R773`](R773_ROUND_WHOLES_REGISTRATION.md), round wholes
   and round amounts; [`R774`](R774_PHAISTOS_DISK_REGISTRATION.md), two arguments about the
-  Phaistos Disk. The designs of R721, R723, R724 (the names of gods) and R726 stand at the
+  Phaistos Disk; [`R775`](R775_SOUNDS_INSIDE_REGISTRATION.md), whether signs that share a sound in
+  Linear B behave alike in Linear A; [`R781`](R781_E_AND_I_O_AND_U_REGISTRATION.md), whether the signs
+  for *e* and *i*, or *o* and *u*, are mere variants. The designs of R721, R723, R724 (the names of gods) and R726 stand at the
   heads of their scripts in `../analysis/`.
 - [`HISTORY.md`](HISTORY.md): the long front page as it stood until 23 December
   2026, with a list of what in it is wrong or withdrawn.

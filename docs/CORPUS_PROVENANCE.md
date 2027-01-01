@@ -385,20 +385,22 @@ Protonotariou-Deilaki 1990, for ARG Zg 1; and Macdonald and Schoep 1992 and Scho
 files the committed reports stand, and the test that needs Younger's page skips. R746's adoption writes its test layers
 into `data/intake/local/r746_layers`, as R743's does, and its run caches are under `LINA_R746_RUNS`.
 
-The rounds since, R747 to R763 and R765 to R782, changed no record of the corpus. Some of them
+The rounds since, R747 to R763 and R765 to R783, changed no record of the corpus. Some of them
 read word lists or texts from elsewhere, through an environment variable; none
 of these is committed, and without them the committed reports stand and the
 tests that need them skip. R748, R751, R757, R761, R763, R765 to R767, R770, R778 and R782 read the words of
 other languages in NorthEuraLex 0.9 (`LINA_NORTHEURALEX`), R754 five word lists of
-T. di Mino's kaphtor (`LINA_LEXICA`), R749 Younger's page of 2023
-(`LINA_R736_INPUTS`), and R747, R760, R761, R765, R767, R768, R772, R773, R776, R777 and R780 the digital
+T. di Mino's kaphtor (`LINA_LEXICA`), R749 Younger's page of 2023, R774 and R775 both of Younger's pages
+(`LINA_R736_INPUTS`), and R747, R760, R761, R765, R767, R768, R772, R773, R775 to R777 and R780 the digital
 texts of linearb.xyz (`LINA_LINEARB_JS`). R772 has hands, find places and signs for goods of Linear B from DAMOS, Oslo, and R773 its doubtful digits (`LINA_R772_DAMOS`). R763 makes its lists of old names of places from the gazetteer
 Pleiades (`LINA_PLEIADES`); the lists are committed. R765 has lists of words of other
 languages in `reports/r765/`; those that serve only as trials, there, in R766 and in
 R769, are not committed (`LINA_R765_LISTS`), nor are R769's own lists and texts of
 other languages (`LINA_R769_LISTS`) and R770's lists of names and words, from
-Wikidata, Wikipedia, GeoNames, Wiktionary and the sources above (`LINA_R770_LISTS`, which R771 reads too;
-[`reports/r770/README.md`](../reports/r770/README.md)). R782 has the loanwords of the World Loanword Database and the
+Wikidata, Wikipedia, GeoNames, Wiktionary and the sources above (`LINA_R770_LISTS`, which R752's fourth way,
+R771, R774, R775, R781 and R782 read too; [`reports/r770/README.md`](../reports/r770/README.md)). R774 and R775 have
+texts of the Universal Declaration of Human Rights (`LINA_R774_DECLARATION`), R775 names as sounds (`LINA_R775_SOUNDS`;
+[`reports/r775/README.md`](../reports/r775/README.md)). R782 has the loanwords of the World Loanword Database and the
 Greek and Akkadian entries of Wiktionary (`LINA_R782_WOLD`, `LINA_R782_GREEK`, `LINA_R782_AKKADIAN`;
 [`reports/r782/README.md`](../reports/r782/README.md)). For R757 36 sides were held against the printed page
 (`reports/r757/held_against_the_print.tsv`). The addresses, terms and hashes of

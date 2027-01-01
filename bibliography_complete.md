@@ -9,7 +9,7 @@
 - 25 name no work that can be checked: web sites, files at academia.edu, and placeholders;
 - in the other 159 no mistake has been found, but page numbers, ISBNs and the remarks in brackets have not all been checked.
 
-84 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
+87 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
 
 The list is ordered by subjects: corpora, decipherment attempts old and new, single questions, the languages of the ancient Mediterranean that have been compared, methods, and archaeology. Some works stand under more than one subject.
 
@@ -213,6 +213,8 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 
 - **Packard, David W.** (1974). *Minoan Linear A*. Berkeley: University of California Press. (Statistical tests of the sound values taken over from Linear B.)
 - **Godart, Louis** (1984). "Du linéaire A au linéaire B." In *Aux origines de l'hellénisme: la Crète et la Grèce. Hommage à Henri van Effenterre*. Paris, pp. 121–128.
+- **Meißner, Torsten & Steele, Philippa M.** (2017). "Linear A and Linear B: Structural and Contextual Concerns." In *Aegean Scripts*. Rome, pp. 99–114. (Read in manuscript.)
+- **Palaima, Thomas G. & Sikkenga, Elizabeth** (1999). "Linear A > Linear B." In P. P. Betancourt et al. (eds.), *Meletemata* II. Aegaeum 20. Liège – Austin, pp. 599–608.
 - **Steele, Philippa M. & Meißner, Torsten** (2017). "From Linear B to Linear A: The Problem of the Backward Projection of Sound Values." In P. M. Steele (ed.), *Understanding Relations Between Scripts: The Aegean Writing Systems*. Oxford: Oxbow Books, pp. 93–110. DOI: 10.2307/j.ctvh1dr51.11. Deposited version: https://www.repository.cam.ac.uk/handle/1810/265228
 
 ### Fraction System
@@ -411,6 +413,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 - **Collins, T.** (2026). *glypheion*. December 2026. github.com/tychocollins/glypheion.
 - **Correll, Nikolaus** (2026). *What Information Theory Says about the Phaistos Disc, and Which Finds Could Make It Readable*. Preprint, version 1, 27 December 2026. DOI: 10.5281/zenodo.25675598.
 - **Correll, Nikolaus** (2026). *The Linear A Atlas: An Open Record of Tested Statements about an Undeciphered Script*. Preprint, December 2026. DOI: 10.5281/zenodo.25705102. github.com/correll/linear-a-atlas.
+- **Frąckiewicz, J.** (2026). *linear-a-decipherment-lab*. 13 December 2026. github.com/KubaFracek/linear-a-decipherment-lab.
 - **Frostbyrne** (2026). *Linear A, Tested*. 7 December 2026, version 1.0.4 of 18 December. DOI: 10.5281/zenodo.24943390.
 - **Goi, G.** (2026). *What Would It Take to Decipher Linear A? A Simulation on Linear B*. 6 December 2026. DOI: 10.5281/zenodo.24895701.
 - **Goi, G.** (2026). *How Rarely Does Linear A Name Places? A Quantitative Comparison with Linear B Archives*. Version 2, 10 December 2026. DOI: 10.5281/zenodo.25055744.
@@ -607,7 +610,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 
 - **Citation format**: This bibliography follows a hybrid Chicago/SBL style, with year in parentheses after the author name, full title, and venue with pagination where known.
 - **DOI/URL**: Provided where available from the cited source.
-- **Coverage**: 405 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
+- **Coverage**: 408 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
 - **Caveat**: The decipherments by Best, La Marle, Aartun, Owens, Revesz and van Soesbergen have not been accepted by most specialists of the Aegean scripts; critical reviews (Rendsburg, Younger, Duhoux) stand beside them.
 - **Date conventions**: Entry dates reflect the original year of publication; revised editions are noted parenthetically.
 - **Updates**: Several works (notably van Soesbergen's multi-volume series and Bomhard's Nostratic *Comprehensive Introduction*) are continuously revised; the latest edition known at time of compilation is cited.

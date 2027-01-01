@@ -550,6 +550,7 @@ class AfterTheRuns(unittest.TestCase):
             first = {c: signs.place[signs.consonant == i, 0].sum() / signs.often[signs.consonant == i].sum()
                      for i, c in enumerate(self.m.CONSONANTS)}
             usual = signs.place[:, 0].sum() / signs.often.sum()
+            self.assertEqual(first["j"] > usual, some is not at_ht)                               # j the other way
             self.assertLess(max(first["n"], first["r"]), .75 * usual)
             self.assertGreater(min(first["q"], first["k"]), 1.3 * usual)
         back, text = self.d["consonants"][THERE], lambda name: (ROOT / name).read_text(encoding="utf-8")

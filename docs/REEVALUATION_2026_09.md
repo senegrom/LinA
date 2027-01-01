@@ -6476,6 +6476,8 @@ What has been seen already is said here, and a registration has to say it too.
 9. *The vowels of the signs by place.* The signs that Linear B reads with *e* stand last about twice as often as their
    places in the words would give (seen). Does the vowel that Linear B gives a sign tell where the sign stands in
    Linear A's words? One statistic, fixed beforehand; samples of Linear B of the same size are the known case.
+   *Done in part on 2027-01-01 (R775, §75):* by first and inner places the vowels show nothing (p 0.80); the last place
+   was left out, since *e* had been seen there.
 10. *The beginnings and the names, with cleaned lists.* Before R748 runs again, both lists are cleaned by rules fixed
     beforehand, by somebody who does not see Linear A's beginnings: no word that is found only after a break, none that
     stands with people in a number above one, no town and no adjective of a town. And the test needs a list of real
@@ -6484,6 +6486,11 @@ What has been seen already is said here, and a registration has to say it too.
 sign is preserved, wine follow the total of a list of people, on HT 94 and HT 100 after the word SA-RA₂. Do such
 amounts go with the number of people? The figs do on these four; the wine, which is left on three, does not. First on
 Linear B's lists of people with grain and figs, where the answer is known.
+    *Tried on Linear B on 2027-01-01, and not run on Linear A:* rations like those of Pylos Ab would be seen on as few
+    as seven whole tablets. But of the tablets that name people and food fewer than half are whole enough, and nearly
+    all of these had been looked at before. Nor would a steady share be enough: the wine and the hogs that the towns of
+    Pylos give, set by their size, keep as steady a proportion as real rations. D. W. Packard (1974, 52) had set the
+    four tablets beside Pylos Ab. So this waits for new tablets.
 12. *Does a sign for goods hold for the rows after it?* Rows without a sign have a fraction in 2 of 26 cases after a
     sign for people or animals and in 36 of 94 after measured goods (seen; the numbers move with the rule). Linear B's
     lists are the known case. R666 tested only rows that have a sign of their own and could not see it.
@@ -7016,7 +7023,8 @@ languages the last vowel stands out as much if the two shares are subtracted, in
 
 **The vowels.** New in the paper, though Zolden (2026) had it before us, is the clearest evidence for the sounds from
 inside Linear A: the signs that are plain vowels in Linear B begin a word in 146 of 214 places, the other signs in 448
-of 1,722. For the mean of the five shares p is below 0.001 against five common signs taken at random.
+of 1,722. For the mean of the five shares p is below 0.001 against five common signs taken at random. *(Since
+2027-01-01 the consonants of R775, §75, stand beside it.)*
 
 **Readings that are less certain than we wrote.** The edition marks the last sign of PA-I-TO as doubtful on both of its
 tablets, and B. Montecchi (2019, 328–329) reads PA-I-NE on HT 97. In SE-TO-I-JA two of the four signs are marked. So
@@ -8919,8 +8927,8 @@ consonant keep like company: so N. Correll (p 0.003), D. Bourdeau (0.0005), T. C
 also found that regions of Crete share pairs of signs (§46, point 15). For the vowels Bourdeau found it (0.04), but not
 Correll (0.35), Collins (0.25), KLaci (0.69) and J. Frąckiewicz (0.16). The habit stands in KLaci's notes of 24
 December 2026: "Linear A also avoids a plain vowel sign after an I or U sign (6 against 16.3 …), as Linear B does."
-Bourdeau had noted in September that I and U follow *a* more often than in Linear B, and had thought of diphthongs. D.
-W. Packard (1974) had shuffled sounds long before. All read one printed edition.
+Bourdeau had noted in September, as a hint (p 0.06), that I and U follow *a* more often than in Linear B, and had
+thought of diphthongs. D. W. Packard (1974) had shuffled sounds long before. All read one printed edition.
 
 **The test** (`docs/R775_SOUNDS_INSIDE_REGISTRATION.md`). As with cards, the vowels are dealt anew 9,999 times among
 the signs with one consonant, and the consonants among those with one vowel. How often do they sort the 50 signs, by
@@ -8939,37 +8947,41 @@ than 0.01 was needed). The sentence that had been fixed for it:
 > right, 10 if a third are wrong, fewer than 1 if no sound is right. A shared sound is the simplest reason. No single
 > sign is proven.
 
-What has to stand beside it (most of it found after the run, by three reviewers and a referee, all runs of the same AI
-system, and counted again by `analysis/r775_after_the_run.py`):
+What has to stand beside it (most of it found after the run, by the lead, four reviewers and a referee, all runs of the
+same AI system, and counted again by `analysis/r775_after_the_run.py`):
 
-- *The consonants stand, above all at Haghia Triada.* No single consonant, sign or word carries them. That *n* seldom
-  begins a word (Packard) and *q* often does (Bourdeau) was known; with the signs of these two left as they are, p is
-  still 0.0005. About half of the lists in known languages with all sounds right show as much. But words found only
-  outside Haghia Triada do not show them by themselves (p 0.22; of known lists as long 54 of 100 do). That is more than
-  small numbers: as many words drawn by lot from all are as weak in only 4 of 1,000 cases. We do not know why. Yet
-  their consonants stand in the same places of the word as at Haghia Triada, *n* and *r* seldom first, *q* and *k*
-  often (looked at afterwards, without a rule fixed before: p 0.00003, with *n* and *q* left as they are 0.0008; of
-  known lists 62 of 100 show it, with all sounds wrong fewer than 1). What follows does not come back (p 0.25).
+- *The consonants stand, above all at Haghia Triada.* No single consonant, sign or word carries them (without all
+  sixteen signs with *a*, two fifths of the places, p is 0.027). That *n* seldom begins a word (Packard) and *q* often
+  does (Bourdeau) was known; with the signs of these two left as they are, p is still 0.0005. About half of the lists
+  in known languages with all sounds right show as much. But words found only outside Haghia Triada do not show them by
+  themselves (p 0.22; of known lists as long 54 of 100 do). That is more than small numbers: as many words drawn by lot
+  from all are as weak in only 4 of 1,000 cases. We do not know why. (N. Correll's count had shown them clearly in
+  neither part alone, at Haghia Triada with p 0.30.) Yet their consonants stand in the same places of the word as at
+  Haghia Triada, *n* and *r* seldom first, *q* and *k* often (looked at afterwards, without a rule fixed before: p
+  0.00003, with *n* and *q* left as they are 0.0008; of known lists 62 of 100 show it, with all sounds wrong fewer than
+  1). What follows does not come back (p 0.25). Only *j* goes the other way, seldom first at Haghia Triada and often
+  elsewhere. That *q* is mostly first in both parts Bourdeau had seen (September 2026).
 - *The vowels rest on one habit.* A plain vowel (A, E, I, O, U) follows signs with *i* or *u* in 8 of 395 places, signs
   with *a*, *e* or *o* in 47 of 498. Mostly it is I or U (2 and 36 times), as if *ai* and *au* were written. Without
   these places p is 0.17. In Linear B the shares are much the same (1 to 3 and 10 to 14 of 100), there because a *j* or
-  *w* is written in between (*i-ja*, *u-wa*); in Linear A *j* follows *i* in only 4 of 100 places (Linear B: 30 to 39).
-  We found no reason that has nothing to do with vowels.
+  *w* is written in between (*i-ja*, *u-wa*), and most often after *e*; in Linear A *j* follows *i* in only 4 of 100
+  places (Linear B: 30 to 39). We found no reason that has nothing to do with vowels.
 - *Little of this is new.* Of the shuffles that give KLaci's number too, 4 in 100 do as well as Linear B's vowels. With
   that number known, a false HOLD comes in 6 of 100 cases, not in 3, as the registration says. The others had asked
   which vowel follows, and that says little here too (p 0.09); yet with right sounds Correll's way sees the vowels (p
   below 0.05) in about three of four known lists.
 - *The habit is firm, the HOLD is not.* The habit is there at Haghia Triada (1 of 210 places against 13 of 249) and
   elsewhere (7 of 204, 34 of 269), on clear readings alone (5 of 309, 31 of 386) and in the pieces of broken words,
-  which the test had left out (5 of 143, 19 of 179, p 0.008; by J. Younger's text p is 0.02). But the p of the whole is
-  above 0.01 in each of these two parts alone (0.07 and 0.34), without any one of five words, without weights (0.018),
-  with the broken words (0.014) and with every word as often as it stands (0.10). On clear readings the run has 0.005;
-  but its list of doubtful words lacks SE-TO-I-JA (PR Za 1), two signs of which J. Younger marks. Without it p is
-  0.013.
+  which the test had left out (5 of 143, 19 of 179, p 0.008; by J. Younger's text p is 0.02). But the p of the whole,
+  0.0007 on tablets and sealings alone, is above 0.01 at Haghia Triada and elsewhere alone (0.07 and 0.34), without any
+  one of five words, without weights (0.018), with the broken words (0.014) and with every word as often as it stands
+  (0.10). On clear readings the run has 0.005; but its list of doubtful words lacks SE-TO-I-JA (PR Za 1), two signs of
+  which J. Younger marks. Without it p is 0.013.
 - *Two kinds, not five.* If it is granted that *a*, *e*, *o* are one kind and *i*, *u* another, nothing more is shown
   (p 0.06), where known languages with right sounds show more (p below 0.05) in 95 of 100 lists. This fits five vowels,
-  and as well signs for other syllables with *a*, such as *kya* and *kwa*. With *e* taken as *i* and *o* as *u* nothing
-  is left (p 0.26; section 76).
+  and as well signs for other syllables with *a*, such as *kya* and *kwa*. Nor is it shown to which kind *e* belongs: a
+  plain vowel follows it in 5 of 100 places, *a* in 36 of 377, *i* and *u* in 8 of 395 (and *o* in 6 of 21). With *e*
+  taken as *i* and *o* as *u* nothing is left (p 0.26; section 76).
 - *The vowels are weaker than right sounds make them.* With all sounds right 97 of 100 lists in known languages show
   them more clearly than Linear A does, with a third of the signs wrong 45. (The 89 and 10 of the sentence count the
   two labels and do not know how narrow this HOLD is.) So some vowels may be wrong, or the language has few such
@@ -8982,8 +8994,8 @@ was taken over: *ja* does not prefer to follow *-i* as it does in Linear B (Pack
 language. And the broken words have been looked at now; only new texts can try it again.
 
 **If one sentence is to be quoted from here,** it is this: In Linear A signs that share a consonant in Linear B behave
-alike, and so, by one habit, do those with *a*, *e*, *o* as against those with *i*, *u*; that speaks for groups of
-signs, not for five vowels and not for any single sign.
+alike, and so, by one habit, do those with *a* as against those with *i* and *u* (*e* lies between, *o* rests on six
+places); that speaks for groups of signs, not for five vowels and not for any single sign.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 
@@ -9020,10 +9032,12 @@ What has to stand beside it (most of it found after the run and counted again, a
 - *More text does not bear it out.* With the pieces of broken words p is 0.07 by our corpus, 0.015 by J. Younger's
   text. Of 126 such results in known lists with five right vowels two rose so high when as much was added, of 395 lucky
   ones 29 in 100. Clear readings alone give 0.012 to 0.021, Haghia Triada 0.22, the other places 0.007.
-- *What stays* is the habit of section 75: before a plain vowel *e* and *o* go with *a*, not with *i* and *u*. That
-  speaks against mere variants, a view that few hold: this HOLD, R775's two, and its NOT_SEEN with three vowels never
-  met in 810 known lists with variants. But they did in 2 to 4 of 100 with five vowels and in 1 or 2 with signs for
-  other syllables (no sign wrong, or a tenth): Palaima and Sikkenga are not refuted, Meißner and Steele not confirmed.
+- *What stays* of the habit of section 75 is *a* against *i* and *u*. That *o* goes with *a* rests on the six places,
+  and *e* lies between: a plain vowel follows it in 5 of 100 places, *a* in 36 of 377, *i* and *u* in 8 of 395. Against
+  mere variants, a view that few hold, speaks all of it together: this HOLD, R775's two, and its NOT_SEEN with three
+  vowels never met in 810 known lists with variants. But they did in 2 to 4 of 100 with five vowels and in 1 or 2 with
+  signs for other syllables (no sign wrong, or a tenth): Palaima and Sikkenga are not refuted, Meißner and Steele not
+  confirmed.
 
 The lead had expected NOT_SEEN (81 of 100; HOLD 9), and was wrong. **What it does not say:** not that Linear A has five
 vowels, nor which signs have *e* or *o*, nor that two tests agree.
@@ -9043,16 +9057,18 @@ words*, nor were the 77 Cretan places of §58, which would have foretold the out
 
 **Who asked before.** D. Bourdeau (24 September 2026) counted that Linear A's vowels are nearer to the pre-Greek words
 of Wiktionary (mostly after Beekes) than to its Greek ones (0.043 against 0.095), its consonants not. That stands; the
-first trap says what it is worth. B. Davis (2026, 6) wants readings of Linear A to agree with words "suspected of being
-pre-Hellenic loans into Greek". We have found no such count tried where the lender is known.
+first trap says what it is worth. B. Davis, after Y. Duhoux, wants readings of Linear A to agree with words "suspected
+of being pre-Hellenic loans into Greek" (*The Undeciphered Aegean Scripts*, 2026, 6, read in the publisher's excerpt;
+the book was not at hand). We have found no such count tried where the lender is known.
 
 **Known cases** of 30 December 2026, counted again on 1 January 2027 (`analysis/r782_loanwords_and_lenders.py`,
 `reports/r782/`). The World Loanword Database (M. Haspelmath and U. Tadmor 2009) has 48 pairs of a recipient and a
 lender with 60 loans or more. In the place of Linear A stands a list of the lender's words, without those for the
 things borrowed, or of names, as long (382, §58) and spelled as Linear B would. *Found* means among the best five of a
-hundred unrelated languages; asked for were 70 of 100, and at most 5 wrong ones. Rule A: nearer to the loans than to
-the recipient's own words by R761's distance; B: the best of 63 variants on the pairs of ten lenders; D: B by the
-consonants alone. In brackets the pairs of ten others, kept for one trial.
+hundred unrelated languages; asked for were 70 of 100, and at most 5 wrong ones. (By names there are 41 pairs, and 31
+to 77 languages.) Rule A: nearer to the loans than to the recipient's own words by R761's distance (§58); B: the best
+of 63 variants on the pairs of ten lenders; D: B by the consonants alone. In brackets the pairs of ten others, kept for
+one trial.
 
 | found, of 100 cases | A | B | D |
 |---|---:|---:|---:|
@@ -9098,10 +9114,12 @@ eight of the other places have one, and made-up words give about seven. A single
 
 **Who said what before.** Names with other inner vowels were set side by side in the 1950s already (Landau 1958), says
 D. W. Packard (1974, 90), who looked for them among all words of Knossos: Linear B's sounds give more than made-up
-sounds, "but not by an impressive margin". Five of our eight pairs stand in the list there (144–151). J. Younger has
-TU-RU-SA for Tylissos and finds Knossos for KU-NI-SU "very doubtful". N. Correll (December 2026) sets RI-KA-TA beside
-the *ri-ka-ta* of an Egyptian list of about 1350 BC, taken for Lyktos (*ru-ki-to*). R. Howe (September 2026) has six
-pairs with the first two signs alike, for one by chance, four of them with places spelled alike.
+sounds, "but not by an impressive margin". Five of our eight pairs stand in the list there (144–151). P. M. Steele and
+T. Meißner (2017, table 6.3) set names with the same consonants and "some vocalic alternations" side by side and warn
+of chance. J. Younger has TU-RU-SA (TU-RI-SA in the list of places) for Tylissos and finds Knossos for KU-NI-SU "very
+doubtful". N. Correll (December 2026) sets U-MI-NA-SI beside Amnisos, and RI-KA-TA beside the *ri-ka-ta* of an Egyptian
+list of about 1350 BC, taken for Lyktos (*ru-ki-to*). R. Howe (September 2026) has six pairs with the first two signs
+and the third consonant alike, for one by chance, four of them with places spelled alike.
 
 **The count** (`analysis/r783_places_with_other_vowels.py`). A partner of a place is a word of Linear A with as many
 signs and the same consonant in each of them. The rule, written down before the count (30 December 2026), has two kinds
@@ -9123,7 +9141,8 @@ SE-TO-I-JA, SU-KI-RI-TA, and KI-RI-TA₂ for *ki-ri-ta*.
 **What may hide.** Names of places were put into the made-up lists, changed as often as known names are between the
 tablets and later Greek (R763: of 100 inner vowels 17, of 100 consonants 13). Ten such names would show in half of the
 lists, five in one of nine. So none of the eight has to be right, and up to five may be (`reports/r783/`). The best is
-U-MI-NA-SI (HT 28b, 117a): Amnisos has a partner in 5 of 100 made-up lists. Tylissos, Lyktos, Knossos and *tu-ni-ja*
+U-MI-NA-SI (HT 28b, 117a): Amnisos has a partner in 5 of 100 made-up lists. But of the names with four signs or more
+some one has such a partner in 14 of 100 even by the first, lower chance. Tylissos, Lyktos, Knossos and *tu-ni-ja*
 (TI-NU-JA, HT 115b) have one in about 20. RI-KA-TA (HT 146) has a doubtful last sign, but the Egyptian spelling for it,
 which this count does not know. The other three have one in a third to a half: DE-KI-TI (KH 105, its first sign almost
 lost; *di-ka-ta*), KA-RO-NA (HT 11a; *ka-ru-no*) and SA-RA-RA (HT 30, perhaps a form of SA-RA₂; *si-ra-ro*).
