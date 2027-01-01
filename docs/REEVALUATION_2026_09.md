@@ -8900,3 +8900,126 @@ it probably counts the same kind of thing as the last sign above it, something m
 is the very same good is not shown.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
+
+## 75. Do the sounds that Linear B gives the signs hold inside Linear A? (R775, registered)
+
+Most signs of Linear A look like signs of Linear B and are given the sounds that they have there, a consonant with a
+vowel: *ti*, *ka*, *ro*. Can Linear A itself say whether that is right? If it is, signs that share a consonant, or a
+vowel, should behave alike in the words. The answer in short: signs with one consonant do, as others had found. Signs
+with one vowel do too, but this rests on a single habit, which had been in print before: a plain vowel hardly ever
+follows a sign with *i* or *u*, and often enough one with *a*, *e* or *o*. So two kinds of vowels are seen, not five.
+
+**Who asked before.** Five projects of 2026 (*p*: how often shuffled sounds do as well, by luck). Signs with one
+consonant keep like company: so N. Correll (p 0.003), D. Bourdeau (0.0005), T. Collins (0.001) and KLaci (0.015). For
+the vowels Bourdeau found it (0.04), but not Correll (0.35), Collins (0.25), KLaci (0.69) and J. Frąckiewicz (0.16).
+The habit stands in KLaci's notes of 24 December 2026: "Linear A also avoids a plain vowel sign after an I or U sign (6
+against 16.3 …), as Linear B does." Bourdeau had noted in September that I and U follow *a* more often than in Linear
+B, and had thought of diphthongs. D. W. Packard (1974) had shuffled sounds long before. All read one printed edition.
+
+**The test** (`docs/R775_SOUNDS_INSIDE_REGISTRATION.md`). As with cards, the vowels are dealt anew 9,999 times among
+the signs with one consonant, and the consonants among those with one vowel. How often do they sort the 50 signs, by
+what follows them and where they stand in 541 words, as well as Linear B's? Design, program, known cases and a sentence
+for every outcome were fixed in commit eef4964; the design was put on GitHub alone on 29 December 2026, 21:43 UTC. The
+run had been announced for 30 December. It was made two days later, on 1 January 2027 at 02:40 UTC, because the
+allowance of the AI system that does the work had run out; no file had changed.
+
+**The outcome: HOLD for the consonants, HOLD for the vowels** (Linear A shows them: p 0.0001 and 0.0064, where less
+than 0.01 was needed). The sentence that had been fixed for it:
+
+> Do signs that share a consonant, or a vowel, in Linear B behave alike in Linear A's words (what follows, where they
+> stand)? Shuffled consonants do as well as Linear B's in 1 of 10,000 trials, shuffled vowels in 64. Signs that share a
+> consonant do, as others found, also among similarly common signs; signs that share a vowel do, also among similarly
+> common signs; most others did not find this. Of 100 lists in known languages, 89 give this answer if all sounds are
+> right, 10 if a third are wrong, fewer than 1 if no sound is right. A shared sound is the simplest reason. No single
+> sign is proven.
+
+What has to stand beside it (most of it found after the run, by three reviewers and a referee, all runs of the same AI
+system, and counted again by `analysis/r775_after_the_run.py`):
+
+- *The consonants stand, above all at Haghia Triada.* No single consonant, sign or word carries them. That *n* seldom
+  begins a word (Packard) and *q* often does (Bourdeau) was known; with the signs of these two left as they are, p is
+  still 0.0005. About half of the lists in known languages with all sounds right show as much. But words found only
+  outside Haghia Triada do not show them (p 0.22; of known lists as long 54 of 100 do). That is more than small
+  numbers: as many words drawn by lot from all are as weak in only 4 of 1,000 cases. We do not know why.
+- *The vowels rest on one habit.* A plain vowel (A, E, I, O, U) follows signs with *i* or *u* in 8 of 395 places, signs
+  with *a*, *e* or *o* in 47 of 498. Mostly it is I or U (2 and 36 times), as if *ai* and *au* were written. Without
+  these places p is 0.17. In Linear B the shares are much the same (1 to 3 and 10 to 14 of 100), there because a *j* or
+  *w* is written in between (*i-ja*, *u-wa*); in Linear A *j* follows *i* in only 4 of 100 places (Linear B: 30 to 39).
+  We found no reason that has nothing to do with vowels.
+- *Little of this is new.* Of the shuffles that give KLaci's number too, 4 in 100 do as well as Linear B's vowels. With
+  that number known, a false HOLD comes in 6 of 100 cases, not in 3, as the registration says. The others had asked
+  which vowel follows, and that says little here too (p 0.09); yet with right sounds Correll's way sees the vowels (p
+  below 0.05) in about three of four known lists.
+- *The habit is firm, the HOLD is not.* The habit is there at Haghia Triada (1 of 210 places against 13 of 249) and
+  elsewhere (7 of 204, 34 of 269), on clear readings alone (5 of 309, 31 of 386) and in the pieces of broken words,
+  which the test had left out (5 of 143, 19 of 179, p 0.008; by J. Younger's text p is 0.02). But the p of the whole is
+  above 0.01 in each of these two parts alone (0.07 and 0.34), without any one of five words, without weights (0.018),
+  with the broken words (0.014) and with every word as often as it stands (0.10). On clear readings the run has 0.005;
+  but its list of doubtful words lacks SE-TO-I-JA (PR Za 1), two signs of which J. Younger marks. Without it p is
+  0.013.
+- *Two kinds, not five.* If it is granted that *a*, *e*, *o* are one kind and *i*, *u* another, nothing more is shown
+  (p 0.06), where known languages with right sounds show more (p below 0.05) in 95 of 100 lists. This fits five vowels,
+  and as well signs for other syllables with *a*, such as *kya* and *kwa*. With *e* taken as *i* and *o* as *u* nothing
+  is left (p 0.26; section 76).
+- *The vowels are weaker than right sounds make them.* With all sounds right 97 of 100 lists in known languages show
+  them more clearly than Linear A does, with a third of the signs wrong 45. (The 89 and 10 of the sentence count the
+  two labels and do not know how narrow this HOLD is.) So some vowels may be wrong, or the language has few such
+  habits. How many cannot be told.
+
+The lead had expected HOLD for the consonants (60 of 100) but NOT_SEEN for the vowels (68; HOLD 18); that was wrong.
+
+**What it does not say.** Not that Linear A has five vowels, nor what sound any single sign has, nor that every sound
+was taken over: *ja* does not prefer to follow *-i* as it does in Linear B (Packard; M. Vrancianu). It names no
+language. And the broken words have been looked at now; only new texts can try it again.
+
+**If one sentence is to be quoted from here,** it is this: In Linear A signs that share a consonant in Linear B behave
+alike, and so, by one habit, do those with *a*, *e*, *o* as against those with *i*, *u*; that speaks for groups of
+signs, not for five vowels and not for any single sign.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
+## 76. Does Linear A tell *e* from *i*, and *o* from *u*? (R781, registered)
+
+Some give Linear A only three vowels, *a*, *i*, *u*. Then its signs for *e* and *i* (TE, TI), or *o* and *u* (KO, KU),
+could be mere variants, and nothing would change if they exchanged their vowels. The answer in short: they are hardly
+all mere variants. But this hangs on six places, more text does not bear it out, and three vowels or five stays open.
+
+**Who asked before.** T. G. Palaima and E. Sikkenga (1999, 603) hold that there were three, as D. W. Packard (1974) had
+weighed, but think of signs for other syllables, not of variants. T. Meißner and P. M. Steele (2017) argue for signs
+for five. C. Tsirkas (August 2026) made nearly this test: p 0.10 with five vowels, 0.56 with three (on our words 0.52
+and 0.95). By these numbers, says the registration, 31 of 100 lists with five vowels HOLD, 2 to 5 with variants.
+
+**The test** (`docs/R781_E_AND_I_O_AND_U_REGISTRATION.md`). Inside each consonant *e* and *i*, *o* and *u* are
+exchanged in all 6,144 ways: how many foretell the next vowel as well as Linear B's? It counts the same pairs of signs
+as R775 and is no second witness. Fixed in commit b15b81b, the design was put on GitHub alone on 30 December 2026,
+02:35 UTC. The run followed R775's on 1 January 2027, 02:40 UTC, two days later than announced, for the same reason.
+
+**The outcome: HOLD** (p 0.0031; number 4 with all pairs of signs, 19 without those seen before). The fixed sentence:
+
+> If Linear A had three vowels, its signs for *e* and *i* (TE, TI), or *o* and *u*, could be mere variants. Of 6,144
+> ways to deal out these vowels Linear B's own is number 19 in foretelling the next vowel (the worse of two counts). So
+> they are hardly all mere variants. That proves neither five vowels nor any sign: other syllables, or many foreign
+> words, would do it. 54 of 100 known lists like Linear A show a difference with five vowels, fewer than 1 with mere
+> variants.
+
+What has to stand beside it (most of it found after the run and counted again, as in section 75):
+
+- *It hangs on six places* where a sign with *o* stands before a plain vowel (KH 9, KH 11, PH 24, PK Za 11, PR Za 1,
+  ARKH 2; three with a doubtful sign): 6 of 21, for *u* 3 of 167. Without these pairs of signs p is 0.08, without the
+  six words 0.16, and R775's vowels do not HOLD either (0.038 and 0.045): one fact, not two. "The next vowel" is above
+  all the plain vowel; without plain vowels Linear B's way is number 466 (p 0.08).
+- *More text does not bear it out.* With the pieces of broken words p is 0.07 by our corpus, 0.015 by J. Younger's
+  text. Of 126 such results in known lists with five right vowels two rose so high when as much was added, of 395 lucky
+  ones 29 in 100. Clear readings alone give 0.012 to 0.021, Haghia Triada 0.22, the other places 0.007.
+- *What stays* is the habit of section 75: before a plain vowel *e* and *o* go with *a*, not with *i* and *u*. That
+  speaks against mere variants, a view that few hold: this HOLD, R775's two, and its NOT_SEEN with three vowels never
+  met in 810 known lists with variants. But they did in 2 to 4 of 100 with five vowels and in 1 or 2 with signs for
+  other syllables (no sign wrong, or a tenth): Palaima and Sikkenga are not refuted, Meißner and Steele not confirmed.
+
+The lead had expected NOT_SEEN (81 of 100; HOLD 9), and was wrong. **What it does not say:** not that Linear A has five
+vowels, nor which signs have *e* or *o*, nor that two tests agree.
+
+**If one sentence is to be quoted from here,** it is this: That Linear A's signs for *e* and *i*, *o* and *u* are mere
+variants is unlikely, but the test hangs on six places and does not tell three vowels from five.
+
+*Nothing here gives a value to a sign or a meaning to a word.*

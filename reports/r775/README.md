@@ -10,11 +10,19 @@ asked it before, the count and the sentences for every outcome.
 | `known_cases.json` | what the count gives for lists in known languages: rates, by language too; no word of a list | the program, with `--known-case` |
 | `sounds_inside.json` | the one registered run on Linear A, 1 January 2027, 02:40 UTC | the program, with `--registered` |
 | `test_as_registered.txt` | the test of this round as it was registered | commit eef4964 |
+| `after_the_run.json` | what the answers of R775 and R781 rest on, counted after the runs; for the known lists by language; no word of a list | `analysis/r775_after_the_run.py` |
+| `six_places.tsv` | the six places where a sign with *o* stands before a plain vowel: tablet, pair of signs, what the print or J. Younger doubts | looked up after the runs, in the edition (GORILA) and on J. Younger's pages |
 
 The run had been announced for 30 December 2026, not before 08:00 UTC. It was made two days later, since the allowance
 of the AI system that does the work had run out; no file had changed. The registered test expected a run in 2026 and
 failed for that reason alone. So `tests/test_r775_sounds_inside.py` differs from the registered file in two places (the
 year, and where it looks for its own registered text), and `tests/test_registered_files.py` holds it to that.
+
+**The side count without doubtful readings** (`sounds_inside.json`, vowels: p 0.0052) rests on a table of doubtful signs
+that lacks four marks: on SE-TO-I-JA (PR Za 1), \*34-TI-RI (KN Zc 6) and a word of PH 2 that ends in -TU-QI, as J.
+Younger's pages show, and on a word of KH 11 that ends in -\*349-TO-I, which has a dot in the print. Without the first p
+is 0.013, without all four 0.022 (`after_the_run.json`). The table itself, `data/external/zolden/underdots.tsv`, is held
+by its hash in the registration and stays as it is.
 
 ## `known_cases.json`
 
@@ -40,6 +48,24 @@ frequent as in Linear A.
   in `facts` how many of 100 have both. The program says at each part how it is made.
 
 Of Linear A the known cases have its sizes alone: how many words of each length, how often each sign occurs.
+
+## `after_the_run.json`
+
+- `consonants`: p without any one sign or word, and with N and Q left as they are; outside Haghia Triada the run's p,
+  and how many of 1,000 parts of all words, as long and drawn by lot, are as weak.
+- `habit`: how often a plain vowel follows the signs with *a*, *e*, *o* and those with *i*, *u*, of all places before a
+  sign of known sound; the same for I or U alone; p: how often shuffled vowels make the difference as great. `linear_b`
+  has the two counts for Linear B, and how often *j* follows a sign with *i*.
+- `vowels` and `e_and_i_o_and_u`: R775's p of the vowels, and R781's two numbers and p, on other lists of words.
+  `granted`: the vowels if KLaci's number, or two kinds of vowels, are known beforehand. `tsirkas`: p of C. Tsirkas's
+  count on our words. `younger`: what J. Younger's pages have beyond our words, in the same three counts.
+- `known_lists`: rates of 100 lists in known languages, every language with the same weight. `by_language` has what is
+  behind them: `clearer`, how many of 8 lists show the vowels more clearly than Linear A, the consonants as clearly, and
+  more than two kinds of vowels; `together`, in how many of 30 lists all answers of Linear A meet; `by neighbours`, p
+  by N. Correll's way for each of 8 lists; `with new text`, R781's p after pieces of other words were added, for HOLDs
+  with right vowels and for HOLDs by luck. `lengths`: how many pieces of Linear A's broken words have each length.
+- Words are named by their tablets alone: which signs follow a first A- is still to be counted, and nobody should see it
+  here.
 
 ## Sources and their terms
 

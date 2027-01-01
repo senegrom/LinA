@@ -22,10 +22,10 @@ HEADLINE = "The accounts can be followed; most words cannot be read"
 LOST = "\U0001076B"                                                  # the digital text's mark for a lost sign
 # a work named in the text, with its year: "(Davis 2013)", "Steele and Meißner (2017)", "D. W. Packard (1974)"
 CITED = re.compile(r"\b([A-Z][a-zßé]+)(?: and (?:others|[A-Z][a-zßé]+))? \(?((?:19|20)\d\d)\b")
-MONTHS = {"September", "October", "December"}
+MONTHS = {"January", "September", "October", "December"}
 # what looks like a count in the paper's text and is none: tablets, signs, rounds, dates, works, sections
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
-                      r"|22 December|of 25 (?:and 26 |to 2[789] )?December(?: 2026)?|corpus_2026_12_25"
+                      r"|22 December|of 25 December(?: 2026| to 1 January 2027)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
                       r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 780|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
@@ -609,7 +609,13 @@ class ShortPaper(unittest.TestCase):
                   [-15, 57, 700], "By the consonants alone"),
                  ("committed/fractions_by_goods/p", 0.004, "serve dry goods and liquids alike"),
                  ("committed/two_consonants/label", "NO_TRACE", "or write them otherwise"),
-                 ("committed/two_consonants/expected", 9.4, "singles out no word"),
+                 ("committed/two_consonants/expected", 9.4, "or some vowels are misread"),
+                 ("committed/sounds_inside/elsewhere", 0.004, "Outside Haghia Triada the consonants"),
+                 ("committed/sounds_inside/a_plain_vowel_follows", [[30, 395], [47, 498]], "a plain vowel seldom follows"),
+                 ("committed/sounds_inside/without_the_habit", 0.004, "a plain vowel seldom follows"),
+                 ("committed/sounds_inside/vowels_clearer", [60, 20], "these show more clearly"),
+                 ("committed/sounds_inside/labels", ["HOLD", "OPEN"], "the vowels only in part"),
+                 ("committed/e_and_i_o_and_u/without_them", 0.004, "But this hangs on six"),
                  ("committed/beginnings_and_ends/E", -0.38, "articles or frequent name parts"),
                  ("committed/hands_and_goods/small_and_large_hands", [0.4, 0.3], "mostly in hands with two tablets"),
                  ("committed/hands_and_goods/label", "ONE_MATTER", "Whether each kept to certain goods"),
@@ -643,7 +649,7 @@ class ShortPaper(unittest.TestCase):
                  ("committed/clear/in_print/PO-TO-KU-RO on HT 122", ["97", "tens"], "In the edition the 7 is doubtful"),
                  ("committed/clear/counts_clear/word_before_goods", [70, 82], "but the main results are the same"),
                  ("committed/again/first_test/second list, other words", [9, 40], "among as many"),
-                 ("committed/places_in_linear_b", ["PA-I-TO"], "are written alike in Linear B"),
+                 ("committed/places_in_linear_b", ["PA-I-TO"], "is free of doubt"),
                  ("lists_of_ones/lists", [], "such lists with five entries"),
                  ("totals/damaged_lists_that_do_not", {"HT11a": "smaller"}, "that do not agree"),
                  ("recurring/most_such_pairs", 6, "If the words are dealt anew"),

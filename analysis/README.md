@@ -1881,6 +1881,15 @@ of the 106 other languages (`LINA_NORTHEURALEX`).
 below it that have none: for the kind of thing (measured or counted) probably yes, for the very good that is not
 shown. `--local` makes the rates of Linear B (`LINA_LINEARB_JS`).
 
+`r775_sounds_inside.py` (registered, pinned by its hash) asks whether signs that share a consonant, or a vowel, in Linear
+B behave alike in the words of Linear A. Its one run has been made (HOLD for both; what has to stand beside it is in
+section 75). `--known-case` makes the known cases again in some two hours and needs `LINA_R770_LISTS`,
+`LINA_R775_SOUNDS`, `LINA_R774_DECLARATION` and `LINA_LINEARB_JS`. `r781_e_and_i_o_and_u.py` (registered, pinned by its
+hash) asks with the same words whether the signs for *e* and *i*, or *o* and *u*, could be mere variants. Its one run has
+been made (HOLD, on six places; section 76); `--known-case` needs `LINA_R770_LISTS`. `r775_after_the_run.py` (post hoc)
+asks what these answers rest on; it takes two minutes, and `--known-case` makes its lists in known languages again in
+some ten minutes (`LINA_R770_LISTS`).
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.
