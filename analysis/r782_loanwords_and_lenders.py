@@ -40,7 +40,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-import numpy as np
+np = importlib.import_module("numpy") if importlib.util.find_spec("numpy") else None    # table() does without it
 
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER, OUT_RESULTS = ROOT / "reports" / "r782", ROOT / "analysis" / "r782_loanwords_and_lenders_results.txt"

@@ -1,11 +1,13 @@
 """R750: the short paper (PAPER.md) says what its numbers say, and no number stands in it without a source; the front
 page keeps the user's decisions of 2026-12-22 (analysis/r750_short_paper_numbers.py)."""
+import ast
 import collections
 import copy
 import importlib.util
 import json
 import random
 import re
+import sys
 import types
 import unicodedata
 import unittest
@@ -58,6 +60,17 @@ def without_source(paper: str, sentences: list) -> list:
             if not any(a <= m.start() and m.end() <= b for a, b in taken)]
 
 
+def asks_for(program: Path, known: set) -> tuple[set, set]:
+    """(what it imports at its top beside the standard library, the programs of ours that it names outside its notes)"""
+    tree = ast.parse(program.read_text(encoding="utf-8"))
+    tops = {n.split(".")[0] for x in tree.body if isinstance(x, (ast.Import, ast.ImportFrom))
+            for n in ([a.name for a in x.names] if isinstance(x, ast.Import) else [x.module])}
+    notes = {id(x.value) for x in ast.walk(tree) if isinstance(x, ast.Expr)}
+    names = {Path(x.value).stem for x in ast.walk(tree) if isinstance(x, ast.Constant) and isinstance(x.value, str)
+             and id(x) not in notes and re.fullmatch(r"(?:analysis/)?r\d+\w*(?:\.py)?", x.value)}
+    return tops - set(sys.stdlib_module_names), names & known
+
+
 def rec(rows: str, support="Tablet", site="Haghia Triada", words=None, lost=(), context="LMIB"):
     """A record: rows by '/', tokens by blanks; `lost` names the tokens beside which a lost sign is marked."""
     text = [t for row in rows.split("/") for t in [*row.split(), "\n"]][:-1]
@@ -83,6 +96,20 @@ class ShortPaper(unittest.TestCase):
         got = json.loads(json.dumps(self.m.build(), ensure_ascii=False))
         self.assertEqual(got, self.report)
         self.assertEqual(RESULTS.read_text(encoding="utf-8"), "\n".join(self.m.results_lines(self.report)) + "\n")
+
+    def test_its_program_needs_python_alone(self):
+        """Section 7 of the paper says so, and GitHub runs it before anything is installed. On 2027-01-01 it had loaded a
+        program that asks for numpy, and no test here could see it."""
+        known = {p.stem: p for p in (ROOT / "analysis").glob("r*.py")}
+        seen, todo = {SCRIPT.stem}, [SCRIPT.stem]
+        while todo:
+            more, names = asks_for(known[name := todo.pop()], set(known))
+            self.assertEqual(more, set(), name)
+            todo += names - seen
+            seen |= names
+        self.assertLessEqual({"r747_headline_claims_reread", "r490_decipherment_scorecard",
+                              "r782_loanwords_and_lenders", "r765_what_sounds_can_tell"}, seen)
+        self.assertEqual(asks_for(ROOT / "analysis" / "r777_standing_round.py", set(known))[0], {"numpy"})
 
     def test_every_sentence_stands_in_the_paper(self):
         self.assertEqual(missing(self.paper, self.report["sentences"]), [])
