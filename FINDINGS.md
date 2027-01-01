@@ -210,7 +210,7 @@ Names of places. Three are written with the same signs in Linear B, and none of 
 - **PA-I-TO** would be Phaistos, but the edition marks its last sign as doubtful on both of its tablets (GORILA I, 159 and 205), and Montecchi (2019, 328–329), who has examined them, reads PA-I-NE on HT 97 and leaves HT 120 open;
 - **SE-TO-I-JA** would be a place on the tablets of Knossos; in its one inscription, PR Za 1, the edition marks two of the four signs as doubtful. (R466 thought of a word for somebody from there, for its ending; but Linear B writes the place itself so.)
 
-**U-MI-NA-SI** (Amnisos?) and **KU-ZU-NI** (Kydonia?) are open: Linear B writes these places with other signs. KA-PA, which heads four tablets of Haghia Triada, has been taken for the place *ka-pa* of Knossos (Montecchi 2019, 330–331, among others); with two signs the likeness can be chance.
+**U-MI-NA-SI** (Amnisos?) and **KU-ZU-NI** (Kydonia?) are open: Linear B writes these places with other signs. KA-PA, which heads four tablets of Haghia Triada, has been taken for the place *ka-pa* of Knossos (Montecchi 2019, 330–331, among others); with two signs the likeness can be chance. Pairs with other vowels are, as a group, no more than chance (R783, counted afterwards): eight of 48 places have a word with the same consonants, made-up words give seven. Each may be right: U-MI-NA-SI is the least likely by chance, and Egyptians wrote Lyktos like RI-KA-TA (N. Correll 2026).
 
 ## Corrected / retired by the R410–R417 audit (do not re-inflate)
 

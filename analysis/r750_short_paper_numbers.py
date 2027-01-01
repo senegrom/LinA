@@ -1137,6 +1137,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r776, r778 = report("r776/recounted.json"), report("r778/names_at_knossos.json")
     r777 = report("r777/standing_round.json")["either way"]
     r780 = report("r780/how_far_a_sign_reaches.json")
+    r783 = report("r783/places_with_other_vowels.json")
     r782 = _load("r782_for_r750", "analysis/r782_loanwords_and_lenders.py").table(report("r782/known_cases.json"))
     r775, after775, r781 = (report(x) for x in ("r775/sounds_inside.json", "r775/after_the_run.json",
                                                 "r781/e_and_i_o_and_u.json"))
@@ -1243,6 +1244,8 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
             "p": r780["p"]["without cloth"], "kind_goes_on": r780["shares"]["the kind goes on"],
             "words": r780["words that stand with several people by this rule"],
             "same_good": r780["the very good"]["from another good (0) to the same (1), by the size"]},
+        "places_with_other_vowels": {"words": r783["pairs"]["ko-no-so"]["words"], "found_and_by_lot": [
+            x["without those spelled alike"][:3] for x in r783["fair chance"].values()]},
         "recounted": {q: r776[q] for q in ("by_size", "by_names", "known_places")} | {
             "in_linear_b": r776["linear_b"]["places"]},
         "sounds_inside": {
@@ -1387,6 +1390,7 @@ def sentences(d: dict) -> list:
     by_size, by_names, named, there = (k["recounted"][q] for q in (
         "by_size", "by_names", "known_places", "in_linear_b"))
     ro, beneath = k["names_at_knossos"], k["below_a_sign"]
+    lot = k["places_with_other_vowels"]["found_and_by_lot"]
     close = [x[0] / x[1] for x in k["sounds_inside"]["a_plain_vowel_follows"]]
     free = [ro["looks"]["the consonant"][1] / 100, max(ro["languages, spelled by a reviewer"].values()) / 100]
     company = k["signs_beside_a_sign"]
@@ -1839,6 +1843,10 @@ def sentences(d: dict) -> list:
         ("4", say("Linear B's own names of vessels, taken five at a time, would not be recognised as Greek in this way "
                   "either", greek_vessels["both_p_at_0.01_or_less"] == 0), "R754"),
         ("4", say("KA-PA, which heads four lists at Haghia Triada", x["KA-PA at the head of"] == 4), "R757"),
+        ("4", say(f"{word(lot[0][0]).capitalize()} more places have a word with the same consonants but other vowels, "
+                  "such as KU-NI-SU for *ko-no-so* (Knossos); words made up by lot give about "
+                  f"{word(round(sum(mean for _, mean, _ in lot) / len(lot)))}.†",
+                  k["places_with_other_vowels"]["words"] == ["ku-ni-su"] and min(p for _, _, p in lot) > .05), "R783"),
         ("2", say("On tablets with a written total the lists mostly run from large to small amounts (the earlier of two "
                   "is the larger in {} of 100 pairs, on the other tablets of Haghia Triada in {}; so D. Bourdeau 2026): "
                   "perhaps they were put in order first, from other notes or one survey.†".format(

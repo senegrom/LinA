@@ -9079,3 +9079,44 @@ that finds 70 of 100 such lenders, by words and by names, and no more than 5 wro
 the inherited words of Greek does not tell who lent them: those of four in five unrelated languages do so too.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
+
+## 78. Do names of Cretan places stand in Linear A with other vowels? (R783, counted afterwards)
+
+Of the 79 Cretan places that the tablets of Knossos name only four stand among Linear A's words as Linear B spells them
+(§71). But a Greek scribe wrote what a Greek heard. Perhaps only the consonants are the same: then KU-NI-SU could be
+*ko-no-so*, Knossos, and U-MI-NA-SI *a-mi-ni-so*, Amnisos. Are there more such pairs than chance gives? In short, no:
+eight of the other places have one, and made-up words give about seven. A single pair may still be right.
+
+**Who said what before.** Names with other inner vowels were set side by side in the 1950s already (Landau 1958), says
+D. W. Packard (1974, 90), who looked for them among all words of Knossos: Linear B's sounds give more than made-up
+sounds, "but not by an impressive margin". Five of our eight pairs stand in the list there (144–151). J. Younger has
+TU-RU-SA for Tylissos and finds Knossos for KU-NI-SU "very doubtful". N. Correll (December 2026) sets RI-KA-TA beside
+the *ri-ka-ta* of an Egyptian list of about 1350 BC, taken for Lyktos (*ru-ki-to*). R. Howe (September 2026) has six
+pairs with the first two signs alike, for one by chance, four of them with places spelled alike.
+
+**The count** (`analysis/r783_places_with_other_vowels.py`). A partner of a place is a word of Linear A with as many
+signs and the same consonant in each of them. The rule, written down before the count (30 December 2026), has two kinds
+of chance: the consonants dealt anew among the signs with the same vowel, and other lists of Linear B in place of the
+Cretan one. An independent reviewer counted the same, but found the first too low: it also takes away that the same
+consonants are common in both lists. So made-up words were added: Linear A's own signs dealt anew, place by place.
+
+| places of three signs or more | | with a partner | consonants dealt anew | p | made-up words | p |
+|---|---:|---:|---:|---:|---:|---:|
+| all | 52 | 12 | 4.3 | 0.0006 | 8.2 | 0.08 |
+| without the four spelled alike | 48 | 8 | 4.0 | 0.04 | 7.4 | 0.47 |
+
+By the rule the pairs are not shown: as many names of persons at Knossos, not surely Greek, have twelve partners or more
+in 9 of 100 draws (the line was 5). By the made-up words nothing is left to explain (two other ways to make them give
+6.5 and 7.7 for the eight). Nor do the vowels speak for the pairs: seven of their 17 inner vowels agree (*e* taken as
+*i*, *o* as *u*), as many as by chance. Only those spelled alike are more than chance, four for 0.1: PA-I-TO,
+SE-TO-I-JA, SU-KI-RI-TA, and KI-RI-TA₂ for *ki-ri-ta*.
+
+**What may hide.** Names of places were put into the made-up lists, changed as often as known names are between the
+tablets and later Greek (R763: of 100 inner vowels 17, of 100 consonants 13). Ten such names would show in half of the
+lists, five in one of nine. So none of the eight has to be right, and up to five may be (`reports/r783/`). The best is
+U-MI-NA-SI (HT 28b, 117a): Amnisos has a partner in 5 of 100 made-up lists. Tylissos, Lyktos, Knossos and *tu-ni-ja*
+(TI-NU-JA, HT 115b) have one in about 20. RI-KA-TA (HT 146) has a doubtful last sign, but the Egyptian spelling for it,
+which this count does not know. The other three have one in a third to a half: DE-KI-TI (KH 105, its first sign almost
+lost; *di-ka-ta*), KA-RO-NA (HT 11a; *ka-ru-no*) and SA-RA-RA (HT 30, perhaps a form of SA-RA₂; *si-ra-ro*).
+
+*Nothing here gives a value to a sign or a meaning to a word.*
