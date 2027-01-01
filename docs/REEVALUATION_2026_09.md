@@ -9023,3 +9023,59 @@ vowels, nor which signs have *e* or *o*, nor that two tests agree.
 variants is unlikely, but the test hangs on six places and does not tell three vowels from five.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
+
+## 77. Can the lender of the pre-Greek words in Greek be told? (R782, on known languages alone)
+
+Greek has hundreds of words that seem to come from languages spoken before it in the Aegean, such as *labyrinthos* (R.
+S. P. Beekes 2010). If Linear A's language or a relative lent them, its words should be nearer to them in their sounds
+than to the words that Greek inherited, and more so than those of other languages. Can such a count tell a lender? Not
+well enough: a known lender is found in 29 to 58 of 100 cases. So *no word of Linear A was held against the pre-Greek
+words*, nor were the 77 Cretan places of §58, which would have foretold the outcome.
+
+**Who asked before.** D. Bourdeau (24 September 2026) counted that Linear A's vowels are nearer to the pre-Greek words
+of Wiktionary (mostly after Beekes) than to its Greek ones (0.043 against 0.095), its consonants not. That stands; the
+first trap says what it is worth. B. Davis (2026, 6) wants readings of Linear A to agree with words "suspected of being
+pre-Hellenic loans into Greek". We have found no such count tried where the lender is known.
+
+**Known cases** of 30 December 2026, counted again on 1 January 2027 (`analysis/r782_loanwords_and_lenders.py`,
+`reports/r782/`). The World Loanword Database (M. Haspelmath and U. Tadmor 2009) has 48 pairs of a recipient and a
+lender with 60 loans or more. In the place of Linear A stands a list of the lender's words, without those for the
+things borrowed, or of names, as long (382, §58) and spelled as Linear B would. *Found* means among the best five of a
+hundred unrelated languages; asked for were 70 of 100, and at most 5 wrong ones. Rule A: nearer to the loans than to
+the recipient's own words by R761's distance; B: the best of 63 variants on the pairs of ten lenders; D: B by the
+consonants alone. In brackets the pairs of ten others, kept for one trial.
+
+| found, of 100 cases | A | B | D |
+|---|---:|---:|---:|
+| the lender, by its words | 29 (22) | **58 (43)** | 21 (15) |
+| the same, a tenth of its signs misread | 27 (22) | 47 (38) | 19 (13) |
+| by names, among names of other languages | 28 (21) | 38 (30) | 28 (17) |
+| by names, among words of other languages | 38 (29) | 53 (42) | 35 (18) |
+| relatives of the lender: of its branch, of another one | 40, 18 | 52, 28 | 32, 22 |
+| *wrong:* languages with few *e* and *o*, where nobody lent a word | 14 | 13 | 5 |
+| *wrong:* old lists, for the Latin, for the Semitic words of Greek | 0, 24 | 16, 11 | 12, 15 |
+
+**Three traps.** *Any foreign list is nearer.* By R761's distance 63 of 100 unrelated lists lie nearer to the loans
+than to the recipient's own words, and of 98 languages that are not Indo-European 58 in 100 nearer to the pre-Greek
+than to the inherited nouns of Greek, by the vowels 81 (by a plainer count 91), by the consonants 14. So what Bourdeau
+found is what most languages would give. *The list is made by its sounds.* Beekes judges partly by them, and what is
+inherited from Indo-European is full of *e* and *o*: they are 36% of the vowels in the pre-Greek nouns, 57% in the
+inherited. By the vowels the place of a language is little more than its own share of them (rank correlation 0.86). If
+a recipient's own words are called loans because they have as few, languages with *e* and *o* in 15% of their vowels or
+less are found in 36 (A) and 27 (B) of 100 cases, those with Linear A's share (18%, Bourdeau) in 5 and 7. Only the
+consonants keep to 5, and they lose the lenders. *Old lists lie near old loans.* By B Akkadian words stand first of a
+hundred for the pre-Greek nouns, though words with a Semitic source are out; but they stand fourth for the Latin words
+of Greek, too. The other languages are nearly all modern, an easy yardstick.
+
+**What a run would have said.** "Not found" nothing, since a true lender is missed about as often as found; "found" no
+more than a language like the lender's, a relative, or some old language of the Near East. (Half of the loans find the
+other half in 95 of 100, by B; but the lender's other words are of another make.) **What could open it again:** some
+twenty old pairs and thirty old lists as the yardstick. Wiktionary has words from Turkish, Italian and Slavic in Modern
+Greek, from Greek in Latin, Coptic and Syriac, from Iranian in Old Armenian, from Latin in Old English and Gothic. By B
+Latin in Greek and Sumerian in Akkadian do come first of a hundred, but Hurrian comes fourth beside Sumerian. A rule
+that finds 70 of 100 such lenders, by words and by names, and no more than 5 wrong languages would be worth a run.
+
+**If one sentence is to be quoted from here,** it is this: That Linear A's vowels lie nearer to the pre-Greek than to
+the inherited words of Greek does not tell who lent them: those of four in five unrelated languages do so too.
+
+*Nothing here gives a value to a sign or a meaning to a word.*

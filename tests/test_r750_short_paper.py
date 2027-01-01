@@ -27,7 +27,7 @@ MONTHS = {"January", "September", "October", "December"}
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
                       r"|22 December|of 25 December(?: 2026| to 1 January 2027)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 780|[Ss]ection \d"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 782|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -611,6 +611,7 @@ class ShortPaper(unittest.TestCase):
                  ("committed/two_consonants/label", "NO_TRACE", "or write them otherwise"),
                  ("committed/two_consonants/expected", 9.4, "or some vowels are misread"),
                  ("committed/sounds_inside/elsewhere", 0.004, "Outside Haghia Triada the consonants"),
+                 ("committed/lenders_found", [29, 75], "who lent Greek its pre-Greek words"),
                  ("committed/sounds_inside/a_plain_vowel_follows", [[30, 395], [47, 498]], "a plain vowel seldom follows"),
                  ("committed/sounds_inside/without_the_habit", 0.004, "a plain vowel seldom follows"),
                  ("committed/sounds_inside/vowels_clearer", [60, 20], "these show more clearly"),

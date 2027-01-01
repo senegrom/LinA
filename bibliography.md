@@ -47,6 +47,7 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **Duhoux, Y. and Palaima, T.G. and Bennet, J.** (eds.) *Problems in Decipherment*. 1989.
 - **Duhoux, Y. and Morpurgo Davies, A.** (eds.) *A Companion to Linear B: Mycenaean Greek Texts and Their World*. 3 vols. Peeters, 2008–2014.
 - **Ferrara, S. and Valério, M.** (eds.) *Paths Into Script Formation in the Ancient Mediterranean*. SMEA NS, Suppl. 1. Rome, 2018.
+- **Beekes, R.S.P.** *Etymological Dictionary of Greek*. With L. van Beek. 2 vols. Leiden Indo-European Etymological Dictionary Series 10. Brill, 2010. (Not at hand; what it calls pre-Greek is used by R782 as Wiktionary has it.)
 
 ## Key Articles and Chapters
 
@@ -62,6 +63,7 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **Montecchi, B.** "Classification, Use, and Function of Hanging Nodules in the Neopalatial Administrative Practices (Minoan Crete)." *Archäologischer Anzeiger* 2017/1, pp. 1–18.
 - **Dellert, J. et al.** "NorthEuraLex: a wide-coverage lexical database of Northern Eurasia." *Language Resources and Evaluation* 54 (2020), pp. 273–301. (The word lists of the other languages with which the paper compares Linear A.)
 - **Dryer, M.S.** "Prefixing vs. Suffixing in Inflectional Morphology." Chapter 26 of M.S. Dryer and M. Haspelmath (eds.), *The World Atlas of Language Structures Online*. Max Planck Institute for Evolutionary Anthropology, Leipzig, 2013. [wals.info/chapter/26](https://wals.info/chapter/26). (Which languages prefer endings and which have as many prefixes: R770.)
+- **Haspelmath, M. and Tadmor, U.** (eds.) *World Loanword Database* (WOLD), 2009. [wold.clld.org](https://wold.clld.org/). (Which words of 41 languages are borrowed, and from whom: R782.)
 - **Duhoux, Y.** "Pre-Hellenic Language(s) of Crete." *Journal of Indo-European Studies* 26 (1998), pp. 1–39.
 - **Duhoux, Y.** "How Not to Decipher the Phaistos Disc: A Review." *American Journal of Archaeology* 104 (2000), pp. 597–600.
 - **Duhoux, Y.** "Les langues du linéaire A et du disque de Phaestos." *Minos* 18 (1983), pp. 33–68. (Eleven look-alikes on p. 34, note 2: R774.)

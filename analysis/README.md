@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r780` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r782` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`, `r734`, `r735`, `r737`, `r738`,
   `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1889,6 +1889,11 @@ hash) asks with the same words whether the signs for *e* and *i*, or *o* and *u*
 been made (HOLD, on six places; section 76); `--known-case` needs `LINA_R770_LISTS`. `r775_after_the_run.py` (post hoc)
 asks what these answers rest on; it takes two minutes, and `--known-case` makes its lists in known languages again in
 some ten minutes (`LINA_R770_LISTS`).
+
+`r782_loanwords_and_lenders.py` (post hoc) asks on known languages whether a count of sounds tells who lent a language
+its loanwords, as it would have to before Linear A is held against the pre-Greek words of Greek: not well enough. It
+reads nothing of Linear A. `--local` counts again, in some ten minutes (`LINA_R782_WOLD`, `LINA_NORTHEURALEX`,
+`LINA_R770_LISTS`, `LINA_R782_GREEK`, `LINA_R782_AKKADIAN`: `reports/r782/README.md`).
 
 ## Cretan Hieroglyphic legacy guard
 

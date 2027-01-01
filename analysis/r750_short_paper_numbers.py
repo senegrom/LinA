@@ -1137,6 +1137,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r776, r778 = report("r776/recounted.json"), report("r778/names_at_knossos.json")
     r777 = report("r777/standing_round.json")["either way"]
     r780 = report("r780/how_far_a_sign_reaches.json")
+    r782 = _load("r782_for_r750", "analysis/r782_loanwords_and_lenders.py").table(report("r782/known_cases.json"))
     r775, after775, r781 = (report(x) for x in ("r775/sounds_inside.json", "r775/after_the_run.json",
                                                 "r781/e_and_i_o_and_u.json"))
     beside = {(r["words"] // 541, r["places"]): r for r in report("r752/signs_without_a_sound.json")["by_company"]}
@@ -1255,6 +1256,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
             "sentence": r781["in_the_paper"], "pairs": len(after775["six_places"]),
             "without_them": after775["e_and_i_o_and_u"]["without the six places"]["p"],
             "with_the_broken_words": after775["e_and_i_o_and_u"]["with the broken words"]["p"]},
+        "lenders_found": r782["words, as it is, best five, all"][:2],
         "phaistos_disk": {"sentence": r774["in_the_paper"], "lost": after774["one_pair"]["lost"],
                           "words": [after774["worth"][q]["word"] for q in (
                               "our corpus", "our corpus with the two readings of 2024",
@@ -1875,6 +1877,8 @@ def sentences(d: dict) -> list:
                   and near["Hittite (Sturtevant), in Hattic's lengths"] < near["Hattic"] + 10), "R766"),
         ("5", say("Nor could it tell whether later Eteocretan inscriptions continue Linear A's language.†",
                   all(v[1] < 10 for v in k["later_stage_found"].values())), "R769"),
+        ("5", say("Nor can it tell who lent Greek its pre-Greek words: known lenders are found in {:.0f} to {:.0f} of 100 "
+                  "cases.†".format(*k["lenders_found"]), max(k["lenders_found"]) < 70), "R782"),
         ("5", k["beginnings_and_ends"]["sentence"].removeprefix("; "), "R770"),
         ("5", k["phaistos_disk"]["sentence"], "R774"),
         ("5", say("But the test hangs on two readings of Linear A that, as Davis notes, the supplement of 2024 gave up; "

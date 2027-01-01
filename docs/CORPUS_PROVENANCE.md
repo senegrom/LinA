@@ -385,10 +385,10 @@ Protonotariou-Deilaki 1990, for ARG Zg 1; and Macdonald and Schoep 1992 and Scho
 files the committed reports stand, and the test that needs Younger's page skips. R746's adoption writes its test layers
 into `data/intake/local/r746_layers`, as R743's does, and its run caches are under `LINA_R746_RUNS`.
 
-The rounds since, R747 to R763 and R765 to R780, changed no record of the corpus. Some of them
+The rounds since, R747 to R763 and R765 to R782, changed no record of the corpus. Some of them
 read word lists or texts from elsewhere, through an environment variable; none
 of these is committed, and without them the committed reports stand and the
-tests that need them skip. R748, R751, R757, R761, R763, R765 to R767, R770 and R778 read the words of
+tests that need them skip. R748, R751, R757, R761, R763, R765 to R767, R770, R778 and R782 read the words of
 other languages in NorthEuraLex 0.9 (`LINA_NORTHEURALEX`), R754 five word lists of
 T. di Mino's kaphtor (`LINA_LEXICA`), R749 Younger's page of 2023
 (`LINA_R736_INPUTS`), and R747, R760, R761, R765, R767, R768, R772, R773, R776, R777 and R780 the digital
@@ -398,7 +398,9 @@ languages in `reports/r765/`; those that serve only as trials, there, in R766 an
 R769, are not committed (`LINA_R765_LISTS`), nor are R769's own lists and texts of
 other languages (`LINA_R769_LISTS`) and R770's lists of names and words, from
 Wikidata, Wikipedia, GeoNames, Wiktionary and the sources above (`LINA_R770_LISTS`, which R771 reads too;
-[`reports/r770/README.md`](../reports/r770/README.md)). For R757 36 sides were held against the printed page
+[`reports/r770/README.md`](../reports/r770/README.md)). R782 has the loanwords of the World Loanword Database and the
+Greek and Akkadian entries of Wiktionary (`LINA_R782_WOLD`, `LINA_R782_GREEK`, `LINA_R782_AKKADIAN`;
+[`reports/r782/README.md`](../reports/r782/README.md)). For R757 36 sides were held against the printed page
 (`reports/r757/held_against_the_print.tsv`). The addresses, terms and hashes of
 all sources stand in the register,
 [`corpus_sources.tsv`](../data/provenance/corpus_sources.tsv).
