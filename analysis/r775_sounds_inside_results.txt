@@ -1,5 +1,178 @@
 R775 -- DO THE SOUNDS THAT LINEAR B GIVES THE SIGNS HOLD INSIDE LINEAR A? (registered)
 
-Not run yet. The design is registered in docs/R775_SOUNDS_INSIDE_REGISTRATION.md; the known cases stand in
-reports/r775/known_cases.json. The one run on Linear A, not before 30 December 2026, 08:00 UTC, writes its result into
-this file.
+Counted from 2027-01-01 02:40:03 to 2027-01-01 02:40:14 UTC.
+541 words that count (of 576 different ones those that differ in the last sign alone are one),
+50 signs with a consonant and a vowel, 1,426 places of theirs
+
+THE COUNT THAT DECIDES
+   consonants: HOLD, p 0.0001; shuffled among similarly common signs p 0.0002: it stands there too
+      next   G   72.7, by chance   54.1, z  2.81, p alone 0.0040
+      place  G   79.7, by chance   38.7, z  4.07, p alone 0.0002
+   vowels: HOLD, p 0.0064; shuffled among similarly common signs p 0.0054: it stands there too
+      next   G   15.9, by chance   10.9, z  1.37, p alone 0.0924
+      place  G    2.6, by chance    6.1, z -0.87, p alone 0.8039
+      kind   G   36.1, by chance   13.1, z  4.41, p alone 0.0007
+
+BESIDE IT, without weight and without a label: words, signs; p of the consonants, p of the vowels; of
+100 known lists as long, or counted so, with right sounds, how many HOLD for the one and for the other
+   shuffled among similarly common signs               541  50  0.0002  0.0054    90   94
+   the vowels counted as three (e as i, o as u)        541  50          0.2611
+   Haghia Triada                                       302  49  0.0001  0.0704    63   84
+   found only elsewhere                                254  50  0.2239  0.3359    54   88
+   tablets and sealings                                430  49  0.0001  0.0007    78   92
+   without doubtful readings                           440  49  0.0001  0.0052    80   93
+   with the last place and pairs of one consonant      541  50  0.0001  0.0001    97   95
+   without weights                                     541  50  0.0003  0.0179    51   94
+   special signs written as the plain ones             539  45  0.0001  0.0054
+   without special signs                               541  45  0.0001  0.0067
+   without JU, ZU and PA3                              541  47  0.0001  0.0136
+   without the signs in which two words differ         521  50  0.0003  0.0074
+   J. Younger's list, pieces of words too              869  54  0.0002  0.0303
+   The vowels counted as three in known lists: how many of 100 HOLD, and how many do so that are NOT_SEEN
+   with five
+      all sounds right                               81.3   0.1
+      three vowels                                   94.8   4.1
+      three vowels, a tenth wrong                    79.9   5.3
+      a third wrong                                  19.2   0.6
+      consonants right, vowels shuffled               0.8   0.4
+
+WITHOUT THE SIGNS WITH ONE SOUND: words, signs; p of the consonants, p of the vowels; of 100 known
+lists with right sounds and a HOLD of this kind, how many lose it so, and how many are NOT_SEEN then
+   vowel     a  541  34  0.0266  0.0893     4    1
+   vowel     e  541  41  0.0023  0.0038     3    1
+   vowel     i  541  40  0.0023  0.3378     4    2
+   vowel     o  541  46  0.0001  0.0403     4    1
+   vowel     u  541  39  0.0008  0.0031     3    1
+   consonant d  541  46  0.0001  0.0316    10    3
+   consonant j  541  47  0.0001  0.0041     2    1
+   consonant k  541  45  0.0002  0.0218     7    1
+   consonant m  541  46  0.0001  0.0224    11    2
+   consonant n  541  45  0.0001  0.0111     6    0
+   consonant p  541  44  0.0002  0.0211    12    2
+   consonant q  541  47  0.0001  0.0033     0    0
+   consonant r  541  44  0.0004  0.0231    16    2
+   consonant s  541  46  0.0001  0.0010     7    1
+   consonant t  541  44  0.0002  0.0457     9    2
+   consonant w  541  48  0.0001  0.0102     5    0
+   consonant z  541  48  0.0001  0.0035     4    0
+
+HOW OFTEN THIS ANSWER (HOLD, HOLD) COMES IN KNOWN LISTS, of 100: every language of both sets counted
+alike; lists like Linear A
+   all sounds right                                  89.2  86.9
+   a tenth wrong                                     67.7  61.5
+   a fifth wrong                                     40.5  29.6
+   a third wrong                                     10.4   5.2
+   half wrong                                         1.3   1.0
+   all wrong                                          0.1   0.0
+   consonants right, a third of the vowels wrong     33.0  14.4
+   consonants right, half of the vowels wrong         6.2   3.8
+   consonants right, vowels shuffled                  0.8   0.6
+   vowels right, consonants shuffled                  0.6   1.0
+   three vowels                                      81.9  82.5
+   three vowels, a tenth wrong                       58.8  60.6
+
+THE TABLES AS COUNTED, without weights (rows: the sign; all that is counted, the last place too)
+   vowels, next: a, e, i, o, u
+      a   134   68   75   10   54
+      e    28   14   33    5   15
+      i    97   31   59    1   35
+      o     5    5    1    0    4
+      u    63   25   41    4   31
+   vowels, place: first, inner, last
+      a   175  241  167
+      e    38   68  110
+      i    87  161   95
+      o     9   14   15
+      u    67  110   69
+   vowels, kind: j, w, a plain vowel, another consonant
+      a    17    3   36  321
+      e     8    2    5   85
+      i     8    0    5  215
+      o     1    0    6   14
+      u    11    5    3  148
+   consonants, next: d, j, k, m, n, p, q, r, s, t, w, z
+      d     9    4   17   15   13    2    3   18    8    8    0    4
+      j     5    0    6    5    1    5    1    3   10    7    0    0
+      k     9    4    8    8   16   11    1   28   15   15    0    3
+      m     7    3    5    1   14    1    0   10    3   17    1    5
+      n     4    4    5   12    5    1    4    8    8   17    3    3
+      p     5    2    6    2    9    0    2   12    6   10    1    0
+      q     1    0    4    1    2    3    1    9    4    9    0    0
+      r     9   12    4   13   15    2    2   12    5   20    3    3
+      s     9    7   12   11    9    9    2   20   11   10    1    2
+      t     6    9    7   10   24    4    6   17    7   17    0    2
+      w     3    0    0    0    2    2    0    1    2    5    0    0
+      z     3    0    1    0    3    0    0    4    6    1    1    0
+   consonants, place: first, inner, last
+      d    49   69   29
+      j    25   20   39
+      k    67   64   32
+      m    23   51   36
+      n    12   71   62
+      p    34   33   17
+      q    28   14   12
+      r    30   88   83
+      s    41   74   40
+      t    48   87   88
+      w    13    6    7
+      z     6   17   11
+
+SINGLE SIGNS, a list for later work, no claim: the groups in the order in which their other signs
+foretell what the sign does, the best first. In known languages with right sounds the vowel of a sign
+itself comes first for 51 of 100 signs, by luck for 20; its consonant for 27, by luck for 9
+   DA   vowels aeuio (own 1)   consonants kpqdstwjzmrn (own 4)
+   DE   vowels iueao (own 3)   consonants rsntkdpmzjqw (own 6)
+   DI   vowels iueao (own 1)   consonants sdztpkmrnwjq (own 2)
+   DU   vowels iaueo (own 3)   consonants skdtrmpwqzjn (own 3)
+   JA   vowels iuaeo (own 3)   consonants wqtkjszdmprn (own 5)
+   JE   vowels iaeuo (own 3)   consonants jwztrnqmkspd (own 1)
+   JU   vowels iueoa (own 2)   consonants nrmtzjsdwkqp (own 6)
+   KA   vowels aeuio (own 1)   consonants qwkpdsjtzmrn (own 3)
+   KE   vowels eauio (own 1)   consonants dnsjrmtzwqkp (own 11)
+   KI   vowels iuaeo (own 1)   consonants pdzskqmtwrjn (own 5)
+   KO   vowels aueio (own 5)   consonants qkdstwjrpmzn (own 2)
+   KU   vowels iueao (own 2)   consonants skdqtwmprjzn (own 2)
+   MA   vowels ueaoi (own 3)   consonants mzsktrdqnpwj (own 1)
+   ME   vowels eaoui (own 1)   consonants jnrtmzqwsdkp (own 5)
+   MI   vowels iuaeo (own 1)   consonants mzrdstkpnwqj (own 1)
+   MU   vowels eauoi (own 3)   consonants trpmjszndkwq (own 4)
+   NA   vowels euaio (own 3)   consonants nrtzjsdmkpwq (own 1)
+   NE   vowels iuaeo (own 4)   consonants jrntzmsdwkqp (own 3)
+   NI   vowels uiaeo (own 2)   consonants rsdmtknjzqwp (own 7)
+   NU   vowels euaio (own 2)   consonants rnztsdmpkjqw (own 2)
+   NWA  vowels iuaeo (own 3)   consonants mdnrkstzwpjq (own 3)
+   PA   vowels aueio (own 1)   consonants dksqtwpzjmrn (own 7)
+   PA3  vowels aoeiu (own 1)   consonants kpdsmzqtrwjn (own 2)
+   PI   vowels iaueo (own 1)   consonants qdtswkpmrjzn (own 7)
+   PO   vowels oaeiu (own 1)   consonants pkzsdmrjqtnw (own 1)
+   PU   vowels ueaoi (own 1)   consonants pqwskmzrdjtn (own 1)
+   PU2  vowels iuoae (own 2)   consonants mrpzdsnktjqw (own 3)
+   QA   vowels iuaeo (own 3)   consonants kqpwdstjmrzn (own 2)
+   QE   vowels iuaeo (own 4)   consonants wqjkspdtmzrn (own 2)
+   QI   vowels euiao (own 3)   consonants mkztsqpdrwjn (own 6)
+   RA   vowels oeaui (own 3)   consonants nsrtdmkzpjqw (own 3)
+   RA2  vowels euaoi (own 3)   consonants nrtzjmswqpkd (own 2)
+   RE   vowels ueaio (own 2)   consonants nrmtsjzdkwpq (own 2)
+   RI   vowels ueaio (own 4)   consonants stpkrdnmqzwj (own 5)
+   RO   vowels oaeiu (own 1)   consonants jtnmzrswqdkp (own 6)
+   RU   vowels aeuio (own 3)   consonants nrtdzsmjkpwq (own 2)
+   SA   vowels ueiao (own 4)   consonants kdptqsrzmwnj (own 6)
+   SE   vowels uaeoi (own 3)   consonants rntzdmjskwpq (own 8)
+   SI   vowels aeoui (own 5)   consonants dpktsmzrwqjn (own 5)
+   SU   vowels ueiao (own 1)   consonants kqdjstrnwmzp (own 5)
+   TA   vowels aeiuo (own 1)   consonants drskmztnwpqj (own 7)
+   TA2  vowels aiueo (own 1)   consonants jwtqnrpmdszk (own 3)
+   TE   vowels auieo (own 4)   consonants njtrmzsdwpqk (own 3)
+   TI   vowels iueao (own 1)   consonants rmnsztkdjpwq (own 6)
+   TO   vowels oaeiu (own 1)   consonants dskrzmpntjqw (own 9)
+   TU   vowels ieauo (own 4)   consonants dstpkjqrnwzm (own 3)
+   WA   vowels oaeiu (own 2)   consonants wksqjdtrzmpn (own 1)
+   WI   vowels auioe (own 3)   consonants qwjmktpzdsrn (own 2)
+   ZA   vowels ioaeu (own 3)   consonants njtrmsdzkwqp (own 8)
+   ZU   vowels euaio (own 2)   consonants pdkmswrqtjnz (own 12)
+
+FOR THE RECORD
+Do signs that share a consonant, or a vowel, in Linear B behave alike in Linear A's words (what follows, where they stand)? Shuffled consonants do as well as Linear B's in 1 of 10,000 trials, shuffled vowels in 64. Signs that share a consonant do, as others found, also among similarly common signs; signs that share a vowel do, also among similarly common signs; most others did not find this. Of 100 lists in known languages, 89 give this answer if all sounds are right, 10 if a third are wrong, fewer than 1 if no sound is right. A shared sound is the simplest reason. No single sign is proven.
+
+IN THE PAPER
+Signs that share a consonant in Linear B behave alike in Linear A (p = 0.0001), as others found. Signs that share a vowel do (p = 0.0064; R775). That proves no single sign.
