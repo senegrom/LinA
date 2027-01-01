@@ -846,8 +846,8 @@ class SoundsInside(unittest.TestCase):
         m = self.m
         pins, fixed = m.pins(), [*m.PINNED, *(() if REPORT.exists() else m.UNTIL_THE_RUN)]
         self.assertEqual(set(pins), {*m.PINNED, *m.UNTIL_THE_RUN, *m.r774().YOUNGER_PAGES})
-        # KEPT: the run came two days late, in 2027, and this file said 2026. So it was changed here and in test_the_ban;
-        # as it was registered it stands in reports/r775 (tests/test_registered_files.py holds the two against each other)
+        # KEPT: the run came late, in 2027, and the file said 2026: it was changed here and in test_the_ban.
+        # As registered it stands in reports/r775; tests/test_registered_files.py holds the two against each other
         kept = {"tests/test_r775_sounds_inside.py": "reports/r775/test_as_registered.txt"}
         self.assertEqual({f: m.sha(ROOT / kept.get(f, f)) for f in fixed}, {f: pins[f] for f in fixed})
 
