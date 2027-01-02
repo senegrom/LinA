@@ -3,7 +3,7 @@
 ## The accounts can be followed; most words cannot be read
 
 *Author: G. Heise. The analyses were run and the texts written with Claude, an AI system made by Anthropic; no specialist has checked them.*
-*Program period: Rounds 1-790 (April 2026 to January 2027; 790 is the last number and not a count). This page is a shorter version of the short paper, [`PAPER.md`](PAPER.md), which has the sources.*
+*Program period: Rounds 1-791 (April 2026 to January 2027; 791 is the last number and not a count). This page is a shorter version of the short paper, [`PAPER.md`](PAPER.md), which has the sources.*
 
 > **Rewritten on 2026-12-24 (R757)**, after a review of the whole project, so that it agrees with the paper. The version before it told the project's synopsis of the summer, and some of that has been withdrawn or corrected since; the list is at the end of [`FINDINGS.md`](FINDINGS.md). The abstract of the early rounds (1-417), which sought the affiliation of the language, was retired by the audit R410-R417. All earlier versions are in git's history.
 

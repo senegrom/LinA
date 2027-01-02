@@ -385,7 +385,7 @@ Protonotariou-Deilaki 1990, for ARG Zg 1; and Macdonald and Schoep 1992 and Scho
 files the committed reports stand, and the test that needs Younger's page skips. R746's adoption writes its test layers
 into `data/intake/local/r746_layers`, as R743's does, and its run caches are under `LINA_R746_RUNS`.
 
-The rounds since, R747 to R763 and R765 to R790, changed no record of the corpus. Some of them
+The rounds since, R747 to R763 and R765 to R791, changed no record of the corpus. Some of them
 read word lists or texts from elsewhere, through an environment variable; none
 of these is committed, and without them the committed reports stand and the
 tests that need them skip. R748, R751, R757, R761, R763, R765 to R767, R770, R778 and R782 read the words of
@@ -403,9 +403,10 @@ have texts of the Universal Declaration of Human Rights (`LINA_R774_DECLARATION`
 (`LINA_R775_SOUNDS`; [`reports/r775/README.md`](../reports/r775/README.md)). R782 has the loanwords of the World
 Loanword Database and the Greek and Akkadian entries of Wiktionary (`LINA_R782_WOLD`, `LINA_R782_GREEK`,
 `LINA_R782_AKKADIAN`; [`reports/r782/README.md`](../reports/r782/README.md)). R789 has lists from most of these sources
-as sounds, with *l* and *r* apart (`LINA_R789_SOUNDS`; [`reports/r789/README.md`](../reports/r789/README.md)). For R757
-36 sides were held against the printed page (`reports/r757/held_against_the_print.tsv`). The addresses, terms and hashes
-of all sources stand in the register, [`corpus_sources.tsv`](../data/provenance/corpus_sources.tsv).
+as sounds, with *l* and *r* apart (`LINA_R789_SOUNDS`; [`reports/r789/README.md`](../reports/r789/README.md)), and R791
+lists of living languages from them as signs (`LINA_R791_LISTS`; [`reports/r791/README.md`](../reports/r791/README.md)).
+For R757 36 sides were held against the printed page (`reports/r757/held_against_the_print.tsv`). The addresses, terms
+and hashes of all sources stand in the register, [`corpus_sources.tsv`](../data/provenance/corpus_sources.tsv).
 
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level

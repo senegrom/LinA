@@ -35,6 +35,8 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **Hallager, E.** *The Minoan Roundel and Other Sealed Documents in the Neopalatial Linear A Administration*. 2 vols. Aegaeum 14. Liège, 1996.
 - **Corazza, M.** *Computational Methods Applied to Undeciphered Scripts from the Aegean and Cyprus: Linear A and Cypro-Minoan*. PhD thesis, Bologna, 2023. DOI 10.48676/unibo/amsdottorato/10975. (Chapter 4 is the work of 2021 on the fraction signs; open access.)
 - **Lejeune, M.** *Mémoires de philologie mycénienne. Première série (1955–1957)*. Paris, 1958. (Not at hand; its Minoan *l* behind Linear B's signs with *d*, p. 327, after Steele and Meißner 2017: R789.)
+- **Ciceri, M.** "Nuove evidenze nella grafia della lingua minoica." *Atti del Sodalizio Glottologico Milanese* n.s. 7 (2012), pp. 130–171. (Quotes Consani 1983 on JA, p. 152: R791.)
+- **Consani, C.** "Per la ricostruzione della fonologia 'minoica': le liquide e i glides." In A. Quattordio Moreschini, C. Consani and M. Benedetti (eds.), *Studi di linguistica minoico-micenea ed omerica*. Giardini, Pisa, 1983, pp. 1–15. (Not at hand; JA does not follow signs in *-i* as in Linear B, pp. 10–11, here after Ciceri 2012: R791.)
 - **Packard, D.W.** *Minoan Linear A*. University of California Press, 1974. (Statistical tests of Ventris's sound values on Linear A. The chapters on the values and on single signs, pp. 71–115, read on 28 December 2026: 15 parallels with names of the Knossos tablets, 3 on average by shuffled values, p. 90; JA does not follow signs in -i as in Linear B, pp. 103–104; nothing inside Linear A speaks for the vowels, p. 113.)
 - **Steele, P.M. and Meißner, T.** "From Linear B to Linear A: The problem of the backward projection of sound values." In P.M. Steele (ed.), *Understanding Relations Between Scripts: The Aegean Writing Systems*. Oxbow, 2017, chapter 6 (pp. 93–110). [Deposited version](https://www.repository.cam.ac.uk/handle/1810/265228).
 - **Gordon, C.H.** *Evidence for the Minoan Language*. Ventnor Publishers, 1966.
@@ -76,6 +78,7 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **Luo, J., Cao, Y. and Barzilay, R.** "Neural Decipherment via Minimum-Cost Flow: From Ugaritic to Linear B." *Proceedings of ACL* (2019). arXiv:1906.06718.
 - **Gordon, C.H.** "The Semitic Language of Minoan Crete." In Y.L. Arbeitman and A.R. Bomhard (eds.), *Bono Homini Donum*. Benjamins, Amsterdam, 1981, pp. 761–782. DOI 10.1075/cilt.16.47gor.
 - **Palmer, L.R.** "Luvian and Linear A." *Transactions of the Philological Society* 57 (1958), pp. 75–100.
+- **Palmer, L.R.** *The Interpretation of Mycenaean Greek Texts*. Clarendon Press, 1963. (Not at hand; two more series of Minoan signs, for a consonant with *j* or *w*, p. 38, after Packard 1974, 115: R791.)
 - **Ventris, M.** "Introducing the Minoan Language." *American Journal of Archaeology* 44 (1940), pp. 494–520.
 - **Anastasiadou, M.** "Names on Roundels? The 'Special' Case of Neopalatial Roundels with Incised Numerals on the Faces." In *The Wor(l)ds of Linear A* (as above, 2025), pp. 35–42.
 - **Duhoux, Y.** "Un inventaire linéaire A de vases: la tablette HT 31." *Minos* 35–36 (2000–2001), pp. 31–62. [Open copy](https://revistas.usal.es/dos/index.php/0544-3733/article/view/16424).
@@ -85,7 +88,7 @@ The works that [`PAPER.md`](PAPER.md) cites, and other standard works on Linear 
 - **Hallager, E.** "Four inscribed hanging nodules in the Heraklion Museum." *Proceedings of the Danish Institute at Athens* 1 (1995), pp. 9–20.
 - **Karnava, A.** "On sacred vocabulary and religious dedications: the Minoan 'libation formula'." In E. Alram-Stern et al. (eds.), *Metaphysis*. Aegaeum 39. Peeters, 2016, pp. 345–355.
 - **Palaima, T.G.** "Seal-users and script-users / nodules and tablets at LM IB Hagia Triada." In P. Ferioli et al. (eds.), *Archives before Writing*. Turin, 1994, pp. 307–330.
-- **Palaima, T.G. and Sikkenga, E.** "Linear A > Linear B." In P.P. Betancourt et al. (eds.), *Meletemata* II. Aegaeum 20. Liège and Austin, 1999, pp. 599–608. (Three vowels in Linear A, p. 603: R781.)
+- **Palaima, T.G. and Sikkenga, E.** "Linear A > Linear B." In P.P. Betancourt et al. (eds.), *Meletemata* II. Aegaeum 20. Liège and Austin, 1999, pp. 599–608. (Three vowels in Linear A, p. 603: R781; most signs for a consonant with *j* or *w* new in Linear B, pp. 604–605: R791.)
 - **Meißner, T. and Steele, P.M.** "Linear A and Linear B: Structural and contextual concerns." In *Aegean Scripts*. Rome, 2017, pp. 99–114. (Read in manuscript. Five vowels in the script: R781.)
 - **Palmer, R.** "Linear A commodities: a comparison of resources." In R. Laffineur and W.-D. Niemeier (eds.), *Politeia*. Aegaeum 12. Liège, 1995, pp. 133–155.
 - **Perna, M.** "The Roundel in Linear A from Zakro Wc 2 (HM 84)." *Kadmos* 33 (1994), pp. 29–37. DOI 10.1515/kadm.1994.33.1.29.

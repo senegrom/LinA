@@ -18,7 +18,7 @@ No specialist has checked it.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r790` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
+- 2026 reevaluation programme: `r687`–`r791` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
   with `r722`, `r779` and `r784`–`r788` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`,
   `r734`, `r735`, `r737`, `r738`, `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
@@ -1906,6 +1906,11 @@ ten minutes (`LINA_R789_SOUNDS`: `reports/r789/README.md`).
 `r790_signs_with_another_sound.py` (post hoc) gives some signs of known languages wrong sounds and asks with how many
 wrong ones the two numbers of R775 still come out as in Linear A. Some seconds; `--known-case` counts the known lists
 again, in a quarter of an hour (`LINA_R770_LISTS`).
+
+`r791_rare_i_and_u.py` (post hoc) asks whether Linear A's rare *i* and *u* before another vowel could speak against a
+language that was proposed for it. Tried on known languages, it cannot be told; no old language but Greek is counted.
+Some seconds; `--known-case` counts the known lists again, in some five minutes (`LINA_R791_LISTS`:
+`reports/r791/README.md`).
 
 `r776_goods_on_one_tablet.py` (post hoc, added to R776 on 2 January 2027) asks how often two rows of one tablet name
 different goods, in Linear A and in Linear B; `--local` makes the numbers of Linear B (`LINA_LINEARB_JS`).

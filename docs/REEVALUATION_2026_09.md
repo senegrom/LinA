@@ -9216,3 +9216,42 @@ known languages, and *l* hardly ever, so that they hardly wrote an *l* alone; an
 third of its signs or more can hardly sound otherwise than in Linear B, though a tenth or a fifth may.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
+
+## 82. Does the rare *i* and *u* before a vowel speak against a language? It cannot be told (R791)
+
+In Linear A signs with *i* or *u* hardly ever stand before another vowel (TI-JA, TI-A, KU-WA): in 5 of 100 places, in
+the Greek of the tablets in 27 to 33. Can that speak against Luwian, a Semitic language or another that was proposed?
+It cannot be told: the answer hangs on a few signs. If RA₂ is *rja*, and the rows of Z and Q hold a *j* and a *w*,
+Linear A has 29 of 100, like many languages; nobody knows if they do. So no old language but Greek was counted.
+
+| Linear A, 541 words (§75) | after *i* | after *u* | together | of 100 |
+|---|---:|---:|---:|---:|
+| as written | 12 of 228 | 8 of 167 | 20 of 395 | **5.1** |
+| worst case: also RA₂, TA₂, PA₃, PU₂, Z; Q, NWA, \*82, \*86 | 81 of 297 | 68 of 225 | 149 of 522 | **28.5** |
+| finer: *i* not after *r, p, k, d*, *u* not after *k* | 13 of 126 | 14 of 133 | 27 of 259 | 10.4 |
+
+**Why no line holds** (`analysis/r791_rare_i_and_u.py`; some 155 living languages, written in four ways, and ancient
+Greek). The rule tried: a language is struck out if its list has so many of 100 or more, the line. That is wrong if
+another list of it is as low as Linear A; 1 of 100 was allowed. Two lists of one language differ by 6 to 10 points on
+average. *Worst case,* which decides: even at a line of 50, 2 to 11 of 100 are struck out wrongly, Greek too (Thebes
+52, words from Homer 27); 24 to 31 of 100 languages are as low as Linear A anyway. *As written* a line of 30 seems to
+hold (at most 0.1 of 100). But the habit was picked because it is odd, and a line of 1 in 100 for a habit picked so is
+wrong in 8 to 10 (for this very one in 0 to 3, on few languages). How does Linear A write two consonants in a row
+(§63)? With a fixed vowel between them the line is wrong in 8 or 9, with *ta* for *tja* in 16. *Finer* asks for words
+and names that both reach 30: 9 to 12 languages, 0 to 22 of 100 wrong. **What could open it again:** sounds for these
+signs and \*301, the commonest unread one, a rule for two consonants, a line that allows for the choice.
+
+**Found on the way** (counted afterwards, no test). One can write *rja*, *tja* and *nwa* with one sign (RA₂, TA₂, NWA)
+or with two (RI-JA). Linear A has the one in 19 of 22 places, Knossos in 17 of 42, Pylos in 26 of 76 (p 0.0004 or
+less). So the habit may partly be one of the script, if these signs sound as in Linear B. It does not explain all: with
+them Linear A has 9 of 100.
+
+**Who said it before.** JA has "no obvious preference for following an *i*" (D. W. Packard 1974, 104; C. Consani 1983,
+after M. Ciceri 2012; M. Vrancianu 2026); KLaci (24 December 2026) has it for plain vowels too. L. R. Palmer, who took
+Minoan for Luwian, had named such signs (1963, 38, after Packard 115): TA₂ *tja*, RA₂ *rja*, PA₃ *pja*, ZA *kja*, QA
+*kwa*, NWA. T. G. Palaima and E. Sikkenga (1999, 604–605) object that most, not RA₂ and TA₂, are new in Linear B.
+
+**If one sentence is to be quoted from here,** it is this: Linear A hardly ever has *i* or *u* before another vowel,
+and that excludes no language, since signs such as RA₂ may hide it.
+
+*Nothing here gives a value to a sign or a meaning to a word.*

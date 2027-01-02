@@ -9,7 +9,7 @@
 - 25 name no work that can be checked: web sites, files at academia.edu, and placeholders;
 - in the other 159 no mistake has been found, but page numbers, ISBNs and the remarks in brackets have not all been checked.
 
-88 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
+90 works have been added. Look up what you want to cite. The works on which the results of this project rest are listed in [`PAPER.md`](PAPER.md) and in [`bibliography.md`](bibliography.md).
 
 The list is ordered by subjects: corpora, decipherment attempts old and new, single questions, the languages of the ancient Mediterranean that have been compared, methods, and archaeology. Some works stand under more than one subject.
 
@@ -213,9 +213,11 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 
 - **Lejeune, Michel** (1958). *Mémoires de philologie mycénienne. Première série (1955–1957)*. Paris: Centre National de la Recherche Scientifique. (Pages 327 and 328 on the signs with *d* and *l*; not at hand, after Steele & Meißner 2017.)
 - **Packard, David W.** (1974). *Minoan Linear A*. Berkeley: University of California Press. (Statistical tests of the sound values taken over from Linear B.)
+- **Consani, Carlo** (1983). "Per la ricostruzione della fonologia 'minoica': le liquide e i glides." In A. Quattordio Moreschini, C. Consani & M. Benedetti (eds.), *Studi di linguistica minoico-micenea ed omerica*. Pisa: Giardini, pp. 1–15. (Pages 10 and 11 on JA; not at hand, after Ciceri 2012.)
 - **Godart, Louis** (1984). "Du linéaire A au linéaire B." In *Aux origines de l'hellénisme: la Crète et la Grèce. Hommage à Henri van Effenterre*. Paris, pp. 121–128.
 - **Meißner, Torsten & Steele, Philippa M.** (2017). "Linear A and Linear B: Structural and Contextual Concerns." In *Aegean Scripts*. Rome, pp. 99–114. (Read in manuscript.)
 - **Palaima, Thomas G. & Sikkenga, Elizabeth** (1999). "Linear A > Linear B." In P. P. Betancourt et al. (eds.), *Meletemata* II. Aegaeum 20. Liège – Austin, pp. 599–608.
+- **Ciceri, M.** (2012). "Nuove evidenze nella grafia della lingua minoica." *Atti del Sodalizio Glottologico Milanese* n.s. 7, pp. 130–171.
 - **Steele, Philippa M. & Meißner, Torsten** (2017). "From Linear B to Linear A: The Problem of the Backward Projection of Sound Values." In P. M. Steele (ed.), *Understanding Relations Between Scripts: The Aegean Writing Systems*. Oxford: Oxbow Books, pp. 93–110. DOI: 10.2307/j.ctvh1dr51.11. Deposited version: https://www.repository.cam.ac.uk/handle/1810/265228
 
 ### Fraction System
@@ -611,7 +613,7 @@ The list is ordered by subjects: corpora, decipherment attempts old and new, sin
 
 - **Citation format**: This bibliography follows a hybrid Chicago/SBL style, with year in parentheses after the author name, full title, and venue with pagination where known.
 - **DOI/URL**: Provided where available from the cited source.
-- **Coverage**: 409 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
+- **Coverage**: 411 entries, some works more than once, spanning corpus editions, decipherment proposals (mainstream and fringe), critical reviews, computational/statistical works, comparative ancient languages (Etruscan, Lemnian, Hurrian, Anatolian, pre-Greek substrate), archaeological context, edited volumes, and tertiary online resources.
 - **Caveat**: The decipherments by Best, La Marle, Aartun, Owens, Revesz and van Soesbergen have not been accepted by most specialists of the Aegean scripts; critical reviews (Rendsburg, Younger, Duhoux) stand beside them.
 - **Date conventions**: Entry dates reflect the original year of publication; revised editions are noted parenthetically.
 - **Updates**: Several works (notably van Soesbergen's multi-volume series and Bomhard's Nostratic *Comprehensive Introduction*) are continuously revised; the latest edition known at time of compilation is cited.

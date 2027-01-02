@@ -1139,6 +1139,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r780 = report("r780/how_far_a_sign_reaches.json")
     r783 = report("r783/places_with_other_vowels.json")
     r789, r790 = report("r789/d_beside_r.json"), report("r790/signs_with_another_sound.json")
+    r791 = report("r791/rare_i_and_u.json")
     goods = report("r776/goods_on_one_tablet.json")
     r782 = _load("r782_for_r750", "analysis/r782_loanwords_and_lenders.py").table(report("r782/known_cases.json"))
     r775, after775, r781 = (report(x) for x in ("r775/sounds_inside.json", "r775/after_the_run.json",
@@ -1256,6 +1257,9 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
                          for name in ("a hundred languages", "lists like Linear A")},
         "goods_on_one_tablet": {place: x["as said"][:3] for some in ("linear_a", "linear_b")
                                 for place, x in goods[some].items()},
+        "rare_i_and_u": {"as_written": r791["linear_a"]["as written"], "worst_case": r791["linear_a"]["worst case"],
+                         "the_tablets": [r791["linear_b"][x]["as written"] for x in ("Knossos", "Pylos", "Thebes")],
+                         "languages_as_low": [x["languages as low as the worst case"] for x in r791["known"].values()]},
         "sounds_inside": {
             "sentence": r775["in_the_paper"], "labels": [r775["decides"][q]["label"] for q in ("consonants", "vowels")],
             "elsewhere": r775["beside_it"]["found only elsewhere"]["consonants"],
@@ -1401,6 +1405,7 @@ def sentences(d: dict) -> list:
     ro, beneath = k["names_at_knossos"], k["below_a_sign"]
     lot = k["places_with_other_vowels"]["found_and_by_lot"]
     close = [x[0] / x[1] for x in k["sounds_inside"]["a_plain_vowel_follows"]]
+    rare = [100 * (x[0] + x[2]) / (x[1] + x[3]) for x in (k["rare_i_and_u"][y] for y in ("as_written", "worst_case"))]
     free = [ro["looks"]["the consonant"][1] / 100, max(ro["languages, spelled by a reviewer"].values()) / 100]
     company = k["signs_beside_a_sign"]
     enough = next((n for n, (vowels, _) in company.items() if vowels >= 80), "0")
@@ -1639,6 +1644,11 @@ def sentences(d: dict) -> list:
               "Tsirkas found the same); among the words of the mainland it has not clearly more", "Packard 1974"),
         ("4", "in Linear B *ja* mostly follows a sign in *-i* (62 of 100 places), in Linear A no more often than by "
               "chance (14 of 56; so Packard, and again M. Vrancianu 2026)", "Vrancianu 2026"),
+        ("4", say("Linear A hardly ever has *i* or *u* before another vowel ({:.0f} of 100 places; the Greek of the "
+                  "tablets {:.0f} to {:.0f}); that excludes no language, since signs such as RA₂ may hide it.†".format(
+                      rare[0], *(f(k["rare_i_and_u"]["the_tablets"]) for f in (min, max))),
+                  4 * rare[0] < min(k["rare_i_and_u"]["the_tablets"]) < rare[1]
+                  and min(k["rare_i_and_u"]["languages_as_low"]) > 10), "R791"),
         ("4", k["sounds_inside"]["sentence"], "R775"),
         ("4", say("In words found only outside Haghia Triada the consonants do not show this, but they prefer the same "
                   "places in the word as there (*n* seldom first, *q* often).†", k["sounds_inside"]["elsewhere"] > 0.05
