@@ -6,7 +6,7 @@ mention see [`../STATE.md`](../STATE.md) and [`../FINDINGS.md`](../FINDINGS.md).
 ## The record
 
 - [`REEVALUATION_2026_09.md`](REEVALUATION_2026_09.md): the record of the rounds
-  R687 to R783, in numbered sections; the latest stand at its end.
+  R687 to R790, in numbered sections; the latest stand at its end.
 - Designs that were fixed before a run and are not changed after it:
   [`R733`](R733_R525_NOTATION_REGISTRATION.md), the order of the entries read again;
   [`R744`](R744_COMMODITY_MIX_BY_DATE_REGISTRATION.md), early and late tablets;
@@ -23,8 +23,10 @@ mention see [`../STATE.md`](../STATE.md) and [`../FINDINGS.md`](../FINDINGS.md).
   and round amounts; [`R774`](R774_PHAISTOS_DISK_REGISTRATION.md), two arguments about the
   Phaistos Disk; [`R775`](R775_SOUNDS_INSIDE_REGISTRATION.md), whether signs that share a sound in
   Linear B behave alike in Linear A; [`R781`](R781_E_AND_I_O_AND_U_REGISTRATION.md), whether the signs
-  for *e* and *i*, or *o* and *u*, are mere variants. The designs of R721, R723, R724 (the names of gods) and R726 stand at the
-  heads of their scripts in `../analysis/`.
+  for *e* and *i*, or *o* and *u*, are mere variants; [`R787`](R787_ENTRY_AND_LINE_REGISTRATION.md), whether the
+  scribes of Haghia Triada kept an entry whole on its line; [`R788`](R788_BY_SIGN_OR_BY_SEAL_REGISTRATION.md),
+  whether its sealed lumps were put away by sign or by seal. The designs of R721, R723, R724 (the names of gods) and
+  R726 stand at the heads of their scripts in `../analysis/`.
 - [`HISTORY.md`](HISTORY.md): the long front page as it stood until 23 December
   2026, with a list of what in it is wrong or withdrawn.
 
