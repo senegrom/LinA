@@ -8671,15 +8671,28 @@ nothing in 54 of 100 samples. Nothing of this was counted on Linear A.
 
 *Added on 2 January 2027: goods on one tablet.* N. Correll (15 December) has 2.0 kinds of goods on a tablet of Haghia
 Triada, 1.2 at Pylos and 1.1 at Knossos. We find 1.9, 1.2 and 1.2, but this hangs on the length of the tablets and on
-what is one kind. So `analysis/r776_goods_on_one_tablet.py` asks of two rows with goods on one tablet whether they name
-different goods (the mean of the tablets with two such rows or more). They do in 60 of 100 cases at Haghia Triada (95%:
-49 to 70) and 58 at Khania (42 to 75), in 34 at Pylos (28 to 41) and 17 at Knossos (15 to 20; 30 without the sheep).
-Among tablets as long as at Haghia Triada it is 29 at Pylos and 28 at Knossos; only Pylos's shortest, with two such
-rows, have as much (64). However goods are told apart, Linear A stays ahead (a check by other kinds: 60, 58, 32, 19).
-So at Haghia Triada one tablet served several goods more often than at the palaces of Linear B. I. Schoep had seen it
-by eye: Linear A's tablets "mostly contain multiple entries which relate to different commodities" (2002, 69, after S.
-Nikoloudis, *Minos* 37–38, 463), and one type is called mixed (81–87, after R. Hogan 2025, 80). B. Montecchi too has
-lists with one word and different goods, and a class of mixed ones (2019, 93, 122).
+what is one kind. So `analysis/r776_goods_on_one_tablet.py` asks of two rows on one tablet whether they are of
+different goods (the mean of the tablets with two such rows or more).
+
+*What we said first:* two rows that name goods name different ones in 60 of 100 cases at Haghia Triada (95%: 49 to 70)
+and 58 at Khania, in 34 at Pylos and 17 at Knossos, so that Linear A's tablets would be more mixed than those of Linear
+B. *Why that misled:* in Linear A a list of one good often has its sign once, over the list or in its first row. Such
+lists write it on 38 of 100 entries, in Linear B on 82 (D. Bourdeau; §74). Many of them, HT 9, 13 and 95 among them,
+have no two rows with a sign, and fell out. A fresh reader saw it the same day.
+
+*The fair count:* a row with only a word, or nothing, beside its number takes the sign last seen above it, in a heading
+too; another sign by itself, a total or a ruled line ends its reach. Then it is 42 of 100 at Haghia Triada (32 to 51)
+and 47 at Khania (32 to 61), 32 at Pylos (27 to 38) and 16 at Knossos (14 to 19; 26 without the sheep). Haghia Triada
+is ahead of Knossos by 26 (15 to 36; without the sheep by 16, 5 to 27), and of Pylos by 9 (−2 to 20), in the place of
+25. So its tablets are more mixed than those of Knossos, and perhaps than those of Pylos: among tablets with as many
+rows it is ahead of Pylos by 15 (5 to 26), and if the signs that nobody understands are goods of their own by 15 (4 to
+26). At all places but Haghia Triada together it is 38. That a row is of the very good above it is not shown (§74), so
+that the truth may lie between the two counts.
+
+I. Schoep had seen by eye that Linear A's tablets "mostly contain multiple entries which relate to different
+commodities" (2002, 69, after S. Nikoloudis, *Minos* 37–38, 463); one type is called mixed (81–87, after R. Hogan 2025,
+80), and in another one sign holds for the whole list. B. Montecchi too has lists with one word and different goods,
+and a class of mixed ones (2019, 93, 122).
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 
@@ -9164,18 +9177,23 @@ lost; *di-ka-ta*), KA-RO-NA (HT 11a; *ka-ru-no*) and SA-RA-RA (HT 30, perhaps a 
 ## 79. Was Linear A's *d* an *l*, and how many signs can sound otherwise? (R789, R790, counted afterwards)
 
 Signs that share a consonant in Linear B behave alike in Linear A (§75). Which consonant it is, and how many signs may
-be wrong, that does not say. In short: the signs with *d* hardly wrote an *l* and nothing else. And if the language has
-habits like known ones, a third of the signs or more can hardly sound otherwise than in Linear B, but some may.
+be wrong, that does not say. In short: the signs with *d* hardly wrote a plain *l* alone. And if the language has
+habits like known ones, Linear B's sounds are unlikely to group a third of the signs or more wrongly; some may be
+wrong.
 
 **1. The signs with *d* (R789).** The labyrinth is *da-pu₂-ri-to-* at Knossos. M. Lejeune (1958, 327, after P. M.
-Steele and T. Meißner 2017) traced Linear B's signs with *d* to a Minoan *l*; B. Davis has more words in which *d* and
-*l* change places (2025, 49) and thinks of a *th* (2026, 123, after KLaci's list of claims). As far as we know nobody
-had asked Linear A itself. In most languages *l* and *r* avoid each other in neighbouring syllables; *d* and *r* do
-not, but *d* avoids *t*. So how often do signs with *d* stand beside signs with *r*, and with *t*, in R775's 541 words
-(`analysis/r789_d_beside_r.py`)? The lines were written before the count (1 January 2027, 11:00 UTC; the count at
-11:02): like *l* below 0.6 of chance with p below 0.01, no *l* from 0.8 on. A checker then found the second line weaker
-on other lists, and both numbers together firmer: *d* beside *r* 0.8 or more, *d* beside *t* 0.7 or less. Known
-languages, written as Linear B would, in lists of Linear A's size (in brackets the checker's lists, whole):
+Steele and T. Meißner 2017) traced Linear B's signs with *d* to "a Minoan /l/ phoneme of some sort"; B. Davis has more
+words in which *d* and *l* change places (2025, 49) and thinks of a *th* (2026, 123, after KLaci's list of claims). D.
+W. Packard (1974, 116–117) weighed a sound "between d and l", after A. Heubeck (*Minos* 5, 1957), and asked Linear A:
+Knossos should then write some of its words with *r* for *d*, but the three that it does are "probably coincidental".
+KLaci (24 December 2026) tried five such changes after Davis, *d* to *r* among them: 16 for 12.4 by chance (p 0.18).
+The neighbours of these signs nobody had counted, as far as we know. In most languages *l* and *r* avoid each other in
+neighbouring syllables; *d* and *r* do not, but *d* avoids *t*. So how often do signs with *d* stand beside signs with
+*r*, and with *t*, in R775's 541 words (`analysis/r789_d_beside_r.py`)? The lines were written before the count (1
+January 2027, 11:00 UTC; the count at 11:02): like *l* below 0.6 of chance with p (as few by chance) below 0.01, no *l*
+from 0.8 on. A checker, who knew the outcome, then found the second line weaker on other lists, and both numbers
+together firmer: *d* beside *r* 0.8 or more, *d* beside *t* 0.7 or less. Known languages, written as Linear B would, in
+lists of Linear A's size (in brackets the checker's lists, whole):
 
 | in the series of *d* stands | lists | like *l*, of 100 | no *l* | both numbers |
 |---|---:|---:|---:|---:|
@@ -9185,12 +9203,15 @@ languages, written as Linear B would, in lists of Linear A's size (in brackets t
 
 Linear A has *d* beside *r* 27 times for 25.7 by chance (1.05, p 0.64) and *d* beside *t* 14 times for 24.5 (0.57, p
 0.002): no *l* by the line, and both numbers as with a known *d*. At Haghia Triada it is 22 for 21.7 and 11 for 15.0,
-elsewhere 7 for 8.0 and 4 for 10.6, on clear readings 26 for 22.5 and 12 for 18.2. Without any one word the first is
-1.00 to 1.08 of chance, without any one sign 0.80 (DA) to 1.14. Linear B's own *d* has 0.97 and 0.60 at Knossos, 0.71
-and 0.29 at Pylos (a known *d* can miss the line). So these signs hardly wrote an *l* alone. A stop, a *th*, one series
-for *l* and *d*, and a lateral that is no plain *l* (eleven languages: 100 for 154) stay open. N. Correll's pairs of
-words that differ in *d* and *r* alone lean the other way, as if the two were alike (December 2026: 14 for 9.1, p
-0.07).
+elsewhere 7 for 8.0 and 4 for 10.6, on clear readings 26 for 22.5 and 12 for 18.2. (Haghia Triada alone, with 0.73 for
+*t*, misses the line of 0.7.) Without any one word the first is 1.00 to 1.08 of chance, without any one sign 0.80 (DA)
+to 1.14. Linear B's own *d* has 0.97 and 0.60 at Knossos, 0.71 and 0.29 at Pylos (a known *d* can miss the line). So
+these signs hardly wrote a plain *l* alone, if those with *r* and *t* wrote an *r* and a *t*. A stop, a *th*, one
+series for *l* and *d*, and a lateral that is no plain *l*, as Lejeune may have meant (eleven languages: 100 for 154
+beside *r*), stay open. It is less firm if the words hold no stop right before *r* or *l* (*tr*, *kl*), and Linear A
+may have had few (§63): then a known *l* has both numbers in 2 (7) of 100 lists, a known *d* in 49 (43). N. Correll's
+pairs of words that differ in *d* and *r* alone lean the other way, as if the two were alike (December 2026: 14 for
+9.1, p 0.07).
 
 **2. How many signs (R790).** In known languages all sounds are right. So in R775's hundred languages, six lists each,
 some signs exchange their sounds, and R775's test counts again (`analysis/r790_signs_with_another_sound.py`): how often
@@ -9203,26 +9224,31 @@ with about Linear A's frequencies of signs (R781):
 | vowels as weak as in Linear A, of 100 lists | 3 (1) | 8 (15) | 25 (36) | 48 (66) | 76 (84) | 89 (93) |
 | how well both are foretold, none wrong = 1 | 1 (1) | 2.9 (3.5) | 3.1 (2.9) | 2.1 (0.9) | 0.8 (0.3) | 0.0 (0.3) |
 
-*A third or more is hardly possible*: the consonants would show less. (An independent check has 48, 20, 5, 1, <1, <1 in
-the first line.) *Some may be wrong*: with a tenth or a fifth both numbers are foretold three times as well as with
-none, since the vowels are weak (in the check four times). But that is not sure (95%: 0.9 to 46 times), and two kinds
-of vowels (§75) foretell them better, 14 times as well (8), with no sign wrong. *Rare signs weigh little*: if the
-rarest are wrong, five of 100 lists are as clear with 39 of 100 signs, by lot with 24. *Two whole series that exchange
-their consonants are not seen*: the count knows groups, not sounds. Our first sentence, "hardly more than one sign in
-five", had looked at the consonants alone, and fell.
+*A third or more is unlikely*: the consonants would show less. (An independent check has 48, 20, 5, 1, <1, <1 in the
+first line.) By both numbers together it is not excluded: if every share up to a half is as likely beforehand, 13 (8)
+of 100 cases lie above a third. *Some may be wrong*: with a tenth or a fifth both numbers are foretold three times as
+well as with none, since the vowels are weak (in the check four times). But that is not sure (95%: 0.9 to 46 times),
+and two kinds of vowels (§75) foretell them better, 14 times as well (8), with no sign wrong. *Rare signs weigh
+little*: if the rarest are wrong, five of 100 lists are as clear with 39 of 100 signs, by lot with 24. *Two whole
+series that exchange their consonants are not seen*: the count knows groups, not sounds. Our first sentence, "hardly
+more than one sign in five", had looked at the consonants alone, and fell.
 
-**If one sentence is to be quoted from here,** it is this: In Linear A the signs with *d* keep company as *d* does in
-known languages, and *l* hardly ever, so that they hardly wrote an *l* alone; and if its language is like known ones, a
-third of its signs or more can hardly sound otherwise than in Linear B, though a tenth or a fifth may.
+**If one sentence is to be quoted from here,** it is this: In Linear A the signs with *d* keep company as *d* often
+does in known languages, and a plain *l* hardly ever, so that they hardly wrote such an *l* alone; and if its language
+is like known ones, Linear B's sounds are unlikely to group a third of its signs or more wrongly, though a tenth or a
+fifth is possible. That a whole group has another sound would not show.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 
 ## 82. Does the rare *i* and *u* before a vowel speak against a language? It cannot be told (R791)
 
-In Linear A signs with *i* or *u* hardly ever stand before another vowel (TI-JA, TI-A, KU-WA): in 5 of 100 places, in
-the Greek of the tablets in 27 to 33. Can that speak against Luwian, a Semitic language or another that was proposed?
-It cannot be told: the answer hangs on a few signs. If RA₂ is *rja*, and the rows of Z and Q hold a *j* and a *w*,
-Linear A has 29 of 100, like many languages; nobody knows if they do. So no old language but Greek was counted.
+(Number 81 is kept for R788, which is registered and waits for its source.)
+
+In Linear A signs with *i* or *u* hardly ever stand before another vowel (TI-JA, TI-A, KU-WA): where a known sign
+follows, in 5 of 100 places, in the Greek of the tablets in 27 to 33. Can that speak against Luwian, a Semitic language
+or another that was proposed? It cannot be told: the answer hangs on a few signs. If RA₂ is *rja*, and the rows of Z
+and Q hold a *j* and a *w*, Linear A has 29 of 100, like many languages; nobody knows if they do. So no old language
+but Greek was counted.
 
 | Linear A, 541 words (§75) | after *i* | after *u* | together | of 100 |
 |---|---:|---:|---:|---:|
@@ -9231,27 +9257,33 @@ Linear A has 29 of 100, like many languages; nobody knows if they do. So no old 
 | finer: *i* not after *r, p, k, d*, *u* not after *k* | 13 of 126 | 14 of 133 | 27 of 259 | 10.4 |
 
 **Why no line holds** (`analysis/r791_rare_i_and_u.py`; some 155 living languages, written in four ways, and ancient
-Greek). The rule tried: a language is struck out if its list has so many of 100 or more, the line. That is wrong if
-another list of it is as low as Linear A; 1 of 100 was allowed. Two lists of one language differ by 6 to 10 points on
-average. *Worst case,* which decides: even at a line of 50, 2 to 11 of 100 are struck out wrongly, Greek too (Thebes
-52, words from Homer 27); 24 to 31 of 100 languages are as low as Linear A anyway. *As written* a line of 30 seems to
-hold (at most 0.1 of 100). But the habit was picked because it is odd, and a line of 1 in 100 for a habit picked so is
-wrong in 8 to 10 (for this very one in 0 to 3, on few languages). How does Linear A write two consonants in a row
-(§63)? With a fixed vowel between them the line is wrong in 8 or 9, with *ta* for *tja* in 16. *Finer* asks for words
-and names that both reach 30: 9 to 12 languages, 0 to 22 of 100 wrong. **What could open it again:** sounds for these
-signs and \*301, the commonest unread one, a rule for two consonants, a line that allows for the choice.
+Greek). The rule tried: a language is struck out if its list, with *tja* spelled out as *ti-ja* and *kwa* as *ku-wa*,
+has so many of 100 or more, the line. That is wrong if another list of it is as low as Linear A; 1 of 100 was allowed.
+Two lists of one language differ by 6 to 10 points on average. *Worst case,* which decides: even at a line of 50, 2 to
+11 of 100 are struck out wrongly, Greek too (Thebes 52, spelled out; words from Homer 27, in the worst case); 24 to 31
+of 100 languages are as low as Linear A anyway. *As written* a line of 30 seems to hold (at most 0.1 of 100), though an
+estimate from all pairs of lists has up to 2 at the line itself. But the habit was picked because it is odd, and a line
+of 1 in 100 for a habit picked so is wrong in 8 to 10 (for this very one in 0 to 3, on few languages). How does Linear
+A write two consonants in a row (§63)? With a fixed vowel between them the line is wrong in 8 or 9, with *ta* for *tja*
+in 16. *Finer* asks for words and names that both reach 30: 9 to 12 languages, 0 to 22 of 100 wrong. **What could open
+it again:** sounds for these signs and \*301, the commonest unread one, a rule for two consonants, a line that allows
+for the choice.
 
 **Found on the way** (counted afterwards, no test). One can write *rja*, *tja* and *nwa* with one sign (RA₂, TA₂, NWA)
-or with two (RI-JA). Linear A has the one in 19 of 22 places, Knossos in 17 of 42, Pylos in 26 of 76 (p 0.0004 or
-less). So the habit may partly be one of the script, if these signs sound as in Linear B. It does not explain all: with
-them Linear A has 9 of 100.
+or with two (RI-JA, which may also be a *ria* with an *i* of its own). Linear A has the one in 19 of 22 places, Knossos
+in 17 of 42, Pylos in 26 of 76 (p 0.0004 or less). So the habit may partly be one of the script, if these signs sound
+as in Linear B. It does not explain all: with them Linear A has 9 of 100. And the names of Cretan places on Linear B's
+tablets, whose mixture of sounds the words of Linear A have (§58), do not share the habit: as written 23 of 100, other
+names at Knossos that are not surely Greek 22. Either Linear A's words differ from them here, or its scribes wrote such
+names otherwise.
 
 **Who said it before.** JA has "no obvious preference for following an *i*" (D. W. Packard 1974, 104; C. Consani 1983,
 after M. Ciceri 2012; M. Vrancianu 2026); KLaci (24 December 2026) has it for plain vowels too. L. R. Palmer, who took
 Minoan for Luwian, had named such signs (1963, 38, after Packard 115): TA₂ *tja*, RA₂ *rja*, PA₃ *pja*, ZA *kja*, QA
-*kwa*, NWA. T. G. Palaima and E. Sikkenga (1999, 604–605) object that most, not RA₂ and TA₂, are new in Linear B.
+*kwa*, NWA. T. G. Palaima and E. Sikkenga (1999, 604–605) object that most signs of this kind are new in Linear B (RA₂
+and TA₂ are not).
 
-**If one sentence is to be quoted from here,** it is this: Linear A hardly ever has *i* or *u* before another vowel,
+**If one sentence is to be quoted from here,** it is this: Linear A hardly ever writes *i* or *u* before another vowel,
 and that excludes no language, since signs such as RA₂ may hide it.
 
 *Nothing here gives a value to a sign or a meaning to a word.*

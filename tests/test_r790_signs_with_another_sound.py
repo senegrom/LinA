@@ -242,6 +242,8 @@ class TheDocuments(Base):
                 limits.format(*ratio[1][1:]), "{:.0f} times as well ({:.0f}), with no sign wrong".format(*two),
                 "{} for the consonants and {:.2f} for the vowels".format(*self.d["linear_a"]),
                 f"In brackets {y['languages']} languages",
+                "{:.0f} ({:.0f}) of 100 cases lie above a third".format(*(
+                    z["an even bet: half below, 95 below, above a fifth, above a third"][3][0] for z in (x, y))),
                 "five of 100 lists are as clear with {:.0f} of 100 signs, by lot with {:.0f}".format(*(
                     x[way]["five of 100 as clear, signs wrong"][0] for way in (m.RAREST, m.BY_LOT)))):
             self.assertIn(sentence, self.section)

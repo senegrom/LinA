@@ -275,7 +275,11 @@ class TheDocuments(Base):
                 f"without any one sign {by_sign['da']:.2f} (DA) to {max(by_sign.values()):.2f}",
                 "{:.2f} and {:.2f} at Knossos, {:.2f} and {:.2f} at Pylos".format(*(
                     ratio(b[site][k]) for site in ("Knossos", "Pylos") for k in ("d-r", "d-t"))),
-                f"R775's {d['words']} words"):
+                f"R775's {d['words']} words", "a known *l* has both numbers in {} ({}) of 100 lists, a known *d* in "
+                "{} ({})".format(*(f"{np.ravel(some[f'{way}, {m.GROUPS}'][m.BOTH])[0]:.0f}" for way in "ld"
+                                   for some in (self.first, self.second))),
+                "(Haghia Triada alone, with {:.2f} for *t*, misses the line of {}.)".format(
+                    ratio(d["parts"]["Haghia Triada"]["d-t"]), m.APART_FROM_T)):
             self.assertIn(sentence, self.section)
         self.assertEqual(min(by_sign.values()), by_sign["da"])
         other = self.second["another lateral"]

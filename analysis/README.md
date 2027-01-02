@@ -19,7 +19,8 @@ No specialist has checked it.
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
 - 2026 reevaluation programme: `r687`–`r791` ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)),
-  with `r722`, `r779` and `r784`–`r788` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732`,
+  with `r722`, `r779` and `r784`–`r786` unused, `r788` registered and not yet run, and two scripts each under `r728`,
+  `r729`, `r730`, `r731`, `r732`,
   `r734`, `r735`, `r737`, `r738`, `r740`, `r741`, `r743` and `r746` (the errata data and the adoption re-runs), and three under `r742` (the errata
   data, an examination of R712's claims and the adoption re-runs) and under `r744` (the dating table, the registered
   analysis and the lists and exact counts made after its run), and two under `r745` (the registered analysis and the
@@ -1912,8 +1913,9 @@ language that was proposed for it. Tried on known languages, it cannot be told; 
 Some seconds; `--known-case` counts the known lists again, in some five minutes (`LINA_R791_LISTS`:
 `reports/r791/README.md`).
 
-`r776_goods_on_one_tablet.py` (post hoc, added to R776 on 2 January 2027) asks how often two rows of one tablet name
-different goods, in Linear A and in Linear B; `--local` makes the numbers of Linear B (`LINA_LINEARB_JS`).
+`r776_goods_on_one_tablet.py` (post hoc, added to R776 on 2 January 2027) asks how often two rows of one tablet are of
+different goods, in Linear A and in Linear B; a row without a sign takes the one above, since Linear A often writes the
+sign once for a whole list. `--local` makes the numbers of Linear B (`LINA_LINEARB_JS`).
 
 ## Cretan Hieroglyphic legacy guard
 

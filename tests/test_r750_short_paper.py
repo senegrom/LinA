@@ -27,9 +27,9 @@ CITED = re.compile(r"\b([A-Z][a-zßé]+)(?: and (?:others|[A-Z][a-zßé]+))? \(?
 MONTHS = {"January", "September", "October", "December"}
 # what looks like a count in the paper's text and is none: tablets, signs, rounds, dates, works, sections
 NO_COUNT = re.compile(r"HT (?:Wc )?\d+(?:\+\d+)?|ZA \d+|PH\(\?\) 31|\\\*\d{3}|\b[Rr]\d{3}(?=\b|_)|2[24] December 2026"
-                      r"|22 December|of 25 December(?: 2026| to 1 January 2027)?|corpus_2026_12_25"
+                      r"|22 December|of 25 December(?: 2026| to 2 January 2027)?|corpus_2026_12_25"
                       r"|1800 to 1450 BC|the small 2|about 1450 BC|deciphered in 1952|below 0\.01\. A"
-                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 783|[Ss]ection \d"
+                      r"|book of 2026|Schoep \(1999, 2002\)|(?:Davis|Duhoux), 20\d\d|numbered to 791|[Ss]ection \d"
                       r"|## \d\.|" + CITED.pattern)
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 
@@ -675,7 +675,9 @@ class ShortPaper(unittest.TestCase):
                  ("committed/rare_i_and_u/languages_as_low", [3.1, 2.0, 4.4, 1.9], "that excludes no language"),
                  ("committed/series_of_d/both_numbers", False, "for a Minoan *l*"),
                  ("committed/other_sounds/a hundred languages", [51, 40, 30, 12, 2, 0], "a third of the signs or more"),
-                 ("committed/goods_on_one_tablet/Pylos", [55, 45, 65], "name different goods in"),
+                 ("committed/above_a_third", [25, 8], "a third of the signs or more"),
+                 ("committed/haghia_triada_is_ahead/Knossos", [26, 15, 36, 9, -1, 20], "are of different goods in"),
+                 ("committed/haghia_triada_is_ahead/Pylos", [15, 4, 26], "are of different goods in"),
                  ("committed/corrected_since_it_was_held_against_the_print", [], "one is corrected now"),
                  ("committed/counted_or_measured/known_case/COUNTED/goods/cloth", [4, 0], "Cloth is in neither group"),
                  ("totals/whole_lists/disagree", ["HT118"], "In two the list is whole"),

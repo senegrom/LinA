@@ -1140,7 +1140,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r783 = report("r783/places_with_other_vowels.json")
     r789, r790 = report("r789/d_beside_r.json"), report("r790/signs_with_another_sound.json")
     r791 = report("r791/rare_i_and_u.json")
-    goods = report("r776/goods_on_one_tablet.json")
+    goods, above = report("r776/goods_on_one_tablet.json"), "a row without a sign takes the one above"
     r782 = _load("r782_for_r750", "analysis/r782_loanwords_and_lenders.py").table(report("r782/known_cases.json"))
     r775, after775, r781 = (report(x) for x in ("r775/sounds_inside.json", "r775/after_the_run.json",
                                                 "r781/e_and_i_o_and_u.json"))
@@ -1255,8 +1255,13 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
             way: [r789["known"][0][way]["BOTH"][0], r789["known"][1][way]["BOTH"]] for way in "dl"}},
         "other_sounds": {name: [x[0] for x in r790[name]["signs by lot"]["consonants as clear as in Linear A"]]
                          for name in ("a hundred languages", "lists like Linear A")},
-        "goods_on_one_tablet": {place: x["as said"][:3] for some in ("linear_a", "linear_b")
+        "above_a_third": [r790[name]["an even bet: half below, 95 below, above a fifth, above a third"][3][0]
+                          for name in ("a hundred languages", "lists like Linear A")],
+        "goods_on_one_tablet": {place: x[above][:3] for some in ("linear_a", "linear_b")
                                 for place, x in goods[some].items()},
+        "haghia_triada_is_ahead": {place: [n for part in ("", ", without the tablets of sheep (series D)") for n in (
+            goods["linear_b"][place].get(f"by how much Haghia Triada is ahead{part}", {above: []}))[above]]
+            for place in ("Pylos", "Knossos")},
         "rare_i_and_u": {"as_written": r791["linear_a"]["as written"], "worst_case": r791["linear_a"]["worst case"],
                          "the_tablets": [r791["linear_b"][x]["as written"] for x in ("Knossos", "Pylos", "Thebes")],
                          "languages_as_low": [x["languages as low as the worst case"] for x in r791["known"].values()]},
@@ -1407,7 +1412,7 @@ def sentences(d: dict) -> list:
     close = [x[0] / x[1] for x in k["sounds_inside"]["a_plain_vowel_follows"]]
     rare = [100 * (x[0] + x[2]) / (x[1] + x[3]) for x in (k["rare_i_and_u"][y] for y in ("as_written", "worst_case"))]
     free = [ro["looks"]["the consonant"][1] / 100, max(ro["languages, spelled by a reviewer"].values()) / 100]
-    company = k["signs_beside_a_sign"]
+    company, ahead = k["signs_beside_a_sign"], k["haghia_triada_is_ahead"]
     enough = next((n for n, (vowels, _) in company.items() if vowels >= 80), "0")
     return [
         ("Summary", say("in about four of ten rows with a number what is counted", 37 <= rows_["pct"] <= 43), "R750"),
@@ -1644,7 +1649,7 @@ def sentences(d: dict) -> list:
               "Tsirkas found the same); among the words of the mainland it has not clearly more", "Packard 1974"),
         ("4", "in Linear B *ja* mostly follows a sign in *-i* (62 of 100 places), in Linear A no more often than by "
               "chance (14 of 56; so Packard, and again M. Vrancianu 2026)", "Vrancianu 2026"),
-        ("4", say("Linear A hardly ever has *i* or *u* before another vowel ({:.0f} of 100 places; the Greek of the "
+        ("4", say("Linear A hardly ever writes *i* or *u* before another vowel ({:.0f} of 100 places; the Greek of the "
                   "tablets {:.0f} to {:.0f}); that excludes no language, since signs such as RA₂ may hide it.†".format(
                       rare[0], *(f(k["rare_i_and_u"]["the_tablets"]) for f in (min, max))),
                   4 * rare[0] < min(k["rare_i_and_u"]["the_tablets"]) < rare[1]
@@ -1660,18 +1665,20 @@ def sentences(d: dict) -> list:
                   f"{k['sounds_inside']['vowels_clearer'][0]:.0f} of 100 lists of known languages.†",
                   k["sounds_inside"]["vowels_clearer"][0] > 90), "R775"),
         ("4", k["e_and_i_o_and_u"]["sentence"], "R781"),
-        ("4", say("If its language is like known ones, a third of the signs or more can hardly sound otherwise than in "
-                  "Linear B; a tenth or a fifth may.†", all(
+        ("4", say("If its language is like known ones, Linear B's sounds are unlikely to group a third of the signs or "
+                  "more wrongly; a tenth or a fifth is possible. That a whole group has another sound would not "
+                  "show.†", max(k["above_a_third"]) < 20 and all(
                       max(x[3:]) < 5 and x[3] < x[0] / 10 and x[2] > 5 for x in k["other_sounds"].values())), "R790"),
-        ("4", say("M. Lejeune (1958) took the signs with *d* for a Minoan *l*. Hardly, or not for it alone: beside *r* "
-                  "and *t* they behave as *d* does in known languages, and *l* hardly ever.†",
+        ("4", say("M. Lejeune (1958) took one such group, the signs with *d*, for a Minoan *l* of some sort; Packard "
+                  "doubted it. Hardly a plain *l* alone: beside *r* and *t* they behave as *d* often does in known "
+                  "languages, and *l* hardly ever.†",
                   k["series_of_d"]["both_numbers"] and k["series_of_d"]["label"] == "NO_L"
                   and min(k["series_of_d"]["known"]["d"]) > 40 and max(k["series_of_d"]["known"]["l"]) < 5), "R789"),
-        ("2", say("Tablets are more mixed than in Linear B: two rows with goods on one tablet name different goods in "
-                  "{} of 100 cases at Haghia Triada, in {} at Pylos and {} at Knossos (Schoep and Correll had seen "
-                  "it).†".format(*(k["goods_on_one_tablet"][x][0] for x in ("Haghia Triada", "Pylos", "Knossos"))),
-                  k["goods_on_one_tablet"]["Haghia Triada"][1] > max(
-                      k["goods_on_one_tablet"][x][2] for x in ("Pylos", "Knossos"))), "R776"),
+        ("2", say("Tablets at Haghia Triada are more mixed than at Knossos, and perhaps than at Pylos: two entries on "
+                  "one tablet are of different goods in {} of 100 cases, at Pylos in {}, at Knossos in {}, if a row "
+                  "without a sign goes with the one above (Schoep and Correll had seen it).†".format(*(
+                      k["goods_on_one_tablet"][x][0] for x in ("Haghia Triada", "Pylos", "Knossos"))),
+                  min(ahead["Knossos"][1::3]) > 0 and ahead["Pylos"][1] <= 0 < ahead["Pylos"][0]), "R776"),
         ("4", say(f"But this hangs on {word(k['e_and_i_o_and_u']['pairs'])} plain vowels after *-o*; with the broken "
                   f"words p is {k['e_and_i_o_and_u']['with_the_broken_words']:.2f}.†",
                   k["e_and_i_o_and_u"]["without_them"] > 0.05 < k["e_and_i_o_and_u"]["with_the_broken_words"]), "R781"),

@@ -308,7 +308,7 @@ class TheDocuments(Base):
         for sentence in (f"in {self.of_100(self.of_a['as written']):.0f} of 100 places, in the Greek of the tablets in "
                          f"{self.tablets}.", f"Linear A has {worst:.0f} of 100, like many languages",
                          f"Linear A, {self.d['words']} words",
-                         "Greek too (Thebes {:.0f}, words from Homer {:.0f})".format(
+                         "Greek too (Thebes {:.0f}, spelled out; words from Homer {:.0f}, in the worst case)".format(
                              b["Thebes"]["written out"], b["Homer"]["worst case"])):
             self.assertIn(sentence, self.section)
         self.assertGreaterEqual(b["Thebes"]["written out"], 50)                       # so Greek is struck out at 50 ...
@@ -326,6 +326,7 @@ class TheDocuments(Base):
                 f"even at a line of 50, {self.span(at('worst case', 50, 1))} of 100 are struck out wrongly",
                 f"{self.span([x['languages as low as the worst case'] for x in ways])} of 100 languages are as low as",
                 f"a line of 30 seems to hold (at most {max(at('as written', 30, 1))} of 100)",
+                f"an estimate from all pairs of lists has up to {max(at('as written', 30, 2)):.0f} at the line itself",
                 f"a habit picked so is wrong in {self.span(picked)} (for this very one in {self.span(alone)}, on few",
                 "the line is wrong in {:.0f} or {:.0f}, with *ta* for *tja* in {:.0f}".format(*sorted(helped), glide),
                 f"both reach 30: {min(both)} to {max(both)} languages, {self.span(wrong)} of 100 wrong"):
@@ -361,6 +362,8 @@ class TheDocuments(Base):
         self.assertLessEqual(max(found[k][2] for k in ("Knossos", "Pylos")), 0.0004)
         some = self.of_100(self.d["if RA2, TA2 and NWA alone do"])
         self.assertIn(f"with them Linear A has {some:.0f} of 100.", self.section)
+        self.assertIn("as written {:.0f} of 100, other names at Knossos that are not surely Greek {:.0f}.".format(*(
+            self.d["linear_b"][k]["as written"] for k in (self.m.PLACES, self.m.NAMES))), self.section)
         self.assertLess(some, 0.5 * min(self.d["linear_b"][k]["as written"] for k in ("Knossos", "Pylos", "Thebes")))
 
     def test_the_other_documents(self):
