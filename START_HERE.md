@@ -31,7 +31,7 @@ made them.) No specialist has checked the work.
   intentional gaps and some round numbers containing parallel registered tests).
 - **Reevaluation and follow-up rounds:** `r687`–`r691` are the September 2026
   reevaluation, and `r692`–`r791` are its follow-up rounds (`r722` was never
-  used; `r779` and `r784`–`r788` have no entry). Each round is documented in
+  used; `r779` and `r784`–`r786` have no entry, `r788` is registered and not yet run). Each round is documented in
   [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.

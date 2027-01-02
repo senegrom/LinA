@@ -9240,6 +9240,67 @@ fifth is possible. That a whole group has another sound would not show.
 
 *Nothing here gives a value to a sign or a meaning to a word.*
 
+## 80. Did the scribes of Haghia Triada keep an entry whole on its line? (R787, registered)
+
+We write a list with one item to a line. Did the scribes of Linear A keep an entry (a word, a sign for goods, an
+amount) whole on its line, or did the text run on to the edge of the clay? In short: some care was taken, and that is
+not luck; how much stays open. The label KEPT_WHOLE was reached by a hair, and four of ten line ends split an entry.
+
+**Who asked before.** B. Montecchi (2019, 89) saw that an entry "è spesso diviso su due linee" (is often split over two
+lines). Right too: 115 of 269 line ends here split one (43 of 100), on 68 of 101 sides. I. Schoep (2025, 148) thought
+that entries kept whole may be one of the developments behind the tablets of Linear B: here it begins. J. Younger
+(2023, section 17) held that most documents avoid splitting a word; here 46 line ends cut one (careless scribe: 37).
+
+**The test** (`docs/R787_ENTRY_AND_LINE_REGISTRATION.md`). A made-up careless scribe writes the same tablets, looks no
+further than the next piece and cuts every other one that fits in part. Where a line ends, one piece did not fit any
+more: F is how often it was the first of its entry, really 73 of 100 times, by luck 57 (F0). *q* says how many of the
+entries that overran would have to be moved whole to give that; 0 is careless. The design, fixed in commit eeff18b, was
+public two hours before the one run (2 January 2027, 18:03 UTC). Of sixty line ends checked in print two were wrong.
+
+**The outcome: KEPT_WHOLE** (p below 0.0001). The sentence that had been fixed for it:
+
+> At 57 of 100 line ends in the lists of Haghia Triada no entry (word, goods, amount) is split; a scribe who looks no
+> further than the next piece, and cuts as many, would have 41. That is as if 42 of 100 entries that no longer fitted
+> had been moved whole on purpose (95%: 25 to 57); in Linear B's four archives 78 to 100. So some care was taken to
+> keep entries whole on their line, and line ends help to tell entries apart.
+
+| at the line end stands | really | careless scribe | scribe with *q* = 0.42 |
+|---|---:|---:|---:|
+| the end of an entry | 154 | 119 | 164 |
+| a cut through its first piece | 43 | 34 | 32 |
+| a split further on | 72 | 116 | 73 |
+
+What has to stand beside it (by a critic who had not worked on the round; `analysis/r787_after_the_run.py`):
+
+- *The label hangs on two hairs.* The range of *q* begins at 0.2503, the line was 0.25; and with 153 line ends that
+  split no entry, not 154, it would be OPEN. The lot is not to blame: 93 of 100 other draws give KEPT_WHOLE. But OPEN
+  comes with seven of the eleven other ways to reckon the careless scribe that had been tried before the run, without
+  any one of 21 of the 45 hands (or tablets without one), without the line end of HT 113 that is wrong, and by a second
+  program, written from the registration alone. Its sentence had been fixed too: "So it is not luck (p below 0.0001)
+  and not the small numbers alone: some care was taken, but how much stays open." That says better what we know.
+- *It is not luck.* In all these counts p is below 0.0001; *q* is 0.36 without hand 9, else between 0.38 and 0.48.
+- *Nor is it small numbers squeezed in at the edge.* Among the pieces that did not fit they are not missing: 15 are
+  amounts of 1, 2 or 10, by luck 16, and 32 amounts wider than a sign, by luck 57. Lines that end with an entry hold
+  less than the others, by half a sign; squeezing or pressing would give 0.1 or 0.2 (as much in 0 and 2 of 100 made-up
+  sets), mere luck 0.4. A new line for headings and totals is part of it: without them *q* is 0.35 (0.17 to 0.51).
+- *Sides without a break do not show it by themselves.* The run had taken the sign for people, VIR+[?], for a break. By
+  the right rule 30 sides are whole, with *q* 0.17 (0 to 0.42); the others have 0.53, also between two lines without a
+  break. The 21 whole tablets have 0.24; as many drawn by lot have so little in 6 of 100 cases: luck can do it.
+- *Whole entries, or amounts beside their word?* Of 207 line ends that are not at an amount 11 part a later word or
+  sign, by luck 25 (p 0.0003; 0.004 by the second program, 0.03 if an entry is what the editors print as a row). In
+  entries of two pieces *q* is 0.33 (0.13 to 0.52), in longer ones 0.64 (0.40 to 0.94): these were kept no worse.
+- An entry is one item here, not an account: at 5 of 14 line ends behind one, read by eye, the list of a name goes on.
+
+**For a reader of Linear A** a line end is a hint and no proof: between two pieces an entry begins at 154 of 213 line
+ends and at 479 of 1,143 other places. An amount tells more: 51 stand at the head of a line and belong to what ends the
+line above. How much care was taken the pictures could tell, by the room that is left at the line ends. (Zakros and the
+other places have too few line ends. The author had expected OPEN.)
+
+**If one sentence is to be quoted from here,** it is this: The scribes of Haghia Triada took some care to keep an entry
+on one line, less than those of Pylos and Knossos; how much stays open, and four of ten line ends split one.
+
+*Nothing here gives a value to a sign or a meaning to a word.*
+
 ## 82. Does the rare *i* and *u* before a vowel speak against a language? It cannot be told (R791)
 
 (Number 81 is kept for R788, which is registered and waits for its source.)

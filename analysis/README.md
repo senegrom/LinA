@@ -1900,6 +1900,12 @@ reads nothing of Linear A. `--local` counts again, in some ten minutes (`LINA_R7
 Linear A with the same consonants and other vowels, as KU-NI-SU beside *ko-no-so*, more often than in made-up words: not
 shown. About a minute.
 
+`r787_entry_and_line.py` (registered, pinned by its hash) asks whether the scribes of Haghia Triada took care that an
+entry stayed whole on its line. Its one run has been made (KEPT_WHOLE, by a hair; section 80); `--known-case` makes the
+known cases again and needs `LINA_LINEARB_JS` and `LINA_R787_BOOKS`. `r787_after_the_run.py` (post hoc) asks what the
+answer rests on, in about a minute; `r787_second_count.py` (post hoc) is the count by a program that its critic wrote
+from the registration alone.
+
 `r789_d_beside_r.py` (post hoc) asks whether Linear A's signs with *d* wrote an *l*: how often they stand beside signs
 with *r* and with *t*, held against known languages. Half a minute; `--known-case` counts the known lists again, in some
 ten minutes (`LINA_R789_SOUNDS`: `reports/r789/README.md`).

@@ -1,6 +1,6 @@
-"""The design, the script and the result of the registered rounds R751, R753, R761, R767, R770, R772, R773, R774, R775
-and R781 are the ones that were stored: the first two in the commits 86db499, 0110dfa, 3689db6, d247173, b456aa4,
-d69caaf, d15b1d5, 4422dee, eef4964 and b15b81b, before the runs, the results after them.
+"""The design, the script and the result of the registered rounds R751, R753, R761, R767, R770, R772, R773, R774, R775,
+R781 and R787 are the ones that were stored: the first two in the commits 86db499, 0110dfa, 3689db6, d247173, b456aa4,
+d69caaf, d15b1d5, 4422dee, eef4964, b15b81b and eeff18b, before the runs, the results after them.
 (The tests of R744, R745 and R748 hold their own files.) A round may not change what it was registered with, and its
 result is not made again on a later corpus."""
 import difflib
@@ -128,6 +128,22 @@ HELD = {
         "bd48233c85a4bb9a551fed6a73102eec1a1084615d9cd9cd1949eb6d3b943636",
     "analysis/r781_e_and_i_o_and_u_results.txt":
         "d43a41cf9431179430f0466e1cd55746bc31d1ff4b1bea6d661a057ef9bd46b1",
+    "docs/R787_ENTRY_AND_LINE_REGISTRATION.md":
+        "458c3f438407b1fda590b32912b3d1795a3710332f97d1a9c8e111ad8f78c73c",
+    "analysis/r787_entry_and_line.py":
+        "e41bc226b8f6e509e80e8bcb0c3a7b21c80e92f1f8c69dee517e3b4d412dda18",
+    "tests/test_r787_entry_and_line.py":
+        "60ae011c39b1c82f71de18150d3fa61fe6b0c24f5ba1b0e7ed74009a9cf1f055",
+    "reports/r787/known_cases.json":
+        "c280bd379f055c794d93841ad71b7d5bef188d2d5dd2888ebc4e1586b6b77808",
+    "reports/r787/line_ends_to_check.tsv":
+        "534420598fbfde7dd35490ef8e4e4ace8ed5c2cbc26e1cf61e845629f79e9913",
+    "reports/r787/line_ends_checked.tsv":
+        "3c03bffd65e1b5b37bba16e3475eff0f269c9cea2f71cd40cbbc4e96a129a9ff",
+    "reports/r787/entry_and_line.json":
+        "7ba26da7a585347f50b0d50e0701b547f6d2734a379fbd3ab069e64e04ee9e98",
+    "analysis/r787_entry_and_line_results.txt":
+        "1700eae2b4e5ed57d400fcc6b152ad80e73ed004cb95a50bfbdb91bacf2f59ed",
 }
 
 

@@ -1140,6 +1140,7 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
     r783 = report("r783/places_with_other_vowels.json")
     r789, r790 = report("r789/d_beside_r.json"), report("r790/signs_with_another_sound.json")
     r791 = report("r791/rare_i_and_u.json")
+    r787, after787 = report("r787/entry_and_line.json"), report("r787/after_the_run.json")
     goods, above = report("r776/goods_on_one_tablet.json"), "a row without a sign takes the one above"
     r782 = _load("r782_for_r750", "analysis/r782_loanwords_and_lenders.py").table(report("r782/known_cases.json"))
     r775, after775, r781 = (report(x) for x in ("r775/sounds_inside.json", "r775/after_the_run.json",
@@ -1265,6 +1266,10 @@ def committed(raw: dict, layer: dict, r490, signs: Signs) -> dict:
         "rare_i_and_u": {"as_written": r791["linear_a"]["as written"], "worst_case": r791["linear_a"]["worst case"],
                          "the_tablets": [r791["linear_b"][x]["as written"] for x in ("Knossos", "Pylos", "Thebes")],
                          "languages_as_low": [x["languages as low as the worst case"] for x in r791["known"].values()]},
+        "entry_and_line": {
+            "sentence": r787["in_the_paper"], "label": r787["decides"]["label"], "low": r787["decides"]["low"],
+            "no_entry_split": r787["decides"]["W"],
+            "whole_sides": [after787["whole sides"]["whole"][q] for q in ("q", "low", "high")]},
         "sounds_inside": {
             "sentence": r775["in_the_paper"], "labels": [r775["decides"][q]["label"] for q in ("consonants", "vowels")],
             "elsewhere": r775["beside_it"]["found only elsewhere"]["consonants"],
@@ -1665,6 +1670,11 @@ def sentences(d: dict) -> list:
                   f"{k['sounds_inside']['vowels_clearer'][0]:.0f} of 100 lists of known languages.†",
                   k["sounds_inside"]["vowels_clearer"][0] > 90), "R775"),
         ("4", k["e_and_i_o_and_u"]["sentence"], "R781"),
+        ("2", k["entry_and_line"]["sentence"], "R787"),
+        ("2", say("How much care is open: our line for a clear answer, 25, was only just reached, sides without damage do "
+                  "not show it alone, and four of ten line ends split an entry (Montecchi).†",
+                  0.25 < k["entry_and_line"]["low"] < 0.26 and k["entry_and_line"]["whole_sides"][1] == 0
+                  and 0.35 < 1 - k["entry_and_line"]["no_entry_split"] < 0.45), "R787"),
         ("4", say("If its language is like known ones, Linear B's sounds are unlikely to group a third of the signs or "
                   "more wrongly; a tenth or a fifth is possible. That a whole group has another sound would not "
                   "show.†", max(k["above_a_third"]) < 20 and all(

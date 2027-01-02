@@ -8,7 +8,36 @@ the question, the count and the sentences for every outcome.
 | `known_cases.json` | what the count gives for made-up scribes, Linear B and printed lists: rates and shares, no text | the program, with `--known-case`; the last part by the reviewer |
 | `line_ends_to_check.tsv` | sixty line ends drawn by lot; not what stands there | the program, with `--draw-line-ends` |
 | `line_ends_checked.tsv` (before the run) | the same list with `right` or `wrong` for each | somebody who held them against the edition and did not count |
-| `entry_and_line.json` (the run) | the one registered run on Linear A | the program, with `--registered` |
+| `entry_and_line.json` (the run) | the one registered run on Linear A, 2 January 2027, 18:03 UTC | the program, with `--registered` |
+| `twenty_by_eye.tsv` (after the run) | how twenty other line ends look to a person | the critic, before seeing what the program says of them |
+| `after_the_run.json` (after the run) | what the outcome rests on | `analysis/r787_after_the_run.py` |
+
+## The run
+
+Registered in commit eeff18b (2 January 2027, 15:57 UTC), the design was published alone as 8b8dbbb at 15:58 UTC, on
+the branch `registrations`. The one run began at 18:03:19 UTC and took nine seconds, on the files of commit 7e6528e and
+the sixty checked line ends: 58 right, two wrong (HT 113 line 2, HT 123+124a line 3), where up to three were allowed.
+The program does not run if a registered file was changed. Its outputs stand as it wrote them in commit 7da3999 and are
+held by their hashes (`tests/test_registered_files.py`).
+
+## After the run
+
+A critic who had not worked on the round counted again and tried to explain the outcome away. Section 80 of
+`docs/REEVALUATION_2026_09.md` says what came of it; `after_the_run.json` has the numbers.
+
+- `the label`: what becomes of it. `with more draws`: 400,000 draws of the hands in the place of 9,999. `other ways`: the
+  careless scribe reckoned in the eleven other ways that stand under `the careless scribe's F0` in `known_cases.json`
+  (the twelfth serves F0 alone). `second program`: `analysis/r787_second_count.py`, which the critic wrote from the
+  registration's text before opening the registered program. It was made shorter afterwards; in its first form it gave
+  *q* 0.41 (0.24 to 0.58), OPEN as well.
+- `at the edge`: real line ends, by luck, and for a scribe with *q* = 0.42 who cuts about as often as the real ones.
+- `on the lines`: by how much less stands on the lines that end with an entry than on the others, in signs (the width of
+  a sign of a word is 1); `of 100 sets as much`: how many of 200 made-up sets have as much as the real lines. This count
+  tells an entry that was moved from an amount that was squeezed in. It does not tell *q* = 0 from *q* = 0.42.
+- `whole sides`: the run called a side broken if a label had a bracket. VIR+[?] (people) and QA2+[?]+PU are names of
+  whole signs: HT 7a, 12, 23a and 119 are whole. On HT 10a and 28b the break stands in the lines of the clay alone.
+- `for a reader`: of the words that a line end cuts 14 are known from another tablet, of other words as long 16.5 would
+  be. So nothing speaks for words that the editors joined over a line end.
 
 ## The made-up scribes
 
